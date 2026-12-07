@@ -1,0 +1,9 @@
+lab,period_end,reported_usd_bn,reported_basis,how_derived,net_of_channel_usd_bn,qoq_growth_net_basis,verification
+OpenAI,2026-03-31,25.0,net,Model value (Monthly Total Token_Lab CS19),25.0,,unverified (source not documented)
+OpenAI,2026-06-30,28.2,net (implied),Sep-30 $50B / (1 + 77% Q3 run-rate growth reported to investors),28.2,13%,unverified - OpenAI is private (not on EDGAR); check FT/Bloomberg
+OpenAI,2026-09-30,50.0,net,FT/CNBC: run rate approaching $50B at end-Sep (investor documents),50.0,77%,press (FT/CNBC) - not on EDGAR
+OpenAI,2026-12-31,70.0,net (target),Bloomberg: company expects >= $70B by year-end (guidance),70.0,40% (if target met),guidance only
+Anthropic,2026-03-31,18.9,gross,Model value (Monthly Total Token_Lab CW19),17.6,,unverified (source not documented)
+Anthropic,2026-06-30,58.3,gross (interpolated),Geometric interpolation between $47B (early May) and $65B (end-Jul): +11.4%/month,54.2,208%,interpolated - S-1 gives no Jun-30 run-rate
+Anthropic,2026-09-30,71.0,gross,"S-1/A-3 (EDGAR, filed 2026-11-17): Oct-31 $81B 'up $10 billion from September 30, 2026'",66.0,22%,VERIFIED on EDGAR
+Anthropic,2026-10-31,81.0,gross,"S-1/A-3 (EDGAR): 'Run-Rate Revenue was approximately $81 billion as of October 31, 2026'",75.3,+14% vs Sep-30 (one month),VERIFIED on EDGAR
