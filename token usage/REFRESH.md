@@ -1,0 +1,123 @@
+# Token Usage tracker — how to refresh
+
+## One command
+```bash
+cd "/Users/andrewcheng/Claude Code/Token Usage tracking model"
+ruby scrapers/run_all.rb            # pull every source -> raw/<date>/ and clean/*.csv
+ruby scrapers/run_all.rb --build    # same, then append the new dates into Token-Tracker_Dec-2026.xlsx
+```
+Uses the Mac's built-in Ruby (no installs). The `--build` step opens Excel and drives it; leave Excel alone while it runs.
+
+**Run it at least weekly.** Several sources only show a rolling window (OpenRouter per-model activity and provider pages: about 30–90 days; task/use-case shares: 30-day snapshot; top apps), so their history exists only if we save it. Every run archives the untouched responses in `raw/<run date>/`.
+
+## Before the first run
+- **OpenRouter API key** (exact daily totals since Jan-2025, context-length buckets, coding-agent requests): add `export OPENROUTER_API_KEY=...` to `~/.zshrc`, then open a new terminal. The key lives only in your `~/.zshrc`; the scripts read it from the environment and never copy it into this folder. Without it, `or_keyed.rb` skips itself. Run the refresh from Terminal so the key is loaded.
+- **Similarweb**: monthly manual exports into `inputs/similarweb/` (paid login, so not scraped). See "Similarweb exports" below.
+
+## Sources → scripts → output
+| Script | Source | Clean output | Workbook tab(s) |
+|---|---|---|---|
+| `or_rankings.rb` | openrouter.ai/rankings feeds (public) | `or_weekly_*`, `or_task_*`, `or_top_apps_snapshots` | Weekly Total Token, Weekly Requests_Lab, Data_OR_* |
+| `or_model_activity.rb` | per-model daily activity, ~30 days, every model | `or_model_daily`, `or_lab_daily`, `or_daily_totals` | Daily Total Token_Lab, Daily Input vs. Output, Open Closed |
+| `or_providers.rb` | /provider/<slug> pages, ~90 days | `or_provider_*` | Data_OR_Routing_v2 |
+| `or_keyed.rb` + `load_keyed.rb` | OpenRouter datasets API (key) | `or_rankings_daily_*`, `or_context_bucket_weekly`, `or_coding_apps_weekly` | Daily Total Token_Lab (Grand Total), Weekly Token_Coding Agents, Data_OR_Daily_Official, Data_OR_ContextLen_Weekly, Data_OR_CodingApps_Weekly |
+| `vercel.rb` | Vercel AI Gateway leaderboard API | `vercel_lab_daily_share`, `vercel_open_closed_daily` | Daily *_Lab (Vercel), Open vs Closed |
+| `ramp.rb` | ramp.com/data/ai-index (+ token-data feeds) | `ramp_*` | Tokenomics, Data_Ramp_* |
+| `coding_agents.rb` (+ `load_amplifying_agents.rb`) | Amplifying (Trends chart + every agent page), npm registry, Hugging Face | `amplifying_*` (incl. `amplifying_agent_prs_weekly` - all ~31 agents, PRs + commits), `npm_*`, `hf_agent_usage_*` | PR by Agent, Data_Amplifying_AgentPRs (last 6 months), npm downloads |
+| `web_misc.rb` | linear.app/data, tokensperday.com, Epoch AI | `linear_charts`, `tokensperday_series`, `epoch_ai_usage_reports` | Data_TokensPerDay |
+| `similarweb.rb` + `load_similarweb.rb` | Similarweb Pro exports in `inputs/similarweb/` (manual) | `similarweb_monthly`, `similarweb_daily` | OpenAI, Anthropic (engaged visits, appended monthly), Data_Similarweb |
+| `analysis.rb` | clean/*.csv | `_findings_numbers.json` | numbers for FINDINGS.md |
+
+Every script logs pass/fail checks (duplicates, coverage, shares summing to 100%) to `clean/_qa_log.csv`.
+
+## Rules carried over from the Codex work
+- Never split weekly data into days; complete days or weeks only (the oldest week of a rolling chart is partial and is dropped).
+- Fields a source doesn't report stay blank; they are never inferred.
+- Model name variants are merged with `TU.model_clean` in `scrapers/common.rb` (for example, `openai/gpt-5.2-codex-20260114` → `openai/gpt-5.2-codex`).
+- OpenRouter use-case shares are a sampled estimate (~0.25% of prompts).
+- Citation, if quoting OpenRouter datasets: "Source: OpenRouter (openrouter.ai/rankings), as of <date>."
+
+## Known caveats (Dec-2026)
+- **OpenRouter per-model totals** run about 5% below the official totals (deleted or hidden models are missing). Daily Total Token_Lab uses official totals for the Grand Total (`load_keyed.rb`); per-lab columns are per-model sums, so Others absorbs the gap.
+- **Gap from early Sep to 2-Nov** in the OpenRouter token-type split (input, output, reasoning, cache; open vs. closed daily). The associate's Codex daily-activity file (through about 6-Oct) can partly fill it.
+- **Use-case taxonomy:** OpenRouter replaced Agent/Code/General/Data with 8 categories, so the old "Share by use case" tab is not comparable. New data is in Data_OR_UseCase_v2.
+- **Provider routing:** the old Daily Token_Routing history uses a different definition; the new series is in Data_OR_Routing_v2.
+- **Ramp** rebased its token index, so Tokenomics was replaced whole rather than spliced.
+- **tokensperday.com** has had no new measured point since its 16-Jul-2026 anchor; its "estimate" now compounds forward at an assumed 2.2x/yr.
+- **Hugging Face agent-usage** has not been updated since 30-Sep-2026. Linear's data page stops at 3-Aug-2026.
+
+## Revenue checks (`scrapers/revenue_checks.rb`, runs with every refresh)
+Read-only checks on `inputs/lab_revenue_*.csv`; results are in `clean/revenue_checks.csv`. FLAG lines need a manual look (Bloomberg).
+1. **Consistency:** Anthropic quarterly revenue × 4 (from its SEC filing) must sit between the run-rates either side of that quarter.
+2. **Corroboration:** Google News headlines from the last 120 days that mention revenue, run-rate or ARR. A figure reported by fewer than 2 outlets is flagged. A newer, higher figure in the last 45 days is flagged as a possible update.
+3. **EDGAR watcher: ON** (approved by compliance, 3-Dec-2026).
+   - Checks SEC's data feed and full-text search with a generic request header: no name, email or firm details; SEC only sees the requesting IP address.
+   - Flags new Anthropic 10-Q/10-K/8-K/S-1 filings and any filing by an OpenAI entity. Turn it off with `DISABLE_EDGAR=1`.
+   - SEC blocks undeclared scripts from downloading filing documents, so open flagged filings in a browser: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002130357
+4. **Reviewed exclusions:** figures already checked and rejected (e.g. the $89.1B Anthropic analyst estimate) stay in `inputs/lab_revenue_first_pass.csv` with "excluded" in the metric, so they stop re-flagging.
+
+## Sharing exports
+- `ruby scrapers/export_amplifying.rb` writes a standalone Amplifying workbook to `exports/Amplifying_Coding_Agent_PRs_<date>.xlsx` (README with sources and caveats, weekly PRs/share/commits by agent for the last 6 months, the daily Trends-chart series, and the full history in long format).
+
+## Dashboard (`dashboard/index.html`)
+- Rebuilt at the end of every `run_all.rb` run by `scrapers/dashboard.rb` (layout in `scrapers/dashboard_template.html`). Double-click the file to open it in your browser; it works offline (charting library bundled).
+- Sections follow the note: headline numbers, overall growth, DDOG signal (OpenAI+Anthropic vs. same week last quarter), lab share, open vs. closed, input/caching, context length, third-party hosting, use cases, Ramp corporate metrics, coding agents, revenue vs. tokens, and data status.
+- Internal working page: it stays on this Mac unless you choose to share it.
+
+## Workbook refresh notes (Dec-2026)
+- `run_all.rb --build` appends new rows, extends formula ranges and chart ranges, updates the Data Status and Change Log tabs, then rebuilds the dashboard. A backup copy before each big refresh is worth keeping in `raw/`.
+- Excel sometimes returns dates as serials in scientific notation ("4.6358E+4"); the loader handles this. If a step fails, rerun just that step: `ruby scrapers/build_workbook.rb "<Tab name>"` (workbook open in Excel), then close it and run `ruby scrapers/extend_charts.rb`.
+
+## Automatic daily refresh (set up 7-Dec-2026)
+- A macOS LaunchAgent (`~/Library/LaunchAgents/com.tokenusage.refresh.plist`) runs `scrapers/scheduled_refresh.sh` every day at **07:00**:
+  - **Every day:** scrape all sources, run the revenue checks, update the Excel model (new rows, formula and chart ranges, formatting) and rebuild `dashboard/index.html`. The Excel update runs at most once per day.
+  - **Backups:** before each Excel update the workbook is copied to `raw/backups/` (last 14 kept). To roll back, copy one of them over `Token-Tracker_Dec-2026.xlsx`.
+  - **Change Log:** Mondays add one detailed row per tab; other days add a single summary row.
+  - If the Mac is asleep at 07:00 it runs on wake; if it is off, that day is skipped.
+- Logs: `raw/logs/refresh_<date>.log`. Failed checks also show in the dashboard's Data Status section.
+- The first unattended run may trigger a macOS prompt asking to let `zsh`/`osascript` control Microsoft Excel. Click **OK** once.
+- Close the workbook at the end of the day: if it's still open at 07:00 the refresh updates and saves the open copy, including any unsaved edits.
+
+Manage it (run in Terminal):
+```bash
+launchctl kickstart gui/$(id -u)/com.tokenusage.refresh        # run now
+launchctl bootout gui/$(id -u)/com.tokenusage.refresh          # stop/disable
+launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.tokenusage.refresh.plist   # re-enable
+```
+To change the time, edit `Hour`/`Minute` in the .plist, then run the bootout and bootstrap commands.
+
+## Similarweb exports (manual, monthly)
+Similarweb is a paid login (Peter's account), so nothing is scraped: export the files by hand in the **first week of each month**, once the previous month is published. Use Claude in Chrome or do it yourself; each export is free (0 data credits).
+
+Where: Website analysis → Traffic & engagement → add the domains (max 5 per comparison) → set the country and **Last 25 Months** → leave "Engaged visits only" **unticked** → Excel icon next to "Traffic over time" → "Download for free". Save into `inputs/similarweb/` with these names (overwriting last month's file). The two AWS daily files for the DDOG AWS SSO metric are listed in the "AWS SSO web metric" section below; the monthly scheduled task (5th of each month, 9am) pulls all eight:
+
+| File | Country | Domains | Range |
+|---|---|---|---|
+| `sw_monthly_ww_groupA.xlsx` | Worldwide | chatgpt.com, claude.ai, gemini.google.com, chat.deepseek.com, grok.com | Last 25 months, monthly |
+| `sw_monthly_ww_groupB.xlsx` | Worldwide | perplexity.ai, meta.ai, openai.com, anthropic.com, openrouter.ai | Last 25 months, monthly |
+| `sw_monthly_us_groupA.xlsx` / `sw_monthly_us_groupB.xlsx` | United States | as above | Last 25 months, monthly |
+| `sw_daily_ww.xlsx` | Worldwide | chatgpt.com, claude.ai | last ~6 whole months, **D** (daily) toggle on the chart |
+| `sw_consoles_monthly_ww.xlsx` | Worldwide | platform.openai.com, console.anthropic.com | Last 25 months, monthly |
+
+Then run the normal refresh. `similarweb.rb` parses every `sw_*.xlsx` (the file name tells it the granularity; the country comes from the file's Report Details sheet). `load_similarweb.rb` appends new months to the OpenAI and Anthropic tabs, rebuilds Data_Similarweb, and the dashboard's "Consumer web" section updates.
+
+Notes:
+- **Engaged vs. total visits.** The OpenAI and Anthropic tabs (the senior associate's layout) use *engaged* visits (more than one page viewed). The loader derives them exactly from the total-visits export: engaged visits = visits × (1 − bounce rate); duration and pages per engaged visit treat each bounce as one page and zero time. Checked on 7-Dec against the existing rows: every overlapping month matches to 3+ decimals. Data_Similarweb and the dashboard show *total* visits.
+- **Quarter rows** on the OpenAI / Anthropic tabs (and their quarterly charts) are added only when a quarter is complete, so Q4-26 appears after the December export.
+- **console.anthropic.com** is small (~0.2M visits/month) because Anthropic's developer console moved to another domain; do not read it as falling developer usage. Find the current console domain before using it.
+- **Daily export** ends at the last whole month (the date picker only offers whole months); "Last 28 days" is the alternative if you need the current month.
+- The URL's country and date parameters are ignored when you paste a link; set them with the on-page filters.
+- Web only: mobile-app usage is not included (Sensor Tower would add it).
+
+## Gartner / IDC (licensed reference data, on new editions)
+Peter's Gartner and IDC logins, used through Claude in Chrome (each download needs your OK). Not part of the daily refresh: these change quarterly or annually.
+- **Gartner** documents have a "Download Attachments" ZIP (Excel + CSV). Save the ZIP to `inputs/gartner/`, unzip into its own folder (e.g. `inputs/gartner/ai_spending_3Q26/`). The AI Spending forecast (G00862061; new edition each quarter) is parsed from its CSV. Parsed so far: AI Spending forecast, Market Databook (IT spending), Enterprise Infrastructure Software forecast, ITOM and Security Software vendor market shares. If Chrome stops saving repeat downloads from gartner.com, allow "Automatic downloads" for the site and reload the document page.
+- **IDC** market-share and forecast documents have a "Download PPT" deck and a "Data" link (small Excel with every chart's table). Save as `inputs/idc/idc_<topic>_<year>.pptx` and `..._data.xlsx`; the parser reads the `_data.xlsx` files (vendor share tables and year-by-series forecast tables). IDC's Spending Guides are query tools not in our subscription.
+- Then: `ruby scrapers/industry_sources.rb && ruby scrapers/load_industry.rb` (rebuilds Data_Gartner_IDC; QA checks that vendor tables sum to their totals and the Gartner total ties to the document).
+- Licensed data: internal use only. Quoting a figure in a published note needs Gartner's / IDC's citation approval (check with compliance).
+
+## AWS SSO web metric (DDOG signal)
+`scrapers/aws_sso.rb` (in the daily run) turns the Similarweb daily awsapps.com visits into the weekly "% vs prior-quarter average" series used in the Oct/Nov DDOG notes (method in the script header and FINDINGS.md); `load_similarweb.rb` writes it to Data_AWS_SSO and the dashboard shows this quarter and last quarter. Inputs, both from Similarweb Traffic & engagement with domains awsapps.com, signin.aws.amazon.com, console.aws.amazon.com, aws.amazon.com (Worldwide, chart set to **D**):
+- `inputs/similarweb/sw_aws_daily_ww.xlsx`: Last 25 Months, daily (760 rows)
+- `inputs/similarweb/sw_aws_daily_recent_ww.xlsx`: Last 28 days, daily (gets the current month; Similarweb's daily data lags ~3 days)
+Both are parsed by `similarweb.rb` into `clean/similarweb_daily.csv` (overlapping days are identical).
