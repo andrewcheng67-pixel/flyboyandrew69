@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Token Usage Monitor</title>
+<script>/*__CHARTJS__*/</script>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --ink:#1b1f24; --muted:#5d6670; --line:#e3e6ea; --grid:#eef0f3;
+  --up:#1a7f4b; --down:#b3261e; --accent:#2f5bd3;
+  --c1:#2f5bd3; --c2:#d9822b; --c3:#1a9e77; --c4:#c2417a; --c5:#7a5af8; --c6:#8a6d1f; --c7:#0f8fa8; --c8:#6b7280; --c9:#b9c0c9;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1216; --panel:#171b21; --ink:#e7eaee; --muted:#9aa4af; --line:#262c34; --grid:#20262d;
+    --up:#46c18a; --down:#ef6b62; --accent:#7ea0ff;
+    --c1:#7ea0ff; --c2:#f0a35b; --c3:#4cc9a0; --c4:#ee7ab0; --c5:#a993ff; --c6:#d1b25a; --c7:#4fc3d9; --c8:#9aa4af; --c9:#4a525c;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1216; --panel:#171b21; --ink:#e7eaee; --muted:#9aa4af; --line:#262c34; --grid:#20262d;
+  --up:#46c18a; --down:#ef6b62; --accent:#7ea0ff;
+  --c1:#7ea0ff; --c2:#f0a35b; --c3:#4cc9a0; --c4:#ee7ab0; --c5:#a993ff; --c6:#d1b25a; --c7:#4fc3d9; --c8:#9aa4af; --c9:#4a525c;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1360px;margin:0 auto;padding:20px 16px 48px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:14px}
+h1{font-size:22px;margin:0;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:13px}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}
+nav a{font-size:12px;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:var(--panel)}
+nav a:hover{color:var(--ink)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:22px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .t{font-size:12px;color:var(--muted)}
+.kpi .v{font-size:26px;font-weight:650;margin:2px 0;font-variant-numeric:tabular-nums}
+.kpi .s{font-size:11px;color:var(--muted)}
+.kpi .d{font-size:12px;margin-top:4px;font-variant-numeric:tabular-nums}
+.d.up{color:var(--up)} .d.down{color:var(--down)} .d.neu{color:var(--muted)}
+section{margin:0 0 22px}
+section>h2{font-size:16px;margin:0 0 2px}
+section>p.take{margin:0 0 10px;color:var(--muted);font-size:13px;max-width:980px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-width:0}
+.card h3{font-size:13px;margin:0 0 2px;font-weight:600}
+.card .u{font-size:11px;color:var(--muted);margin-bottom:6px}
+.cv{position:relative;height:250px}
+details{margin-top:8px;font-size:12px;color:var(--muted)}
+details summary{cursor:pointer}
+table{border-collapse:collapse;width:100%;font-size:12.5px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:6px 8px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--muted);font-weight:600}
+.badge{display:inline-block;vertical-align:middle;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:1px 8px;margin-left:6px}
+.kpi svg{display:block;width:100%;height:28px;margin-top:6px}
+.take-box{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px 10px;margin-bottom:24px}
+.take-box h2{font-size:15px;margin:0 0 6px}
+.take-box ul{margin:0;padding-left:18px}
+.take-box li{margin:4px 0;font-size:13.5px}
+.take-box li a{color:var(--muted);font-size:12px;text-decoration:none;margin-left:4px}
+.take-box .foot{font-size:11px;color:var(--muted);margin-top:6px}
+.gloss dt{font-weight:600;margin-top:6px} .gloss dd{margin:0 0 4px;color:var(--muted)}
+@media print{
+  body{background:#fff} nav,.theme{display:none}
+  .card,.kpi,.take-box{break-inside:avoid} section{break-inside:avoid-page}
+  details{display:block} details>summary{display:none}
+}
+.theme{border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:6px;font-size:12px;padding:3px 8px;cursor:pointer}
+footer{color:var(--muted);font-size:12px;margin-top:28px}
+@media (max-width:980px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.grid,.grid.three{grid-template-columns:1fr}}
+@media (max-width:420px){.kpi .v{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div><h1>AI Token Usage Monitor <span class="badge">Internal · Draft</span></h1>
+  <div class="sub">U.S. SMID-Cap Software · token-usage research tracker</div>
+  <div class="sub" id="meta"></div></div>
+  <button class="theme" id="themeBtn" type="button">Light / dark</button>
+</header>
+<nav>
+  <a href="#growth">Growth</a><a href="#ddog">DDOG signal</a><a href="#aws">AWS SSO</a><a href="#labs">Lab share</a><a href="#oc">Open vs closed</a>
+  <a href="#cache">Input &amp; caching</a><a href="#ctx">Context</a><a href="#route">Hosting</a><a href="#use">Use cases</a>
+  <a href="#corp">Corporate (Ramp)</a><a href="#web">Consumer web</a><a href="#code">Coding agents</a><a href="#rev">Revenue vs tokens</a><a href="#industry">Industry (Gartner/IDC)</a><a href="#status">Data status</a><a href="#glossary">Definitions</a>
+</nav>
+
+<div class="kpis" id="kpis"></div>
+
+<section class="take-box" id="takeaways"><h2>Key takeaways</h2><ul id="takeList"></ul>
+<div class="foot">Generated from the latest data on each refresh. Each point links to the section below that supports it.</div></section>
+
+<section id="growth"><h2>Overall token consumption</h2>
+<p class="take">OpenRouter tokens processed, from the official daily dataset. It moves in waves around model launches; month-over-month growth is the key read.</p>
+<div class="grid">
+  <div class="card"><h3>Monthly tokens</h3><div class="u">Trillions (bars) · MoM growth % (line)</div><div class="cv"><canvas id="cMonthly"></canvas></div></div>
+  <div class="card"><h3>Weekly tokens</h3><div class="u">Trillions, complete weeks (Mon start)</div><div class="cv"><canvas id="cWeekly"></canvas></div></div>
+</div>
+<details><summary>Notes</summary>Source: OpenRouter rankings-daily dataset (prompt + completion tokens; citation: OpenRouter, openrouter.ai/rankings). OpenRouter's growth also reflects its gaining share of the routing market; the model's Model serving share tab adjusts for Ramp adoption.</details>
+</section>
+
+<section id="ddog"><h2>Largest labs vs. the same week last quarter (DDOG "Born in AI" signal)</h2>
+<p class="take">OpenAI + Anthropic weekly tokens on OpenRouter, and growth against the same week 13 weeks earlier, as used in the Oct-26 Datadog note.</p>
+<div class="grid"><div class="card" style="grid-column:1/-1"><h3>OpenAI + Anthropic weekly tokens</h3><div class="u">Trillions (bars) · % vs same week –1Q (line)</div><div class="cv"><canvas id="cDdog"></canvas></div></div></div>
+<details><summary>Notes</summary>From OpenRouter's author-share chart (complete weeks). OpenRouter captures developer and indie traffic. Anthropic's enterprise revenue grew much faster than its OpenRouter tokens in Q3, so read this as directional.</details>
+</section>
+
+<section id="aws"><h2>AWS SSO web metric (DDOG traditional-customer signal)</h2>
+<p class="take">Weekly visits to AWS's single sign-on login portals (awsapps.com) vs. the prior quarter's average, as in Exhibits 1–3 of the Oct and Nov Datadog notes. This quarter's activity has historically signalled next quarter's Datadog revenue.</p>
+<div class="grid">
+  <div class="card"><h3 id="awsCurT">This quarter</h3><div class="u">% change vs prior-quarter average daily visits, Sun–Sat weeks</div><div class="cv"><canvas id="cAwsCur"></canvas></div></div>
+  <div class="card"><h3 id="awsPrevT">Last quarter</h3><div class="u">% change vs prior-quarter average daily visits, Sun–Sat weeks</div><div class="cv"><canvas id="cAwsPrev"></canvas></div></div>
+</div>
+<details><summary>Notes</summary>Similarweb daily visits to awsapps.com, worldwide, desktop + mobile web. Week 1 is the Sunday–Saturday week containing the quarter's first day; lines run up to 15 weeks. Method matched to the published charts (week-to-week moves correlate 0.97–0.99); the notes' Q3 chart also drops the week of 16-Aug-2026 to align holidays, which we don't. Similarweb history starts Nov-2024 on our plan, so 2023–24 lines aren't shown. From 9-Nov-2026 awsapps.com visits stepped down ~19% with no matching change in other AWS domains; treat Q4-26 with caution until explained.</details>
+</section>
+
+<section id="labs"><h2>Share by lab</h2>
+<p class="take">Share of OpenRouter tokens by model author, weekly. Open-weight Chinese labs (DeepSeek, Tencent) have taken most of the recent share.</p>
+<div class="grid"><div class="card" style="grid-column:1/-1"><h3>Token share by lab</h3><div class="u">% of weekly tokens, top 8 labs + others</div><div class="cv" style="height:300px"><canvas id="cLabs"></canvas></div></div></div>
+</section>
+
+<section id="oc"><h2>Open-weight vs. closed-weight models</h2>
+<p class="take">Open-weight models take most of the token growth but a much smaller share of requests and spend: their requests are larger and cheaper per token.</p>
+<div class="grid three">
+  <div class="card"><h3>OpenRouter: tokens by weight class</h3><div class="u">Trillions / week (bars) · open-weight share % (line)</div><div class="cv"><canvas id="cOC"></canvas></div></div>
+  <div class="card"><h3>Vercel: open-weight share</h3><div class="u">% of tokens / requests / spend, 7-day average</div><div class="cv"><canvas id="cVercel"></canvas></div></div>
+  <div class="card"><h3>Tokens per request</h3><div class="u">Thousands, OpenRouter daily</div><div class="cv"><canvas id="cTPR"></canvas></div></div>
+</div>
+<details><summary>Notes</summary>Vercel's open/closed split is derived exactly from its leaderboard API (DeepSeek, which is all open-weight, and Anthropic, which is all closed, give independent estimates that sum to 100%). On OpenRouter, a model counts as open-weight when it lists a Hugging Face repo. The per-request view only covers the rolling ~30-day window collected since 3-Dec.</details>
+</section>
+
+<section id="cache"><h2>Input, caching and tool use</h2>
+<p class="take">Nearly all tokens are input, and a rising share of that input is cached context re-sent each turn (agent harnesses, long sessions), not new prompts.</p>
+<div class="grid">
+  <div class="card"><h3>Cached share of input · tool calls per request</h3><div class="u">% (left) · calls per request (right), text models</div><div class="cv"><canvas id="cCache"></canvas></div></div>
+  <div class="card"><h3>Average tokens per request by type</h3><div class="u">Thousands, text models</div><div class="cv"><canvas id="cTypes"></canvas></div></div>
+</div>
+<details><summary>Notes</summary>From OpenRouter per-model daily activity: input = prompt tokens (including cached), output = completion minus reasoning. Earlier history (May–early Sep) is in the model's "Daily Input vs. Output" tab; Sep–Oct is a known gap.</details>
+</section>
+
+<section id="ctx"><h2>Context length</h2>
+<p class="take">Tokens are concentrating in very long requests: the 100K–1M context bucket now dominates.</p>
+<div class="grid"><div class="card" style="grid-column:1/-1"><h3>Share of tokens by request context length</h3><div class="u">% of weekly tokens</div><div class="cv" style="height:280px"><canvas id="cCtx"></canvas></div></div></div>
+</section>
+
+<section id="route"><h2>Third-party hosting on OpenRouter</h2>
+<p class="take">About half of OpenRouter tokens are served by hosts other than the model's own lab (DeepInfra, Bedrock, Vertex and others), driven by open-weight models.</p>
+<div class="grid"><div class="card" style="grid-column:1/-1"><h3>Share of tokens served by third-party hosts</h3><div class="u">% of daily tokens (estimated from provider pages)</div><div class="cv"><canvas id="cRoute"></canvas></div></div></div>
+<details><summary>Notes</summary>New series (from Sep-26); not comparable with the old Daily Token_Routing tab, which used a different definition.</details>
+</section>
+
+<section id="use"><h2>Use cases</h2>
+<p class="take" id="useTake">Rolling 30-day snapshot. OpenRouter replaced the Agent/Code/General/Data taxonomy, so this isn't comparable with the draft's Exhibits 20–23.</p>
+<div class="grid"><div class="card" style="grid-column:1/-1"><h3>Share of tokens vs. share of spend by use case</h3><div class="u">%</div><div class="cv"><canvas id="cUse"></canvas></div></div></div>
+<details><summary>Notes</summary>Sampled estimate (~0.25% of prompts classified). A new snapshot is saved each refresh, building a time series.</details>
+</section>
+
+<section id="corp"><h2>Corporate adoption and spend (Ramp)</h2>
+<p class="take">US business AI adoption is still rising slowly, while heavy users pull away from the median. Unit prices are falling.</p>
+<div class="grid">
+  <div class="card"><h3>Share of US businesses paying for AI</h3><div class="u">% of businesses on Ramp</div><div class="cv"><canvas id="cAdopt"></canvas></div></div>
+  <div class="card"><h3>AI spend per employee per month</h3><div class="u">US$, log scale</div><div class="cv"><canvas id="cSpend"></canvas></div></div>
+  <div class="card"><h3>Share of business token spend by model maker</h3><div class="u">% of weekly token spend</div><div class="cv"><canvas id="cRampShare"></canvas></div></div>
+  <div class="card"><h3>Realized price per million tokens</h3><div class="u">US$, all token types</div><div class="cv"><canvas id="cPrice"></canvas></div></div>
+</div>
+<details><summary>Notes</summary>Ramp AI Index (card and bill-pay data from 85K+ US businesses) and Ramp AI Token Spend Management. The token panels cover businesses using Ramp's token tooling, a different population from OpenRouter.</details>
+</section>
+
+<section id="web"><h2>Consumer usage: AI assistant web traffic (Similarweb)</h2>
+<p class="take" id="webTake">Web visits to the main AI assistants, compared with token growth. Consumer reach is one driver of tokens; usage per user (agents, coding, long context) is the other.</p>
+<div class="grid three">
+  <div class="card"><h3>Monthly web visits by assistant</h3><div class="u">Billions of visits, worldwide, desktop + mobile web</div><div class="cv"><canvas id="cWeb"></canvas></div></div>
+  <div class="card"><h3>Web visits vs. OpenRouter tokens</h3><div class="u">Index, first common month = 100 (log scale)</div><div class="cv"><canvas id="cWebIdx"></canvas></div></div>
+  <div class="card"><h3>Daily web visits, ChatGPT vs. Claude</h3><div class="u">Millions / day, 7-day average, worldwide</div><div class="cv"><canvas id="cWebDaily"></canvas></div></div>
+</div>
+<details><summary>Notes</summary>Similarweb Pro estimates (panel + modelled data), exported by hand each month into inputs/similarweb/. Web only: mobile-app usage is not included, and app users are a large share for ChatGPT, so treat levels as a lower bound and focus on trends. Visits = all visits. The model's OpenAI and Anthropic tabs use engaged visits (more than one page viewed), which are about 70% of all visits. <span id="webUS"></span></details>
+</section>
+
+<section id="code"><h2>Coding agents</h2>
+<p class="take">Claude Code dominates agent-attributed GitHub PRs. On OpenRouter, open-source agents (Hermes, Kilo, pi) are among the largest token users.</p>
+<div class="grid three">
+  <div class="card"><h3>Agent-marked PRs per week (Amplifying)</h3><div class="u">PRs, top 5 agents</div><div class="cv"><canvas id="cPRs"></canvas></div></div>
+  <div class="card"><h3>Coding-app tokens on OpenRouter</h3><div class="u">Trillions / week, top 6 apps</div><div class="cv"><canvas id="cApps"></canvas></div></div>
+  <div class="card"><h3>CLI downloads (npm)</h3><div class="u">Millions / week</div><div class="cv"><canvas id="cNpm"></canvas></div></div>
+</div>
+<details><summary>Notes</summary>Amplifying: bot/workflow output is exact, declared attribution is estimated. The GitHub Copilot and Jules collapses are likely attribution changes. npm downloads include CI and auto-updates.</details>
+</section>
+
+<section id="rev"><h2>Revenue vs. tokens</h2>
+<p class="take">Quarter-over-quarter growth in OpenRouter tokens vs. revenue. Anthropic uses recognized revenue from its SEC filing; OpenAI uses its press-reported net run-rate.</p>
+<div class="grid">
+  <div class="card"><h3>QoQ growth: tokens vs. revenue</h3><div class="u">%</div><div id="tRev"></div></div>
+  <div class="card"><h3>Run-rates on a comparable basis</h3><div class="u">US$ bn annualized</div><div id="tRR"></div></div>
+</div>
+<details><summary>Notes</summary>Token growth = average daily OpenRouter tokens per quarter (official dataset, top-50 models by author). *Q4 quarter-to-date is compared on a per-day basis. "Net" restates Anthropic's run-rate net of cloud-partner fees (×0.930); method in inputs/lab_revenue_methodology.md. OpenAI figures are not verified against a filing.</details>
+</section>
+
+<section id="industry"><h2>Industry context: Gartner and IDC</h2>
+<p class="take">Analyst market data for the covered segments: observability share, AI spending outlook and security software.</p>
+<div class="grid three">
+  <div class="card"><h3>Observability: 2025 revenue growth by vendor</h3><div class="u">% growth vs 2024; IDC IT operations management and Gartner observability platforms</div><div class="cv"><canvas id="cObs"></canvas></div></div>
+  <div class="card"><h3>Gartner AI spending forecast</h3><div class="u" id="aiEd">$B, worldwide, by market</div><div class="cv"><canvas id="cAISpend"></canvas></div></div>
+  <div class="card"><h3>Security software: covered vendors, 2025</h3><div class="u">Gartner, revenue growth vs 2024 (bar) and 2025 revenue ($B, in tooltip)</div><div class="cv"><canvas id="cSec"></canvas></div></div>
+</div>
+<div class="card" style="margin-top:12px"><h3>Observability market share, 2025</h3><div id="tObs"></div></div>
+<details><summary>Notes</summary>IDC: Worldwide IT Operations Management Software Market Shares, 2025 (US54267026, Jun-2026) - a $26.0B market. Gartner: Market Share: IT Operations Management Software, Worldwide, 2025 (G00851902); the "Observability Platforms" category ($9.7B) is shown here, though Gartner also books part of each vendor's revenue under infrastructure monitoring, DEM and other categories. Security: Gartner Market Share: Security Software, Worldwide, 2025 (G00846509); Fortinet (mostly appliances, counted as hardware) and Cloudflare (not tracked here) are left out as not comparable. AI spending: Gartner Forecast: AI Spending, Worldwide (G00862061).</details>
+</section>
+
+<section id="status"><h2>Data status</h2>
+<div class="grid"><div class="card"><h3>Latest data by source</h3><div id="tStatus"></div></div>
+<div class="card"><h3>Quality checks (this run)</h3><div id="tQA"></div></div></div>
+</section>
+
+<section id="glossary"><h2>Definitions</h2>
+<div class="card"><dl class="gloss">
+<dt>Tokens</dt><dd>Units of text a model reads (input) or writes (output). On OpenRouter, totals are prompt + completion tokens, as reported by each model's provider.</dd>
+<dt>Open-weight vs. closed-weight</dt><dd>Open-weight models publish their weights (e.g. DeepSeek, Qwen, GLM) and can be hosted by anyone; closed-weight models (e.g. GPT, Claude, Gemini) are only served by their lab or its cloud partners.</dd>
+<dt>Cached input</dt><dd>Input tokens the provider has already seen in that session (system prompts, tool definitions, prior turns) and serves from cache at a discount. A high share means long, multi-step sessions.</dd>
+<dt>Run-rate revenue</dt><dd>Recent revenue annualized (Anthropic: trailing 28-day usage × 13 + subscriptions × 12). A point-in-time measure, not recognized revenue.</dd>
+<dt>Third-party hosting</dt><dd>Tokens for a model served by a host other than its own lab (e.g. DeepSeek on DeepInfra, Claude on Amazon Bedrock).</dd>
+<dt>DDOG signal</dt><dd>OpenAI + Anthropic weekly tokens vs. the same week one quarter earlier, used as a lead indicator for Datadog's "Born in AI" customer consumption.</dd>
+<dt>Sources</dt><dd>OpenRouter (rankings and datasets API), Vercel AI Gateway, Ramp AI Index, Amplifying, npm registry, SEC EDGAR. Not yet included: Similarweb, Sensor Tower, IDC, Gartner.</dd>
+</dl></div></section>
+
+<footer>Internal working dashboard built from public sources (OpenRouter, Vercel, Ramp, Amplifying, npm, SEC) plus Similarweb, Gartner and IDC data. Rebuilt by <code>ruby scrapers/run_all.rb</code>. Figures are unaudited except where noted.</footer>
+</div>
+
+<script>
+/*__DATA__*/
+(function(){
+  const root = document.documentElement;
+  const btn = document.getElementById('themeBtn');
+  try { const s = localStorage.getItem('tu-theme'); if (s) root.setAttribute('data-theme', s); } catch(e) {}
+  btn.addEventListener('click', () => {
+    const dark = getComputedStyle(root).getPropertyValue('--bg').trim() === '#0f1216';
+    const next = dark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('tu-theme', next); } catch(e) {}
+    location.reload();
+  });
+
+  document.getElementById('meta').textContent =
+    `Data through ${META.through} · built ${META.built}` + (META.mtd ? ` · ${META.mtd.month} so far: ${META.mtd.days} days, ${META.mtd.per_day_t}T/day` : '');
+  // KPIs first, so they show even if a chart fails
+  const kp = document.getElementById('kpis');
+  K.forEach(k => {
+    const cls = k.up === true ? 'up' : k.up === false ? 'down' : 'neu';
+    const el = document.createElement('div'); el.className = 'kpi';
+    el.innerHTML = `<div class="t"></div><div class="v"></div><div class="s"></div><div class="d ${cls}"></div>`;
+    el.querySelector('.t').textContent = k.t; el.querySelector('.v').textContent = k.v;
+    el.querySelector('.s').textContent = k.s; el.querySelector('.d').textContent = k.d;
+    // sparkline (SVG, no library needed)
+    const pts = (k.sp || []).map((v, i) => [i, v]).filter(p => p[1] != null);
+    if (pts.length > 1) {
+      const ys = pts.map(p => p[1]), lo = Math.min(...ys), hi = Math.max(...ys), n = (k.sp || []).length - 1;
+      const xy = pts.map(([i, v]) => `${(i / n * 100).toFixed(1)},${(26 - (hi === lo ? 13 : (v - lo) / (hi - lo) * 24) - 1).toFixed(1)}`).join(' ');
+      const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      svg.setAttribute('viewBox', '0 0 100 28'); svg.setAttribute('preserveAspectRatio', 'none');
+      svg.innerHTML = `<polyline points="${xy}" fill="none" stroke="var(--accent)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>`;
+      el.appendChild(svg);
+    }
+    kp.appendChild(el);
+  });
+  // key takeaways, each linked to its section
+  const links = ['#growth', '#ddog', '#oc', '#cache', '#corp'].concat(D.web ? ['#web', '#code'] : ['#code']).concat(D.industry ? ['#industry'] : []).concat(D.aws ? ['#aws'] : []);
+  const tl = document.getElementById('takeList');
+  (typeof TAKE !== 'undefined' ? TAKE : []).forEach((t, i) => {
+    const li = document.createElement('li'); li.textContent = t;
+    if (links[i]) { const a = document.createElement('a'); a.href = links[i]; a.textContent = 'see chart ↓'; li.appendChild(a); }
+    tl.appendChild(li);
+  });
+  if (typeof Chart === 'undefined') { document.querySelectorAll('.cv').forEach(c => c.textContent = 'Chart library failed to load.'); return; }
+
+  const css = n => getComputedStyle(root).getPropertyValue(n).trim();
+  const PAL = ['--c1','--c2','--c3','--c4','--c5','--c6','--c7','--c8','--c9'].map(css);
+  const ink = css('--ink'), muted = css('--muted'), grid = css('--grid');
+  Chart.defaults.color = muted; Chart.defaults.font.size = 11; Chart.defaults.borderColor = grid;
+  Chart.defaults.plugins.legend.labels.boxWidth = 10; Chart.defaults.plugins.legend.labels.boxHeight = 10;
+  Chart.defaults.maintainAspectRatio = false; Chart.defaults.animation = false;
+  Chart.defaults.interaction = { mode: 'index', intersect: false };
+  const fmtDate = s => /^\d{4}-\d{2}-\d{2}$/.test(s || '') ? s.slice(5) : s;
+  const xTicks = { maxRotation: 0, autoSkip: true, maxTicksLimit: 8, callback: function(v){ return fmtDate(this.getLabelForValue(v)); } };
+  const pct = v => v == null ? '' : v + '%';
+  const big = v => Math.abs(v) >= 1e6 ? (v / 1e6) + 'M' : Math.abs(v) >= 1e3 ? (v / 1e3) + 'K' : v;
+
+  const mk = (id, cfg) => { try { return new Chart(document.getElementById(id), cfg); } catch (e) { const el = document.getElementById(id); if (el && el.parentNode) el.parentNode.textContent = 'Chart error: ' + e.message; console.error(id, e); } };
+  const line = (label, data, i, extra) => Object.assign({ type:'line', label, data, borderColor: PAL[i], backgroundColor: PAL[i], borderWidth: 2, pointRadius: 0, tension: 0, spanGaps: true }, extra || {});
+  const bar = (label, data, i, extra) => Object.assign({ type:'bar', label, data, backgroundColor: PAL[i], borderWidth: 0 }, extra || {});
+  const stackArea = (series, pctAxis) => ({
+    type: 'line',
+    data: { labels: null, datasets: series.map((s, i) => ({ label: s.name, data: s.data, borderColor: PAL[i % PAL.length], backgroundColor: PAL[i % PAL.length] + 'cc', fill: true, pointRadius: 0, borderWidth: 1, tension: 0 })) },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { stacked: true, min: 0, max: pctAxis ? 100 : undefined, ticks: { callback: pctAxis ? pct : big } } }, plugins: { legend: { position: 'bottom' } } }
+  });
+
+  // Growth
+  mk('cMonthly', { data: { labels: D.monthly.labels, datasets: [
+      bar('Tokens (T)', D.monthly.tokens_t, 0, { yAxisID: 'y', order: 2 }),
+      line('MoM %', D.monthly.mom, 1, { yAxisID: 'y1', order: 1, pointRadius: 2 }) ] },
+    options: { scales: { x: { grid: { display: false } }, y: { title: { display: true, text: 'T' } }, y1: { position: 'right', grid: { display: false }, ticks: { callback: pct } } }, plugins: { legend: { position: 'bottom' } } } });
+// Week-to-date estimate helpers ("This week (est.)"): appended as a separate, lighter, dashed bar
+const W = D.wtd;
+const EST = 'This week (est.)';
+const withEst = (labels) => W ? labels.concat([EST]) : labels;
+const pad = (arr) => W ? arr.concat([null]) : arr;
+const estOnly = (arr, v) => W ? arr.map(() => null).concat([v]) : [];
+const estStyle = (i) => ({ backgroundColor: PAL[i] + '55', borderColor: PAL[i], borderWidth: 1.5, borderDash: [4, 3] });
+const estNote = (id, extra) => {
+  if (!W) return;
+  const el = document.getElementById(id); if (!el) return;
+  const p = document.createElement('div'); p.className = 'u'; p.style.marginTop = '6px';
+  p.textContent = `Dashed = this week so far (${W.basis}, through ${W.through}) scaled by the same days last week${extra ? '; ' + extra : ''}. Preview only, not used in growth figures.`;
+  el.closest('.card').appendChild(p);
+};
+
+mk('cWeekly', { data: { labels: withEst(D.weekly.labels), datasets: [
+    line('Tokens / week (T)', pad(D.weekly.tokens_t), 0, { fill: true, backgroundColor: PAL[0] + '22', order: 2 }),
+    line(EST, W ? D.weekly.tokens_t.map((v, i, a) => i === a.length - 1 ? v : null).concat([W.tokens_t]) : [], 0,
+         { order: 1, borderDash: [5, 4], fill: false, pointRadius: c => c.dataIndex === D.weekly.labels.length ? 5 : 0,
+           pointBackgroundColor: css('--panel'), pointBorderWidth: 2 }) ] },
+  options: { scales: { x: { ticks: xTicks, grid: { display: false } } }, plugins: { legend: { display: !!W, position: 'bottom' } } } });
+  estNote('cWeekly', W && W.tokens_vs_prev != null ? `${W.tokens_vs_prev > 0 ? '+' : ''}${W.tokens_vs_prev}% vs same days last week` : '');
+
+// DDOG
+mk('cDdog', { data: { labels: withEst(D.ddog.labels), datasets: [
+    bar('OpenAI + Anthropic (T/week)', pad(D.ddog.tokens_t), 0, { yAxisID: 'y', order: 2 }),
+    bar(EST, estOnly(D.ddog.tokens_t, W && W.oa_t), 0, Object.assign(estStyle(0), { yAxisID: 'y', order: 2 })),
+    line('% vs same week –1Q', pad(D.ddog.vs_q).map((v, i, a) => (W && i === a.length - 1) ? (W.oa_vs_q) : v), 1, { yAxisID: 'y1', order: 1, pointRadius: 2, segment: { borderDash: c => (W && c.p1DataIndex === D.ddog.labels.length) ? [4, 3] : undefined } }) ] },
+  options: { scales: { x: { stacked: true, ticks: xTicks, grid: { display: false } }, y: { stacked: true }, y1: { position: 'right', grid: { display: false }, ticks: { callback: pct } } }, plugins: { legend: { position: 'bottom', labels: { filter: () => true } } } } });
+estNote('cDdog', W && W.oa_vs_q != null ? `est. ${W.oa_vs_q > 0 ? '+' : ''}${W.oa_vs_q}% vs same week last quarter` : '');
+
+// AWS SSO web metric
+if (D.aws) {
+  const awsChart = (id, titleId, c) => {
+    document.getElementById(titleId).textContent = c.title;
+    mk(id, { data: { labels: c.labels, datasets: c.series.map((s, i) => line(s.name, s.data, [1, 3, 0][i % 3], { pointRadius: 2, borderWidth: i === c.series.length - 1 ? 3 : 2 })) },
+      options: { scales: { x: { ticks: { maxRotation: 0, autoSkip: true, maxTicksLimit: 8 }, grid: { display: false } }, y: { ticks: { callback: pct } } }, plugins: { legend: { position: 'bottom' } } } });
+  };
+  awsChart('cAwsCur', 'awsCurT', D.aws.cur);
+  awsChart('cAwsPrev', 'awsPrevT', D.aws.prev);
+} else {
+  document.querySelectorAll('#aws .cv').forEach(c => c.textContent = 'No AWS SSO data loaded.');
+}
+
+// Labs
+  { const c = stackArea(D.labshare.series, true); c.data.labels = D.labshare.labels; mk('cLabs', c); }
+
+  // Open vs closed
+mk('cOC', { data: { labels: withEst(D.openclosed.labels), datasets: [
+    bar('Open-weight (T)', pad(D.openclosed.open_t), 2, { stack: 's', yAxisID: 'y', order: 2 }),
+    bar('Closed-weight (T)', pad(D.openclosed.closed_t), 0, { stack: 's', yAxisID: 'y', order: 2 }),
+    bar(EST, estOnly(D.openclosed.open_t, W && W.open_t), 2, Object.assign(estStyle(2), { stack: 's', yAxisID: 'y', order: 2 })),
+    bar(EST + ' closed', estOnly(D.openclosed.closed_t, W && W.closed_t), 0, Object.assign(estStyle(0), { stack: 's', yAxisID: 'y', order: 2 })),
+    line('Open share %', pad(D.openclosed.open_share).map((v, i, a) => (W && i === a.length - 1) ? W.open_share : v), 1, { yAxisID: 'y1', order: 1 }) ] },
+  options: { scales: { x: { stacked: true, ticks: xTicks, grid: { display: false } }, y: { stacked: true }, y1: { position: 'right', min: 0, max: 100, grid: { display: false }, ticks: { callback: pct } } }, plugins: { legend: { position: 'bottom', labels: { filter: it => it.text !== EST + ' closed' } } } } });
+estNote('cOC', W && W.open_share != null ? `est. open-weight share ${W.open_share}%` : '');
+mk('cVercel'
+, { data: { labels: D.vercel.labels, datasets: [ line('Tokens', D.vercel.tokens, 2), line('Requests', D.vercel.requests, 0), line('Spend', D.vercel.spend, 1) ] },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, ticks: { callback: pct } } }, plugins: { legend: { position: 'bottom' } } } });
+  mk('cTPR', { data: { labels: D.tpr.labels, datasets: [ line('Open-weight', D.tpr.open_k, 2), line('Closed-weight', D.tpr.closed_k, 0) ] },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, title: { display: true, text: 'K tokens' } } }, plugins: { legend: { position: 'bottom' } } } });
+
+  // Cache
+  mk('cCache', { data: { labels: D.cache.labels, datasets: [ line('Cached % of input', D.cache.cached_pct, 0, { yAxisID: 'y' }), line('Tool calls / request', D.cache.tools, 1, { yAxisID: 'y1' }) ] },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { ticks: { callback: pct } }, y1: { position: 'right', grid: { display: false } } }, plugins: { legend: { position: 'bottom' } } } });
+  { const c = stackArea([{ name: 'Cached input', data: D.cache.cached_k }, { name: 'Non-cached input', data: D.cache.noncached_k }, { name: 'Reasoning', data: D.cache.reasoning_k }, { name: 'Output', data: D.cache.output_k }], false);
+    c.data.labels = D.cache.labels; mk('cTypes', c); }
+
+  // Context
+  { const c = stackArea(D.context.series, true); c.data.labels = D.context.labels; mk('cCtx', c); }
+
+  // Routing
+  mk('cRoute', { data: { labels: D.routing.labels, datasets: [ line('Third-party share %', D.routing.indirect, 3, { fill: true, backgroundColor: PAL[3] + '22' }) ] },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, max: 100, ticks: { callback: pct } } }, plugins: { legend: { display: false } } } });
+
+  // Use case
+  document.getElementById('useTake').textContent = `Rolling 30-day snapshot as of ${D.usecase.date}. ` + document.getElementById('useTake').textContent.replace(/^Rolling 30-day snapshot\. /, '');
+  mk('cUse', { type: 'bar', data: { labels: D.usecase.labels, datasets: [ bar('Share of tokens', D.usecase.tokens, 0), bar('Share of spend', D.usecase.spend, 1) ] },
+    options: { indexAxis: 'y', scales: { x: { grace: '10%', ticks: { callback: pct } }, y: { grid: { display: false } } }, plugins: { legend: { position: 'bottom' } } } });
+
+  // Ramp
+  mk('cAdopt', { data: { labels: D.ramp_adopt.labels, datasets: [ line('All businesses', D.ramp_adopt.overall, 0, { borderWidth: 3 }) ].concat(D.ramp_adopt.vendors.map((v, i) => line(v.name, v.data, i + 1))) },
+    options: { scales: { x: { grid: { display: false } }, y: { min: 0, ticks: { callback: pct } } }, plugins: { legend: { position: 'bottom' } } } });
+  mk('cSpend', { data: { labels: D.ramp_spend.labels, datasets: [ line('Median', D.ramp_spend.median, 0), line('Top-10% median', D.ramp_spend.top10, 1), line('Top-1% median', D.ramp_spend.top1, 3) ] },
+    options: { scales: { x: { grid: { display: false } }, y: { type: 'logarithmic', ticks: { callback: v => [1,10,100,1000,10000].includes(v) ? '$' + v.toLocaleString() : '' } } }, plugins: { legend: { position: 'bottom' } } } });
+  { const c = stackArea(D.ramp_share.series, true); c.data.labels = D.ramp_share.labels; mk('cRampShare', c); }
+  mk('cPrice', { data: { labels: D.ramp_price.labels, datasets: D.ramp_price.series.map((s, i) => line(s.name, s.data, i)) },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, ticks: { callback: v => '$' + v } } }, plugins: { legend: { position: 'bottom' } } } });
+
+// Consumer web (Similarweb)
+if (D.web) {
+  mk('cWeb', { data: { labels: D.web.labels, datasets: D.web.series.map((s, i) => line(s.name, s.data, i)) },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, title: { display: true, text: 'B visits' } } }, plugins: { legend: { position: 'bottom' } } } });
+  mk('cWebIdx', { data: { labels: D.web.idx_labels, datasets: [ line('OpenRouter tokens', D.web.idx_tokens, 0, { borderWidth: 3 }), line('AI assistant web visits', D.web.idx_visits, 3, { borderWidth: 3 }) ] },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { type: 'logarithmic', ticks: { callback: v => [100, 300, 1000, 3000, 10000].includes(v) ? v.toLocaleString() : '' } } }, plugins: { legend: { position: 'bottom' } } } });
+  mk('cWebDaily', { data: { labels: D.web.daily_labels, datasets: D.web.daily.map((s, i) => line(s.name, s.data, i === 0 ? 0 : 2)) },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0 } }, plugins: { legend: { position: 'bottom' } } } });
+  document.getElementById('webUS').textContent = `US share of worldwide visits, ${D.web.latest}: ` + D.web.us_share.filter(x => x[1] != null).map(x => `${x[0]} ${x[1]}%`).join(', ') + '.';
+} else {
+  document.querySelectorAll('#web .cv').forEach(c => c.textContent = 'No Similarweb exports loaded yet.');
+}
+
+  // Coding
+  { const c = stackArea(D.prs.series, false); c.data.labels = D.prs.labels; mk('cPRs', c); }
+  { const c = stackArea(D.apps.series, false); c.data.labels = D.apps.labels; mk('cApps', c); }
+  mk('cNpm', { data: { labels: D.npm.labels, datasets: D.npm.series.map((s, i) => line(s.name, s.data, i)) },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0 } }, plugins: { legend: { position: 'bottom' } } } });
+
+  // Tables
+  const table = (el, head, rows) => {
+    const t = document.createElement('table');
+    const tr = document.createElement('tr'); head.forEach(h => { const th = document.createElement('th'); th.textContent = h; tr.appendChild(th); }); t.appendChild(tr);
+    rows.forEach(r => { const row = document.createElement('tr'); r.forEach(c => { const td = document.createElement('td'); td.textContent = c == null || c === '' ? '–' : c; row.appendChild(td); }); t.appendChild(row); });
+    document.getElementById(el).appendChild(t);
+  };
+  const sp = v => v == null ? null : (v > 0 ? '+' : '') + v + '%';
+  table('tRev', ['Quarter', 'Anthropic tokens', 'Anthropic revenue', 'OpenAI tokens', 'OpenAI revenue'], D.revenue.rows.map(r => [r[0], sp(r[1]), sp(r[2]), sp(r[3]), sp(r[4])]));
+  table('tRR', ['Lab', 'As of', 'Reported', 'Net of channel', 'Status'], D.revenue.runrate.map(r => [r[0], r[1], r[2], r[3], (r[4] || '').slice(0, 34)]));
+// Industry context (Gartner / IDC)
+if (D.industry) {
+  const I = D.industry;
+  mk('cObs', { type: 'bar', data: { labels: I.obs.map(x => x.name), datasets: [ bar('IDC (ITOM)', I.obs.map(x => x.idc_g), 0), bar('Gartner (observability platforms)', I.obs.map(x => x.gartner_g), 2) ] },
+    options: { indexAxis: 'y', scales: { x: { ticks: { callback: pct } }, y: { grid: { display: false } } }, plugins: { legend: { position: 'bottom' } } } });
+  document.getElementById('aiEd').textContent = `$B, worldwide, by market (Gartner ${I.ai_edition})`;
+  { const c = stackArea(I.ai_series, false); c.type = 'bar'; c.data.labels = I.ai_labels;
+    c.data.datasets.forEach(d => { d.type = 'bar'; d.borderWidth = 0; }); c.options.scales.x.stacked = true; c.options.scales.x.ticks = {}; mk('cAISpend', c); }
+  mk('cSec', { type: 'bar', data: { labels: I.sec.map(x => x.name), datasets: [ bar('2025 growth %', I.sec.map(x => x.g), 1) ] },
+    options: { indexAxis: 'y', scales: { x: { min: 0, ticks: { callback: pct } }, y: { grid: { display: false } } },
+      plugins: { legend: { display: false }, tooltip: { callbacks: { afterLabel: c => `2025 revenue $${I.sec[c.dataIndex].rev_b}B` } } } } });
+  table('tObs', ['Vendor', 'IDC share', 'IDC growth', 'Gartner obs. share', 'Gartner obs. growth'],
+    I.obs.map(x => [x.name, x.idc_share == null ? null : x.idc_share + '%', sp(x.idc_g), x.gartner_share == null ? null : x.gartner_share + '%', sp(x.gartner_g)]));
+} else {
+  document.querySelectorAll('#industry .cv').forEach(c => c.textContent = 'No Gartner / IDC files loaded.');
+}
+  table('tStatus', ['Source', 'Latest'], D.status);
+  table('tQA', ['Checks', 'Result'], [['Passed', D.qa.pass], ['Failed', D.qa.fail]].concat(D.qa.fails.map(f => ['Failed check', f])));
+})();
+</script>
+</body>
+</html>
