@@ -1,0 +1,1243 @@
+date,agent,prs,value_status
+2026-05-11,Claude Code,42492,reported
+2026-05-11,Codex,21608,reported
+2026-05-11,Copilot agent,6154,reported
+2026-05-11,Cursor agents,3191,reported
+2026-05-11,Devin,1687,reported
+2026-05-11,Jules,7288,reported
+2026-05-12,Claude Code,44952,reported
+2026-05-12,Codex,23486,reported
+2026-05-12,Copilot agent,6261,reported
+2026-05-12,Cursor agents,3250,reported
+2026-05-12,Devin,1752,reported
+2026-05-12,Jules,7364,reported
+2026-05-13,Claude Code,44077,reported
+2026-05-13,Codex,22662,reported
+2026-05-13,Copilot agent,5773,reported
+2026-05-13,Cursor agents,3517,reported
+2026-05-13,Devin,1741,reported
+2026-05-13,Jules,7266,reported
+2026-05-14,Claude Code,44503,reported
+2026-05-14,Codex,22069,reported
+2026-05-14,Copilot agent,5605,reported
+2026-05-14,Cursor agents,3386,reported
+2026-05-14,Devin,1173,reported
+2026-05-14,Jules,6976,reported
+2026-05-15,Claude Code,43467,reported
+2026-05-15,Codex,21025,reported
+2026-05-15,Copilot agent,5218,reported
+2026-05-15,Cursor agents,3068,reported
+2026-05-15,Devin,1034,reported
+2026-05-15,Jules,7166,reported
+2026-05-16,Claude Code,42171,reported
+2026-05-16,Codex,19850,reported
+2026-05-16,Copilot agent,4591,reported
+2026-05-16,Cursor agents,2623,reported
+2026-05-16,Devin,959,reported
+2026-05-16,Jules,7603,reported
+2026-05-17,Claude Code,44604,reported
+2026-05-17,Codex,22063,reported
+2026-05-17,Copilot agent,4525,reported
+2026-05-17,Cursor agents,2511,reported
+2026-05-17,Devin,1128,reported
+2026-05-17,Jules,7623,reported
+2026-05-18,Claude Code,49954,reported
+2026-05-18,Codex,24337,reported
+2026-05-18,Copilot agent,5462,reported
+2026-05-18,Cursor agents,3021,reported
+2026-05-18,Devin,1357,reported
+2026-05-18,Jules,7415,reported
+2026-05-19,Claude Code,49593,reported
+2026-05-19,Codex,23253,reported
+2026-05-19,Copilot agent,5464,reported
+2026-05-19,Cursor agents,3111,reported
+2026-05-19,Devin,1426,reported
+2026-05-19,Jules,8036,reported
+2026-05-20,Claude Code,48220,reported
+2026-05-20,Codex,23662,reported
+2026-05-20,Copilot agent,5181,reported
+2026-05-20,Cursor agents,3599,reported
+2026-05-20,Devin,1230,reported
+2026-05-20,Jules,7832,reported
+2026-05-21,Claude Code,46695,reported
+2026-05-21,Codex,23032,reported
+2026-05-21,Copilot agent,5008,reported
+2026-05-21,Cursor agents,3729,reported
+2026-05-21,Devin,1145,reported
+2026-05-21,Jules,8048,reported
+2026-05-22,Claude Code,44576,reported
+2026-05-22,Codex,21709,reported
+2026-05-22,Copilot agent,4928,reported
+2026-05-22,Cursor agents,3457,reported
+2026-05-22,Devin,1044,reported
+2026-05-22,Jules,8273,reported
+2026-05-23,Claude Code,38839,reported
+2026-05-23,Codex,18525,reported
+2026-05-23,Copilot agent,3807,reported
+2026-05-23,Cursor agents,2924,reported
+2026-05-23,Devin,759,reported
+2026-05-23,Jules,7689,reported
+2026-05-24,Claude Code,40955,reported
+2026-05-24,Codex,20917,reported
+2026-05-24,Copilot agent,3759,reported
+2026-05-24,Cursor agents,3269,reported
+2026-05-24,Devin,1001,reported
+2026-05-24,Jules,7411,reported
+2026-05-25,Claude Code,44305,reported
+2026-05-25,Codex,22740,reported
+2026-05-25,Copilot agent,5086,reported
+2026-05-25,Cursor agents,4540,reported
+2026-05-25,Devin,1443,reported
+2026-05-25,Jules,8072,reported
+2026-05-26,Claude Code,50131,reported
+2026-05-26,Codex,22359,reported
+2026-05-26,Copilot agent,4855,reported
+2026-05-26,Cursor agents,5858,reported
+2026-05-26,Devin,1567,reported
+2026-05-26,Jules,7747,reported
+2026-05-27,Claude Code,48651,reported
+2026-05-27,Codex,21357,reported
+2026-05-27,Copilot agent,4783,reported
+2026-05-27,Cursor agents,4057,reported
+2026-05-27,Devin,1482,reported
+2026-05-27,Jules,8015,reported
+2026-05-28,Claude Code,49222,reported
+2026-05-28,Codex,18970,reported
+2026-05-28,Copilot agent,4531,reported
+2026-05-28,Cursor agents,3868,reported
+2026-05-28,Devin,,source_null
+2026-05-28,Jules,8364,reported
+2026-05-29,Claude Code,54428,reported
+2026-05-29,Codex,17536,reported
+2026-05-29,Copilot agent,4405,reported
+2026-05-29,Cursor agents,3655,reported
+2026-05-29,Devin,1580,reported
+2026-05-29,Jules,7631,reported
+2026-05-30,Claude Code,47441,reported
+2026-05-30,Codex,14871,reported
+2026-05-30,Copilot agent,3187,reported
+2026-05-30,Cursor agents,3085,reported
+2026-05-30,Devin,938,reported
+2026-05-30,Jules,8117,reported
+2026-05-31,Claude Code,47211,reported
+2026-05-31,Codex,18876,reported
+2026-05-31,Copilot agent,3473,reported
+2026-05-31,Cursor agents,2978,reported
+2026-05-31,Devin,1145,reported
+2026-05-31,Jules,7589,reported
+2026-06-01,Claude Code,54443,reported
+2026-06-01,Codex,22106,reported
+2026-06-01,Copilot agent,4064,reported
+2026-06-01,Cursor agents,3967,reported
+2026-06-01,Devin,1520,reported
+2026-06-01,Jules,8043,reported
+2026-06-02,Claude Code,57481,reported
+2026-06-02,Codex,20940,reported
+2026-06-02,Copilot agent,3759,reported
+2026-06-02,Cursor agents,3928,reported
+2026-06-02,Devin,1382,reported
+2026-06-02,Jules,7955,reported
+2026-06-03,Claude Code,58804,reported
+2026-06-03,Codex,19871,reported
+2026-06-03,Copilot agent,4027,reported
+2026-06-03,Cursor agents,4014,reported
+2026-06-03,Devin,1543,reported
+2026-06-03,Jules,7970,reported
+2026-06-04,Claude Code,57959,reported
+2026-06-04,Codex,21074,reported
+2026-06-04,Copilot agent,3367,reported
+2026-06-04,Cursor agents,3725,reported
+2026-06-04,Devin,1502,reported
+2026-06-04,Jules,8120,reported
+2026-06-05,Claude Code,53363,reported
+2026-06-05,Codex,20478,reported
+2026-06-05,Copilot agent,2978,reported
+2026-06-05,Cursor agents,3790,reported
+2026-06-05,Devin,1263,reported
+2026-06-05,Jules,7268,reported
+2026-06-06,Claude Code,46670,reported
+2026-06-06,Codex,17186,reported
+2026-06-06,Copilot agent,2309,reported
+2026-06-06,Cursor agents,3072,reported
+2026-06-06,Devin,935,reported
+2026-06-06,Jules,7937,reported
+2026-06-07,Claude Code,48608,reported
+2026-06-07,Codex,16327,reported
+2026-06-07,Copilot agent,2333,reported
+2026-06-07,Cursor agents,3371,reported
+2026-06-07,Devin,1077,reported
+2026-06-07,Jules,8316,reported
+2026-06-08,Claude Code,56150,reported
+2026-06-08,Codex,17528,reported
+2026-06-08,Copilot agent,2792,reported
+2026-06-08,Cursor agents,3950,reported
+2026-06-08,Devin,1284,reported
+2026-06-08,Jules,8323,reported
+2026-06-09,Claude Code,60279,reported
+2026-06-09,Codex,17105,reported
+2026-06-09,Copilot agent,2950,reported
+2026-06-09,Cursor agents,4227,reported
+2026-06-09,Devin,1450,reported
+2026-06-09,Jules,8268,reported
+2026-06-10,Claude Code,73831,reported
+2026-06-10,Codex,16350,reported
+2026-06-10,Copilot agent,2692,reported
+2026-06-10,Cursor agents,4642,reported
+2026-06-10,Devin,1253,reported
+2026-06-10,Jules,8011,reported
+2026-06-11,Claude Code,76212,reported
+2026-06-11,Codex,18791,reported
+2026-06-11,Copilot agent,2602,reported
+2026-06-11,Cursor agents,4913,reported
+2026-06-11,Devin,1109,reported
+2026-06-11,Jules,8068,reported
+2026-06-12,Claude Code,71730,reported
+2026-06-12,Codex,19061,reported
+2026-06-12,Copilot agent,2360,reported
+2026-06-12,Cursor agents,4201,reported
+2026-06-12,Devin,1240,reported
+2026-06-12,Jules,7934,reported
+2026-06-13,Claude Code,58969,reported
+2026-06-13,Codex,17927,reported
+2026-06-13,Copilot agent,1864,reported
+2026-06-13,Cursor agents,3122,reported
+2026-06-13,Devin,1008,reported
+2026-06-13,Jules,8352,reported
+2026-06-14,Claude Code,59762,reported
+2026-06-14,Codex,17642,reported
+2026-06-14,Copilot agent,1695,reported
+2026-06-14,Cursor agents,3481,reported
+2026-06-14,Devin,998,reported
+2026-06-14,Jules,7835,reported
+2026-06-15,Claude Code,65143,reported
+2026-06-15,Codex,19555,reported
+2026-06-15,Copilot agent,2131,reported
+2026-06-15,Cursor agents,4616,reported
+2026-06-15,Devin,1320,reported
+2026-06-15,Jules,7943,reported
+2026-06-16,Claude Code,65950,reported
+2026-06-16,Codex,19225,reported
+2026-06-16,Copilot agent,2174,reported
+2026-06-16,Cursor agents,5094,reported
+2026-06-16,Devin,1383,reported
+2026-06-16,Jules,7969,reported
+2026-06-17,Claude Code,76724,reported
+2026-06-17,Codex,19693,reported
+2026-06-17,Copilot agent,2391,reported
+2026-06-17,Cursor agents,5058,reported
+2026-06-17,Devin,1384,reported
+2026-06-17,Jules,7983,reported
+2026-06-18,Claude Code,76536,reported
+2026-06-18,Codex,21816,reported
+2026-06-18,Copilot agent,2448,reported
+2026-06-18,Cursor agents,4826,reported
+2026-06-18,Devin,1335,reported
+2026-06-18,Jules,7788,reported
+2026-06-19,Claude Code,75890,reported
+2026-06-19,Codex,21766,reported
+2026-06-19,Copilot agent,1912,reported
+2026-06-19,Cursor agents,4147,reported
+2026-06-19,Devin,1004,reported
+2026-06-19,Jules,8044,reported
+2026-06-20,Claude Code,72478,reported
+2026-06-20,Codex,19754,reported
+2026-06-20,Copilot agent,1489,reported
+2026-06-20,Cursor agents,3354,reported
+2026-06-20,Devin,998,reported
+2026-06-20,Jules,7975,reported
+2026-06-21,Claude Code,75023,reported
+2026-06-21,Codex,19012,reported
+2026-06-21,Copilot agent,1718,reported
+2026-06-21,Cursor agents,3856,reported
+2026-06-21,Devin,1356,reported
+2026-06-21,Jules,7959,reported
+2026-06-22,Claude Code,83500,reported
+2026-06-22,Codex,21315,reported
+2026-06-22,Copilot agent,2256,reported
+2026-06-22,Cursor agents,4767,reported
+2026-06-22,Devin,1496,reported
+2026-06-22,Jules,8204,reported
+2026-06-23,Claude Code,79759,reported
+2026-06-23,Codex,19713,reported
+2026-06-23,Copilot agent,2093,reported
+2026-06-23,Cursor agents,5173,reported
+2026-06-23,Devin,1902,reported
+2026-06-23,Jules,7606,reported
+2026-06-24,Claude Code,78310,reported
+2026-06-24,Codex,18540,reported
+2026-06-24,Copilot agent,2333,reported
+2026-06-24,Cursor agents,5577,reported
+2026-06-24,Devin,1441,reported
+2026-06-24,Jules,7903,reported
+2026-06-25,Claude Code,77159,reported
+2026-06-25,Codex,19546,reported
+2026-06-25,Copilot agent,2092,reported
+2026-06-25,Cursor agents,5120,reported
+2026-06-25,Devin,1343,reported
+2026-06-25,Jules,8220,reported
+2026-06-26,Claude Code,71509,reported
+2026-06-26,Codex,18073,reported
+2026-06-26,Copilot agent,1962,reported
+2026-06-26,Cursor agents,5235,reported
+2026-06-26,Devin,1196,reported
+2026-06-26,Jules,7942,reported
+2026-06-27,Claude Code,62788,reported
+2026-06-27,Codex,17490,reported
+2026-06-27,Copilot agent,1453,reported
+2026-06-27,Cursor agents,4124,reported
+2026-06-27,Devin,884,reported
+2026-06-27,Jules,7841,reported
+2026-06-28,Claude Code,65071,reported
+2026-06-28,Codex,18836,reported
+2026-06-28,Copilot agent,1609,reported
+2026-06-28,Cursor agents,3476,reported
+2026-06-28,Devin,1150,reported
+2026-06-28,Jules,8319,reported
+2026-06-29,Claude Code,74551,reported
+2026-06-29,Codex,22617,reported
+2026-06-29,Copilot agent,2000,reported
+2026-06-29,Cursor agents,5664,reported
+2026-06-29,Devin,1310,reported
+2026-06-29,Jules,8879,reported
+2026-06-30,Claude Code,74274,reported
+2026-06-30,Codex,23123,reported
+2026-06-30,Copilot agent,2201,reported
+2026-06-30,Cursor agents,6800,reported
+2026-06-30,Devin,1256,reported
+2026-06-30,Jules,8163,reported
+2026-07-01,Claude Code,77922,reported
+2026-07-01,Codex,23106,reported
+2026-07-01,Copilot agent,2777,reported
+2026-07-01,Cursor agents,6343,reported
+2026-07-01,Devin,1254,reported
+2026-07-01,Jules,7430,reported
+2026-07-02,Claude Code,103004,reported
+2026-07-02,Codex,23540,reported
+2026-07-02,Copilot agent,3161,reported
+2026-07-02,Cursor agents,6266,reported
+2026-07-02,Devin,1113,reported
+2026-07-02,Jules,6499,reported
+2026-07-03,Claude Code,98172,reported
+2026-07-03,Codex,21643,reported
+2026-07-03,Copilot agent,3071,reported
+2026-07-03,Cursor agents,6082,reported
+2026-07-03,Devin,918,reported
+2026-07-03,Jules,7686,reported
+2026-07-04,Claude Code,84537,reported
+2026-07-04,Codex,19535,reported
+2026-07-04,Copilot agent,2361,reported
+2026-07-04,Cursor agents,6002,reported
+2026-07-04,Devin,938,reported
+2026-07-04,Jules,7783,reported
+2026-07-05,Claude Code,81561,reported
+2026-07-05,Codex,18625,reported
+2026-07-05,Copilot agent,2392,reported
+2026-07-05,Cursor agents,5582,reported
+2026-07-05,Devin,1054,reported
+2026-07-05,Jules,7722,reported
+2026-07-06,Claude Code,92860,reported
+2026-07-06,Codex,19980,reported
+2026-07-06,Copilot agent,2777,reported
+2026-07-06,Cursor agents,6628,reported
+2026-07-06,Devin,1151,reported
+2026-07-06,Jules,7949,reported
+2026-07-07,Claude Code,,source_null
+2026-07-07,Codex,,source_null
+2026-07-07,Copilot agent,2530,reported
+2026-07-07,Cursor agents,6988,reported
+2026-07-07,Devin,1139,reported
+2026-07-07,Jules,7520,reported
+2026-07-08,Claude Code,88366,reported
+2026-07-08,Codex,18070,reported
+2026-07-08,Copilot agent,2700,reported
+2026-07-08,Cursor agents,7423,reported
+2026-07-08,Devin,1017,reported
+2026-07-08,Jules,7703,reported
+2026-07-09,Claude Code,86346,reported
+2026-07-09,Codex,18103,reported
+2026-07-09,Copilot agent,2666,reported
+2026-07-09,Cursor agents,7676,reported
+2026-07-09,Devin,1093,reported
+2026-07-09,Jules,5692,reported
+2026-07-10,Claude Code,95488,reported
+2026-07-10,Codex,22359,reported
+2026-07-10,Copilot agent,2427,reported
+2026-07-10,Cursor agents,8068,reported
+2026-07-10,Devin,964,reported
+2026-07-10,Jules,5592,reported
+2026-07-11,Claude Code,85866,reported
+2026-07-11,Codex,21273,reported
+2026-07-11,Copilot agent,2124,reported
+2026-07-11,Cursor agents,6522,reported
+2026-07-11,Devin,665,reported
+2026-07-11,Jules,5929,reported
+2026-07-12,Claude Code,84047,reported
+2026-07-12,Codex,21156,reported
+2026-07-12,Copilot agent,2084,reported
+2026-07-12,Cursor agents,5944,reported
+2026-07-12,Devin,829,reported
+2026-07-12,Jules,5758,reported
+2026-07-13,Claude Code,88963,reported
+2026-07-13,Codex,27282,reported
+2026-07-13,Copilot agent,2395,reported
+2026-07-13,Cursor agents,7588,reported
+2026-07-13,Devin,856,reported
+2026-07-13,Jules,5928,reported
+2026-07-14,Claude Code,83692,reported
+2026-07-14,Codex,26765,reported
+2026-07-14,Copilot agent,2548,reported
+2026-07-14,Cursor agents,7590,reported
+2026-07-14,Devin,,source_null
+2026-07-14,Jules,5263,reported
+2026-07-15,Claude Code,79581,reported
+2026-07-15,Codex,28450,reported
+2026-07-15,Copilot agent,2453,reported
+2026-07-15,Cursor agents,7626,reported
+2026-07-15,Devin,1114,reported
+2026-07-15,Jules,3430,reported
+2026-07-16,Claude Code,87843,reported
+2026-07-16,Codex,28381,reported
+2026-07-16,Copilot agent,2511,reported
+2026-07-16,Cursor agents,8270,reported
+2026-07-16,Devin,1092,reported
+2026-07-16,Jules,3462,reported
+2026-07-17,Claude Code,91132,reported
+2026-07-17,Codex,25377,reported
+2026-07-17,Copilot agent,2197,reported
+2026-07-17,Cursor agents,8850,reported
+2026-07-17,Devin,1108,reported
+2026-07-17,Jules,3668,reported
+2026-07-18,Claude Code,82315,reported
+2026-07-18,Codex,24507,reported
+2026-07-18,Copilot agent,1962,reported
+2026-07-18,Cursor agents,8517,reported
+2026-07-18,Devin,1061,reported
+2026-07-18,Jules,3568,reported
+2026-07-19,Claude Code,79297,reported
+2026-07-19,Codex,23348,reported
+2026-07-19,Copilot agent,1809,reported
+2026-07-19,Cursor agents,8178,reported
+2026-07-19,Devin,1137,reported
+2026-07-19,Jules,3302,reported
+2026-07-20,Claude Code,84887,reported
+2026-07-20,Codex,23046,reported
+2026-07-20,Copilot agent,2071,reported
+2026-07-20,Cursor agents,9546,reported
+2026-07-20,Devin,987,reported
+2026-07-20,Jules,3143,reported
+2026-07-21,Claude Code,89979,reported
+2026-07-21,Codex,25003,reported
+2026-07-21,Copilot agent,2197,reported
+2026-07-21,Cursor agents,10059,reported
+2026-07-21,Devin,1122,reported
+2026-07-21,Jules,3497,reported
+2026-07-22,Claude Code,88177,reported
+2026-07-22,Codex,26791,reported
+2026-07-22,Copilot agent,2250,reported
+2026-07-22,Cursor agents,10341,reported
+2026-07-22,Devin,1224,reported
+2026-07-22,Jules,3745,reported
+2026-07-23,Claude Code,84970,reported
+2026-07-23,Codex,24768,reported
+2026-07-23,Copilot agent,2378,reported
+2026-07-23,Cursor agents,9519,reported
+2026-07-23,Devin,1266,reported
+2026-07-23,Jules,3261,reported
+2026-07-24,Claude Code,79559,reported
+2026-07-24,Codex,21537,reported
+2026-07-24,Copilot agent,2202,reported
+2026-07-24,Cursor agents,9865,reported
+2026-07-24,Devin,1280,reported
+2026-07-24,Jules,3489,reported
+2026-07-25,Claude Code,70897,reported
+2026-07-25,Codex,17631,reported
+2026-07-25,Copilot agent,1894,reported
+2026-07-25,Cursor agents,8999,reported
+2026-07-25,Devin,941,reported
+2026-07-25,Jules,3438,reported
+2026-07-26,Claude Code,69773,reported
+2026-07-26,Codex,22199,reported
+2026-07-26,Copilot agent,1783,reported
+2026-07-26,Cursor agents,9104,reported
+2026-07-26,Devin,1021,reported
+2026-07-26,Jules,3494,reported
+2026-07-27,Claude Code,81494,reported
+2026-07-27,Codex,24644,reported
+2026-07-27,Copilot agent,2312,reported
+2026-07-27,Cursor agents,10306,reported
+2026-07-27,Devin,1187,reported
+2026-07-27,Jules,3611,reported
+2026-07-28,Claude Code,82361,reported
+2026-07-28,Codex,27504,reported
+2026-07-28,Copilot agent,2330,reported
+2026-07-28,Cursor agents,9838,reported
+2026-07-28,Devin,1094,reported
+2026-07-28,Jules,3358,reported
+2026-07-29,Claude Code,78479,reported
+2026-07-29,Codex,29811,reported
+2026-07-29,Copilot agent,2302,reported
+2026-07-29,Cursor agents,10077,reported
+2026-07-29,Devin,1250,reported
+2026-07-29,Jules,3451,reported
+2026-07-30,Claude Code,79107,reported
+2026-07-30,Codex,27530,reported
+2026-07-30,Copilot agent,2224,reported
+2026-07-30,Cursor agents,10233,reported
+2026-07-30,Devin,1039,reported
+2026-07-30,Jules,3508,reported
+2026-07-31,Claude Code,75930,reported
+2026-07-31,Codex,22884,reported
+2026-07-31,Copilot agent,2215,reported
+2026-07-31,Cursor agents,8441,reported
+2026-07-31,Devin,829,reported
+2026-07-31,Jules,3586,reported
+2026-08-01,Claude Code,,source_null
+2026-08-01,Codex,23990,reported
+2026-08-01,Copilot agent,2588,reported
+2026-08-01,Cursor agents,8034,reported
+2026-08-01,Devin,816,reported
+2026-08-01,Jules,3458,reported
+2026-08-02,Claude Code,66478,reported
+2026-08-02,Codex,23930,reported
+2026-08-02,Copilot agent,2305,reported
+2026-08-02,Cursor agents,8334,reported
+2026-08-02,Devin,937,reported
+2026-08-02,Jules,3054,reported
+2026-08-03,Claude Code,,source_null
+2026-08-03,Codex,25028,reported
+2026-08-03,Copilot agent,2785,reported
+2026-08-03,Cursor agents,10083,reported
+2026-08-03,Devin,908,reported
+2026-08-03,Jules,3089,reported
+2026-08-04,Claude Code,,source_null
+2026-08-04,Codex,23239,reported
+2026-08-04,Copilot agent,2487,reported
+2026-08-04,Cursor agents,10504,reported
+2026-08-04,Devin,1202,reported
+2026-08-04,Jules,3368,reported
+2026-08-05,Claude Code,,source_null
+2026-08-05,Codex,20906,reported
+2026-08-05,Copilot agent,2649,reported
+2026-08-05,Cursor agents,10606,reported
+2026-08-05,Devin,1406,reported
+2026-08-05,Jules,3235,reported
+2026-08-08,Claude Code,65521,reported
+2026-08-08,Codex,19656,reported
+2026-08-08,Copilot agent,2016,reported
+2026-08-08,Cursor agents,8762,reported
+2026-08-08,Devin,1402,reported
+2026-08-08,Jules,3333,reported
+2026-08-09,Claude Code,,source_null
+2026-08-09,Codex,25788,reported
+2026-08-09,Copilot agent,2040,reported
+2026-08-09,Cursor agents,9058,reported
+2026-08-09,Devin,1295,reported
+2026-08-09,Jules,3288,reported
+2026-08-10,Claude Code,76850,reported
+2026-08-10,Codex,27192,reported
+2026-08-10,Copilot agent,2499,reported
+2026-08-10,Cursor agents,10295,reported
+2026-08-10,Devin,1646,reported
+2026-08-10,Jules,3359,reported
+2026-08-11,Claude Code,78458,reported
+2026-08-11,Codex,32408,reported
+2026-08-11,Copilot agent,2380,reported
+2026-08-11,Cursor agents,10547,reported
+2026-08-11,Devin,1449,reported
+2026-08-11,Jules,3086,reported
+2026-08-12,Claude Code,77043,reported
+2026-08-12,Codex,29730,reported
+2026-08-12,Copilot agent,2505,reported
+2026-08-12,Cursor agents,12419,reported
+2026-08-12,Devin,1335,reported
+2026-08-12,Jules,3028,reported
+2026-08-13,Claude Code,77318,reported
+2026-08-13,Codex,30775,reported
+2026-08-13,Copilot agent,2180,reported
+2026-08-13,Cursor agents,13763,reported
+2026-08-13,Devin,960,reported
+2026-08-13,Jules,3211,reported
+2026-08-14,Claude Code,74074,reported
+2026-08-14,Codex,27003,reported
+2026-08-14,Copilot agent,2090,reported
+2026-08-14,Cursor agents,13085,reported
+2026-08-14,Devin,1219,reported
+2026-08-14,Jules,3224,reported
+2026-08-15,Claude Code,63175,reported
+2026-08-15,Codex,22056,reported
+2026-08-15,Copilot agent,1704,reported
+2026-08-15,Cursor agents,11721,reported
+2026-08-15,Devin,1666,reported
+2026-08-15,Jules,3163,reported
+2026-08-16,Claude Code,64110,reported
+2026-08-16,Codex,20503,reported
+2026-08-16,Copilot agent,1692,reported
+2026-08-16,Cursor agents,12226,reported
+2026-08-16,Devin,1263,reported
+2026-08-16,Jules,3280,reported
+2026-08-17,Claude Code,71370,reported
+2026-08-17,Codex,20220,reported
+2026-08-17,Copilot agent,2136,reported
+2026-08-17,Cursor agents,11149,reported
+2026-08-17,Devin,1536,reported
+2026-08-17,Jules,2610,reported
+2026-08-18,Claude Code,77680,reported
+2026-08-18,Codex,20783,reported
+2026-08-18,Copilot agent,2363,reported
+2026-08-18,Cursor agents,12152,reported
+2026-08-18,Devin,1316,reported
+2026-08-18,Jules,3033,reported
+2026-08-19,Claude Code,,source_null
+2026-08-19,Codex,18952,reported
+2026-08-19,Copilot agent,2167,reported
+2026-08-19,Cursor agents,13276,reported
+2026-08-19,Devin,1167,reported
+2026-08-19,Jules,2313,reported
+2026-08-20,Claude Code,79329,reported
+2026-08-20,Codex,25261,reported
+2026-08-20,Copilot agent,1808,reported
+2026-08-20,Cursor agents,14791,reported
+2026-08-20,Devin,1108,reported
+2026-08-20,Jules,3719,reported
+2026-08-21,Claude Code,74268,reported
+2026-08-21,Codex,31089,reported
+2026-08-21,Copilot agent,2147,reported
+2026-08-21,Cursor agents,14482,reported
+2026-08-21,Devin,972,reported
+2026-08-21,Jules,3451,reported
+2026-08-22,Claude Code,64738,reported
+2026-08-22,Codex,27099,reported
+2026-08-22,Copilot agent,1660,reported
+2026-08-22,Cursor agents,12136,reported
+2026-08-22,Devin,948,reported
+2026-08-22,Jules,3289,reported
+2026-08-23,Claude Code,67889,reported
+2026-08-23,Codex,29106,reported
+2026-08-23,Copilot agent,1706,reported
+2026-08-23,Cursor agents,11788,reported
+2026-08-23,Devin,928,reported
+2026-08-23,Jules,3300,reported
+2026-08-24,Claude Code,74785,reported
+2026-08-24,Codex,33503,reported
+2026-08-24,Copilot agent,2065,reported
+2026-08-24,Cursor agents,13155,reported
+2026-08-24,Devin,1056,reported
+2026-08-24,Jules,3754,reported
+2026-08-25,Claude Code,80095,reported
+2026-08-25,Codex,32964,reported
+2026-08-25,Copilot agent,2169,reported
+2026-08-25,Cursor agents,15274,reported
+2026-08-25,Devin,1097,reported
+2026-08-25,Jules,3494,reported
+2026-08-26,Claude Code,78997,reported
+2026-08-26,Codex,31919,reported
+2026-08-26,Copilot agent,1904,reported
+2026-08-26,Cursor agents,16428,reported
+2026-08-26,Devin,860,reported
+2026-08-26,Jules,3623,reported
+2026-08-27,Claude Code,80831,reported
+2026-08-27,Codex,31957,reported
+2026-08-27,Copilot agent,2028,reported
+2026-08-27,Cursor agents,17428,reported
+2026-08-27,Devin,1059,reported
+2026-08-27,Jules,3322,reported
+2026-08-28,Claude Code,76274,reported
+2026-08-28,Codex,30914,reported
+2026-08-28,Copilot agent,1825,reported
+2026-08-28,Cursor agents,15207,reported
+2026-08-28,Devin,799,reported
+2026-08-28,Jules,3242,reported
+2026-08-29,Claude Code,,source_null
+2026-08-29,Codex,,source_null
+2026-08-29,Copilot agent,1510,reported
+2026-08-29,Cursor agents,13806,reported
+2026-08-29,Devin,867,reported
+2026-08-29,Jules,3550,reported
+2026-08-30,Claude Code,,source_null
+2026-08-30,Codex,,source_null
+2026-08-30,Copilot agent,1598,reported
+2026-08-30,Cursor agents,13722,reported
+2026-08-30,Devin,963,reported
+2026-08-30,Jules,3351,reported
+2026-08-31,Claude Code,,source_null
+2026-08-31,Codex,32566,reported
+2026-08-31,Copilot agent,2041,reported
+2026-08-31,Cursor agents,14583,reported
+2026-08-31,Devin,1071,reported
+2026-08-31,Jules,3276,reported
+2026-09-01,Claude Code,88431,reported
+2026-09-01,Codex,33080,reported
+2026-09-01,Copilot agent,2732,reported
+2026-09-01,Cursor agents,15307,reported
+2026-09-01,Devin,989,reported
+2026-09-01,Jules,3495,reported
+2026-09-02,Claude Code,,source_null
+2026-09-02,Codex,29440,reported
+2026-09-02,Copilot agent,2469,reported
+2026-09-02,Cursor agents,16101,reported
+2026-09-02,Devin,1175,reported
+2026-09-02,Jules,3370,reported
+2026-09-03,Claude Code,126637,reported
+2026-09-03,Codex,26712,reported
+2026-09-03,Copilot agent,2638,reported
+2026-09-03,Cursor agents,15177,reported
+2026-09-03,Devin,1106,reported
+2026-09-03,Jules,3487,reported
+2026-09-04,Claude Code,123496,reported
+2026-09-04,Codex,29802,reported
+2026-09-04,Copilot agent,2344,reported
+2026-09-04,Cursor agents,15543,reported
+2026-09-04,Devin,746,reported
+2026-09-04,Jules,3828,reported
+2026-09-05,Claude Code,116248,reported
+2026-09-05,Codex,34279,reported
+2026-09-05,Copilot agent,2093,reported
+2026-09-05,Cursor agents,13630,reported
+2026-09-05,Devin,758,reported
+2026-09-05,Jules,3389,reported
+2026-09-06,Claude Code,116473,reported
+2026-09-06,Codex,32950,reported
+2026-09-06,Copilot agent,1818,reported
+2026-09-06,Cursor agents,14953,reported
+2026-09-06,Devin,893,reported
+2026-09-06,Jules,3733,reported
+2026-09-07,Claude Code,,source_null
+2026-09-07,Codex,,source_null
+2026-09-07,Copilot agent,2373,reported
+2026-09-07,Cursor agents,15294,reported
+2026-09-07,Devin,1091,reported
+2026-09-07,Jules,3771,reported
+2026-09-08,Claude Code,,source_null
+2026-09-08,Codex,,source_null
+2026-09-08,Copilot agent,2427,reported
+2026-09-08,Cursor agents,14933,reported
+2026-09-08,Devin,926,reported
+2026-09-08,Jules,3308,reported
+2026-09-09,Claude Code,123522,reported
+2026-09-09,Codex,37740,reported
+2026-09-09,Copilot agent,2320,reported
+2026-09-09,Cursor agents,15356,reported
+2026-09-09,Devin,903,reported
+2026-09-09,Jules,3307,reported
+2026-09-10,Claude Code,,source_null
+2026-09-10,Codex,,source_null
+2026-09-10,Copilot agent,2263,reported
+2026-09-10,Cursor agents,15130,reported
+2026-09-10,Devin,958,reported
+2026-09-10,Jules,3300,reported
+2026-09-11,Claude Code,124210,reported
+2026-09-11,Codex,32246,reported
+2026-09-11,Copilot agent,2143,reported
+2026-09-11,Cursor agents,15411,reported
+2026-09-11,Devin,860,reported
+2026-09-11,Jules,3253,reported
+2026-09-12,Claude Code,106179,reported
+2026-09-12,Codex,33356,reported
+2026-09-12,Copilot agent,1800,reported
+2026-09-12,Cursor agents,14252,reported
+2026-09-12,Devin,527,reported
+2026-09-12,Jules,3419,reported
+2026-09-13,Claude Code,109438,reported
+2026-09-13,Codex,31629,reported
+2026-09-13,Copilot agent,1686,reported
+2026-09-13,Cursor agents,13979,reported
+2026-09-13,Devin,774,reported
+2026-09-13,Jules,3534,reported
+2026-09-14,Claude Code,,source_null
+2026-09-14,Codex,,source_null
+2026-09-14,Copilot agent,2113,reported
+2026-09-14,Cursor agents,17744,reported
+2026-09-14,Devin,961,reported
+2026-09-14,Jules,3361,reported
+2026-09-15,Claude Code,,source_null
+2026-09-15,Codex,,source_null
+2026-09-15,Copilot agent,2260,reported
+2026-09-15,Cursor agents,17821,reported
+2026-09-15,Devin,1115,reported
+2026-09-15,Jules,3442,reported
+2026-09-16,Claude Code,,source_null
+2026-09-16,Codex,,source_null
+2026-09-16,Copilot agent,2271,reported
+2026-09-16,Cursor agents,16126,reported
+2026-09-16,Devin,974,reported
+2026-09-16,Jules,3260,reported
+2026-09-17,Claude Code,132038,reported
+2026-09-17,Codex,26563,reported
+2026-09-17,Copilot agent,2095,reported
+2026-09-17,Cursor agents,14560,reported
+2026-09-17,Devin,1019,reported
+2026-09-17,Jules,3742,reported
+2026-09-18,Claude Code,128562,reported
+2026-09-18,Codex,24521,reported
+2026-09-18,Copilot agent,1917,reported
+2026-09-18,Cursor agents,16202,reported
+2026-09-18,Devin,1466,reported
+2026-09-18,Jules,3402,reported
+2026-09-19,Claude Code,112713,reported
+2026-09-19,Codex,25463,reported
+2026-09-19,Copilot agent,1648,reported
+2026-09-19,Cursor agents,16036,reported
+2026-09-19,Devin,1188,reported
+2026-09-19,Jules,3261,reported
+2026-09-20,Claude Code,111063,reported
+2026-09-20,Codex,30841,reported
+2026-09-20,Copilot agent,1614,reported
+2026-09-20,Cursor agents,14745,reported
+2026-09-20,Devin,1840,reported
+2026-09-20,Jules,3447,reported
+2026-09-21,Claude Code,137306,reported
+2026-09-21,Codex,31757,reported
+2026-09-21,Copilot agent,2018,reported
+2026-09-21,Cursor agents,17787,reported
+2026-09-21,Devin,1944,reported
+2026-09-21,Jules,3501,reported
+2026-09-22,Claude Code,142499,reported
+2026-09-22,Codex,33405,reported
+2026-09-22,Copilot agent,2141,reported
+2026-09-22,Cursor agents,16931,reported
+2026-09-22,Devin,1907,reported
+2026-09-22,Jules,3361,reported
+2026-09-23,Claude Code,,source_null
+2026-09-23,Codex,37347,reported
+2026-09-23,Copilot agent,1859,reported
+2026-09-23,Cursor agents,15979,reported
+2026-09-23,Devin,1971,reported
+2026-09-23,Jules,3316,reported
+2026-09-24,Claude Code,,source_null
+2026-09-24,Codex,,source_null
+2026-09-24,Copilot agent,1858,reported
+2026-09-24,Cursor agents,15348,reported
+2026-09-24,Devin,1777,reported
+2026-09-24,Jules,3513,reported
+2026-09-25,Claude Code,209520,reported
+2026-09-25,Codex,30205,reported
+2026-09-25,Copilot agent,1808,reported
+2026-09-25,Cursor agents,15182,reported
+2026-09-25,Devin,1857,reported
+2026-09-25,Jules,3203,reported
+2026-09-26,Claude Code,195800,reported
+2026-09-26,Codex,32378,reported
+2026-09-26,Copilot agent,1598,reported
+2026-09-26,Cursor agents,14608,reported
+2026-09-26,Devin,1919,reported
+2026-09-26,Jules,3298,reported
+2026-09-27,Claude Code,,source_null
+2026-09-27,Codex,,source_null
+2026-09-27,Copilot agent,1564,reported
+2026-09-27,Cursor agents,13885,reported
+2026-09-27,Devin,2097,reported
+2026-09-27,Jules,3579,reported
+2026-09-28,Claude Code,,source_null
+2026-09-28,Codex,38562,reported
+2026-09-28,Copilot agent,2030,reported
+2026-09-28,Cursor agents,15292,reported
+2026-09-28,Devin,2593,reported
+2026-09-28,Jules,3486,reported
+2026-09-29,Claude Code,240214,reported
+2026-09-29,Codex,36553,reported
+2026-09-29,Copilot agent,2142,reported
+2026-09-29,Cursor agents,14230,reported
+2026-09-29,Devin,2403,reported
+2026-09-29,Jules,3589,reported
+2026-10-01,Claude Code,241614,reported
+2026-10-01,Codex,40557,reported
+2026-10-01,Copilot agent,2688,reported
+2026-10-01,Cursor agents,14423,reported
+2026-10-01,Devin,2846,reported
+2026-10-01,Jules,3534,reported
+2026-10-02,Claude Code,235353,reported
+2026-10-02,Codex,42695,reported
+2026-10-02,Copilot agent,2364,reported
+2026-10-02,Cursor agents,14108,reported
+2026-10-02,Devin,2309,reported
+2026-10-02,Jules,3678,reported
+2026-10-03,Claude Code,216480,reported
+2026-10-03,Codex,43941,reported
+2026-10-03,Copilot agent,2087,reported
+2026-10-03,Cursor agents,13473,reported
+2026-10-03,Devin,2814,reported
+2026-10-03,Jules,3320,reported
+2026-10-04,Claude Code,,source_null
+2026-10-04,Codex,44199,reported
+2026-10-04,Copilot agent,2166,reported
+2026-10-04,Cursor agents,13595,reported
+2026-10-04,Devin,3862,reported
+2026-10-04,Jules,3580,reported
+2026-10-05,Claude Code,,source_null
+2026-10-05,Codex,41043,reported
+2026-10-05,Copilot agent,2116,reported
+2026-10-05,Cursor agents,16602,reported
+2026-10-05,Devin,2626,reported
+2026-10-05,Jules,3673,reported
+2026-10-06,Claude Code,,source_null
+2026-10-06,Codex,40129,reported
+2026-10-06,Copilot agent,2302,reported
+2026-10-06,Cursor agents,16362,reported
+2026-10-06,Devin,2382,reported
+2026-10-06,Jules,3733,reported
+2026-10-07,Claude Code,,source_null
+2026-10-07,Codex,43433,reported
+2026-10-07,Copilot agent,2354,reported
+2026-10-07,Cursor agents,15483,reported
+2026-10-07,Devin,2388,reported
+2026-10-07,Jules,3283,reported
+2026-10-08,Claude Code,,source_null
+2026-10-08,Codex,46004,reported
+2026-10-08,Copilot agent,2398,reported
+2026-10-08,Cursor agents,15991,reported
+2026-10-08,Devin,1989,reported
+2026-10-08,Jules,3269,reported
+2026-10-09,Claude Code,271689,reported
+2026-10-09,Codex,45533,reported
+2026-10-09,Copilot agent,2158,reported
+2026-10-09,Cursor agents,14978,reported
+2026-10-09,Devin,2127,reported
+2026-10-09,Jules,3078,reported
+2026-10-10,Claude Code,250203,reported
+2026-10-10,Codex,42282,reported
+2026-10-10,Copilot agent,2056,reported
+2026-10-10,Cursor agents,15144,reported
+2026-10-10,Devin,1403,reported
+2026-10-10,Jules,2931,reported
+2026-10-11,Claude Code,262055,reported
+2026-10-11,Codex,45893,reported
+2026-10-11,Copilot agent,1783,reported
+2026-10-11,Cursor agents,14687,reported
+2026-10-11,Devin,2011,reported
+2026-10-11,Jules,3271,reported
+2026-10-12,Claude Code,,source_null
+2026-10-12,Codex,44893,reported
+2026-10-12,Copilot agent,2262,reported
+2026-10-12,Cursor agents,17110,reported
+2026-10-12,Devin,2016,reported
+2026-10-12,Jules,3665,reported
+2026-10-13,Claude Code,,source_null
+2026-10-13,Codex,48513,reported
+2026-10-13,Copilot agent,2169,reported
+2026-10-13,Cursor agents,16421,reported
+2026-10-13,Devin,994,reported
+2026-10-13,Jules,3651,reported
+2026-10-14,Claude Code,302341,reported
+2026-10-14,Codex,47348,reported
+2026-10-14,Copilot agent,2334,reported
+2026-10-14,Cursor agents,17501,reported
+2026-10-14,Devin,1087,reported
+2026-10-14,Jules,3509,reported
+2026-10-15,Claude Code,,source_null
+2026-10-15,Codex,,source_null
+2026-10-15,Copilot agent,2078,reported
+2026-10-15,Cursor agents,17497,reported
+2026-10-15,Devin,1096,reported
+2026-10-15,Jules,3525,reported
+2026-10-16,Claude Code,,source_null
+2026-10-16,Codex,46884,reported
+2026-10-16,Copilot agent,2079,reported
+2026-10-16,Cursor agents,17422,reported
+2026-10-16,Devin,1072,reported
+2026-10-16,Jules,3572,reported
+2026-10-17,Claude Code,199047,reported
+2026-10-17,Codex,42688,reported
+2026-10-17,Copilot agent,1731,reported
+2026-10-17,Cursor agents,15061,reported
+2026-10-17,Devin,738,reported
+2026-10-17,Jules,3385,reported
+2026-10-18,Claude Code,,source_null
+2026-10-18,Codex,44700,reported
+2026-10-18,Copilot agent,1574,reported
+2026-10-18,Cursor agents,15316,reported
+2026-10-18,Devin,1365,reported
+2026-10-18,Jules,3222,reported
+2026-10-19,Claude Code,,source_null
+2026-10-19,Codex,46553,reported
+2026-10-19,Copilot agent,1960,reported
+2026-10-19,Cursor agents,17947,reported
+2026-10-19,Devin,1515,reported
+2026-10-19,Jules,3257,reported
+2026-10-20,Claude Code,,source_null
+2026-10-20,Codex,48017,reported
+2026-10-20,Copilot agent,1987,reported
+2026-10-20,Cursor agents,18371,reported
+2026-10-20,Devin,1253,reported
+2026-10-20,Jules,3877,reported
+2026-10-21,Claude Code,,source_null
+2026-10-21,Codex,,source_null
+2026-10-21,Copilot agent,2186,reported
+2026-10-21,Cursor agents,,source_null
+2026-10-21,Devin,1362,reported
+2026-10-21,Jules,3496,reported
+2026-10-22,Claude Code,,source_null
+2026-10-22,Codex,47684,reported
+2026-10-22,Copilot agent,2048,reported
+2026-10-22,Cursor agents,19128,reported
+2026-10-22,Devin,1196,reported
+2026-10-22,Jules,3569,reported
+2026-10-23,Claude Code,228005,reported
+2026-10-23,Codex,49712,reported
+2026-10-23,Copilot agent,1841,reported
+2026-10-23,Cursor agents,19302,reported
+2026-10-23,Devin,1121,reported
+2026-10-23,Jules,3705,reported
+2026-10-24,Claude Code,,source_null
+2026-10-24,Codex,,source_null
+2026-10-24,Copilot agent,1534,reported
+2026-10-24,Cursor agents,17059,reported
+2026-10-24,Devin,1020,reported
+2026-10-24,Jules,3808,reported
+2026-10-25,Claude Code,,source_null
+2026-10-25,Codex,48402,reported
+2026-10-25,Copilot agent,1496,reported
+2026-10-25,Cursor agents,17974,reported
+2026-10-25,Devin,1232,reported
+2026-10-25,Jules,3813,reported
+2026-10-26,Claude Code,,source_null
+2026-10-26,Codex,49866,reported
+2026-10-26,Copilot agent,1938,reported
+2026-10-26,Cursor agents,21171,reported
+2026-10-26,Devin,1961,reported
+2026-10-26,Jules,3368,reported
+2026-10-27,Claude Code,,source_null
+2026-10-27,Codex,47884,reported
+2026-10-27,Copilot agent,2046,reported
+2026-10-27,Cursor agents,19838,reported
+2026-10-27,Devin,1323,reported
+2026-10-27,Jules,3426,reported
+2026-10-28,Claude Code,,source_null
+2026-10-28,Codex,49207,reported
+2026-10-28,Copilot agent,2194,reported
+2026-10-28,Cursor agents,18602,reported
+2026-10-28,Devin,1850,reported
+2026-10-28,Jules,3345,reported
+2026-10-29,Claude Code,236783,reported
+2026-10-29,Codex,49968,reported
+2026-10-29,Copilot agent,1437,reported
+2026-10-29,Cursor agents,17181,reported
+2026-10-29,Devin,1662,reported
+2026-10-29,Jules,3682,reported
+2026-10-30,Claude Code,234249,reported
+2026-10-30,Codex,44488,reported
+2026-10-30,Copilot agent,1493,reported
+2026-10-30,Cursor agents,13072,reported
+2026-10-30,Devin,2058,reported
+2026-10-30,Jules,3052,reported
+2026-10-31,Claude Code,206550,reported
+2026-10-31,Codex,39152,reported
+2026-10-31,Copilot agent,1416,reported
+2026-10-31,Cursor agents,15407,reported
+2026-10-31,Devin,783,reported
+2026-10-31,Jules,2232,reported
+2026-11-01,Claude Code,207693,reported
+2026-11-01,Codex,39120,reported
+2026-11-01,Copilot agent,1615,reported
+2026-11-01,Cursor agents,14456,reported
+2026-11-01,Devin,922,reported
+2026-11-01,Jules,2813,reported
+2026-11-02,Claude Code,244178,reported
+2026-11-02,Codex,43891,reported
+2026-11-02,Copilot agent,1815,reported
+2026-11-02,Cursor agents,16556,reported
+2026-11-02,Devin,1921,reported
+2026-11-02,Jules,2789,reported
+2026-11-03,Claude Code,251225,reported
+2026-11-03,Codex,45063,reported
+2026-11-03,Copilot agent,1672,reported
+2026-11-03,Cursor agents,16406,reported
+2026-11-03,Devin,1874,reported
+2026-11-03,Jules,2561,reported
+2026-11-04,Claude Code,247617,reported
+2026-11-04,Codex,44805,reported
+2026-11-04,Copilot agent,1495,reported
+2026-11-04,Cursor agents,17628,reported
+2026-11-04,Devin,1365,reported
+2026-11-04,Jules,2540,reported
+2026-11-05,Claude Code,246820,reported
+2026-11-05,Codex,43333,reported
+2026-11-05,Copilot agent,1424,reported
+2026-11-05,Cursor agents,18863,reported
+2026-11-05,Devin,2366,reported
+2026-11-05,Jules,2766,reported
+2026-11-06,Claude Code,241819,reported
+2026-11-06,Codex,42141,reported
+2026-11-06,Copilot agent,1463,reported
+2026-11-06,Cursor agents,18345,reported
+2026-11-06,Devin,1352,reported
+2026-11-06,Jules,2089,reported
+2026-11-07,Claude Code,221742,reported
+2026-11-07,Codex,37609,reported
+2026-11-07,Copilot agent,1150,reported
+2026-11-07,Cursor agents,14387,reported
+2026-11-07,Devin,1379,reported
+2026-11-07,Jules,2090,reported
+2026-11-08,Claude Code,222397,reported
+2026-11-08,Codex,36883,reported
+2026-11-08,Copilot agent,1116,reported
+2026-11-08,Cursor agents,13572,reported
+2026-11-08,Devin,1695,reported
+2026-11-08,Jules,2029,reported
+2026-11-09,Claude Code,254422,reported
+2026-11-09,Codex,41301,reported
+2026-11-09,Copilot agent,1425,reported
+2026-11-09,Cursor agents,19115,reported
+2026-11-09,Devin,1247,reported
+2026-11-09,Jules,1994,reported
+2026-11-10,Claude Code,269469,reported
+2026-11-10,Codex,40408,reported
+2026-11-10,Copilot agent,1383,reported
+2026-11-10,Cursor agents,23998,reported
+2026-11-10,Devin,1694,reported
+2026-11-10,Jules,2175,reported
+2026-11-11,Claude Code,277949,reported
+2026-11-11,Codex,40299,reported
+2026-11-11,Copilot agent,1182,reported
+2026-11-11,Cursor agents,20461,reported
+2026-11-11,Devin,1549,reported
+2026-11-11,Jules,1902,reported
+2026-11-12,Claude Code,289445,reported
+2026-11-12,Codex,40923,reported
+2026-11-12,Copilot agent,1213,reported
+2026-11-12,Cursor agents,19811,reported
+2026-11-12,Devin,2072,reported
+2026-11-12,Jules,113,reported
+2026-11-13,Claude Code,278858,reported
+2026-11-13,Codex,42989,reported
+2026-11-13,Copilot agent,994,reported
+2026-11-13,Cursor agents,17887,reported
+2026-11-13,Devin,1642,reported
+2026-11-13,Jules,,source_null
+2026-11-14,Claude Code,264971,reported
+2026-11-14,Codex,40477,reported
+2026-11-14,Copilot agent,169,reported
+2026-11-14,Cursor agents,16300,reported
+2026-11-14,Devin,963,reported
+2026-11-14,Jules,2,reported
+2026-11-15,Claude Code,265434,reported
+2026-11-15,Codex,37838,reported
+2026-11-15,Copilot agent,164,reported
+2026-11-15,Cursor agents,15736,reported
+2026-11-15,Devin,1403,reported
+2026-11-15,Jules,3,reported
+2026-11-16,Claude Code,,source_null
+2026-11-16,Codex,39331,reported
+2026-11-16,Copilot agent,211,reported
+2026-11-16,Cursor agents,17682,reported
+2026-11-16,Devin,1768,reported
+2026-11-16,Jules,1,reported
+2026-11-17,Claude Code,288899,reported
+2026-11-17,Codex,41830,reported
+2026-11-17,Copilot agent,204,reported
+2026-11-17,Cursor agents,17072,reported
+2026-11-17,Devin,1607,reported
+2026-11-17,Jules,,source_null
+2026-11-18,Claude Code,284088,reported
+2026-11-18,Codex,43059,reported
+2026-11-18,Copilot agent,217,reported
+2026-11-18,Cursor agents,17324,reported
+2026-11-18,Devin,1385,reported
+2026-11-18,Jules,,source_null
+2026-11-19,Claude Code,272803,reported
+2026-11-19,Codex,43059,reported
+2026-11-19,Copilot agent,194,reported
+2026-11-19,Cursor agents,16606,reported
+2026-11-19,Devin,2451,reported
+2026-11-19,Jules,,source_null
+2026-11-20,Claude Code,259893,reported
+2026-11-20,Codex,39265,reported
+2026-11-20,Copilot agent,52,reported
+2026-11-20,Cursor agents,16235,reported
+2026-11-20,Devin,2185,reported
+2026-11-20,Jules,2,reported
+2026-11-21,Claude Code,238475,reported
+2026-11-21,Codex,39501,reported
+2026-11-21,Copilot agent,17,reported
+2026-11-21,Cursor agents,14517,reported
+2026-11-21,Devin,2217,reported
+2026-11-21,Jules,,source_null
+2026-11-22,Claude Code,246850,reported
+2026-11-22,Codex,37658,reported
+2026-11-22,Copilot agent,22,reported
+2026-11-22,Cursor agents,13152,reported
+2026-11-22,Devin,2657,reported
+2026-11-22,Jules,1,reported
+2026-11-23,Claude Code,277762,reported
+2026-11-23,Codex,40767,reported
+2026-11-23,Copilot agent,21,reported
+2026-11-23,Cursor agents,16646,reported
+2026-11-23,Devin,2437,reported
+2026-11-23,Jules,,source_null
+2026-11-24,Claude Code,280684,reported
+2026-11-24,Codex,40901,reported
+2026-11-24,Copilot agent,38,reported
+2026-11-24,Cursor agents,15670,reported
+2026-11-24,Devin,2228,reported
+2026-11-24,Jules,6,reported
+2026-11-25,Claude Code,282213,reported
+2026-11-25,Codex,40786,reported
+2026-11-25,Copilot agent,31,reported
+2026-11-25,Cursor agents,16571,reported
+2026-11-25,Devin,2110,reported
+2026-11-25,Jules,2,reported
+2026-11-26,Claude Code,270742,reported
+2026-11-26,Codex,42325,reported
+2026-11-26,Copilot agent,28,reported
+2026-11-26,Cursor agents,16143,reported
+2026-11-26,Devin,2075,reported
+2026-11-26,Jules,,source_null
+2026-11-27,Claude Code,258861,reported
+2026-11-27,Codex,40839,reported
+2026-11-27,Copilot agent,27,reported
+2026-11-27,Cursor agents,14677,reported
+2026-11-27,Devin,1856,reported
+2026-11-27,Jules,,source_null
+2026-11-28,Claude Code,254066,reported
+2026-11-28,Codex,40409,reported
+2026-11-28,Copilot agent,11,reported
+2026-11-28,Cursor agents,14152,reported
+2026-11-28,Devin,1992,reported
+2026-11-28,Jules,1,reported
+2026-11-29,Claude Code,258600,reported
+2026-11-29,Codex,40622,reported
+2026-11-29,Copilot agent,13,reported
+2026-11-29,Cursor agents,13786,reported
+2026-11-29,Devin,2236,reported
+2026-11-29,Jules,,source_null
+2026-11-30,Claude Code,273557,reported
+2026-11-30,Codex,44785,reported
+2026-11-30,Copilot agent,24,reported
+2026-11-30,Cursor agents,15682,reported
+2026-11-30,Devin,2706,reported
+2026-11-30,Jules,,source_null
+2026-12-01,Claude Code,,source_null
+2026-12-01,Codex,,source_null
+2026-12-01,Copilot agent,41,reported
+2026-12-01,Cursor agents,16980,reported
+2026-12-01,Devin,2483,reported
+2026-12-01,Jules,1,reported
+2026-12-02,Claude Code,259449,reported
+2026-12-02,Codex,46889,reported
+2026-12-02,Copilot agent,19,reported
+2026-12-02,Cursor agents,16222,reported
+2026-12-02,Devin,2258,reported
+2026-12-02,Jules,2,reported
+2026-12-03,Claude Code,267160,reported
+2026-12-03,Codex,49116,reported
+2026-12-03,Copilot agent,17,reported
+2026-12-03,Cursor agents,15652,reported
+2026-12-03,Devin,2056,reported
+2026-12-03,Jules,1,reported
+2026-12-04,Claude Code,264980,reported
+2026-12-04,Codex,44514,reported
+2026-12-04,Copilot agent,35,reported
+2026-12-04,Cursor agents,15338,reported
+2026-12-04,Devin,1818,reported
+2026-12-04,Jules,1,reported
+2026-12-05,Claude Code,236890,reported
+2026-12-05,Codex,37320,reported
+2026-12-05,Copilot agent,21,reported
+2026-12-05,Cursor agents,14953,reported
+2026-12-05,Devin,2375,reported
+2026-12-05,Jules,2,reported
+2026-12-06,Claude Code,242600,reported
+2026-12-06,Codex,35411,reported
+2026-12-06,Copilot agent,16,reported
+2026-12-06,Cursor agents,15034,reported
+2026-12-06,Devin,2554,reported
+2026-12-06,Jules,2,reported

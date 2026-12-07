@@ -1,0 +1,169 @@
+edition,year,market,segment,customer_type,spending_usd_m
+3Q26,2025,AI Services,Direct AI Services,Business,285346.0
+3Q26,2026,AI Services,Direct AI Services,Business,327430.0
+3Q26,2027,AI Services,Direct AI Services,Business,378367.0
+3Q26,2028,AI Services,Direct AI Services,Business,442018.0
+3Q26,2029,AI Services,Direct AI Services,Business,513028.0
+3Q26,2030,AI Services,Direct AI Services,Business,592454.0
+3Q26,2025,AI Services,Indirect AI Services,Business,148699.0
+3Q26,2026,AI Services,Indirect AI Services,Business,249051.0
+3Q26,2027,AI Services,Indirect AI Services,Business,367288.0
+3Q26,2028,AI Services,Indirect AI Services,Business,483097.0
+3Q26,2029,AI Services,Indirect AI Services,Business,580842.0
+3Q26,2030,AI Services,Indirect AI Services,Business,655072.0
+3Q26,2025,AI Cybersecurity,Securing AI,Business,1549.0
+3Q26,2026,AI Cybersecurity,Securing AI,Business,2835.0
+3Q26,2027,AI Cybersecurity,Securing AI,Business,4784.0
+3Q26,2028,AI Cybersecurity,Securing AI,Business,7689.0
+3Q26,2029,AI Cybersecurity,Securing AI,Business,11571.0
+3Q26,2030,AI Cybersecurity,Securing AI,Business,16440.0
+3Q26,2025,AI Cybersecurity,AI-Amplified Security,Business,24371.0
+3Q26,2026,AI Cybersecurity,AI-Amplified Security,Business,48512.0
+3Q26,2027,AI Cybersecurity,AI-Amplified Security,Business,81213.0
+3Q26,2028,AI Cybersecurity,AI-Amplified Security,Business,119223.0
+3Q26,2029,AI Cybersecurity,AI-Amplified Security,Business,160481.0
+3Q26,2030,AI Cybersecurity,AI-Amplified Security,Business,204451.0
+3Q26,2025,AI Software,Embedded Chatbots/Assistants,Business,199305.0
+3Q26,2026,AI Software,Embedded Chatbots/Assistants,Business,249658.0
+3Q26,2027,AI Software,Embedded Chatbots/Assistants,Business,268025.0
+3Q26,2028,AI Software,Embedded Chatbots/Assistants,Business,250398.0
+3Q26,2029,AI Software,Embedded Chatbots/Assistants,Business,226650.0
+3Q26,2030,AI Software,Embedded Chatbots/Assistants,Business,203112.0
+3Q26,2025,AI Software,Embedded Agentic AI,Business,88151.0
+3Q26,2026,AI Software,Embedded Agentic AI,Business,208001.0
+3Q26,2027,AI Software,Embedded Agentic AI,Business,380700.0
+3Q26,2028,AI Software,Embedded Agentic AI,Business,580646.0
+3Q26,2029,AI Software,Embedded Agentic AI,Business,785291.0
+3Q26,2030,AI Software,Embedded Agentic AI,Business,999522.0
+3Q26,2025,AI Agents and Assistants,Cross-Functional Chatbots/Assistants,Business,3132.0
+3Q26,2026,AI Agents and Assistants,Cross-Functional Chatbots/Assistants,Business,4215.0
+3Q26,2027,AI Agents and Assistants,Cross-Functional Chatbots/Assistants,Business,5116.0
+3Q26,2028,AI Agents and Assistants,Cross-Functional Chatbots/Assistants,Business,5991.0
+3Q26,2029,AI Agents and Assistants,Cross-Functional Chatbots/Assistants,Business,8138.0
+3Q26,2030,AI Agents and Assistants,Cross-Functional Chatbots/Assistants,Business,11390.0
+3Q26,2025,AI Agents and Assistants,Cross-Functional Agentic AI,Business,
+3Q26,2026,AI Agents and Assistants,Cross-Functional Agentic AI,Business,347.0
+3Q26,2027,AI Agents and Assistants,Cross-Functional Agentic AI,Business,2045.0
+3Q26,2028,AI Agents and Assistants,Cross-Functional Agentic AI,Business,10549.0
+3Q26,2029,AI Agents and Assistants,Cross-Functional Agentic AI,Business,24415.0
+3Q26,2030,AI Agents and Assistants,Cross-Functional Agentic AI,Business,78069.0
+3Q26,2025,AI Agents and Assistants,Consumer Chatbots/Assistants,Consumer,14049.0
+3Q26,2026,AI Agents and Assistants,Consumer Chatbots/Assistants,Consumer,25585.0
+3Q26,2027,AI Agents and Assistants,Consumer Chatbots/Assistants,Consumer,41758.0
+3Q26,2028,AI Agents and Assistants,Consumer Chatbots/Assistants,Consumer,58480.0
+3Q26,2029,AI Agents and Assistants,Consumer Chatbots/Assistants,Consumer,73230.0
+3Q26,2030,AI Agents and Assistants,Consumer Chatbots/Assistants,Consumer,81063.0
+3Q26,2025,AI Agents and Assistants,Consumer Agentic AI,Consumer,14.0
+3Q26,2026,AI Agents and Assistants,Consumer Agentic AI,Consumer,27.0
+3Q26,2027,AI Agents and Assistants,Consumer Agentic AI,Consumer,17696.0
+3Q26,2028,AI Agents and Assistants,Consumer Agentic AI,Consumer,25617.0
+3Q26,2029,AI Agents and Assistants,Consumer Agentic AI,Consumer,35812.0
+3Q26,2030,AI Agents and Assistants,Consumer Agentic AI,Consumer,51804.0
+3Q26,2025,Generative AI Models,Foundation GenAI models,Business,11438.0
+3Q26,2026,Generative AI Models,Foundation GenAI models,Business,23292.0
+3Q26,2027,Generative AI Models,Foundation GenAI models,Business,41680.0
+3Q26,2028,Generative AI Models,Foundation GenAI models,Business,63685.0
+3Q26,2029,Generative AI Models,Foundation GenAI models,Business,84375.0
+3Q26,2030,Generative AI Models,Foundation GenAI models,Business,105486.0
+3Q26,2025,Generative AI Models,DSLMs and Specialized GenAI Models,Business,1583.0
+3Q26,2026,Generative AI Models,DSLMs and Specialized GenAI Models,Business,4886.0
+3Q26,2027,Generative AI Models,DSLMs and Specialized GenAI Models,Business,9715.0
+3Q26,2028,Generative AI Models,DSLMs and Specialized GenAI Models,Business,16971.0
+3Q26,2029,Generative AI Models,DSLMs and Specialized GenAI Models,Business,25196.0
+3Q26,2030,Generative AI Models,DSLMs and Specialized GenAI Models,Business,33911.0
+3Q26,2025,AI Platforms for Data Science and Machine Learning,xOps,Business,9158.0
+3Q26,2026,AI Platforms for Data Science and Machine Learning,xOps,Business,12662.0
+3Q26,2027,AI Platforms for Data Science and Machine Learning,xOps,Business,17749.0
+3Q26,2028,AI Platforms for Data Science and Machine Learning,xOps,Business,24421.0
+3Q26,2029,AI Platforms for Data Science and Machine Learning,xOps,Business,32931.0
+3Q26,2030,AI Platforms for Data Science and Machine Learning,xOps,Business,43122.0
+3Q26,2025,AI Platforms for Data Science and Machine Learning,Agent Builder Platforms,Business,2771.0
+3Q26,2026,AI Platforms for Data Science and Machine Learning,Agent Builder Platforms,Business,4156.0
+3Q26,2027,AI Platforms for Data Science and Machine Learning,Agent Builder Platforms,Business,5793.0
+3Q26,2028,AI Platforms for Data Science and Machine Learning,Agent Builder Platforms,Business,7697.0
+3Q26,2029,AI Platforms for Data Science and Machine Learning,Agent Builder Platforms,Business,9915.0
+3Q26,2030,AI Platforms for Data Science and Machine Learning,Agent Builder Platforms,Business,12639.0
+3Q26,2025,AI Platforms for Data Science and Machine Learning,AI Observability and Governance,Business,808.0
+3Q26,2026,AI Platforms for Data Science and Machine Learning,AI Observability and Governance,Business,1156.0
+3Q26,2027,AI Platforms for Data Science and Machine Learning,AI Observability and Governance,Business,1584.0
+3Q26,2028,AI Platforms for Data Science and Machine Learning,AI Observability and Governance,Business,2160.0
+3Q26,2029,AI Platforms for Data Science and Machine Learning,AI Observability and Governance,Business,2995.0
+3Q26,2030,AI Platforms for Data Science and Machine Learning,AI Observability and Governance,Business,3951.0
+3Q26,2025,AI Platforms for Data Science and Machine Learning,AI Optimization and Simulation,Business,3620.0
+3Q26,2026,AI Platforms for Data Science and Machine Learning,AI Optimization and Simulation,Business,4768.0
+3Q26,2027,AI Platforms for Data Science and Machine Learning,AI Optimization and Simulation,Business,6085.0
+3Q26,2028,AI Platforms for Data Science and Machine Learning,AI Optimization and Simulation,Business,7510.0
+3Q26,2029,AI Platforms for Data Science and Machine Learning,AI Optimization and Simulation,Business,9095.0
+3Q26,2030,AI Platforms for Data Science and Machine Learning,AI Optimization and Simulation,Business,11096.0
+3Q26,2025,AI Platforms for Data Science and Machine Learning,Data Mining and Statistics,Business,3048.0
+3Q26,2026,AI Platforms for Data Science and Machine Learning,Data Mining and Statistics,Business,3632.0
+3Q26,2027,AI Platforms for Data Science and Machine Learning,Data Mining and Statistics,Business,4176.0
+3Q26,2028,AI Platforms for Data Science and Machine Learning,Data Mining and Statistics,Business,4703.0
+3Q26,2029,AI Platforms for Data Science and Machine Learning,Data Mining and Statistics,Business,5278.0
+3Q26,2030,AI Platforms for Data Science and Machine Learning,Data Mining and Statistics,Business,5967.0
+3Q26,2025,AI Application Development Platforms,AI Application Development Platforms,Business,6885.0
+3Q26,2026,AI Application Development Platforms,AI Application Development Platforms,Business,9510.0
+3Q26,2027,AI Application Development Platforms,AI Application Development Platforms,Business,12411.0
+3Q26,2028,AI Application Development Platforms,AI Application Development Platforms,Business,15806.0
+3Q26,2029,AI Application Development Platforms,AI Application Development Platforms,Business,19608.0
+3Q26,2030,AI Application Development Platforms,AI Application Development Platforms,Business,23304.0
+3Q26,2025,AI Data,AI Data Governance,Business,117.0
+3Q26,2026,AI Data,AI Data Governance,Business,492.0
+3Q26,2027,AI Data,AI Data Governance,Business,1068.0
+3Q26,2028,AI Data,AI Data Governance,Business,1516.0
+3Q26,2029,AI Data,AI Data Governance,Business,1892.0
+3Q26,2030,AI Data,AI Data Governance,Business,2146.0
+3Q26,2025,AI Data,AI Data Integration Software,Business,530.0
+3Q26,2026,AI Data,AI Data Integration Software,Business,2020.0
+3Q26,2027,AI Data,AI Data Integration Software,Business,3784.0
+3Q26,2028,AI Data,AI Data Integration Software,Business,4754.0
+3Q26,2029,AI Data,AI Data Integration Software,Business,5378.0
+3Q26,2030,AI Data,AI Data Integration Software,Business,5751.0
+3Q26,2025,AI Data,AI-Ready Datasets,Business,33.0
+3Q26,2026,AI Data,AI-Ready Datasets,Business,122.0
+3Q26,2027,AI Data,AI-Ready Datasets,Business,310.0
+3Q26,2028,AI Data,AI-Ready Datasets,Business,508.0
+3Q26,2029,AI Data,AI-Ready Datasets,Business,583.0
+3Q26,2030,AI Data,AI-Ready Datasets,Business,551.0
+3Q26,2025,AI Data,Synthetic Data Generation,Business,146.0
+3Q26,2026,AI Data,Synthetic Data Generation,Business,492.0
+3Q26,2027,AI Data,Synthetic Data Generation,Business,1318.0
+3Q26,2028,AI Data,Synthetic Data Generation,Business,3157.0
+3Q26,2029,AI Data,Synthetic Data Generation,Business,7003.0
+3Q26,2030,AI Data,Synthetic Data Generation,Business,12243.0
+3Q26,2025,AI Infrastructure,AI-Optimized IaaS,Business,21530.0
+3Q26,2026,AI Infrastructure,AI-Optimized IaaS,Business,47729.0
+3Q26,2027,AI Infrastructure,AI-Optimized IaaS,Business,75086.0
+3Q26,2028,AI Infrastructure,AI-Optimized IaaS,Business,108957.0
+3Q26,2029,AI Infrastructure,AI-Optimized IaaS,Business,148766.0
+3Q26,2030,AI Infrastructure,AI-Optimized IaaS,Business,199665.0
+3Q26,2025,AI Infrastructure,AI-Optimized Servers,Business,285362.0
+3Q26,2026,AI Infrastructure,AI-Optimized Servers,Business,527580.0
+3Q26,2027,AI Infrastructure,AI-Optimized Servers,Business,957172.0
+3Q26,2028,AI Infrastructure,AI-Optimized Servers,Business,1305372.0
+3Q26,2029,AI Infrastructure,AI-Optimized Servers,Business,1536760.0
+3Q26,2030,AI Infrastructure,AI-Optimized Servers,Business,1682757.0
+3Q26,2025,AI Infrastructure,AI Network Fabric,Business,18233.0
+3Q26,2026,AI Infrastructure,AI Network Fabric,Business,34752.0
+3Q26,2027,AI Infrastructure,AI Network Fabric,Business,50339.0
+3Q26,2028,AI Infrastructure,AI Network Fabric,Business,63535.0
+3Q26,2029,AI Infrastructure,AI Network Fabric,Business,73344.0
+3Q26,2030,AI Infrastructure,AI Network Fabric,Business,76251.0
+3Q26,2025,AI Infrastructure,AI Processing Semiconductors,Business,200315.0
+3Q26,2026,AI Infrastructure,AI Processing Semiconductors,Business,322220.0
+3Q26,2027,AI Infrastructure,AI Processing Semiconductors,Business,527099.0
+3Q26,2028,AI Infrastructure,AI Processing Semiconductors,Business,730588.0
+3Q26,2029,AI Infrastructure,AI Processing Semiconductors,Business,845511.0
+3Q26,2030,AI Infrastructure,AI Processing Semiconductors,Business,968322.0
+3Q26,2025,AI Infrastructure,Devices,Business,129178.0
+3Q26,2026,AI Infrastructure,Devices,Business,179746.0
+3Q26,2027,AI Infrastructure,Devices,Business,223808.0
+3Q26,2028,AI Infrastructure,Devices,Business,240548.0
+3Q26,2029,AI Infrastructure,Devices,Business,249724.0
+3Q26,2030,AI Infrastructure,Devices,Business,263523.0
+3Q26,2025,AI Infrastructure,Devices,Consumer,336862.0
+3Q26,2026,AI Infrastructure,Devices,Consumer,451063.0
+3Q26,2027,AI Infrastructure,Devices,Consumer,563738.0
+3Q26,2028,AI Infrastructure,Devices,Consumer,608521.0
+3Q26,2029,AI Infrastructure,Devices,Consumer,636577.0
+3Q26,2030,AI Infrastructure,Devices,Consumer,667259.0

@@ -1,0 +1,389 @@
+{
+  "or_weekly_last": {
+    "week": "2026-11-30",
+    "tokens_T": 234.735572086484
+  },
+  "or_4wk_avg_growth_vs_prior_4wk": 0.3177527413349057,
+  "or_monthly_T": {
+    "2026-06": 191.8,
+    "2026-07": 250.0,
+    "2026-08": 401.1,
+    "2026-09": 528.1,
+    "2026-10": 689.1,
+    "2026-11": 927.9
+  },
+  "or_mom": {
+    "2026-07": 0.303,
+    "2026-08": 0.604,
+    "2026-09": 0.317,
+    "2026-10": 0.305,
+    "2026-11": 0.346
+  },
+  "or_nov_total_T": 958.09488439122,
+  "lab_share_aug": {
+    "deepseek": 0.215,
+    "openai": 0.128,
+    "tencent": 0.117,
+    "Others": 0.111,
+    "z-ai": 0.088,
+    "google": 0.077,
+    "xiaomi": 0.07,
+    "stealth": 0.058,
+    "anthropic": 0.057,
+    "nvidia": 0.053
+  },
+  "lab_share_nov": {
+    "deepseek": 0.385,
+    "tencent": 0.162,
+    "Others": 0.129,
+    "openai": 0.072,
+    "z-ai": 0.071,
+    "anthropic": 0.062,
+    "google": 0.037,
+    "nvidia": 0.033,
+    "moonshotai": 0.019,
+    "stepfun": 0.011
+  },
+  "ddog_oai_anth_vs_minus1q": {
+    "2026-09-28": 1.337,
+    "2026-10-05": 1.638,
+    "2026-10-12": 1.382,
+    "2026-10-19": 2.574,
+    "2026-10-26": 2.6,
+    "2026-11-02": 1.405,
+    "2026-11-09": 1.026,
+    "2026-11-16": 1.168,
+    "2026-11-23": 0.75,
+    "2026-11-30": 0.537
+  },
+  "oai_anth_weekly_T": {
+    "2026-10-12": 27.7,
+    "2026-10-19": 33.2,
+    "2026-10-26": 36.6,
+    "2026-11-02": 32.3,
+    "2026-11-09": 32.7,
+    "2026-11-16": 32.2,
+    "2026-11-23": 30.9,
+    "2026-11-30": 37.2
+  },
+  "or_open_share_weekly": {
+    "2026-08-31": 0.699,
+    "2026-09-07": 0.67,
+    "2026-09-14": 0.73,
+    "2026-09-21": 0.702,
+    "2026-09-28": 0.692,
+    "2026-10-05": 0.731,
+    "2026-10-12": 0.729,
+    "2026-10-19": 0.735,
+    "2026-10-26": 0.724,
+    "2026-11-02": 0.76,
+    "2026-11-09": 0.753,
+    "2026-11-16": 0.823,
+    "2026-11-23": 0.784,
+    "2026-11-30": 0.729
+  },
+  "or_closed_weekly_T": {
+    "2026-08-31": 34.7,
+    "2026-09-07": 41.9,
+    "2026-09-14": 34.6,
+    "2026-09-21": 39.3,
+    "2026-09-28": 39.2,
+    "2026-10-05": 45.1,
+    "2026-10-12": 44.4,
+    "2026-10-19": 49.8,
+    "2026-10-26": 53.4,
+    "2026-11-02": 49.3,
+    "2026-11-09": 51.9,
+    "2026-11-16": 55.9,
+    "2026-11-23": 56.4,
+    "2026-11-30": 64.1
+  },
+  "or_open_weekly_T": {
+    "2026-08-31": 80.7,
+    "2026-09-07": 84.9,
+    "2026-09-14": 93.3,
+    "2026-09-21": 92.6,
+    "2026-09-28": 88.0,
+    "2026-10-05": 122.5,
+    "2026-10-12": 119.4,
+    "2026-10-19": 138.2,
+    "2026-10-26": 140.2,
+    "2026-11-02": 155.9,
+    "2026-11-09": 158.6,
+    "2026-11-16": 259.0,
+    "2026-11-23": 204.3,
+    "2026-11-30": 172.2
+  },
+  "incremental_weekly_tokens_aug_to_nov": {
+    "open_T": 128.0,
+    "closed_T": 29.8,
+    "open_share_of_increment": 0.811
+  },
+  "tokens_per_request_nov": {
+    "open": 36600,
+    "closed": 10899
+  },
+  "or_open_share_requests_nov": 0.506,
+  "or_open_share_weekday_vs_weekend": {
+    "weekday": 0.762,
+    "weekend": 0.768
+  },
+  "vercel_open_monthly": {
+    "2026-01": {
+      "open_tokens": 0.114,
+      "open_requests": 0.12,
+      "open_spend": 0.026,
+      "closed_vs_open_cost_per_token_x": 4.9
+    },
+    "2026-02": {
+      "open_tokens": 0.186,
+      "open_requests": 0.098,
+      "open_spend": 0.049,
+      "closed_vs_open_cost_per_token_x": 4.4
+    },
+    "2026-03": {
+      "open_tokens": 0.1,
+      "open_requests": 0.098,
+      "open_spend": 0.021,
+      "closed_vs_open_cost_per_token_x": 5.1
+    },
+    "2026-04": {
+      "open_tokens": 0.136,
+      "open_requests": 0.094,
+      "open_spend": 0.035,
+      "closed_vs_open_cost_per_token_x": 4.4
+    },
+    "2026-05": {
+      "open_tokens": 0.227,
+      "open_requests": 0.135,
+      "open_spend": 0.029,
+      "closed_vs_open_cost_per_token_x": 9.8
+    },
+    "2026-06": {
+      "open_tokens": 0.329,
+      "open_requests": 0.253,
+      "open_spend": 0.047,
+      "closed_vs_open_cost_per_token_x": 10.0
+    },
+    "2026-07": {
+      "open_tokens": 0.446,
+      "open_requests": 0.274,
+      "open_spend": 0.097,
+      "closed_vs_open_cost_per_token_x": 7.5
+    },
+    "2026-08": {
+      "open_tokens": 0.551,
+      "open_requests": 0.295,
+      "open_spend": 0.142,
+      "closed_vs_open_cost_per_token_x": 7.4
+    },
+    "2026-09": {
+      "open_tokens": 0.694,
+      "open_requests": 0.347,
+      "open_spend": 0.217,
+      "closed_vs_open_cost_per_token_x": 8.2
+    },
+    "2026-10": {
+      "open_tokens": 0.606,
+      "open_requests": 0.276,
+      "open_spend": 0.289,
+      "closed_vs_open_cost_per_token_x": 3.8
+    },
+    "2026-11": {
+      "open_tokens": 0.657,
+      "open_requests": 0.274,
+      "open_spend": 0.254,
+      "closed_vs_open_cost_per_token_x": 5.6
+    },
+    "2026-12": {
+      "open_tokens": 0.595,
+      "open_requests": 0.244,
+      "open_spend": 0.151,
+      "closed_vs_open_cost_per_token_x": 8.3
+    }
+  },
+  "nov_text_mix": {
+    "input_share_of_total": 0.981,
+    "output_visible_share": 0.0085,
+    "reasoning_share": 0.0105,
+    "cached_pct_of_input": 0.873,
+    "noncached_input_to_output": 14.6,
+    "tokens_per_request_k": 31.6,
+    "cached_input_per_request_k": 27.1,
+    "noncached_input_per_request_k": 3.92,
+    "output_per_request_k": 0.27,
+    "reasoning_per_request_k": 0.33,
+    "tool_calls_per_request": 0.277
+  },
+  "indirect_share_monthly": {
+    "2026-09": 0.443,
+    "2026-10": 0.503,
+    "2026-11": 0.489,
+    "2026-12": 0.601
+  },
+  "anthropic_tokens_by_host_nov": {
+    "Claude Platform on AWS": 0.339,
+    "Anthropic": 0.273,
+    "Amazon Bedrock": 0.223,
+    "Google Vertex": 0.138,
+    "Azure": 0.028
+  },
+  "usecase_macro": {
+    "tokens": {
+      "Assistance": 0.056,
+      "Creative": 0.036,
+      "Data": 0.242,
+      "Information": 0.101,
+      "Media": 0.012,
+      "Retrieval": 0.005,
+      "Software": 0.499,
+      "Writing": 0.048
+    },
+    "spend": {
+      "Assistance": 0.06,
+      "Creative": 0.058,
+      "Data": 0.244,
+      "Information": 0.131,
+      "Media": 0.043,
+      "Retrieval": 0.002,
+      "Software": 0.394,
+      "Writing": 0.069
+    }
+  },
+  "ramp_adoption": {
+    "2025-10-01": 43.5,
+    "2026-07-01": 54.7,
+    "2026-10-01": 56.8
+  },
+  "ramp_vendor_adoption_latest": {
+    "OpenAI": 40.5,
+    "Anthropic": 44.7,
+    "DeepSeek": 0.2,
+    "Mistral AI": 0.2,
+    "xAI": 6.3
+  },
+  "ramp_spend_per_employee": {
+    "2025-10-01": {
+      "median": 5.3,
+      "top10": 222,
+      "top1": 3127
+    },
+    "2026-10-01": {
+      "median": 16.2,
+      "top10": 792,
+      "top1": 10130
+    }
+  },
+  "ramp_token_types_latest": {
+    "uncached_input": {
+      "volume_share": 0.036,
+      "spend_share": 0.093
+    },
+    "output": {
+      "volume_share": 0.011,
+      "spend_share": 0.194
+    },
+    "cache_read_input": {
+      "volume_share": 0.876,
+      "spend_share": 0.253
+    },
+    "cache_creation_input": {
+      "volume_share": 0.077,
+      "spend_share": 0.373
+    },
+    "unattributed": {
+      "volume_share": null,
+      "spend_share": 0.087
+    }
+  },
+  "ramp_blend_price": {
+    "blend": {
+      "2026-08-29": 0.71,
+      "2026-11-27": 0.42
+    },
+    "openai": {
+      "2026-08-29": 0.53,
+      "2026-11-27": 0.32
+    },
+    "anthropic": {
+      "2026-08-29": 0.82,
+      "2026-11-27": 0.48
+    }
+  },
+  "ramp_token_volume_share_latest": {
+    "anthropic": 0.584,
+    "openai": 0.395,
+    "xai": 0.012,
+    "google": 0.007,
+    "deepseek": 0.001,
+    "moonshot": 0.0
+  },
+  "ramp_token_spend_share_latest": {
+    "anthropic": 0.607,
+    "openai": 0.352,
+    "xai": 0.023,
+    "google": 0.017,
+    "cursor": 0.001,
+    "deepseek": 0.0
+  },
+  "ramp_discount": {
+    "2026-10-01": 0.113,
+    "2026-11-27": 0.131
+  },
+  "npm_weekly_latest_vs_13wk": {
+    "Claude Code": {
+      "latest": 13868024,
+      "vs_13wk_ago": -0.22
+    },
+    "OpenAI Codex": {
+      "latest": 29670645,
+      "vs_13wk_ago": 0.2
+    },
+    "Gemini CLI / Antigravity CLI": {
+      "latest": 533388,
+      "vs_13wk_ago": 0.23
+    },
+    "GitHub Copilot": {
+      "latest": 2451930,
+      "vs_13wk_ago": -0.37
+    },
+    "opencode": {
+      "latest": 4459108,
+      "vs_13wk_ago": 0.93
+    },
+    "Pi": {
+      "latest": 9260118,
+      "vs_13wk_ago": 1.76
+    },
+    "DeepSeek dsh": {
+      "latest": 666965,
+      "vs_13wk_ago": 0.85
+    }
+  },
+  "amplifying_pr_share": {
+    "2026-08-30": {
+      "Claude Code": 0.585,
+      "Codex": 0.247,
+      "Copilot agent": 0.015,
+      "Cursor agents": 0.118,
+      "Devin": 0.007,
+      "Jules": 0.029
+    },
+    "2026-11-29": {
+      "Claude Code": 0.822,
+      "Codex": 0.125,
+      "Copilot agent": 0.0,
+      "Cursor agents": 0.047,
+      "Devin": 0.006,
+      "Jules": 0.0
+    }
+  },
+  "amplifying_claude_code_weekly_prs": {
+    "2026-10-25": "1560222",
+    "2026-11-01": "1586601",
+    "2026-11-08": "1671418",
+    "2026-11-15": "1896316",
+    "2026-11-22": "1871207",
+    "2026-11-29": "1882063"
+  }
+}

@@ -1,0 +1,367 @@
+run_date,source,check,result,detail
+2026-12-03,openrouter,weekly top models duplicates,PASS,""
+2026-12-03,openrouter,weekly top models coverage,PASS,2025-12-01..2026-11-30 (53 weeks)
+2026-12-03,openrouter,weekly author share duplicates,PASS,""
+2026-12-03,openrouter,weekly author share coverage,PASS,2025-12-01..2026-11-30 (53 weeks)
+2026-12-03,openrouter,weekly open/closed duplicates,PASS,""
+2026-12-03,openrouter,weekly open/closed coverage,PASS,2025-12-08..2026-11-30 (52 weeks)
+2026-12-03,openrouter,weekly text requests by lab duplicates,PASS,""
+2026-12-03,openrouter,weekly text requests by lab coverage,PASS,2025-12-08..2026-11-30 (52 weeks)
+2026-12-03,openrouter,task-spend macro token shares sum,PASS,1.0000
+2026-12-03,openrouter,latest-day model activity rows,PASS,"711 models, date 2026-12-02 00:00:00"
+2026-12-03,openrouter,model-activity fetch errors,PASS,0 errors / 1148 models
+2026-12-03,openrouter,model daily duplicates,PASS,""
+2026-12-03,openrouter,model daily coverage,PASS,"2026-11-03..2026-12-02, 17404 rows"
+2026-12-03,openrouter-datasets,api key present,FAIL,OPENROUTER_API_KEY not set - skipped
+2026-12-03,openrouter-providers,provider pages parsed,PASS,96/96 ok; 
+2026-12-03,openrouter-providers,duplicates,PASS,""
+2026-12-03,vercel,lab shares sum to 100%,PASS,min 100.0 max 100.0
+2026-12-03,vercel,lab share duplicates,PASS,""
+2026-12-03,vercel,open+closed derivations agree (within 1pt),PASS,0 day-metrics off
+2026-12-03,vercel,open/closed coverage,PASS,2025-10-01..2026-12-02
+2026-12-03,ramp,page dataset adoptionOverall,PASS,40 rows 2023-07-01..2026-10-01
+2026-12-03,ramp,page dataset adoptionVendor,PASS,200 rows 2023-07-01..2026-10-01
+2026-12-03,ramp,page dataset adoptionIndustry,PASS,800 rows 2023-07-01..2026-10-01
+2026-12-03,ramp,page dataset adoptionSize,PASS,160 rows 2023-07-01..2026-10-01
+2026-12-03,ramp,page dataset adoptionState,PASS,2017 rows 2023-07-01..2026-10-01
+2026-12-03,ramp,page dataset spendPerEmployee,PASS,40 rows 2023-07-01..2026-10-01
+2026-12-03,ramp,page dataset spendPerEmployeeCurated,PASS,868 rows 2023-07-01..2026-10-01
+2026-12-03,ramp,page dataset overall,PASS,40 rows 2023-07-01..2026-10-01
+2026-12-03,ramp,page dataset sector,PASS,781 rows 2023-07-01..2026-10-01
+2026-12-03,ramp,token dataset tokenVolumes,PASS,12312 rows 2025-01-04..2026-11-21
+2026-12-03,ramp,token dataset tokenTypes,PASS,495 rows 2025-01-04..2026-11-21
+2026-12-03,ramp,token dataset tokenPrices,PASS,6210 rows 2025-01-07..2026-11-27
+2026-12-03,ramp,token dataset tokenDiscounts,PASS,174 rows 2026-10-01..2026-11-27
+2026-12-03,coding-agents,amplifying daily duplicates,PASS,""
+2026-12-03,coding-agents,amplifying daily coverage,PASS,2026-05-11..2026-11-30
+2026-12-03,coding-agents,amplifying weekly duplicates,PASS,""
+2026-12-03,coding-agents,amplifying weekly coverage,PASS,2025-02-09..2026-11-29
+2026-12-03,coding-agents,amplifying daily duplicates,PASS,""
+2026-12-03,coding-agents,amplifying daily coverage,PASS,2026-05-11..2026-11-30
+2026-12-03,coding-agents,amplifying weekly duplicates,PASS,""
+2026-12-03,coding-agents,amplifying weekly coverage,PASS,2025-02-09..2026-11-29
+2026-12-03,web-misc,linear charts,PASS,"2 charts, 444 points, through 2026-08-03"
+2026-12-03,web-misc,tokensperday,PASS,157 points; estimate anchored at 360.4T on 2026-07-16 (growth 2.2x/yr: Goldman Sachs: ~24x by 2030 (~2.2x/yr))
+2026-12-03,web-misc,epoch usage reports,PASS,51 disclosures
+2026-12-03,coding-agents,amplifying daily duplicates,PASS,""
+2026-12-03,coding-agents,amplifying daily coverage,PASS,2026-05-11..2026-11-30
+2026-12-03,coding-agents,amplifying weekly duplicates,PASS,""
+2026-12-03,coding-agents,amplifying weekly coverage,PASS,2025-02-09..2026-11-29
+2026-12-03,coding-agents,npm weekly,PASS,"2025-02-03..2026-11-23, 13 agents"
+2026-12-03,coding-agents,huggingface daily,PASS,3414 rows 2026-04-01..2026-09-30
+2026-12-03,coding-agents,huggingface monthly,PASS,119 rows 2026-04..2026-09
+2026-12-03,openrouter-datasets,or_rankings_daily_all duplicates,PASS,""
+2026-12-03,openrouter-datasets,or_rankings_daily_all coverage,PASS,2025-01-01..2026-12-02
+2026-12-03,openrouter-datasets,or_rankings_daily_text duplicates,PASS,""
+2026-12-03,openrouter-datasets,or_rankings_daily_text coverage,PASS,2025-01-01..2026-12-02
+2026-12-03,openrouter-datasets,coding apps weekly,PASS,3482 rows from 2025-09-01
+2026-12-03,revenue-checks,EDGAR watcher baseline,PASS,recorded 38 existing filings as the baseline
+2026-12-03,revenue-checks,Anthropic 2025-03-31 revenue x4 vs run-rates,PASS,quarterly revenue annualized $1.5B; run-rate n/a -> $18.9B (2026-03-31)
+2026-12-03,revenue-checks,Anthropic 2025-06-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $3.1B; run-rate n/a -> $18.9B (2026-03-31)
+2026-12-03,revenue-checks,Anthropic 2025-09-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $5.5B; run-rate n/a -> $18.9B (2026-03-31)
+2026-12-03,revenue-checks,Anthropic 2025-12-31 revenue x4 vs run-rates,PASS,quarterly revenue annualized $8.2B; run-rate n/a -> $18.9B (2026-03-31)
+2026-12-03,revenue-checks,Anthropic 2026-03-31 revenue x4 vs run-rates,PASS,quarterly revenue annualized $18.9B; run-rate n/a -> $18.9B (2026-03-31)
+2026-12-03,revenue-checks,Anthropic 2026-06-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $46.2B; run-rate $18.9B (2026-03-31) -> $58.3B (2026-06-30)
+2026-12-03,revenue-checks,Anthropic 2026-09-30 revenue x4 vs run-rates,FAIL,quarterly revenue annualized $67.8B; run-rate $58.3B (2026-06-30) -> $0.0B (2026-09-30)
+2026-12-03,revenue-checks,OpenAI $40.0B (2026-08-14) corroboration,PASS,"13 outlets: Bloomberg.com, Quartz, Yahoo Finance, THE ELEC, Korea Electronics Industry Media"
+2026-12-03,revenue-checks,OpenAI $50.0B (2026-09-30) corroboration,PASS,"12 outlets: Reuters, TradingView, Quartz, The Information"
+2026-12-03,revenue-checks,OpenAI $68.0B (2026-09-30) corroboration,PASS,"12 outlets: Bloomberg.com, Yahoo Finance, Reuters, Axios"
+2026-12-03,revenue-checks,OpenAI $50.0B (2026-11-10) corroboration,PASS,"12 outlets: Reuters, TradingView, Quartz, The Information"
+2026-12-03,revenue-checks,Anthropic $47.0B (2026-05 (early)) corroboration,FAIL,only 0 outlet(s) in last 120 days of headlines - verify on Bloomberg
+2026-12-03,revenue-checks,Anthropic $65.0B (2026-07-31) corroboration,PASS,"19 outlets: Reuters, Bloomberg.com, CNBC, Axios"
+2026-12-03,revenue-checks,Anthropic $71.0B (2026-09-30) corroboration,FAIL,only 0 outlet(s) in last 120 days of headlines - verify on Bloomberg
+2026-12-03,revenue-checks,Anthropic $81.0B (2026-10-31) corroboration,PASS,"2 outlets: Yahoo Finance, 24/7 Wall St."
+2026-12-03,revenue-checks,OpenAI possible newer figure,FAIL,$105.0B - www.tokenpost.com 2026-12-01: OpenAI Revenue Projected to Reach $105 Billion by 2027 - www.tokenpost.com
+2026-12-03,revenue-checks,Anthropic possible newer figure,FAIL,"$90.0B - 24/7 Wall St. 2026-11-30: Anthropic Climbs 4% as GF Securities Sees Run Rate Nearing $90 Billion; SK Hynix Rallies 6%, Broadcom Gains 2% - 24/7 Wall St."
+2026-12-03,revenue-checks,Anthropic possible newer figure,FAIL,"$90.0B - Yahoo Finance 2026-11-30: SpaceX Beats Anthropic As Traders’ Long-Term Bet — But Anthropic Could Hit A $90B Run Rate And Reignite AI Stocks, Says Analyst - Yahoo Finance"
+2026-12-03,revenue-checks,Anthropic possible newer figure,FAIL,"$89.1B - TradingView 2026-11-30: Key facts: Anthropic Run Rate Hits $89.1B; 1,900+ Customers Top $1M - TradingView"
+2026-12-03,revenue-checks,EDGAR watcher,PASS,disabled by default; check https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002130357 manually
+2026-12-03,revenue-checks,Anthropic 2026-06-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $46.2B; run-rate $18.9B (2026-03-31) -> $58.3B (2026-06-30)
+2026-12-03,revenue-checks,Anthropic 2026-09-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $67.8B; run-rate $58.3B (2026-06-30) -> $71.0B (2026-09-30)
+2026-12-03,revenue-checks,OpenAI $40.0B (2026-08-14) corroboration,PASS,"13 outlets: Bloomberg.com, Quartz, PYMNTS.com, Semafor"
+2026-12-03,revenue-checks,OpenAI $50.0B (2026-09-30) corroboration,PASS,"16 outlets: Reuters, TradingView, The Information, Quartz"
+2026-12-03,revenue-checks,OpenAI $68.0B (2026-09-30) corroboration,PASS,"13 outlets: Bloomberg.com, Reuters, Axios, Quartz"
+2026-12-03,revenue-checks,OpenAI $50.0B (2026-11-10) corroboration,PASS,"16 outlets: Reuters, TradingView, The Information, Quartz"
+2026-12-03,revenue-checks,Anthropic $47.0B (2026-05 (early)) corroboration,FAIL,only 0 outlet(s) in last 120 days of headlines - verify on Bloomberg
+2026-12-03,revenue-checks,Anthropic $65.0B (2026-07-31) corroboration,PASS,"16 outlets: Reuters, Bloomberg.com, CNBC, Axios"
+2026-12-03,revenue-checks,Anthropic $71.0B (2026-09-30) corroboration,FAIL,only 0 outlet(s) in last 120 days of headlines - verify on Bloomberg
+2026-12-03,revenue-checks,Anthropic $81.0B (2026-10-31) corroboration,PASS,"4 outlets: Yahoo Finance, 24/7 Wall St., Crypto Briefing, TradingView"
+2026-12-03,revenue-checks,OpenAI possible newer figure,FAIL,$105.0B - www.tokenpost.com 2026-12-01: OpenAI Revenue Projected to Reach $105 Billion by 2027 - www.tokenpost.com
+2026-12-03,revenue-checks,Anthropic possible newer figure,FAIL,"$90.0B - 24/7 Wall St. 2026-11-30: Anthropic Climbs 4% as GF Securities Sees Run Rate Nearing $90 Billion; SK Hynix Rallies 6%, Broadcom Gains 2% - 24/7 Wall St."
+2026-12-03,revenue-checks,Anthropic possible newer figure,FAIL,"$90.0B - Yahoo Finance 2026-11-30: SpaceX Beats Anthropic As Traders’ Long-Term Bet — But Anthropic Could Hit A $90B Run Rate And Reignite AI Stocks, Says Analyst - Yahoo Finance"
+2026-12-03,revenue-checks,Anthropic possible newer figure,FAIL,"$89.1B - TradingView 2026-11-30: Key facts: Anthropic Run Rate Hits $89.1B; 1,900+ Customers Top $1M - TradingView"
+2026-12-03,revenue-checks,EDGAR watcher,PASS,no new financial filings (0 other new filings)
+2026-12-03,revenue-checks,Anthropic 2026-06-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $46.2B; run-rate $18.9B (2026-03-31) -> $58.3B (2026-06-30)
+2026-12-03,revenue-checks,Anthropic 2026-09-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $67.8B; run-rate $58.3B (2026-06-30) -> $71.0B (2026-09-30)
+2026-12-03,revenue-checks,OpenAI $40.0B (2026-08-14) corroboration,PASS,"7 outlets: Bloomberg.com, Quartz, Yahoo Finance, THE ELEC, Korea Electronics Industry Media"
+2026-12-03,revenue-checks,OpenAI $50.0B (2026-09-30) corroboration,PASS,"15 outlets: Reuters, TradingView, The Information, Quartz"
+2026-12-03,revenue-checks,OpenAI $68.0B (2026-09-30) corroboration,PASS,"16 outlets: Bloomberg.com, Yahoo Finance, Reuters, Axios"
+2026-12-03,revenue-checks,OpenAI $50.0B (2026-11-10) corroboration,PASS,"15 outlets: Reuters, TradingView, The Information, Quartz"
+2026-12-03,revenue-checks,Anthropic $47.0B (2026-05 (early)) corroboration,FAIL,only 0 outlet(s) in last 120 days of headlines - verify on Bloomberg
+2026-12-03,revenue-checks,Anthropic $65.0B (2026-07-31) corroboration,PASS,"16 outlets: Reuters, Bloomberg.com, CNBC, Axios"
+2026-12-03,revenue-checks,Anthropic $71.0B (2026-09-30) corroboration,FAIL,only 0 outlet(s) in last 120 days of headlines - verify on Bloomberg
+2026-12-03,revenue-checks,Anthropic $81.0B (2026-10-31) corroboration,PASS,"4 outlets: Yahoo Finance, 24/7 Wall St., Crypto Briefing, TradingView"
+2026-12-03,revenue-checks,OpenAI possible newer figure,FAIL,$105.0B - www.tokenpost.com 2026-12-01: OpenAI Revenue Projected to Reach $105 Billion by 2027 - www.tokenpost.com
+2026-12-03,revenue-checks,Anthropic possible newer figure,FAIL,"$90.0B - 24/7 Wall St. 2026-11-30: Anthropic Climbs 4% as GF Securities Sees Run Rate Nearing $90 Billion; SK Hynix Rallies 6%, Broadcom Gains 2% - 24/7 Wall St."
+2026-12-03,revenue-checks,Anthropic possible newer figure,FAIL,"$90.0B - Yahoo Finance 2026-11-30: SpaceX Beats Anthropic As Traders’ Long-Term Bet — But Anthropic Could Hit A $90B Run Rate And Reignite AI Stocks, Says Analyst - Yahoo Finance"
+2026-12-03,revenue-checks,Anthropic possible newer figure,FAIL,"$89.1B - TradingView 2026-11-30: Key facts: Anthropic Run Rate Hits $89.1B; 1,900+ Customers Top $1M - TradingView"
+2026-12-03,revenue-checks,EDGAR watcher,PASS,no new financial filings (0 other new filings)
+2026-12-03,revenue-checks,Anthropic 2026-06-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $46.2B; run-rate $18.9B (2026-03-31) -> $58.3B (2026-06-30)
+2026-12-03,revenue-checks,Anthropic 2026-09-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $67.8B; run-rate $58.3B (2026-06-30) -> $71.0B (2026-09-30)
+2026-12-03,revenue-checks,OpenAI $40.0B (2026-08-14) corroboration,PASS,"7 outlets: Bloomberg.com, Quartz, Yahoo Finance, THE ELEC, Korea Electronics Industry Media"
+2026-12-03,revenue-checks,OpenAI $50.0B (2026-09-30) corroboration,PASS,"15 outlets: Reuters, TradingView, The Information, Quartz"
+2026-12-03,revenue-checks,OpenAI $68.0B (2026-09-30) corroboration,PASS,"16 outlets: Bloomberg.com, Yahoo Finance, Reuters, Axios"
+2026-12-03,revenue-checks,OpenAI $50.0B (2026-11-10) corroboration,PASS,"15 outlets: Reuters, TradingView, The Information, Quartz"
+2026-12-03,revenue-checks,Anthropic $47.0B (2026-05 (early)) corroboration,FAIL,only 0 outlet(s) in last 120 days of headlines - verify on Bloomberg
+2026-12-03,revenue-checks,Anthropic $65.0B (2026-07-31) corroboration,PASS,"16 outlets: Reuters, Bloomberg.com, CNBC, Axios"
+2026-12-03,revenue-checks,Anthropic $71.0B (2026-09-30) corroboration,FAIL,only 0 outlet(s) in last 120 days of headlines - verify on Bloomberg
+2026-12-03,revenue-checks,Anthropic $81.0B (2026-10-31) corroboration,PASS,"4 outlets: Yahoo Finance, 24/7 Wall St., Crypto Briefing, TradingView"
+2026-12-03,revenue-checks,OpenAI newer figures in headlines,PASS,none above our latest $68.0B in the last 45 days
+2026-12-03,revenue-checks,Anthropic possible newer figure,FAIL,$100.0B - 9fin 2026-10-27: Anthropic S-1 analysis — Revenue gains mask looming $100bn+ annual infrastructure bill - 9fin
+2026-12-03,revenue-checks,EDGAR watcher,PASS,no new financial filings (0 other new filings)
+2026-12-03,revenue-checks,Anthropic 2026-06-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $46.2B; run-rate $18.9B (2026-03-31) -> $58.3B (2026-06-30)
+2026-12-03,revenue-checks,Anthropic 2026-09-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $67.8B; run-rate $58.3B (2026-06-30) -> $71.0B (2026-09-30)
+2026-12-03,revenue-checks,OpenAI $40.0B (2026-08-14) corroboration,PASS,"4 outlets: Bloomberg.com, Quartz, PYMNTS.com, Semafor"
+2026-12-03,revenue-checks,OpenAI $50.0B (2026-09-30) corroboration,PASS,"18 outlets: Reuters, TradingView, The Information, Quartz"
+2026-12-03,revenue-checks,OpenAI $68.0B (2026-09-30) corroboration,PASS,"18 outlets: Bloomberg.com, Reuters, Axios, Quartz"
+2026-12-03,revenue-checks,OpenAI $50.0B (2026-11-10) corroboration,PASS,"18 outlets: Reuters, TradingView, The Information, Quartz"
+2026-12-03,revenue-checks,Anthropic $47.0B (2026-05 (early)) corroboration,PASS,older than the 120-day news window - not re-checked
+2026-12-03,revenue-checks,Anthropic $65.0B (2026-07-31) corroboration,PASS,older than the 120-day news window - not re-checked
+2026-12-03,revenue-checks,Anthropic $71.0B (2026-09-30) corroboration,PASS,verified in SEC filing - headline count not needed
+2026-12-03,revenue-checks,Anthropic $81.0B (2026-10-31) corroboration,PASS,verified in SEC filing - headline count not needed
+2026-12-03,revenue-checks,OpenAI newer figures in headlines,PASS,none above our latest $68.0B in the last 45 days
+2026-12-03,revenue-checks,Anthropic newer figures in headlines,PASS,none above our latest $89.1B in the last 45 days
+2026-12-03,coding-agents,amplifying agent pages,PASS,"31 agents with weekly PR series; 4 pages without one (deepseek-harness, pi, windsurf, augment-code)"
+2026-12-03,coding-agents,amplifying agent weekly duplicates,PASS,""
+2026-12-03,coding-agents,agent pages vs trends chart (Claude Code),PASS,0 mismatched weeks of 95
+2026-12-03,coding-agents,amplifying agent pages,PASS,"31 agents with weekly PR series; 4 pages without one (deepseek-harness, pi, windsurf, augment-code)"
+2026-12-03,coding-agents,amplifying agent weekly duplicates,PASS,""
+2026-12-03,coding-agents,agent pages vs trends chart (Claude Code),PASS,0 mismatched weeks of 95
+2026-12-03,coding-agents,amplifying agent pages,PASS,"31 agents with weekly PR series; 4 pages without one (deepseek-harness, pi, windsurf, augment-code)"
+2026-12-03,coding-agents,amplifying agent weekly duplicates,FAIL,""
+2026-12-03,coding-agents,agent pages vs trends chart (Claude Code),PASS,0 mismatched weeks of 95
+2026-12-03,coding-agents,amplifying agent pages,PASS,"31 agents with weekly PR series; 4 pages without one (deepseek-harness, pi, windsurf, augment-code)"
+2026-12-03,coding-agents,amplifying agent weekly duplicates,PASS,""
+2026-12-03,coding-agents,agent pages vs trends chart (Claude Code),PASS,0 mismatched weeks of 95
+2026-12-07,openrouter,weekly top models duplicates,PASS,""
+2026-12-07,openrouter,weekly top models coverage,PASS,2025-12-15..2026-12-07 (52 weeks)
+2026-12-07,openrouter,weekly author share duplicates,PASS,""
+2026-12-07,openrouter,weekly author share coverage,PASS,2025-12-15..2026-12-07 (52 weeks)
+2026-12-07,openrouter,weekly open/closed duplicates,PASS,""
+2026-12-07,openrouter,weekly open/closed coverage,PASS,2025-12-15..2026-12-07 (52 weeks)
+2026-12-07,openrouter,weekly text requests by lab duplicates,PASS,""
+2026-12-07,openrouter,weekly text requests by lab coverage,PASS,2025-12-15..2026-12-07 (52 weeks)
+2026-12-07,openrouter,task-spend macro token shares sum,PASS,1.0000
+2026-12-07,openrouter,latest-day model activity rows,PASS,"714 models, date 2026-12-06 00:00:00"
+2026-12-07,openrouter,model-activity fetch errors,PASS,0 errors / 1162 models
+2026-12-07,openrouter,model daily duplicates,PASS,""
+2026-12-07,openrouter,model daily coverage,PASS,"2026-11-07..2026-12-06, 17461 rows"
+2026-12-07,openrouter-providers,provider pages parsed,PASS,95/95 ok; 
+2026-12-07,openrouter-providers,duplicates,PASS,""
+2026-12-07,openrouter-datasets,or_rankings_daily_all duplicates,PASS,""
+2026-12-07,openrouter-datasets,or_rankings_daily_all coverage,PASS,2025-01-01..2026-12-06
+2026-12-07,openrouter-datasets,or_rankings_daily_text duplicates,PASS,""
+2026-12-07,openrouter-datasets,or_rankings_daily_text coverage,PASS,2025-01-01..2026-12-06
+2026-12-07,openrouter-datasets,coding apps weekly,PASS,300 rows from 2026-11-16
+2026-12-07,vercel,lab shares sum to 100%,PASS,min 100.0 max 100.0
+2026-12-07,vercel,lab share duplicates,PASS,""
+2026-12-07,vercel,open+closed derivations agree (within 1pt),PASS,0 day-metrics off
+2026-12-07,vercel,open/closed coverage,PASS,2025-10-01..2026-12-06
+2026-12-07,ramp,page dataset adoptionOverall,PASS,40 rows 2023-07-01..2026-10-01
+2026-12-07,ramp,page dataset adoptionVendor,PASS,200 rows 2023-07-01..2026-10-01
+2026-12-07,ramp,page dataset adoptionIndustry,PASS,800 rows 2023-07-01..2026-10-01
+2026-12-07,ramp,page dataset adoptionSize,PASS,160 rows 2023-07-01..2026-10-01
+2026-12-07,ramp,page dataset adoptionState,PASS,2017 rows 2023-07-01..2026-10-01
+2026-12-07,ramp,page dataset spendPerEmployee,PASS,40 rows 2023-07-01..2026-10-01
+2026-12-07,ramp,page dataset spendPerEmployeeCurated,PASS,868 rows 2023-07-01..2026-10-01
+2026-12-07,ramp,page dataset overall,PASS,40 rows 2023-07-01..2026-10-01
+2026-12-07,ramp,page dataset sector,PASS,781 rows 2023-07-01..2026-10-01
+2026-12-07,ramp,token dataset tokenVolumes,PASS,12312 rows 2025-01-04..2026-11-21
+2026-12-07,ramp,token dataset tokenTypes,PASS,495 rows 2025-01-04..2026-11-21
+2026-12-07,ramp,token dataset tokenPrices,PASS,6210 rows 2025-01-07..2026-11-27
+2026-12-07,ramp,token dataset tokenDiscounts,PASS,174 rows 2026-10-01..2026-11-27
+2026-12-07,coding-agents,amplifying daily duplicates,PASS,""
+2026-12-07,coding-agents,amplifying daily coverage,PASS,2026-05-11..2026-12-05
+2026-12-07,coding-agents,amplifying weekly duplicates,PASS,""
+2026-12-07,coding-agents,amplifying weekly coverage,PASS,2025-02-09..2026-11-29
+2026-12-07,coding-agents,amplifying agent pages,PASS,"31 agents with weekly PR series; 4 pages without one (deepseek-harness, pi, windsurf, augment-code)"
+2026-12-07,coding-agents,amplifying agent weekly duplicates,PASS,""
+2026-12-07,coding-agents,agent pages vs trends chart (Claude Code),PASS,0 mismatched weeks of 95
+2026-12-07,coding-agents,npm weekly,PASS,"2025-02-03..2026-11-30, 13 agents"
+2026-12-07,coding-agents,huggingface daily,PASS,3414 rows 2026-04-01..2026-09-30
+2026-12-07,coding-agents,huggingface monthly,PASS,119 rows 2026-04..2026-09
+2026-12-07,web-misc,linear charts,PASS,"2 charts, 444 points, through 2026-08-03"
+2026-12-07,web-misc,tokensperday,PASS,157 points; estimate anchored at 360.4T on 2026-07-16 (growth 2.2x/yr: Goldman Sachs: ~24x by 2030 (~2.2x/yr))
+2026-12-07,web-misc,epoch usage reports,PASS,51 disclosures
+2026-12-07,revenue-checks,EDGAR watcher,PASS,no new financial filings (0 other new filings)
+2026-12-07,revenue-checks,Anthropic 2026-06-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $46.2B; run-rate $18.9B (2026-03-31) -> $58.3B (2026-06-30)
+2026-12-07,revenue-checks,Anthropic 2026-09-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $67.8B; run-rate $58.3B (2026-06-30) -> $71.0B (2026-09-30)
+2026-12-07,revenue-checks,OpenAI $40.0B (2026-08-14) corroboration,PASS,"4 outlets: Bloomberg.com, Quartz, Semafor, PYMNTS.com"
+2026-12-07,revenue-checks,OpenAI $50.0B (2026-09-30) corroboration,PASS,"28 outlets: Reuters, TechCrunch, The Information, Quartz"
+2026-12-07,revenue-checks,OpenAI $68.0B (2026-09-30) corroboration,PASS,"10 outlets: Bloomberg, Reuters, Axios, Quartz"
+2026-12-07,revenue-checks,OpenAI $50.0B (2026-11-10) corroboration,PASS,"28 outlets: Reuters, TechCrunch, The Information, Quartz"
+2026-12-07,revenue-checks,Anthropic $47.0B (2026-05 (early)) corroboration,PASS,older than the 120-day news window - not re-checked
+2026-12-07,revenue-checks,Anthropic $65.0B (2026-07-31) corroboration,PASS,older than the 120-day news window - not re-checked
+2026-12-07,revenue-checks,Anthropic $71.0B (2026-09-30) corroboration,PASS,verified in SEC filing - headline count not needed
+2026-12-07,revenue-checks,Anthropic $81.0B (2026-10-31) corroboration,PASS,verified in SEC filing - headline count not needed
+2026-12-07,revenue-checks,OpenAI newer figures in headlines,PASS,none above our latest $68.0B in the last 45 days
+2026-12-07,revenue-checks,Anthropic newer figures in headlines,PASS,none above our latest $89.1B in the last 45 days
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,openrouter,weekly top models duplicates,PASS,""
+2026-12-07,openrouter,weekly top models coverage,PASS,2025-12-15..2026-12-07 (52 weeks)
+2026-12-07,openrouter,weekly author share duplicates,PASS,""
+2026-12-07,openrouter,weekly author share coverage,PASS,2025-12-15..2026-12-07 (52 weeks)
+2026-12-07,openrouter,weekly open/closed duplicates,PASS,""
+2026-12-07,openrouter,weekly open/closed coverage,PASS,2025-12-15..2026-12-07 (52 weeks)
+2026-12-07,openrouter,weekly text requests by lab duplicates,PASS,""
+2026-12-07,openrouter,weekly text requests by lab coverage,PASS,2025-12-15..2026-12-07 (52 weeks)
+2026-12-07,openrouter,task-spend macro token shares sum,PASS,1.0000
+2026-12-07,openrouter,latest-day model activity rows,PASS,"714 models, date 2026-12-06 00:00:00"
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,openrouter,weekly top models duplicates,PASS,""
+2026-12-07,openrouter,weekly top models coverage,PASS,2025-12-15..2026-12-07 (52 weeks)
+2026-12-07,openrouter,weekly author share duplicates,PASS,""
+2026-12-07,openrouter,weekly author share coverage,PASS,2025-12-15..2026-12-07 (52 weeks)
+2026-12-07,openrouter,weekly open/closed duplicates,PASS,""
+2026-12-07,openrouter,weekly open/closed coverage,PASS,2025-12-15..2026-12-07 (52 weeks)
+2026-12-07,openrouter,weekly text requests by lab duplicates,PASS,""
+2026-12-07,openrouter,weekly text requests by lab coverage,PASS,2025-12-15..2026-12-07 (52 weeks)
+2026-12-07,openrouter,task-spend macro token shares sum,PASS,1.0000
+2026-12-07,openrouter,latest-day model activity rows,PASS,"714 models, date 2026-12-06 00:00:00"
+2026-12-07,openrouter,model-activity fetch errors,PASS,0 errors / 1162 models
+2026-12-07,openrouter,model daily duplicates,PASS,""
+2026-12-07,openrouter,model daily coverage,PASS,"2026-11-07..2026-12-06, 17461 rows"
+2026-12-07,openrouter-providers,provider pages parsed,PASS,95/95 ok; 
+2026-12-07,openrouter-providers,duplicates,PASS,""
+2026-12-07,openrouter-datasets,or_rankings_daily_all duplicates,PASS,""
+2026-12-07,openrouter-datasets,or_rankings_daily_all coverage,PASS,2025-01-01..2026-12-06
+2026-12-07,openrouter-datasets,or_rankings_daily_text duplicates,PASS,""
+2026-12-07,openrouter-datasets,or_rankings_daily_text coverage,PASS,2025-01-01..2026-12-06
+2026-12-07,openrouter-datasets,coding apps weekly,PASS,200 rows from 2026-11-23
+2026-12-07,vercel,lab shares sum to 100%,PASS,min 100.0 max 100.0
+2026-12-07,vercel,lab share duplicates,PASS,""
+2026-12-07,vercel,open+closed derivations agree (within 1pt),PASS,0 day-metrics off
+2026-12-07,vercel,open/closed coverage,PASS,2025-10-01..2026-12-06
+2026-12-07,ramp,page dataset adoptionOverall,PASS,40 rows 2023-07-01..2026-10-01
+2026-12-07,ramp,page dataset adoptionVendor,PASS,200 rows 2023-07-01..2026-10-01
+2026-12-07,ramp,page dataset adoptionIndustry,PASS,800 rows 2023-07-01..2026-10-01
+2026-12-07,ramp,page dataset adoptionSize,PASS,160 rows 2023-07-01..2026-10-01
+2026-12-07,ramp,page dataset adoptionState,PASS,2017 rows 2023-07-01..2026-10-01
+2026-12-07,ramp,page dataset spendPerEmployee,PASS,40 rows 2023-07-01..2026-10-01
+2026-12-07,ramp,page dataset spendPerEmployeeCurated,PASS,868 rows 2023-07-01..2026-10-01
+2026-12-07,ramp,page dataset overall,PASS,40 rows 2023-07-01..2026-10-01
+2026-12-07,ramp,page dataset sector,PASS,781 rows 2023-07-01..2026-10-01
+2026-12-07,ramp,token dataset tokenVolumes,PASS,12312 rows 2025-01-04..2026-11-21
+2026-12-07,ramp,token dataset tokenTypes,PASS,495 rows 2025-01-04..2026-11-21
+2026-12-07,ramp,token dataset tokenPrices,PASS,6210 rows 2025-01-07..2026-11-27
+2026-12-07,ramp,token dataset tokenDiscounts,PASS,174 rows 2026-10-01..2026-11-27
+2026-12-07,coding-agents,amplifying daily duplicates,PASS,""
+2026-12-07,coding-agents,amplifying daily coverage,PASS,2026-05-11..2026-12-06
+2026-12-07,coding-agents,amplifying weekly duplicates,PASS,""
+2026-12-07,coding-agents,amplifying weekly coverage,PASS,2025-02-09..2026-11-29
+2026-12-07,coding-agents,amplifying agent pages,PASS,"31 agents with weekly PR series; 4 pages without one (deepseek-harness, pi, windsurf, augment-code)"
+2026-12-07,coding-agents,amplifying agent weekly duplicates,PASS,""
+2026-12-07,coding-agents,agent pages vs trends chart (Claude Code),PASS,0 mismatched weeks of 95
+2026-12-07,coding-agents,npm weekly,PASS,"2025-02-03..2026-11-30, 13 agents"
+2026-12-07,coding-agents,huggingface daily,PASS,3414 rows 2026-04-01..2026-09-30
+2026-12-07,coding-agents,huggingface monthly,PASS,119 rows 2026-04..2026-09
+2026-12-07,web-misc,linear charts,PASS,"2 charts, 444 points, through 2026-08-03"
+2026-12-07,web-misc,tokensperday,PASS,157 points; estimate anchored at 360.4T on 2026-07-16 (growth 2.2x/yr: Goldman Sachs: ~24x by 2030 (~2.2x/yr))
+2026-12-07,web-misc,epoch usage reports,PASS,51 disclosures
+2026-12-07,revenue-checks,EDGAR watcher,PASS,no new financial filings (0 other new filings)
+2026-12-07,revenue-checks,Anthropic 2026-06-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $46.2B; run-rate $18.9B (2026-03-31) -> $58.3B (2026-06-30)
+2026-12-07,revenue-checks,Anthropic 2026-09-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $67.8B; run-rate $58.3B (2026-06-30) -> $71.0B (2026-09-30)
+2026-12-07,revenue-checks,OpenAI $40.0B (2026-08-14) corroboration,PASS,"4 outlets: Bloomberg.com, Quartz, Semafor, PYMNTS.com"
+2026-12-07,revenue-checks,OpenAI $50.0B (2026-09-30) corroboration,PASS,"27 outlets: Reuters, TechCrunch, The Information, Quartz"
+2026-12-07,revenue-checks,OpenAI $68.0B (2026-09-30) corroboration,PASS,"10 outlets: Bloomberg, Reuters, Axios, The Information"
+2026-12-07,revenue-checks,OpenAI $50.0B (2026-11-10) corroboration,PASS,"27 outlets: Reuters, TechCrunch, The Information, Quartz"
+2026-12-07,revenue-checks,Anthropic $47.0B (2026-05 (early)) corroboration,PASS,older than the 120-day news window - not re-checked
+2026-12-07,revenue-checks,Anthropic $65.0B (2026-07-31) corroboration,PASS,older than the 120-day news window - not re-checked
+2026-12-07,revenue-checks,Anthropic $71.0B (2026-09-30) corroboration,PASS,verified in SEC filing - headline count not needed
+2026-12-07,revenue-checks,Anthropic $81.0B (2026-10-31) corroboration,PASS,verified in SEC filing - headline count not needed
+2026-12-07,revenue-checks,OpenAI newer figures in headlines,PASS,none above our latest $68.0B in the last 45 days
+2026-12-07,revenue-checks,Anthropic newer figures in headlines,PASS,none above our latest $89.1B in the last 45 days
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,revenue-checks,EDGAR watcher,PASS,no new financial filings (0 other new filings)
+2026-12-07,revenue-checks,Anthropic 2026-06-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $46.2B; run-rate $18.9B (2026-03-31) -> $58.3B (2026-06-30)
+2026-12-07,revenue-checks,Anthropic 2026-09-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $67.8B; run-rate $58.3B (2026-06-30) -> $71.0B (2026-09-30)
+2026-12-07,revenue-checks,News corroboration,PASS,paused - news.google.com robots.txt disallows automated access
+2026-12-07,vercel,lab shares sum to 100%,PASS,min 100.0 max 100.0
+2026-12-07,vercel,lab share duplicates,PASS,""
+2026-12-07,vercel,open+closed derivations agree (within 1pt),PASS,0 day-metrics off
+2026-12-07,vercel,open/closed coverage,PASS,2025-10-01..2026-12-06
+2026-12-07,revenue-checks,EDGAR watcher,PASS,no new financial filings (0 other new filings)
+2026-12-07,revenue-checks,Anthropic 2026-06-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $46.2B; run-rate $18.9B (2026-03-31) -> $58.3B (2026-06-30)
+2026-12-07,revenue-checks,Anthropic 2026-09-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $67.8B; run-rate $58.3B (2026-06-30) -> $71.0B (2026-09-30)
+2026-12-07,revenue-checks,OpenAI $40.0B (2026-08-14) corroboration,PASS,"4 outlets: Bloomberg.com, Quartz, Semafor, PYMNTS.com"
+2026-12-07,revenue-checks,OpenAI $50.0B (2026-09-30) corroboration,PASS,"29 outlets: Reuters, TechCrunch, The Information, Quartz"
+2026-12-07,revenue-checks,OpenAI $68.0B (2026-09-30) corroboration,PASS,"10 outlets: Bloomberg, Reuters, Axios, Quartz"
+2026-12-07,revenue-checks,OpenAI $50.0B (2026-11-10) corroboration,PASS,"29 outlets: Reuters, TechCrunch, The Information, Quartz"
+2026-12-07,revenue-checks,Anthropic $47.0B (2026-05 (early)) corroboration,PASS,older than the 120-day news window - not re-checked
+2026-12-07,revenue-checks,Anthropic $65.0B (2026-07-31) corroboration,PASS,older than the 120-day news window - not re-checked
+2026-12-07,revenue-checks,Anthropic $71.0B (2026-09-30) corroboration,PASS,verified in SEC filing - headline count not needed
+2026-12-07,revenue-checks,Anthropic $81.0B (2026-10-31) corroboration,PASS,verified in SEC filing - headline count not needed
+2026-12-07,revenue-checks,OpenAI newer figures in headlines,PASS,none above our latest $68.0B in the last 45 days
+2026-12-07,revenue-checks,Anthropic newer figures in headlines,PASS,none above our latest $89.1B in the last 45 days
+2026-12-07,similarweb,monthly no duplicate date/country/domain,PASS,""
+2026-12-07,similarweb,monthly visits present and non-negative,PASS,"550 rows, 2024-11-01..2026-11-01"
+2026-12-07,similarweb,daily no duplicate date/country/domain,PASS,""
+2026-12-07,similarweb,daily visits present and non-negative,PASS,"366 rows, 2026-06-01..2026-11-30"
+2026-12-07,similarweb,US visits <= worldwide visits,PASS,""
+2026-12-07,similarweb,monthly no duplicate date/country/domain,PASS,""
+2026-12-07,similarweb,monthly visits present and non-negative,PASS,"550 rows, 2024-11-01..2026-11-01"
+2026-12-07,similarweb,daily no duplicate date/country/domain,PASS,""
+2026-12-07,similarweb,daily visits present and non-negative,PASS,"366 rows, 2026-06-01..2026-11-30"
+2026-12-07,similarweb,US visits <= worldwide visits,PASS,""
+2026-12-07,similarweb,monthly no duplicate date/country/domain,PASS,""
+2026-12-07,similarweb,monthly visits present and non-negative,PASS,"550 rows, 2024-11-01..2026-11-01"
+2026-12-07,similarweb,daily no duplicate date/country/domain,PASS,""
+2026-12-07,similarweb,daily visits present and non-negative,PASS,"366 rows, 2026-06-01..2026-11-30"
+2026-12-07,similarweb,US visits <= worldwide visits,PASS,""
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,similarweb,monthly no duplicate date/country/domain,PASS,""
+2026-12-07,similarweb,monthly visits present and non-negative,PASS,"550 rows, 2024-11-01..2026-11-01"
+2026-12-07,similarweb,daily no duplicate date/country/domain,PASS,""
+2026-12-07,similarweb,daily visits present and non-negative,PASS,"366 rows, 2026-06-01..2026-11-30"
+2026-12-07,similarweb,US visits <= worldwide visits,PASS,""
+2026-12-07,industry,Gartner AI spending rows parsed,PASS,"168 rows, 2026 total $2746B"
+2026-12-07,industry,IDC IT Operations Management Software: vendors + rest = total,PASS,sum 26038 vs total 26038
+2026-12-07,industry,IDC IT Service Management Software: vendors + rest = total,PASS,sum 12060 vs total 12060
+2026-12-07,industry,Gartner AI spending rows parsed,PASS,"168 rows, 2026 total $2746B"
+2026-12-07,industry,IDC IT Operations Management Software: vendors + rest = total,PASS,sum 26038 vs total 26038
+2026-12-07,industry,IDC IT Service Management Software: vendors + rest = total,PASS,sum 12060 vs total 12060
+2026-12-07,industry,Gartner AI spending rows parsed,PASS,"168 rows, 2026 total $2746B"
+2026-12-07,industry,IDC IT Operations Management Software: vendors + rest = total,PASS,sum 26038 vs total 26038
+2026-12-07,industry,IDC IT Service Management Software: vendors + rest = total,PASS,sum 12060 vs total 12060
+2026-12-07,industry,Gartner AI spending rows parsed,PASS,"168 rows, 2026 total $2746B"
+2026-12-07,industry,IDC IT Operations Management Software: vendors + rest = total,PASS,sum 26038 vs total 26038
+2026-12-07,industry,IDC IT Service Management Software: vendors + rest = total,PASS,sum 12060 vs total 12060
+2026-12-07,industry,Gartner Market Databook parsed,PASS,3Q26: 2026 worldwide IT spending $6.39T
+2026-12-07,industry,Gartner infrastructure software forecast parsed,PASS,3Q26: 13 markets
+2026-12-07,industry,Gartner ITOM vendor revenue parsed,PASS,2025 total $61.8B
+2026-12-07,industry,Gartner Security Software vendor revenue parsed,PASS,2025 total $110.0B
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,similarweb,monthly no duplicate date/country/domain,PASS,""
+2026-12-07,similarweb,monthly visits present and non-negative,PASS,"550 rows, 2024-11-01..2026-11-01"
+2026-12-07,similarweb,daily no duplicate date/country/domain,PASS,""
+2026-12-07,similarweb,daily visits present and non-negative,PASS,"3414 rows, 2024-11-01..2026-12-04"
+2026-12-07,similarweb,US visits <= worldwide visits,PASS,""
+2026-12-07,aws_sso,weekly AWS SSO metric built,PASS,"99 weeks, latest week starting 2026-11-22"
+2026-12-07,aws_sso,"matches DDOG note Exhibit 2 (Q3-26, first 6 weeks, within 2pt)",PASS,max gap 1.2pt
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06

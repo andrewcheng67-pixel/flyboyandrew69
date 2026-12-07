@@ -1,0 +1,169 @@
+edition,year,segment,subsegment,customer_type,ww_usd_m,na_usd_m
+3Q26,2024,Communications Services,Fixed Connectivity,Business,119216.5,31891.4
+3Q26,2024,Communications Services,Fixed Connectivity,Consumer,296895.1,77832.9
+3Q26,2024,Communications Services,Mobile Connectivity,Business,145793.4,53100.5
+3Q26,2024,Communications Services,Mobile Connectivity,Consumer,648444.7,177110.9
+3Q26,2024,Communications Services,Unified Communications,Business,44220.4,17380.1
+3Q26,2024,Data Center Systems,Enterprise Network Equipment,Business,71231.0,32804.2
+3Q26,2024,Data Center Systems,External Controller-Based Storage,Business,28735.1,9995.3
+3Q26,2024,Data Center Systems,Servers,Business,233541.6,103168.5
+3Q26,2024,Devices,Mobile Phones,Business,69070.5,20226.9
+3Q26,2024,Devices,Mobile Phones,Consumer,424861.9,90709.0
+3Q26,2024,Devices,PCs (desktop and laptops),Business,120983.9,41426.6
+3Q26,2024,Devices,PCs (desktop and laptops),Consumer,60857.9,17207.9
+3Q26,2024,Devices,Tablets,Business,17534.0,8237.7
+3Q26,2024,Devices,Tablets,Consumer,27170.6,7029.7
+3Q26,2024,Infrastructure as a Service (IaaS),AI Optimized IaaS,Business,7688.4,4826.6
+3Q26,2024,Infrastructure as a Service (IaaS),Traditional IaaS,Business,169624.1,66825.7
+3Q26,2024,Services,Application Implementation and Managed Services,Business,453794.0,188276.0
+3Q26,2024,Services,Business Process Services,Business,221600.4,129602.2
+3Q26,2024,Services,Consulting,Business,399303.9,198539.2
+3Q26,2024,Services,Infrastructure Implementation and Managed Services,Business,361762.1,123213.4
+3Q26,2024,Software,AI Platforms and Models,Business,24408.1,13179.1
+3Q26,2024,Software,Enterprise Application Software,Business,375213.2,215601.9
+3Q26,2024,Software,Infrastructure Software,Business,435781.7,239819.9
+3Q26,2024,Software,Vertical-Specific Software,Business,279904.7,162088.1
+3Q26,2025,Communications Services,Fixed Connectivity,Business,122793.5,33731.7
+3Q26,2025,Communications Services,Fixed Connectivity,Consumer,311923.4,82048.3
+3Q26,2025,Communications Services,Mobile Connectivity,Business,151649.6,55102.1
+3Q26,2025,Communications Services,Mobile Connectivity,Consumer,667323.9,183279.3
+3Q26,2025,Communications Services,Unified Communications,Business,45799.0,17540.0
+3Q26,2025,Data Center Systems,Enterprise Network Equipment,Business,88990.4,41521.9
+3Q26,2025,Data Center Systems,External Controller-Based Storage,Business,29999.4,10224.5
+3Q26,2025,Data Center Systems,Servers,Business,386549.0,212705.5
+3Q26,2025,Devices,Mobile Phones,Business,73841.3,20098.7
+3Q26,2025,Devices,Mobile Phones,Consumer,469484.4,104631.0
+3Q26,2025,Devices,PCs (desktop and laptops),Business,132927.8,44779.9
+3Q26,2025,Devices,PCs (desktop and laptops),Consumer,66061.3,19582.5
+3Q26,2025,Devices,Tablets,Business,17546.2,8277.2
+3Q26,2025,Devices,Tablets,Consumer,30470.1,8257.7
+3Q26,2025,Infrastructure as a Service (IaaS),AI Optimized IaaS,Business,21529.5,13480.7
+3Q26,2025,Infrastructure as a Service (IaaS),Traditional IaaS,Business,200641.3,74648.7
+3Q26,2025,Services,Application Implementation and Managed Services,Business,475035.5,193392.6
+3Q26,2025,Services,Business Process Services,Business,227227.5,132161.1
+3Q26,2025,Services,Consulting,Business,415280.0,204952.0
+3Q26,2025,Services,Infrastructure Implementation and Managed Services,Business,374052.6,123834.5
+3Q26,2025,Software,AI Platforms and Models,Business,39311.4,21457.1
+3Q26,2025,Software,Enterprise Application Software,Business,425102.0,242663.0
+3Q26,2025,Software,Infrastructure Software,Business,497120.8,271307.4
+3Q26,2025,Software,Vertical-Specific Software,Business,309324.1,176437.5
+3Q26,2026,Communications Services,Fixed Connectivity,Business,127138.1,34476.4
+3Q26,2026,Communications Services,Fixed Connectivity,Consumer,330163.3,86175.3
+3Q26,2026,Communications Services,Mobile Connectivity,Business,157724.5,56849.5
+3Q26,2026,Communications Services,Mobile Connectivity,Consumer,690747.8,189036.5
+3Q26,2026,Communications Services,Unified Communications,Business,46685.3,17560.6
+3Q26,2026,Data Center Systems,Enterprise Network Equipment,Business,118547.6,56086.7
+3Q26,2026,Data Center Systems,External Controller-Based Storage,Business,37576.0,13063.9
+3Q26,2026,Data Center Systems,Servers,Business,722401.7,409206.6
+3Q26,2026,Devices,Mobile Phones,Business,81322.0,21615.7
+3Q26,2026,Devices,Mobile Phones,Consumer,509216.7,110334.7
+3Q26,2026,Devices,PCs (desktop and laptops),Business,143021.5,49660.1
+3Q26,2026,Devices,PCs (desktop and laptops),Consumer,64876.7,19017.1
+3Q26,2026,Devices,Tablets,Business,16489.9,7084.1
+3Q26,2026,Devices,Tablets,Consumer,32250.5,9007.2
+3Q26,2026,Infrastructure as a Service (IaaS),AI Optimized IaaS,Business,47729.2,29844.9
+3Q26,2026,Infrastructure as a Service (IaaS),Traditional IaaS,Business,243884.1,84578.3
+3Q26,2026,Services,Application Implementation and Managed Services,Business,498910.7,199877.4
+3Q26,2026,Services,Business Process Services,Business,234066.7,134989.9
+3Q26,2026,Services,Consulting,Business,434162.6,212493.0
+3Q26,2026,Services,Infrastructure Implementation and Managed Services,Business,389681.3,126758.3
+3Q26,2026,Software,AI Platforms and Models,Business,64062.1,34776.8
+3Q26,2026,Software,Enterprise Application Software,Business,484506.2,276090.2
+3Q26,2026,Software,Infrastructure Software,Business,572896.4,309881.4
+3Q26,2026,Software,Vertical-Specific Software,Business,343018.4,192301.6
+3Q26,2027,Communications Services,Fixed Connectivity,Business,129596.5,35017.1
+3Q26,2027,Communications Services,Fixed Connectivity,Consumer,345135.5,90487.5
+3Q26,2027,Communications Services,Mobile Connectivity,Business,162259.3,58370.5
+3Q26,2027,Communications Services,Mobile Connectivity,Consumer,707223.6,194590.8
+3Q26,2027,Communications Services,Unified Communications,Business,47043.3,17455.1
+3Q26,2027,Data Center Systems,Enterprise Network Equipment,Business,130977.1,62395.2
+3Q26,2027,Data Center Systems,External Controller-Based Storage,Business,42305.2,15368.7
+3Q26,2027,Data Center Systems,Servers,Business,1192802.1,756778.1
+3Q26,2027,Devices,Mobile Phones,Business,86414.8,22914.6
+3Q26,2027,Devices,Mobile Phones,Consumer,563548.6,120512.5
+3Q26,2027,Devices,PCs (desktop and laptops),Business,146817.7,53064.9
+3Q26,2027,Devices,PCs (desktop and laptops),Consumer,65661.3,19493.1
+3Q26,2027,Devices,Tablets,Business,18185.6,8152.5
+3Q26,2027,Devices,Tablets,Consumer,35037.8,10160.6
+3Q26,2027,Infrastructure as a Service (IaaS),AI Optimized IaaS,Business,75085.7,44386.8
+3Q26,2027,Infrastructure as a Service (IaaS),Traditional IaaS,Business,291465.0,96272.7
+3Q26,2027,Services,Application Implementation and Managed Services,Business,529146.6,210228.7
+3Q26,2027,Services,Business Process Services,Business,243214.7,139764.1
+3Q26,2027,Services,Consulting,Business,456095.4,223883.3
+3Q26,2027,Services,Infrastructure Implementation and Managed Services,Business,404960.3,130793.0
+3Q26,2027,Software,AI Platforms and Models,Business,99192.8,54337.4
+3Q26,2027,Software,Enterprise Application Software,Business,548076.2,312084.8
+3Q26,2027,Software,Infrastructure Software,Business,650395.4,351368.9
+3Q26,2027,Software,Vertical-Specific Software,Business,381223.4,212589.5
+3Q26,2028,Communications Services,Fixed Connectivity,Business,133010.3,35564.9
+3Q26,2028,Communications Services,Fixed Connectivity,Consumer,362166.9,94825.9
+3Q26,2028,Communications Services,Mobile Connectivity,Business,167773.4,59974.5
+3Q26,2028,Communications Services,Mobile Connectivity,Consumer,726935.8,200065.2
+3Q26,2028,Communications Services,Unified Communications,Business,46400.8,16767.0
+3Q26,2028,Data Center Systems,Enterprise Network Equipment,Business,137549.6,65459.9
+3Q26,2028,Data Center Systems,External Controller-Based Storage,Business,40431.0,13276.0
+3Q26,2028,Data Center Systems,Servers,Business,1523676.0,980620.3
+3Q26,2028,Devices,Mobile Phones,Business,83055.6,21622.9
+3Q26,2028,Devices,Mobile Phones,Consumer,562871.3,116294.6
+3Q26,2028,Devices,PCs (desktop and laptops),Business,149489.9,53866.3
+3Q26,2028,Devices,PCs (desktop and laptops),Consumer,70296.9,21212.9
+3Q26,2028,Devices,Tablets,Business,19800.2,8964.0
+3Q26,2028,Devices,Tablets,Consumer,36900.8,10384.6
+3Q26,2028,Infrastructure as a Service (IaaS),AI Optimized IaaS,Business,108956.9,60144.5
+3Q26,2028,Infrastructure as a Service (IaaS),Traditional IaaS,Business,347471.3,109706.6
+3Q26,2028,Services,Application Implementation and Managed Services,Business,565240.3,221184.2
+3Q26,2028,Services,Business Process Services,Business,254989.8,145490.9
+3Q26,2028,Services,Consulting,Business,484186.4,236744.5
+3Q26,2028,Services,Infrastructure Implementation and Managed Services,Business,422569.1,134194.8
+3Q26,2028,Software,AI Platforms and Models,Business,142954.4,77762.6
+3Q26,2028,Software,Enterprise Application Software,Business,622444.1,353305.3
+3Q26,2028,Software,Infrastructure Software,Business,735678.3,396001.6
+3Q26,2028,Software,Vertical-Specific Software,Business,428543.9,237399.9
+3Q26,2029,Communications Services,Fixed Connectivity,Business,136498.5,36160.6
+3Q26,2029,Communications Services,Fixed Connectivity,Consumer,378972.3,99213.5
+3Q26,2029,Communications Services,Mobile Connectivity,Business,172974.1,61665.3
+3Q26,2029,Communications Services,Mobile Connectivity,Consumer,745675.1,205761.7
+3Q26,2029,Communications Services,Unified Communications,Business,44990.6,15802.0
+3Q26,2029,Data Center Systems,Enterprise Network Equipment,Business,143764.1,68310.2
+3Q26,2029,Data Center Systems,External Controller-Based Storage,Business,41256.5,13674.6
+3Q26,2029,Data Center Systems,Servers,Business,1783463.3,1074840.5
+3Q26,2029,Devices,Mobile Phones,Business,81977.6,20901.0
+3Q26,2029,Devices,Mobile Phones,Consumer,573567.8,113748.4
+3Q26,2029,Devices,PCs (desktop and laptops),Business,155137.2,57647.4
+3Q26,2029,Devices,PCs (desktop and laptops),Consumer,68720.1,20251.7
+3Q26,2029,Devices,Tablets,Business,20550.6,9152.7
+3Q26,2029,Devices,Tablets,Consumer,38006.9,10399.8
+3Q26,2029,Infrastructure as a Service (IaaS),AI Optimized IaaS,Business,148766.4,77937.0
+3Q26,2029,Infrastructure as a Service (IaaS),Traditional IaaS,Business,412698.7,124757.5
+3Q26,2029,Services,Application Implementation and Managed Services,Business,601629.3,232515.9
+3Q26,2029,Services,Business Process Services,Business,266980.2,151820.9
+3Q26,2029,Services,Consulting,Business,516646.0,252282.7
+3Q26,2029,Services,Infrastructure Implementation and Managed Services,Business,438275.4,137687.3
+3Q26,2029,Software,AI Platforms and Models,Business,189393.8,102982.3
+3Q26,2029,Software,Enterprise Application Software,Business,704936.1,400703.5
+3Q26,2029,Software,Infrastructure Software,Business,826646.0,444401.8
+3Q26,2029,Software,Vertical-Specific Software,Business,483067.7,266596.4
+3Q26,2030,Communications Services,Fixed Connectivity,Business,139956.6,36910.9
+3Q26,2030,Communications Services,Fixed Connectivity,Consumer,395156.0,103773.4
+3Q26,2030,Communications Services,Mobile Connectivity,Business,177864.6,63531.5
+3Q26,2030,Communications Services,Mobile Connectivity,Consumer,763055.1,211801.7
+3Q26,2030,Communications Services,Unified Communications,Business,43248.8,14939.1
+3Q26,2030,Data Center Systems,Enterprise Network Equipment,Business,147197.4,69801.2
+3Q26,2030,Data Center Systems,External Controller-Based Storage,Business,39824.5,13396.3
+3Q26,2030,Data Center Systems,Servers,Business,1970593.0,1097774.7
+3Q26,2030,Devices,Mobile Phones,Business,82375.2,21321.0
+3Q26,2030,Devices,Mobile Phones,Consumer,590816.6,117012.3
+3Q26,2030,Devices,PCs (desktop and laptops),Business,166849.2,60692.0
+3Q26,2030,Devices,PCs (desktop and laptops),Consumer,70027.9,20701.0
+3Q26,2030,Devices,Tablets,Business,20846.3,9153.7
+3Q26,2030,Devices,Tablets,Consumer,39149.9,10750.3
+3Q26,2030,Infrastructure as a Service (IaaS),AI Optimized IaaS,Business,199664.6,99188.4
+3Q26,2030,Infrastructure as a Service (IaaS),Traditional IaaS,Business,488024.9,142057.7
+3Q26,2030,Services,Application Implementation and Managed Services,Business,638989.5,244651.9
+3Q26,2030,Services,Business Process Services,Business,279248.1,158588.5
+3Q26,2030,Services,Consulting,Business,553092.4,270344.2
+3Q26,2030,Services,Infrastructure Implementation and Managed Services,Business,454310.7,141621.8
+3Q26,2030,Software,AI Platforms and Models,Business,239477.0,130208.8
+3Q26,2030,Software,Enterprise Application Software,Business,795447.9,454689.3
+3Q26,2030,Software,Infrastructure Software,Business,922041.8,496576.5
+3Q26,2030,Software,Vertical-Specific Software,Business,543914.8,299700.5

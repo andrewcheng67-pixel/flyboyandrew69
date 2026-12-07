@@ -1,0 +1,323 @@
+edition,year,market,subsegment,ww_usd_m,na_usd_m
+3Q26,2024,Application Development,AD Mainframe Tools,1906.0,1068.1
+3Q26,2024,Application Development,Create,11840.3,5354.2
+3Q26,2024,Application Development,Other AD,148.9,70.0
+3Q26,2024,Application Development,Plan,7060.1,3618.5
+3Q26,2024,Application Development,Verify,2459.9,1470.5
+3Q26,2024,Application Infrastructure and Middleware,API Management,3876.3,2219.5
+3Q26,2024,Application Infrastructure and Middleware,Business Process Automation,2730.3,1375.7
+3Q26,2024,Application Infrastructure and Middleware,Citizen application development platforms (CADPs),1281.3,809.8
+3Q26,2024,Application Infrastructure and Middleware,Event Brokers and Messaging Infrastructure,3816.1,2024.7
+3Q26,2024,Application Infrastructure and Middleware,Event Stream Processing (ESP) Platforms,918.4,483.1
+3Q26,2024,Application Infrastructure and Middleware,High Control aPaaS,3220.7,1730.8
+3Q26,2024,Application Infrastructure and Middleware,Integration Platform as a Service (iPaaS),7571.4,3966.0
+3Q26,2024,Application Infrastructure and Middleware,IoT Platforms,6745.3,2471.4
+3Q26,2024,Application Infrastructure and Middleware,Low-code application platforms (LCAPs),10191.9,6004.3
+3Q26,2024,Application Infrastructure and Middleware,Other AIM,13588.1,6625.0
+3Q26,2024,Application Infrastructure and Middleware,Process Mining,967.5,355.2
+3Q26,2024,Application Infrastructure and Middleware,Robotic Process Automation,3535.1,1715.9
+3Q26,2024,Client OS,Client OS,33513.8,19671.7
+3Q26,2024,Communications Platform as a Service (CPaaS),Communications Platform as a Service (CPaaS),13728.9,6259.7
+3Q26,2024,Data Management Software (Excluding DBMS),Data Integration Software,5792.6,2720.6
+3Q26,2024,Data Management Software (Excluding DBMS),Data Observability Tools,327.6,219.2
+3Q26,2024,Data Management Software (Excluding DBMS),Data Quality Software,2041.0,884.3
+3Q26,2024,Data Management Software (Excluding DBMS),DataOps Tools,424.6,201.8
+3Q26,2024,Data Management Software (Excluding DBMS),Master Data Management Software,1619.6,855.8
+3Q26,2024,Data Management Software (Excluding DBMS),Metadata Management Software,2254.9,1287.0
+3Q26,2024,Data Management Software (Excluding DBMS),Other Data Management Software,685.8,249.1
+3Q26,2024,Database Management Systems,Nonrelational DBMS,27770.1,16597.6
+3Q26,2024,Database Management Systems,RDBMS,91145.7,49865.2
+3Q26,2024,IT Operations,Delivery Automation (DA),15686.7,9399.1
+3Q26,2024,IT Operations,Health and Performance Analysis (HPA),21403.2,13136.9
+3Q26,2024,IT Operations,ITOM Mainframe Tools,3093.7,1787.7
+3Q26,2024,IT Operations,Other ITOM,969.1,609.4
+3Q26,2024,IT Operations,Value Management,13936.3,8901.1
+3Q26,2024,Networking Software,Networking Software,18287.8,8954.4
+3Q26,2024,Other Infrastructure Software,Other Infrastructure Software,19535.2,10348.3
+3Q26,2024,Security Software,Cloud Security,9828.0,5605.0
+3Q26,2024,Security Software,Infrastructure Protection,32048.1,18367.0
+3Q26,2024,Security Software,Rest of Security Software,45563.2,27268.0
+3Q26,2024,Server OS,Server OS,16386.9,9721.4
+3Q26,2024,Storage Software,Archive Software,1614.0,992.2
+3Q26,2024,Storage Software,Backup and Recovery Software,10797.1,5950.3
+3Q26,2024,Storage Software,Other Storage Software,1844.1,988.5
+3Q26,2024,Storage Software,Software-Defined Storage,5339.1,2944.9
+3Q26,2024,Virtualization Infrastructure Software,Server Based Computing (SBC),2042.5,973.2
+3Q26,2024,Virtualization Infrastructure Software,Virtual Desktop Infrastructure (VDI),1363.4,651.6
+3Q26,2024,Virtualization Infrastructure Software,x86 Server Virtualization Infrastructure,4781.6,2439.4
+3Q26,2025,Application Development,AD Mainframe Tools,2132.3,1188.3
+3Q26,2025,Application Development,Create,13435.0,5962.7
+3Q26,2025,Application Development,Other AD,153.2,69.7
+3Q26,2025,Application Development,Plan,8756.3,4356.6
+3Q26,2025,Application Development,Verify,2782.3,1642.2
+3Q26,2025,Application Infrastructure and Middleware,API Management,4357.6,2542.2
+3Q26,2025,Application Infrastructure and Middleware,Business Process Automation,2934.1,1478.7
+3Q26,2025,Application Infrastructure and Middleware,Citizen application development platforms (CADPs),1649.8,1023.9
+3Q26,2025,Application Infrastructure and Middleware,Event Brokers and Messaging Infrastructure,4275.2,2272.9
+3Q26,2025,Application Infrastructure and Middleware,Event Stream Processing (ESP) Platforms,1016.6,551.7
+3Q26,2025,Application Infrastructure and Middleware,High Control aPaaS,3603.1,1886.4
+3Q26,2025,Application Infrastructure and Middleware,Integration Platform as a Service (iPaaS),8519.4,4404.2
+3Q26,2025,Application Infrastructure and Middleware,IoT Platforms,7833.4,2755.3
+3Q26,2025,Application Infrastructure and Middleware,Low-code application platforms (LCAPs),11795.1,6977.6
+3Q26,2025,Application Infrastructure and Middleware,Other AIM,14255.0,6284.6
+3Q26,2025,Application Infrastructure and Middleware,Process Mining,1219.8,457.5
+3Q26,2025,Application Infrastructure and Middleware,Robotic Process Automation,3858.1,1909.3
+3Q26,2025,Client OS,Client OS,37777.2,22042.3
+3Q26,2025,Communications Platform as a Service (CPaaS),Communications Platform as a Service (CPaaS),15136.7,6871.2
+3Q26,2025,Data Management Software (Excluding DBMS),Data Integration Software,6571.3,3112.1
+3Q26,2025,Data Management Software (Excluding DBMS),Data Observability Tools,392.1,256.8
+3Q26,2025,Data Management Software (Excluding DBMS),Data Quality Software,2243.9,927.5
+3Q26,2025,Data Management Software (Excluding DBMS),DataOps Tools,508.3,239.3
+3Q26,2025,Data Management Software (Excluding DBMS),Master Data Management Software,1785.4,951.6
+3Q26,2025,Data Management Software (Excluding DBMS),Metadata Management Software,2606.4,1451.1
+3Q26,2025,Data Management Software (Excluding DBMS),Other Data Management Software,637.3,219.5
+3Q26,2025,Database Management Systems,Nonrelational DBMS,34588.8,20427.6
+3Q26,2025,Database Management Systems,RDBMS,105642.2,57806.6
+3Q26,2025,IT Operations,Delivery Automation (DA),17076.9,10201.1
+3Q26,2025,IT Operations,Health and Performance Analysis (HPA),24476.2,14589.0
+3Q26,2025,IT Operations,ITOM Mainframe Tools,3473.9,1998.7
+3Q26,2025,IT Operations,Other ITOM,1066.1,666.7
+3Q26,2025,IT Operations,Value Management,15698.3,9576.4
+3Q26,2025,Networking Software,Networking Software,21234.0,10417.0
+3Q26,2025,Other Infrastructure Software,Other Infrastructure Software,20881.3,10998.1
+3Q26,2025,Security Software,Cloud Security,12753.4,7244.1
+3Q26,2025,Security Software,Infrastructure Protection,36590.2,21059.1
+3Q26,2025,Security Software,Rest of Security Software,52049.4,30883.7
+3Q26,2025,Server OS,Server OS,18439.2,10897.1
+3Q26,2025,Storage Software,Archive Software,1603.7,982.6
+3Q26,2025,Storage Software,Backup and Recovery Software,11568.1,6467.0
+3Q26,2025,Storage Software,Other Storage Software,1991.6,1071.6
+3Q26,2025,Storage Software,Software-Defined Storage,5315.7,2910.8
+3Q26,2025,Virtualization Infrastructure Software,Server Based Computing (SBC),2099.0,976.7
+3Q26,2025,Virtualization Infrastructure Software,Virtual Desktop Infrastructure (VDI),1355.6,634.0
+3Q26,2025,Virtualization Infrastructure Software,x86 Server Virtualization Infrastructure,5198.7,2603.5
+3Q26,2026,Application Development,AD Mainframe Tools,2330.2,1289.8
+3Q26,2026,Application Development,Create,15126.6,6621.6
+3Q26,2026,Application Development,Other AD,161.5,72.3
+3Q26,2026,Application Development,Plan,10603.5,5119.4
+3Q26,2026,Application Development,Verify,3069.5,1791.7
+3Q26,2026,Application Infrastructure and Middleware,API Management,4898.5,2884.7
+3Q26,2026,Application Infrastructure and Middleware,Business Process Automation,3191.2,1603.8
+3Q26,2026,Application Infrastructure and Middleware,Citizen application development platforms (CADPs),2152.4,1311.3
+3Q26,2026,Application Infrastructure and Middleware,Event Brokers and Messaging Infrastructure,4778.0,2508.6
+3Q26,2026,Application Infrastructure and Middleware,Event Stream Processing (ESP) Platforms,1125.7,621.3
+3Q26,2026,Application Infrastructure and Middleware,High Control aPaaS,4033.6,2073.1
+3Q26,2026,Application Infrastructure and Middleware,Integration Platform as a Service (iPaaS),9618.7,4902.5
+3Q26,2026,Application Infrastructure and Middleware,IoT Platforms,9159.1,3068.5
+3Q26,2026,Application Infrastructure and Middleware,Low-code application platforms (LCAPs),13845.9,8153.5
+3Q26,2026,Application Infrastructure and Middleware,Other AIM,14967.6,6191.6
+3Q26,2026,Application Infrastructure and Middleware,Process Mining,1499.1,584.9
+3Q26,2026,Application Infrastructure and Middleware,Robotic Process Automation,4234.5,2112.8
+3Q26,2026,Client OS,Client OS,41339.1,23985.0
+3Q26,2026,Communications Platform as a Service (CPaaS),Communications Platform as a Service (CPaaS),17002.0,7714.4
+3Q26,2026,Data Management Software (Excluding DBMS),Data Integration Software,7431.5,3497.4
+3Q26,2026,Data Management Software (Excluding DBMS),Data Observability Tools,475.2,309.9
+3Q26,2026,Data Management Software (Excluding DBMS),Data Quality Software,2537.1,992.4
+3Q26,2026,Data Management Software (Excluding DBMS),DataOps Tools,606.0,288.4
+3Q26,2026,Data Management Software (Excluding DBMS),Master Data Management Software,1983.8,1052.1
+3Q26,2026,Data Management Software (Excluding DBMS),Metadata Management Software,3102.7,1690.9
+3Q26,2026,Data Management Software (Excluding DBMS),Other Data Management Software,604.9,197.7
+3Q26,2026,Database Management Systems,Nonrelational DBMS,42256.3,24551.8
+3Q26,2026,Database Management Systems,RDBMS,124495.2,67431.2
+3Q26,2026,IT Operations,Delivery Automation (DA),18876.9,11237.3
+3Q26,2026,IT Operations,Health and Performance Analysis (HPA),28205.6,16428.0
+3Q26,2026,IT Operations,ITOM Mainframe Tools,3833.5,2197.7
+3Q26,2026,IT Operations,Other ITOM,1155.8,713.3
+3Q26,2026,IT Operations,Value Management,17681.2,10431.6
+3Q26,2026,Networking Software,Networking Software,26838.4,12986.0
+3Q26,2026,Other Infrastructure Software,Other Infrastructure Software,22255.7,11641.5
+3Q26,2026,Security Software,Cloud Security,16586.1,9383.8
+3Q26,2026,Security Software,Infrastructure Protection,41671.0,24304.4
+3Q26,2026,Security Software,Rest of Security Software,59614.9,35286.3
+3Q26,2026,Server OS,Server OS,20099.7,11830.8
+3Q26,2026,Storage Software,Archive Software,1669.9,1012.3
+3Q26,2026,Storage Software,Backup and Recovery Software,12598.5,7171.8
+3Q26,2026,Storage Software,Other Storage Software,2121.7,1143.1
+3Q26,2026,Storage Software,Software-Defined Storage,5493.9,2998.8
+3Q26,2026,Virtualization Infrastructure Software,Server Based Computing (SBC),2197.0,1004.8
+3Q26,2026,Virtualization Infrastructure Software,Virtual Desktop Infrastructure (VDI),1368.7,621.4
+3Q26,2026,Virtualization Infrastructure Software,x86 Server Virtualization Infrastructure,5437.5,2681.6
+3Q26,2027,Application Development,AD Mainframe Tools,2495.5,1388.4
+3Q26,2027,Application Development,Create,16641.8,7301.3
+3Q26,2027,Application Development,Other AD,170.8,76.8
+3Q26,2027,Application Development,Plan,12434.2,5978.9
+3Q26,2027,Application Development,Verify,3308.9,1928.1
+3Q26,2027,Application Infrastructure and Middleware,API Management,5438.7,3223.5
+3Q26,2027,Application Infrastructure and Middleware,Business Process Automation,3442.2,1733.5
+3Q26,2027,Application Infrastructure and Middleware,Citizen application development platforms (CADPs),2799.2,1685.0
+3Q26,2027,Application Infrastructure and Middleware,Event Brokers and Messaging Infrastructure,5232.7,2716.4
+3Q26,2027,Application Infrastructure and Middleware,Event Stream Processing (ESP) Platforms,1231.3,690.6
+3Q26,2027,Application Infrastructure and Middleware,High Control aPaaS,4429.2,2256.5
+3Q26,2027,Application Infrastructure and Middleware,Integration Platform as a Service (iPaaS),10673.2,5418.3
+3Q26,2027,Application Infrastructure and Middleware,IoT Platforms,10478.0,3407.3
+3Q26,2027,Application Infrastructure and Middleware,Low-code application platforms (LCAPs),16202.8,9512.7
+3Q26,2027,Application Infrastructure and Middleware,Other AIM,15626.2,6307.4
+3Q26,2027,Application Infrastructure and Middleware,Process Mining,1772.4,716.3
+3Q26,2027,Application Infrastructure and Middleware,Robotic Process Automation,4603.8,2322.4
+3Q26,2027,Client OS,Client OS,44411.2,25688.9
+3Q26,2027,Communications Platform as a Service (CPaaS),Communications Platform as a Service (CPaaS),19161.6,8721.8
+3Q26,2027,Data Management Software (Excluding DBMS),Data Integration Software,8231.3,3863.7
+3Q26,2027,Data Management Software (Excluding DBMS),Data Observability Tools,581.9,381.5
+3Q26,2027,Data Management Software (Excluding DBMS),Data Quality Software,2852.0,1083.0
+3Q26,2027,Data Management Software (Excluding DBMS),DataOps Tools,711.4,350.0
+3Q26,2027,Data Management Software (Excluding DBMS),Master Data Management Software,2175.5,1156.0
+3Q26,2027,Data Management Software (Excluding DBMS),Metadata Management Software,3691.5,2008.7
+3Q26,2027,Data Management Software (Excluding DBMS),Other Data Management Software,560.8,174.9
+3Q26,2027,Database Management Systems,Nonrelational DBMS,50654.9,29191.1
+3Q26,2027,Database Management Systems,RDBMS,146052.4,78292.7
+3Q26,2027,IT Operations,Delivery Automation (DA),20722.7,12268.9
+3Q26,2027,IT Operations,Health and Performance Analysis (HPA),31946.0,18397.8
+3Q26,2027,IT Operations,ITOM Mainframe Tools,4118.5,2363.8
+3Q26,2027,IT Operations,Other ITOM,1227.2,751.6
+3Q26,2027,IT Operations,Value Management,19699.2,11568.8
+3Q26,2027,Networking Software,Networking Software,30832.5,14942.2
+3Q26,2027,Other Infrastructure Software,Other Infrastructure Software,23227.2,12169.5
+3Q26,2027,Security Software,Cloud Security,20745.7,11813.5
+3Q26,2027,Security Software,Infrastructure Protection,46738.0,27820.0
+3Q26,2027,Security Software,Rest of Security Software,67018.0,39763.4
+3Q26,2027,Server OS,Server OS,21463.7,12596.0
+3Q26,2027,Storage Software,Archive Software,1756.5,1065.5
+3Q26,2027,Storage Software,Backup and Recovery Software,13553.3,7841.1
+3Q26,2027,Storage Software,Other Storage Software,2213.8,1194.3
+3Q26,2027,Storage Software,Software-Defined Storage,5754.0,3158.5
+3Q26,2027,Virtualization Infrastructure Software,Server Based Computing (SBC),2280.4,1039.5
+3Q26,2027,Virtualization Infrastructure Software,Virtual Desktop Infrastructure (VDI),1378.2,617.2
+3Q26,2027,Virtualization Infrastructure Software,x86 Server Virtualization Infrastructure,5530.0,2706.7
+3Q26,2028,Application Development,AD Mainframe Tools,2650.1,1473.6
+3Q26,2028,Application Development,Create,18124.2,7967.4
+3Q26,2028,Application Development,Other AD,180.4,80.7
+3Q26,2028,Application Development,Plan,14375.4,6922.1
+3Q26,2028,Application Development,Verify,3540.7,2051.7
+3Q26,2028,Application Infrastructure and Middleware,API Management,6010.5,3566.7
+3Q26,2028,Application Infrastructure and Middleware,Business Process Automation,3699.7,1852.9
+3Q26,2028,Application Infrastructure and Middleware,Citizen application development platforms (CADPs),3628.2,2151.4
+3Q26,2028,Application Infrastructure and Middleware,Event Brokers and Messaging Infrastructure,5702.6,2916.4
+3Q26,2028,Application Infrastructure and Middleware,Event Stream Processing (ESP) Platforms,1341.9,761.2
+3Q26,2028,Application Infrastructure and Middleware,High Control aPaaS,4846.8,2441.0
+3Q26,2028,Application Infrastructure and Middleware,Integration Platform as a Service (iPaaS),11774.6,5921.7
+3Q26,2028,Application Infrastructure and Middleware,IoT Platforms,11918.5,3758.0
+3Q26,2028,Application Infrastructure and Middleware,Low-code application platforms (LCAPs),18899.9,11000.3
+3Q26,2028,Application Infrastructure and Middleware,Other AIM,16302.7,6485.5
+3Q26,2028,Application Infrastructure and Middleware,Process Mining,2059.2,847.2
+3Q26,2028,Application Infrastructure and Middleware,Robotic Process Automation,4993.6,2538.5
+3Q26,2028,Client OS,Client OS,47331.7,27122.4
+3Q26,2028,Communications Platform as a Service (CPaaS),Communications Platform as a Service (CPaaS),21531.3,9708.3
+3Q26,2028,Data Management Software (Excluding DBMS),Data Integration Software,9030.2,4201.1
+3Q26,2028,Data Management Software (Excluding DBMS),Data Observability Tools,708.4,466.3
+3Q26,2028,Data Management Software (Excluding DBMS),Data Quality Software,3193.9,1178.1
+3Q26,2028,Data Management Software (Excluding DBMS),DataOps Tools,836.5,427.5
+3Q26,2028,Data Management Software (Excluding DBMS),Master Data Management Software,2377.4,1253.3
+3Q26,2028,Data Management Software (Excluding DBMS),Metadata Management Software,4427.1,2417.2
+3Q26,2028,Data Management Software (Excluding DBMS),Other Data Management Software,516.1,154.8
+3Q26,2028,Database Management Systems,Nonrelational DBMS,60604.1,34650.0
+3Q26,2028,Database Management Systems,RDBMS,170901.0,90605.0
+3Q26,2028,IT Operations,Delivery Automation (DA),22596.6,13243.4
+3Q26,2028,IT Operations,Health and Performance Analysis (HPA),35728.3,20321.0
+3Q26,2028,IT Operations,ITOM Mainframe Tools,4360.7,2500.2
+3Q26,2028,IT Operations,Other ITOM,1289.1,783.6
+3Q26,2028,IT Operations,Value Management,21766.6,12778.3
+3Q26,2028,Networking Software,Networking Software,34180.8,16570.7
+3Q26,2028,Other Infrastructure Software,Other Infrastructure Software,24250.9,12686.0
+3Q26,2028,Security Software,Cloud Security,25751.5,14707.7
+3Q26,2028,Security Software,Infrastructure Protection,52001.8,31404.8
+3Q26,2028,Security Software,Rest of Security Software,75682.6,44770.2
+3Q26,2028,Server OS,Server OS,22787.8,13255.4
+3Q26,2028,Storage Software,Archive Software,1846.0,1114.1
+3Q26,2028,Storage Software,Backup and Recovery Software,14444.5,8409.6
+3Q26,2028,Storage Software,Other Storage Software,2302.3,1236.1
+3Q26,2028,Storage Software,Software-Defined Storage,6028.0,3293.4
+3Q26,2028,Virtualization Infrastructure Software,Server Based Computing (SBC),2357.4,1065.2
+3Q26,2028,Virtualization Infrastructure Software,Virtual Desktop Infrastructure (VDI),1404.0,624.2
+3Q26,2028,Virtualization Infrastructure Software,x86 Server Virtualization Infrastructure,5512.0,2695.3
+3Q26,2029,Application Development,AD Mainframe Tools,2779.7,1551.8
+3Q26,2029,Application Development,Create,19577.2,8674.1
+3Q26,2029,Application Development,Other AD,188.6,84.3
+3Q26,2029,Application Development,Plan,16393.1,7957.0
+3Q26,2029,Application Development,Verify,3760.2,2167.0
+3Q26,2029,Application Infrastructure and Middleware,API Management,6595.8,3940.7
+3Q26,2029,Application Infrastructure and Middleware,Business Process Automation,3942.1,1971.4
+3Q26,2029,Application Infrastructure and Middleware,Citizen application development platforms (CADPs),4616.7,2705.8
+3Q26,2029,Application Infrastructure and Middleware,Event Brokers and Messaging Infrastructure,6167.3,3115.4
+3Q26,2029,Application Infrastructure and Middleware,Event Stream Processing (ESP) Platforms,1450.3,834.1
+3Q26,2029,Application Infrastructure and Middleware,High Control aPaaS,5274.2,2637.7
+3Q26,2029,Application Infrastructure and Middleware,Integration Platform as a Service (iPaaS),12893.2,6461.6
+3Q26,2029,Application Infrastructure and Middleware,IoT Platforms,13293.0,4119.1
+3Q26,2029,Application Infrastructure and Middleware,Low-code application platforms (LCAPs),21828.0,12653.8
+3Q26,2029,Application Infrastructure and Middleware,Other AIM,16872.7,6628.7
+3Q26,2029,Application Infrastructure and Middleware,Process Mining,2353.1,989.3
+3Q26,2029,Application Infrastructure and Middleware,Robotic Process Automation,5385.6,2763.4
+3Q26,2029,Client OS,Client OS,49982.1,28543.1
+3Q26,2029,Communications Platform as a Service (CPaaS),Communications Platform as a Service (CPaaS),23958.4,10723.1
+3Q26,2029,Data Management Software (Excluding DBMS),Data Integration Software,9727.7,4500.6
+3Q26,2029,Data Management Software (Excluding DBMS),Data Observability Tools,853.2,567.3
+3Q26,2029,Data Management Software (Excluding DBMS),Data Quality Software,3508.2,1270.0
+3Q26,2029,Data Management Software (Excluding DBMS),DataOps Tools,975.3,519.3
+3Q26,2029,Data Management Software (Excluding DBMS),Master Data Management Software,2577.8,1349.9
+3Q26,2029,Data Management Software (Excluding DBMS),Metadata Management Software,5265.0,2897.5
+3Q26,2029,Data Management Software (Excluding DBMS),Other Data Management Software,467.6,135.6
+3Q26,2029,Database Management Systems,Nonrelational DBMS,69799.9,39702.0
+3Q26,2029,Database Management Systems,RDBMS,200211.0,105049.3
+3Q26,2029,IT Operations,Delivery Automation (DA),24292.8,14169.8
+3Q26,2029,IT Operations,Health and Performance Analysis (HPA),39531.6,22341.1
+3Q26,2029,IT Operations,ITOM Mainframe Tools,4573.2,2628.5
+3Q26,2029,IT Operations,Other ITOM,1337.7,811.9
+3Q26,2029,IT Operations,Value Management,23863.3,14072.5
+3Q26,2029,Networking Software,Networking Software,37990.6,18466.1
+3Q26,2029,Other Infrastructure Software,Other Infrastructure Software,25190.7,13179.9
+3Q26,2029,Security Software,Cloud Security,31596.9,18115.2
+3Q26,2029,Security Software,Infrastructure Protection,57271.4,35101.1
+3Q26,2029,Security Software,Rest of Security Software,85303.1,50431.7
+3Q26,2029,Server OS,Server OS,23988.1,13910.9
+3Q26,2029,Storage Software,Archive Software,1923.1,1156.9
+3Q26,2029,Storage Software,Backup and Recovery Software,15243.9,8943.4
+3Q26,2029,Storage Software,Other Storage Software,2376.4,1275.8
+3Q26,2029,Storage Software,Software-Defined Storage,6273.2,3412.0
+3Q26,2029,Virtualization Infrastructure Software,Server Based Computing (SBC),2411.8,1082.9
+3Q26,2029,Virtualization Infrastructure Software,Virtual Desktop Infrastructure (VDI),1422.1,628.5
+3Q26,2029,Virtualization Infrastructure Software,x86 Server Virtualization Infrastructure,5328.9,2614.9
+3Q26,2030,Application Development,AD Mainframe Tools,2885.8,1614.8
+3Q26,2030,Application Development,Create,20866.0,9332.7
+3Q26,2030,Application Development,Other AD,195.8,87.6
+3Q26,2030,Application Development,Plan,18534.3,9118.0
+3Q26,2030,Application Development,Verify,3965.8,2281.8
+3Q26,2030,Application Infrastructure and Middleware,API Management,7184.2,4331.0
+3Q26,2030,Application Infrastructure and Middleware,Business Process Automation,4179.1,2096.0
+3Q26,2030,Application Infrastructure and Middleware,Citizen application development platforms (CADPs),5792.8,3365.9
+3Q26,2030,Application Infrastructure and Middleware,Event Brokers and Messaging Infrastructure,6623.0,3319.2
+3Q26,2030,Application Infrastructure and Middleware,Event Stream Processing (ESP) Platforms,1554.6,907.8
+3Q26,2030,Application Infrastructure and Middleware,High Control aPaaS,5704.9,2841.3
+3Q26,2030,Application Infrastructure and Middleware,Integration Platform as a Service (iPaaS),13978.3,6993.6
+3Q26,2030,Application Infrastructure and Middleware,IoT Platforms,14662.5,4472.2
+3Q26,2030,Application Infrastructure and Middleware,Low-code application platforms (LCAPs),25074.8,14513.4
+3Q26,2030,Application Infrastructure and Middleware,Other AIM,17374.1,6748.8
+3Q26,2030,Application Infrastructure and Middleware,Process Mining,2646.4,1134.9
+3Q26,2030,Application Infrastructure and Middleware,Robotic Process Automation,5791.3,3006.8
+3Q26,2030,Client OS,Client OS,52541.2,29968.4
+3Q26,2030,Communications Platform as a Service (CPaaS),Communications Platform as a Service (CPaaS),26318.2,11725.4
+3Q26,2030,Data Management Software (Excluding DBMS),Data Integration Software,10377.0,4794.2
+3Q26,2030,Data Management Software (Excluding DBMS),Data Observability Tools,1010.3,679.1
+3Q26,2030,Data Management Software (Excluding DBMS),Data Quality Software,3817.6,1367.9
+3Q26,2030,Data Management Software (Excluding DBMS),DataOps Tools,1130.1,627.7
+3Q26,2030,Data Management Software (Excluding DBMS),Master Data Management Software,2776.8,1444.7
+3Q26,2030,Data Management Software (Excluding DBMS),Metadata Management Software,6174.5,3431.3
+3Q26,2030,Data Management Software (Excluding DBMS),Other Data Management Software,416.5,117.3
+3Q26,2030,Database Management Systems,Nonrelational DBMS,80104.8,45603.9
+3Q26,2030,Database Management Systems,RDBMS,232129.2,121109.7
+3Q26,2030,IT Operations,Delivery Automation (DA),25895.3,15070.1
+3Q26,2030,IT Operations,Health and Performance Analysis (HPA),43423.8,24470.3
+3Q26,2030,IT Operations,ITOM Mainframe Tools,4768.0,2745.8
+3Q26,2030,IT Operations,Other ITOM,1381.3,840.3
+3Q26,2030,IT Operations,Value Management,25918.9,15373.3
+3Q26,2030,Networking Software,Networking Software,40489.3,19817.7
+3Q26,2030,Other Infrastructure Software,Other Infrastructure Software,26049.5,13612.1
+3Q26,2030,Security Software,Cloud Security,38374.1,22090.5
+3Q26,2030,Security Software,Infrastructure Protection,62651.2,38965.7
+3Q26,2030,Security Software,Rest of Security Software,96025.1,56838.4
+3Q26,2030,Server OS,Server OS,25134.7,14575.0
+3Q26,2030,Storage Software,Archive Software,1985.4,1191.5
+3Q26,2030,Storage Software,Backup and Recovery Software,15989.8,9463.1
+3Q26,2030,Storage Software,Other Storage Software,2436.6,1311.7
+3Q26,2030,Storage Software,Software-Defined Storage,6472.0,3513.3
+3Q26,2030,Virtualization Infrastructure Software,Server Based Computing (SBC),2440.9,1092.7
+3Q26,2030,Virtualization Infrastructure Software,Virtual Desktop Infrastructure (VDI),1426.1,628.8
+3Q26,2030,Virtualization Infrastructure Software,x86 Server Virtualization Infrastructure,5045.9,2484.4

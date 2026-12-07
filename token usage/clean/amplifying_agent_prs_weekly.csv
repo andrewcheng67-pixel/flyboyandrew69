@@ -1,0 +1,2836 @@
+week_ending,agent_slug,agent,prs,commits,commits_early_estimate,value_status
+2025-02-09,aider,Aider,,11444,,source_null
+2025-02-09,amazon-q-developer,Amazon Q Developer,0,,,reported
+2025-02-09,amp,Amp,,0,,source_null
+2025-02-09,antigravity,Google Antigravity,,0,,source_null
+2025-02-09,claude-code,Claude Code,3,123,,reported
+2025-02-09,cline,Cline,,0,,source_null
+2025-02-09,codebuff,Codebuff,,1,,source_null
+2025-02-09,coderabbit,CodeRabbit,14,,,reported
+2025-02-09,codex,OpenAI Codex,3,,,reported
+2025-02-09,crush,Crush,,0,,source_null
+2025-02-09,cursor,Cursor,11,,51,reported
+2025-02-09,devin,Devin,607,2639,,reported
+2025-02-09,factory-droid,Factory Droid,0,0,,reported
+2025-02-09,gemini-cli,Gemini CLI,,0,,source_null
+2025-02-09,github-copilot,GitHub Copilot,0,0,,reported
+2025-02-09,goose,Goose,,0,,source_null
+2025-02-09,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-02-09,jules,Jules,0,10,,reported
+2025-02-09,kilo-code,Kilo Code,0,0,,reported
+2025-02-09,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-02-09,kiro,Kiro,,0,,source_null
+2025-02-09,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-02-09,muse-code,Muse Code,,0,,source_null
+2025-02-09,opencode,OpenCode,,0,,source_null
+2025-02-09,openhands,OpenHands,,1518,,source_null
+2025-02-09,qwen-code,Qwen Code,,0,,source_null
+2025-02-09,replit-agent,Replit Agent,,9,,source_null
+2025-02-09,roo-code,Roo Code,,9,,source_null
+2025-02-09,vercel-agent,Vercel Agent,0,,,reported
+2025-02-09,warp,Warp,,0,,source_null
+2025-02-16,aider,Aider,,7935,,source_null
+2025-02-16,amazon-q-developer,Amazon Q Developer,0,,,reported
+2025-02-16,amp,Amp,,0,,source_null
+2025-02-16,antigravity,Google Antigravity,,0,,source_null
+2025-02-16,claude-code,Claude Code,3,64,,reported
+2025-02-16,cline,Cline,,0,,source_null
+2025-02-16,codebuff,Codebuff,,0,,source_null
+2025-02-16,coderabbit,CodeRabbit,22,,,reported
+2025-02-16,codex,OpenAI Codex,4,,,reported
+2025-02-16,crush,Crush,,0,,source_null
+2025-02-16,cursor,Cursor,8,,70,reported
+2025-02-16,devin,Devin,621,2192,,reported
+2025-02-16,factory-droid,Factory Droid,0,0,,reported
+2025-02-16,gemini-cli,Gemini CLI,,0,,source_null
+2025-02-16,github-copilot,GitHub Copilot,0,0,,reported
+2025-02-16,goose,Goose,,0,,source_null
+2025-02-16,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-02-16,jules,Jules,0,9,,reported
+2025-02-16,kilo-code,Kilo Code,0,0,,reported
+2025-02-16,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-02-16,kiro,Kiro,,0,,source_null
+2025-02-16,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-02-16,muse-code,Muse Code,,0,,source_null
+2025-02-16,opencode,OpenCode,,0,,source_null
+2025-02-16,openhands,OpenHands,,837,,source_null
+2025-02-16,qwen-code,Qwen Code,,0,,source_null
+2025-02-16,replit-agent,Replit Agent,,13,,source_null
+2025-02-16,roo-code,Roo Code,,0,,source_null
+2025-02-16,vercel-agent,Vercel Agent,0,,,reported
+2025-02-16,warp,Warp,,0,,source_null
+2025-02-23,aider,Aider,,10312,,source_null
+2025-02-23,amazon-q-developer,Amazon Q Developer,0,,,reported
+2025-02-23,amp,Amp,,0,,source_null
+2025-02-23,antigravity,Google Antigravity,,0,,source_null
+2025-02-23,claude-code,Claude Code,4,62,,reported
+2025-02-23,cline,Cline,,0,,source_null
+2025-02-23,codebuff,Codebuff,,0,,source_null
+2025-02-23,coderabbit,CodeRabbit,37,,,reported
+2025-02-23,codex,OpenAI Codex,3,,,reported
+2025-02-23,crush,Crush,,0,,source_null
+2025-02-23,cursor,Cursor,11,,49,reported
+2025-02-23,devin,Devin,1024,3565,,reported
+2025-02-23,factory-droid,Factory Droid,0,0,,reported
+2025-02-23,gemini-cli,Gemini CLI,,0,,source_null
+2025-02-23,github-copilot,GitHub Copilot,0,0,,reported
+2025-02-23,goose,Goose,,0,,source_null
+2025-02-23,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-02-23,jules,Jules,0,2,,reported
+2025-02-23,kilo-code,Kilo Code,0,0,,reported
+2025-02-23,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-02-23,kiro,Kiro,,0,,source_null
+2025-02-23,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-02-23,muse-code,Muse Code,,0,,source_null
+2025-02-23,opencode,OpenCode,,0,,source_null
+2025-02-23,openhands,OpenHands,,2283,,source_null
+2025-02-23,qwen-code,Qwen Code,,0,,source_null
+2025-02-23,replit-agent,Replit Agent,,19,,source_null
+2025-02-23,roo-code,Roo Code,,0,,source_null
+2025-02-23,vercel-agent,Vercel Agent,0,,,reported
+2025-02-23,warp,Warp,,0,,source_null
+2025-03-02,aider,Aider,,10511,,source_null
+2025-03-02,amazon-q-developer,Amazon Q Developer,0,,,reported
+2025-03-02,amp,Amp,,0,,source_null
+2025-03-02,antigravity,Google Antigravity,,0,,source_null
+2025-03-02,claude-code,Claude Code,254,2914,,reported
+2025-03-02,cline,Cline,,0,,source_null
+2025-03-02,codebuff,Codebuff,,0,,source_null
+2025-03-02,coderabbit,CodeRabbit,42,,,reported
+2025-03-02,codex,OpenAI Codex,3,,,reported
+2025-03-02,crush,Crush,,0,,source_null
+2025-03-02,cursor,Cursor,16,,42,reported
+2025-03-02,devin,Devin,851,1945,,reported
+2025-03-02,factory-droid,Factory Droid,0,0,,reported
+2025-03-02,gemini-cli,Gemini CLI,,18,,source_null
+2025-03-02,github-copilot,GitHub Copilot,0,0,,reported
+2025-03-02,goose,Goose,,0,,source_null
+2025-03-02,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-03-02,jules,Jules,0,4,,reported
+2025-03-02,kilo-code,Kilo Code,0,0,,reported
+2025-03-02,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-03-02,kiro,Kiro,,0,,source_null
+2025-03-02,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-03-02,muse-code,Muse Code,,0,,source_null
+2025-03-02,opencode,OpenCode,,0,,source_null
+2025-03-02,openhands,OpenHands,,2439,,source_null
+2025-03-02,qwen-code,Qwen Code,,0,,source_null
+2025-03-02,replit-agent,Replit Agent,,10581,,source_null
+2025-03-02,roo-code,Roo Code,,0,,source_null
+2025-03-02,vercel-agent,Vercel Agent,0,,,reported
+2025-03-02,warp,Warp,,0,,source_null
+2025-03-09,aider,Aider,,15913,,source_null
+2025-03-09,amazon-q-developer,Amazon Q Developer,0,,,reported
+2025-03-09,amp,Amp,,0,,source_null
+2025-03-09,antigravity,Google Antigravity,,0,,source_null
+2025-03-09,claude-code,Claude Code,244,4078,,reported
+2025-03-09,cline,Cline,,0,,source_null
+2025-03-09,codebuff,Codebuff,,0,,source_null
+2025-03-09,coderabbit,CodeRabbit,46,,,reported
+2025-03-09,codex,OpenAI Codex,2,,,reported
+2025-03-09,crush,Crush,,0,,source_null
+2025-03-09,cursor,Cursor,11,,34,reported
+2025-03-09,devin,Devin,682,1273,,reported
+2025-03-09,factory-droid,Factory Droid,0,0,,reported
+2025-03-09,gemini-cli,Gemini CLI,,65,,source_null
+2025-03-09,github-copilot,GitHub Copilot,7,7,,reported
+2025-03-09,goose,Goose,,0,,source_null
+2025-03-09,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-03-09,jules,Jules,0,49,,reported
+2025-03-09,kilo-code,Kilo Code,0,0,,reported
+2025-03-09,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-03-09,kiro,Kiro,,0,,source_null
+2025-03-09,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-03-09,muse-code,Muse Code,,0,,source_null
+2025-03-09,opencode,OpenCode,,0,,source_null
+2025-03-09,openhands,OpenHands,,1273,,source_null
+2025-03-09,qwen-code,Qwen Code,,0,,source_null
+2025-03-09,replit-agent,Replit Agent,,38118,,source_null
+2025-03-09,roo-code,Roo Code,,0,,source_null
+2025-03-09,vercel-agent,Vercel Agent,0,,,reported
+2025-03-09,warp,Warp,,0,,source_null
+2025-03-16,aider,Aider,,19319,,source_null
+2025-03-16,amazon-q-developer,Amazon Q Developer,0,,,reported
+2025-03-16,amp,Amp,,0,,source_null
+2025-03-16,antigravity,Google Antigravity,,0,,source_null
+2025-03-16,claude-code,Claude Code,339,5229,,reported
+2025-03-16,cline,Cline,,0,,source_null
+2025-03-16,codebuff,Codebuff,,0,,source_null
+2025-03-16,coderabbit,CodeRabbit,70,,,reported
+2025-03-16,codex,OpenAI Codex,4,,,reported
+2025-03-16,crush,Crush,,0,,source_null
+2025-03-16,cursor,Cursor,17,,85,reported
+2025-03-16,devin,Devin,852,1536,,reported
+2025-03-16,factory-droid,Factory Droid,0,0,,reported
+2025-03-16,gemini-cli,Gemini CLI,,62,,source_null
+2025-03-16,github-copilot,GitHub Copilot,1,0,,reported
+2025-03-16,goose,Goose,,0,,source_null
+2025-03-16,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-03-16,jules,Jules,0,29,,reported
+2025-03-16,kilo-code,Kilo Code,0,0,,reported
+2025-03-16,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-03-16,kiro,Kiro,,0,,source_null
+2025-03-16,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-03-16,muse-code,Muse Code,,0,,source_null
+2025-03-16,opencode,OpenCode,,0,,source_null
+2025-03-16,openhands,OpenHands,,2148,,source_null
+2025-03-16,qwen-code,Qwen Code,,0,,source_null
+2025-03-16,replit-agent,Replit Agent,,44643,,source_null
+2025-03-16,roo-code,Roo Code,,0,,source_null
+2025-03-16,vercel-agent,Vercel Agent,0,,,reported
+2025-03-16,warp,Warp,,0,,source_null
+2025-03-23,aider,Aider,,17572,,source_null
+2025-03-23,amazon-q-developer,Amazon Q Developer,0,,,reported
+2025-03-23,amp,Amp,,0,,source_null
+2025-03-23,antigravity,Google Antigravity,,0,,source_null
+2025-03-23,claude-code,Claude Code,203,4061,,reported
+2025-03-23,cline,Cline,,0,,source_null
+2025-03-23,codebuff,Codebuff,,1,,source_null
+2025-03-23,coderabbit,CodeRabbit,77,,,reported
+2025-03-23,codex,OpenAI Codex,5,,,reported
+2025-03-23,crush,Crush,,0,,source_null
+2025-03-23,cursor,Cursor,14,,40,reported
+2025-03-23,devin,Devin,809,1947,,reported
+2025-03-23,factory-droid,Factory Droid,5,0,,reported
+2025-03-23,gemini-cli,Gemini CLI,,69,,source_null
+2025-03-23,github-copilot,GitHub Copilot,2,0,,reported
+2025-03-23,goose,Goose,,0,,source_null
+2025-03-23,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-03-23,jules,Jules,0,22,,reported
+2025-03-23,kilo-code,Kilo Code,0,0,,reported
+2025-03-23,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-03-23,kiro,Kiro,,0,,source_null
+2025-03-23,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-03-23,muse-code,Muse Code,,0,,source_null
+2025-03-23,opencode,OpenCode,,0,,source_null
+2025-03-23,openhands,OpenHands,,4200,,source_null
+2025-03-23,qwen-code,Qwen Code,,27,,source_null
+2025-03-23,replit-agent,Replit Agent,,54690,,source_null
+2025-03-23,roo-code,Roo Code,,1,,source_null
+2025-03-23,vercel-agent,Vercel Agent,0,,,reported
+2025-03-23,warp,Warp,,0,,source_null
+2025-03-30,aider,Aider,,15827,,source_null
+2025-03-30,amazon-q-developer,Amazon Q Developer,0,,,reported
+2025-03-30,amp,Amp,,0,,source_null
+2025-03-30,antigravity,Google Antigravity,,0,,source_null
+2025-03-30,claude-code,Claude Code,259,4260,,reported
+2025-03-30,cline,Cline,,1,,source_null
+2025-03-30,codebuff,Codebuff,,0,,source_null
+2025-03-30,coderabbit,CodeRabbit,77,,,reported
+2025-03-30,codex,OpenAI Codex,5,,,reported
+2025-03-30,crush,Crush,,0,,source_null
+2025-03-30,cursor,Cursor,15,,23,reported
+2025-03-30,devin,Devin,633,1851,,reported
+2025-03-30,factory-droid,Factory Droid,7,0,,reported
+2025-03-30,gemini-cli,Gemini CLI,,67,,source_null
+2025-03-30,github-copilot,GitHub Copilot,6,0,,reported
+2025-03-30,goose,Goose,,0,,source_null
+2025-03-30,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-03-30,jules,Jules,0,24,,reported
+2025-03-30,kilo-code,Kilo Code,0,0,,reported
+2025-03-30,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-03-30,kiro,Kiro,,0,,source_null
+2025-03-30,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-03-30,muse-code,Muse Code,,0,,source_null
+2025-03-30,opencode,OpenCode,,0,,source_null
+2025-03-30,openhands,OpenHands,,3342,,source_null
+2025-03-30,qwen-code,Qwen Code,,14,,source_null
+2025-03-30,replit-agent,Replit Agent,,66866,,source_null
+2025-03-30,roo-code,Roo Code,,0,,source_null
+2025-03-30,vercel-agent,Vercel Agent,0,,,reported
+2025-03-30,warp,Warp,,0,,source_null
+2025-04-06,aider,Aider,,8756,,source_null
+2025-04-06,amazon-q-developer,Amazon Q Developer,0,,,reported
+2025-04-06,amp,Amp,,0,,source_null
+2025-04-06,antigravity,Google Antigravity,,0,,source_null
+2025-04-06,claude-code,Claude Code,368,4636,,reported
+2025-04-06,cline,Cline,,0,,source_null
+2025-04-06,codebuff,Codebuff,,0,,source_null
+2025-04-06,coderabbit,CodeRabbit,77,,,reported
+2025-04-06,codex,OpenAI Codex,10,,,reported
+2025-04-06,crush,Crush,,0,,source_null
+2025-04-06,cursor,Cursor,14,,33,reported
+2025-04-06,devin,Devin,1439,3774,,reported
+2025-04-06,factory-droid,Factory Droid,5,0,,reported
+2025-04-06,gemini-cli,Gemini CLI,,85,,source_null
+2025-04-06,github-copilot,GitHub Copilot,0,1,,reported
+2025-04-06,goose,Goose,,0,,source_null
+2025-04-06,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-04-06,jules,Jules,0,8,,reported
+2025-04-06,kilo-code,Kilo Code,0,0,,reported
+2025-04-06,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-04-06,kiro,Kiro,,0,,source_null
+2025-04-06,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-04-06,muse-code,Muse Code,,0,,source_null
+2025-04-06,opencode,OpenCode,,0,,source_null
+2025-04-06,openhands,OpenHands,,2683,,source_null
+2025-04-06,qwen-code,Qwen Code,,5,,source_null
+2025-04-06,replit-agent,Replit Agent,,74174,,source_null
+2025-04-06,roo-code,Roo Code,,4,,source_null
+2025-04-06,vercel-agent,Vercel Agent,0,,,reported
+2025-04-06,warp,Warp,,0,,source_null
+2025-04-13,aider,Aider,,14667,,source_null
+2025-04-13,amazon-q-developer,Amazon Q Developer,0,,,reported
+2025-04-13,amp,Amp,,0,,source_null
+2025-04-13,antigravity,Google Antigravity,,0,,source_null
+2025-04-13,claude-code,Claude Code,300,4472,,reported
+2025-04-13,cline,Cline,,1,,source_null
+2025-04-13,codebuff,Codebuff,,0,,source_null
+2025-04-13,coderabbit,CodeRabbit,85,,,reported
+2025-04-13,codex,OpenAI Codex,6,,,reported
+2025-04-13,crush,Crush,,0,,source_null
+2025-04-13,cursor,Cursor,19,,31,reported
+2025-04-13,devin,Devin,1077,4263,,reported
+2025-04-13,factory-droid,Factory Droid,8,1,,reported
+2025-04-13,gemini-cli,Gemini CLI,,53,,source_null
+2025-04-13,github-copilot,GitHub Copilot,0,0,,reported
+2025-04-13,goose,Goose,,0,,source_null
+2025-04-13,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-04-13,jules,Jules,0,31,,reported
+2025-04-13,kilo-code,Kilo Code,0,0,,reported
+2025-04-13,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-04-13,kiro,Kiro,,0,,source_null
+2025-04-13,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-04-13,muse-code,Muse Code,,0,,source_null
+2025-04-13,opencode,OpenCode,,0,,source_null
+2025-04-13,openhands,OpenHands,,1893,,source_null
+2025-04-13,qwen-code,Qwen Code,,28,,source_null
+2025-04-13,replit-agent,Replit Agent,,103236,,source_null
+2025-04-13,roo-code,Roo Code,,0,,source_null
+2025-04-13,vercel-agent,Vercel Agent,0,,,reported
+2025-04-13,warp,Warp,,0,,source_null
+2025-04-20,aider,Aider,,10105,,source_null
+2025-04-20,amazon-q-developer,Amazon Q Developer,0,,,reported
+2025-04-20,amp,Amp,,0,,source_null
+2025-04-20,antigravity,Google Antigravity,,0,,source_null
+2025-04-20,claude-code,Claude Code,260,4103,,reported
+2025-04-20,cline,Cline,,0,,source_null
+2025-04-20,codebuff,Codebuff,,13,,source_null
+2025-04-20,coderabbit,CodeRabbit,73,,,reported
+2025-04-20,codex,OpenAI Codex,15,,,reported
+2025-04-20,crush,Crush,,1,,source_null
+2025-04-20,cursor,Cursor,18,,30,reported
+2025-04-20,devin,Devin,1096,4476,,reported
+2025-04-20,factory-droid,Factory Droid,5,0,,reported
+2025-04-20,gemini-cli,Gemini CLI,,59,,source_null
+2025-04-20,github-copilot,GitHub Copilot,10,0,,reported
+2025-04-20,goose,Goose,,0,,source_null
+2025-04-20,jetbrains-junie,JetBrains Junie,,3,,source_null
+2025-04-20,jules,Jules,0,39,,reported
+2025-04-20,kilo-code,Kilo Code,0,0,,reported
+2025-04-20,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-04-20,kiro,Kiro,,0,,source_null
+2025-04-20,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-04-20,muse-code,Muse Code,,0,,source_null
+2025-04-20,opencode,OpenCode,,0,,source_null
+2025-04-20,openhands,OpenHands,,3073,,source_null
+2025-04-20,qwen-code,Qwen Code,,28,,source_null
+2025-04-20,replit-agent,Replit Agent,,111629,,source_null
+2025-04-20,roo-code,Roo Code,,1,,source_null
+2025-04-20,vercel-agent,Vercel Agent,0,,,reported
+2025-04-20,warp,Warp,,0,,source_null
+2025-04-27,aider,Aider,,7492,,source_null
+2025-04-27,amazon-q-developer,Amazon Q Developer,0,,,reported
+2025-04-27,amp,Amp,,0,,source_null
+2025-04-27,antigravity,Google Antigravity,,0,,source_null
+2025-04-27,claude-code,Claude Code,236,3979,,reported
+2025-04-27,cline,Cline,,423,,source_null
+2025-04-27,codebuff,Codebuff,,43,,source_null
+2025-04-27,coderabbit,CodeRabbit,120,,,reported
+2025-04-27,codex,OpenAI Codex,18,,,reported
+2025-04-27,crush,Crush,,0,,source_null
+2025-04-27,cursor,Cursor,25,,61,reported
+2025-04-27,devin,Devin,953,2611,,reported
+2025-04-27,factory-droid,Factory Droid,9,0,,reported
+2025-04-27,gemini-cli,Gemini CLI,,44,,source_null
+2025-04-27,github-copilot,GitHub Copilot,1,0,,reported
+2025-04-27,goose,Goose,,0,,source_null
+2025-04-27,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-04-27,jules,Jules,0,80,,reported
+2025-04-27,kilo-code,Kilo Code,0,0,,reported
+2025-04-27,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-04-27,kiro,Kiro,,0,,source_null
+2025-04-27,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-04-27,muse-code,Muse Code,,0,,source_null
+2025-04-27,opencode,OpenCode,,437,,source_null
+2025-04-27,openhands,OpenHands,,2916,,source_null
+2025-04-27,qwen-code,Qwen Code,,15,,source_null
+2025-04-27,replit-agent,Replit Agent,,131518,,source_null
+2025-04-27,roo-code,Roo Code,,88,,source_null
+2025-04-27,vercel-agent,Vercel Agent,0,,,reported
+2025-04-27,warp,Warp,,0,,source_null
+2025-05-04,aider,Aider,,7994,,source_null
+2025-05-04,amazon-q-developer,Amazon Q Developer,11,,,reported
+2025-05-04,amp,Amp,,0,,source_null
+2025-05-04,antigravity,Google Antigravity,,0,,source_null
+2025-05-04,claude-code,Claude Code,302,3560,,reported
+2025-05-04,cline,Cline,,420,,source_null
+2025-05-04,codebuff,Codebuff,,83,,source_null
+2025-05-04,coderabbit,CodeRabbit,155,,,reported
+2025-05-04,codex,OpenAI Codex,1,,,reported
+2025-05-04,crush,Crush,,0,,source_null
+2025-05-04,cursor,Cursor,30,,97,reported
+2025-05-04,devin,Devin,1298,3960,,reported
+2025-05-04,factory-droid,Factory Droid,5,0,,reported
+2025-05-04,gemini-cli,Gemini CLI,,59,,source_null
+2025-05-04,github-copilot,GitHub Copilot,16,20,,reported
+2025-05-04,goose,Goose,,0,,source_null
+2025-05-04,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-05-04,jules,Jules,0,147,,reported
+2025-05-04,kilo-code,Kilo Code,0,0,,reported
+2025-05-04,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-05-04,kiro,Kiro,,0,,source_null
+2025-05-04,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-05-04,muse-code,Muse Code,,0,,source_null
+2025-05-04,opencode,OpenCode,,7,,source_null
+2025-05-04,openhands,OpenHands,,2543,,source_null
+2025-05-04,qwen-code,Qwen Code,,18,,source_null
+2025-05-04,replit-agent,Replit Agent,,119604,,source_null
+2025-05-04,roo-code,Roo Code,,0,,source_null
+2025-05-04,vercel-agent,Vercel Agent,0,,,reported
+2025-05-04,warp,Warp,,0,,source_null
+2025-05-11,aider,Aider,,12930,,source_null
+2025-05-11,amazon-q-developer,Amazon Q Developer,125,,,reported
+2025-05-11,amp,Amp,,0,,source_null
+2025-05-11,antigravity,Google Antigravity,,0,,source_null
+2025-05-11,claude-code,Claude Code,374,4729,,reported
+2025-05-11,cline,Cline,,622,,source_null
+2025-05-11,codebuff,Codebuff,,42,,source_null
+2025-05-11,coderabbit,CodeRabbit,141,,,reported
+2025-05-11,codex,OpenAI Codex,8,,,reported
+2025-05-11,crush,Crush,,0,,source_null
+2025-05-11,cursor,Cursor,44,,87,reported
+2025-05-11,devin,Devin,1232,4681,,reported
+2025-05-11,factory-droid,Factory Droid,6,0,,reported
+2025-05-11,gemini-cli,Gemini CLI,,76,,source_null
+2025-05-11,github-copilot,GitHub Copilot,35,16,,reported
+2025-05-11,goose,Goose,,0,,source_null
+2025-05-11,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-05-11,jules,Jules,0,111,,reported
+2025-05-11,kilo-code,Kilo Code,0,0,,reported
+2025-05-11,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-05-11,kiro,Kiro,,0,,source_null
+2025-05-11,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-05-11,muse-code,Muse Code,,0,,source_null
+2025-05-11,opencode,OpenCode,,0,,source_null
+2025-05-11,openhands,OpenHands,,4044,,source_null
+2025-05-11,qwen-code,Qwen Code,,49,,source_null
+2025-05-11,replit-agent,Replit Agent,,127670,,source_null
+2025-05-11,roo-code,Roo Code,,0,,source_null
+2025-05-11,vercel-agent,Vercel Agent,0,,,reported
+2025-05-11,warp,Warp,,0,,source_null
+2025-05-18,aider,Aider,,5712,,source_null
+2025-05-18,amazon-q-developer,Amazon Q Developer,102,,,reported
+2025-05-18,amp,Amp,,0,,source_null
+2025-05-18,antigravity,Google Antigravity,,0,,source_null
+2025-05-18,claude-code,Claude Code,492,5216,,reported
+2025-05-18,cline,Cline,,891,,source_null
+2025-05-18,codebuff,Codebuff,,13,,source_null
+2025-05-18,coderabbit,CodeRabbit,192,,,reported
+2025-05-18,codex,OpenAI Codex,12235,,,reported
+2025-05-18,crush,Crush,,0,,source_null
+2025-05-18,cursor,Cursor,38,,104,reported
+2025-05-18,devin,Devin,1532,5008,,reported
+2025-05-18,factory-droid,Factory Droid,5,2,,reported
+2025-05-18,gemini-cli,Gemini CLI,,69,,source_null
+2025-05-18,github-copilot,GitHub Copilot,43,49,,reported
+2025-05-18,goose,Goose,,0,,source_null
+2025-05-18,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-05-18,jules,Jules,2,35,,reported
+2025-05-18,kilo-code,Kilo Code,0,0,,reported
+2025-05-18,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-05-18,kiro,Kiro,,1,,source_null
+2025-05-18,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-05-18,muse-code,Muse Code,,0,,source_null
+2025-05-18,opencode,OpenCode,,0,,source_null
+2025-05-18,openhands,OpenHands,,5191,,source_null
+2025-05-18,qwen-code,Qwen Code,,36,,source_null
+2025-05-18,replit-agent,Replit Agent,,150927,,source_null
+2025-05-18,roo-code,Roo Code,,0,,source_null
+2025-05-18,vercel-agent,Vercel Agent,0,,,reported
+2025-05-18,warp,Warp,,6,,source_null
+2025-05-25,aider,Aider,,6698,,source_null
+2025-05-25,amazon-q-developer,Amazon Q Developer,85,,,reported
+2025-05-25,amp,Amp,,0,,source_null
+2025-05-25,antigravity,Google Antigravity,,0,,source_null
+2025-05-25,claude-code,Claude Code,1405,11949,,reported
+2025-05-25,cline,Cline,,1021,,source_null
+2025-05-25,codebuff,Codebuff,,39,,source_null
+2025-05-25,coderabbit,CodeRabbit,181,,,reported
+2025-05-25,codex,OpenAI Codex,31272,,,reported
+2025-05-25,crush,Crush,,0,,source_null
+2025-05-25,cursor,Cursor,48,,204,reported
+2025-05-25,devin,Devin,1166,5543,,reported
+2025-05-25,factory-droid,Factory Droid,8,2,,reported
+2025-05-25,gemini-cli,Gemini CLI,,143,,source_null
+2025-05-25,github-copilot,GitHub Copilot,2657,3820,,reported
+2025-05-25,goose,Goose,,0,,source_null
+2025-05-25,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-05-25,jules,Jules,9,12897,,reported
+2025-05-25,kilo-code,Kilo Code,0,0,,reported
+2025-05-25,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-05-25,kiro,Kiro,,0,,source_null
+2025-05-25,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-05-25,muse-code,Muse Code,,0,,source_null
+2025-05-25,opencode,OpenCode,,1,,source_null
+2025-05-25,openhands,OpenHands,,3339,,source_null
+2025-05-25,qwen-code,Qwen Code,,55,,source_null
+2025-05-25,replit-agent,Replit Agent,,125397,,source_null
+2025-05-25,roo-code,Roo Code,,2,,source_null
+2025-05-25,vercel-agent,Vercel Agent,0,,,reported
+2025-05-25,warp,Warp,,0,,source_null
+2025-06-01,aider,Aider,,6279,,source_null
+2025-06-01,amazon-q-developer,Amazon Q Developer,82,,,reported
+2025-06-01,amp,Amp,,0,,source_null
+2025-06-01,antigravity,Google Antigravity,,0,,source_null
+2025-06-01,claude-code,Claude Code,2787,22126,,reported
+2025-06-01,cline,Cline,,1252,,source_null
+2025-06-01,codebuff,Codebuff,,65,,source_null
+2025-06-01,coderabbit,CodeRabbit,240,,,reported
+2025-06-01,codex,OpenAI Codex,20559,,,reported
+2025-06-01,crush,Crush,,0,,source_null
+2025-06-01,cursor,Cursor,65,,227,reported
+2025-06-01,devin,Devin,1086,2663,,reported
+2025-06-01,factory-droid,Factory Droid,71,0,,reported
+2025-06-01,gemini-cli,Gemini CLI,,171,,source_null
+2025-06-01,github-copilot,GitHub Copilot,2695,5505,,reported
+2025-06-01,goose,Goose,,0,,source_null
+2025-06-01,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-06-01,jules,Jules,14,15649,,reported
+2025-06-01,kilo-code,Kilo Code,0,0,,reported
+2025-06-01,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-06-01,kiro,Kiro,,0,,source_null
+2025-06-01,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-06-01,muse-code,Muse Code,,0,,source_null
+2025-06-01,opencode,OpenCode,,6804,,source_null
+2025-06-01,openhands,OpenHands,,1757,,source_null
+2025-06-01,qwen-code,Qwen Code,,5,,source_null
+2025-06-01,replit-agent,Replit Agent,,124507,,source_null
+2025-06-01,roo-code,Roo Code,,0,,source_null
+2025-06-01,vercel-agent,Vercel Agent,0,,,reported
+2025-06-01,warp,Warp,,0,,source_null
+2025-06-08,aider,Aider,,4937,,source_null
+2025-06-08,amazon-q-developer,Amazon Q Developer,166,,,reported
+2025-06-08,amp,Amp,,10,,source_null
+2025-06-08,antigravity,Google Antigravity,,0,,source_null
+2025-06-08,claude-code,Claude Code,3593,32104,,reported
+2025-06-08,cline,Cline,,390,,source_null
+2025-06-08,codebuff,Codebuff,,146,,source_null
+2025-06-08,coderabbit,CodeRabbit,208,,,reported
+2025-06-08,codex,OpenAI Codex,109998,,,reported
+2025-06-08,crush,Crush,,0,,source_null
+2025-06-08,cursor,Cursor,76,,896,reported
+2025-06-08,devin,Devin,928,2131,,reported
+2025-06-08,factory-droid,Factory Droid,55,1,,reported
+2025-06-08,gemini-cli,Gemini CLI,,482,,source_null
+2025-06-08,github-copilot,GitHub Copilot,2786,7751,,reported
+2025-06-08,goose,Goose,,0,,source_null
+2025-06-08,jetbrains-junie,JetBrains Junie,,5,,source_null
+2025-06-08,jules,Jules,7,18451,,reported
+2025-06-08,kilo-code,Kilo Code,0,56,,reported
+2025-06-08,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-06-08,kiro,Kiro,,0,,source_null
+2025-06-08,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-06-08,muse-code,Muse Code,,0,,source_null
+2025-06-08,opencode,OpenCode,,2670,,source_null
+2025-06-08,openhands,OpenHands,,2617,,source_null
+2025-06-08,qwen-code,Qwen Code,,0,,source_null
+2025-06-08,replit-agent,Replit Agent,,131013,,source_null
+2025-06-08,roo-code,Roo Code,,0,,source_null
+2025-06-08,vercel-agent,Vercel Agent,0,,,reported
+2025-06-08,warp,Warp,,0,,source_null
+2025-06-15,aider,Aider,,4688,,source_null
+2025-06-15,amazon-q-developer,Amazon Q Developer,48,,,reported
+2025-06-15,amp,Amp,,0,,source_null
+2025-06-15,antigravity,Google Antigravity,,0,,source_null
+2025-06-15,claude-code,Claude Code,4887,54817,,reported
+2025-06-15,cline,Cline,,394,,source_null
+2025-06-15,codebuff,Codebuff,,85,,source_null
+2025-06-15,coderabbit,CodeRabbit,276,,,reported
+2025-06-15,codex,OpenAI Codex,105433,,,reported
+2025-06-15,crush,Crush,,0,,source_null
+2025-06-15,cursor,Cursor,97,,3124,reported
+2025-06-15,devin,Devin,893,2297,,reported
+2025-06-15,factory-droid,Factory Droid,27,0,,reported
+2025-06-15,gemini-cli,Gemini CLI,,786,,source_null
+2025-06-15,github-copilot,GitHub Copilot,3491,6980,,reported
+2025-06-15,goose,Goose,,0,,source_null
+2025-06-15,jetbrains-junie,JetBrains Junie,,3,,source_null
+2025-06-15,jules,Jules,15,15367,,reported
+2025-06-15,kilo-code,Kilo Code,0,84,,reported
+2025-06-15,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-06-15,kiro,Kiro,,0,,source_null
+2025-06-15,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-06-15,muse-code,Muse Code,,0,,source_null
+2025-06-15,opencode,OpenCode,,9099,,source_null
+2025-06-15,openhands,OpenHands,,1452,,source_null
+2025-06-15,qwen-code,Qwen Code,,9,,source_null
+2025-06-15,replit-agent,Replit Agent,,144151,,source_null
+2025-06-15,roo-code,Roo Code,,81,,source_null
+2025-06-15,vercel-agent,Vercel Agent,0,,,reported
+2025-06-15,warp,Warp,,0,,source_null
+2025-06-22,aider,Aider,,4546,,source_null
+2025-06-22,amazon-q-developer,Amazon Q Developer,59,,,reported
+2025-06-22,amp,Amp,,8,,source_null
+2025-06-22,antigravity,Google Antigravity,,0,,source_null
+2025-06-22,claude-code,Claude Code,5912,74703,,reported
+2025-06-22,cline,Cline,,320,,source_null
+2025-06-22,codebuff,Codebuff,,96,,source_null
+2025-06-22,coderabbit,CodeRabbit,241,,,reported
+2025-06-22,codex,OpenAI Codex,92953,,,reported
+2025-06-22,crush,Crush,,41,,source_null
+2025-06-22,cursor,Cursor,125,,3503,reported
+2025-06-22,devin,Devin,1078,2361,,reported
+2025-06-22,factory-droid,Factory Droid,42,0,,reported
+2025-06-22,gemini-cli,Gemini CLI,,1086,,source_null
+2025-06-22,github-copilot,GitHub Copilot,2711,5821,,reported
+2025-06-22,goose,Goose,,0,,source_null
+2025-06-22,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-06-22,jules,Jules,54,14225,,reported
+2025-06-22,kilo-code,Kilo Code,0,168,,reported
+2025-06-22,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-06-22,kiro,Kiro,,0,,source_null
+2025-06-22,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-06-22,muse-code,Muse Code,,0,,source_null
+2025-06-22,opencode,OpenCode,,3858,,source_null
+2025-06-22,openhands,OpenHands,,2781,,source_null
+2025-06-22,qwen-code,Qwen Code,,18,,source_null
+2025-06-22,replit-agent,Replit Agent,,133976,,source_null
+2025-06-22,roo-code,Roo Code,,0,,source_null
+2025-06-22,vercel-agent,Vercel Agent,0,,,reported
+2025-06-22,warp,Warp,,0,,source_null
+2025-06-29,aider,Aider,,4462,,source_null
+2025-06-29,amazon-q-developer,Amazon Q Developer,83,,,reported
+2025-06-29,amp,Amp,,2,,source_null
+2025-06-29,antigravity,Google Antigravity,,0,,source_null
+2025-06-29,claude-code,Claude Code,6839,88009,,reported
+2025-06-29,cline,Cline,,1007,,source_null
+2025-06-29,codebuff,Codebuff,,121,,source_null
+2025-06-29,coderabbit,CodeRabbit,214,,,reported
+2025-06-29,codex,OpenAI Codex,79557,,,reported
+2025-06-29,crush,Crush,,0,,source_null
+2025-06-29,cursor,Cursor,213,,3369,reported
+2025-06-29,devin,Devin,875,3197,,reported
+2025-06-29,factory-droid,Factory Droid,52,1,,reported
+2025-06-29,gemini-cli,Gemini CLI,,804,,source_null
+2025-06-29,github-copilot,GitHub Copilot,3534,5852,,reported
+2025-06-29,goose,Goose,,0,,source_null
+2025-06-29,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-06-29,jules,Jules,163,10793,,reported
+2025-06-29,kilo-code,Kilo Code,0,84,,reported
+2025-06-29,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-06-29,kiro,Kiro,,0,,source_null
+2025-06-29,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-06-29,muse-code,Muse Code,,0,,source_null
+2025-06-29,opencode,OpenCode,,2192,,source_null
+2025-06-29,openhands,OpenHands,,3416,,source_null
+2025-06-29,qwen-code,Qwen Code,,23,,source_null
+2025-06-29,replit-agent,Replit Agent,,131411,,source_null
+2025-06-29,roo-code,Roo Code,,0,,source_null
+2025-06-29,vercel-agent,Vercel Agent,0,,,reported
+2025-06-29,warp,Warp,,0,,source_null
+2025-07-06,aider,Aider,,3700,,source_null
+2025-07-06,amazon-q-developer,Amazon Q Developer,60,,,reported
+2025-07-06,amp,Amp,,69,,source_null
+2025-07-06,antigravity,Google Antigravity,,0,,source_null
+2025-07-06,claude-code,Claude Code,6526,88932,,reported
+2025-07-06,cline,Cline,,744,,source_null
+2025-07-06,codebuff,Codebuff,,37,,source_null
+2025-07-06,coderabbit,CodeRabbit,325,,,reported
+2025-07-06,codex,OpenAI Codex,67591,,,reported
+2025-07-06,crush,Crush,,41,,source_null
+2025-07-06,cursor,Cursor,1692,,9936,reported
+2025-07-06,devin,Devin,741,3366,,reported
+2025-07-06,factory-droid,Factory Droid,1,0,,reported
+2025-07-06,gemini-cli,Gemini CLI,,1325,,source_null
+2025-07-06,github-copilot,GitHub Copilot,6103,9435,,reported
+2025-07-06,goose,Goose,,0,,source_null
+2025-07-06,jetbrains-junie,JetBrains Junie,,1,,source_null
+2025-07-06,jules,Jules,310,10347,,reported
+2025-07-06,kilo-code,Kilo Code,0,0,,reported
+2025-07-06,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-07-06,kiro,Kiro,,0,,source_null
+2025-07-06,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-07-06,muse-code,Muse Code,,0,,source_null
+2025-07-06,opencode,OpenCode,,630,,source_null
+2025-07-06,openhands,OpenHands,,1433,,source_null
+2025-07-06,qwen-code,Qwen Code,,26,,source_null
+2025-07-06,replit-agent,Replit Agent,,104120,,source_null
+2025-07-06,roo-code,Roo Code,,80,,source_null
+2025-07-06,vercel-agent,Vercel Agent,0,,,reported
+2025-07-06,warp,Warp,,1,,source_null
+2025-07-13,aider,Aider,,3010,,source_null
+2025-07-13,amazon-q-developer,Amazon Q Developer,52,,,reported
+2025-07-13,amp,Amp,,452,,source_null
+2025-07-13,antigravity,Google Antigravity,,0,,source_null
+2025-07-13,claude-code,Claude Code,7259,102330,,reported
+2025-07-13,cline,Cline,,122,,source_null
+2025-07-13,codebuff,Codebuff,,279,,source_null
+2025-07-13,coderabbit,CodeRabbit,471,,,reported
+2025-07-13,codex,OpenAI Codex,60749,,,reported
+2025-07-13,crush,Crush,,0,,source_null
+2025-07-13,cursor,Cursor,3237,,10476,reported
+2025-07-13,devin,Devin,696,3831,,reported
+2025-07-13,factory-droid,Factory Droid,28,0,,reported
+2025-07-13,gemini-cli,Gemini CLI,,1893,,source_null
+2025-07-13,github-copilot,GitHub Copilot,7793,11470,,reported
+2025-07-13,goose,Goose,,0,,source_null
+2025-07-13,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-07-13,jules,Jules,328,10231,,reported
+2025-07-13,kilo-code,Kilo Code,0,28,,reported
+2025-07-13,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-07-13,kiro,Kiro,,0,,source_null
+2025-07-13,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-07-13,muse-code,Muse Code,,0,,source_null
+2025-07-13,opencode,OpenCode,,1397,,source_null
+2025-07-13,openhands,OpenHands,,1936,,source_null
+2025-07-13,qwen-code,Qwen Code,,3,,source_null
+2025-07-13,replit-agent,Replit Agent,,109335,,source_null
+2025-07-13,roo-code,Roo Code,,0,,source_null
+2025-07-13,vercel-agent,Vercel Agent,0,,,reported
+2025-07-13,warp,Warp,,0,,source_null
+2025-07-20,aider,Aider,,3074,,source_null
+2025-07-20,amazon-q-developer,Amazon Q Developer,174,,,reported
+2025-07-20,amp,Amp,,515,,source_null
+2025-07-20,antigravity,Google Antigravity,,0,,source_null
+2025-07-20,claude-code,Claude Code,8009,104225,,reported
+2025-07-20,cline,Cline,,122,,source_null
+2025-07-20,codebuff,Codebuff,,144,,source_null
+2025-07-20,coderabbit,CodeRabbit,428,,,reported
+2025-07-20,codex,OpenAI Codex,58066,,,reported
+2025-07-20,crush,Crush,,82,,source_null
+2025-07-20,cursor,Cursor,3381,,12128,reported
+2025-07-20,devin,Devin,844,2385,,reported
+2025-07-20,factory-droid,Factory Droid,3,1,,reported
+2025-07-20,gemini-cli,Gemini CLI,,3089,,source_null
+2025-07-20,github-copilot,GitHub Copilot,9589,20062,,reported
+2025-07-20,goose,Goose,,0,,source_null
+2025-07-20,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-07-20,jules,Jules,312,9695,,reported
+2025-07-20,kilo-code,Kilo Code,0,0,,reported
+2025-07-20,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-07-20,kiro,Kiro,,2,,source_null
+2025-07-20,mistral-vibe-code,Mistral Vibe Code,,1,,source_null
+2025-07-20,muse-code,Muse Code,,0,,source_null
+2025-07-20,opencode,OpenCode,,1509,,source_null
+2025-07-20,openhands,OpenHands,,2326,,source_null
+2025-07-20,qwen-code,Qwen Code,,0,,source_null
+2025-07-20,replit-agent,Replit Agent,,119131,,source_null
+2025-07-20,roo-code,Roo Code,,826,,source_null
+2025-07-20,vercel-agent,Vercel Agent,0,,,reported
+2025-07-20,warp,Warp,,0,,source_null
+2025-07-27,aider,Aider,,2432,,source_null
+2025-07-27,amazon-q-developer,Amazon Q Developer,59,,,reported
+2025-07-27,amp,Amp,,271,,source_null
+2025-07-27,antigravity,Google Antigravity,,0,,source_null
+2025-07-27,claude-code,Claude Code,8800,119361,,reported
+2025-07-27,cline,Cline,,61,,source_null
+2025-07-27,codebuff,Codebuff,,48,,source_null
+2025-07-27,coderabbit,CodeRabbit,206,,,reported
+2025-07-27,codex,OpenAI Codex,59705,,,reported
+2025-07-27,crush,Crush,,42,,source_null
+2025-07-27,cursor,Cursor,3218,,17019,reported
+2025-07-27,devin,Devin,981,3323,,reported
+2025-07-27,factory-droid,Factory Droid,2,0,,reported
+2025-07-27,gemini-cli,Gemini CLI,,3888,,source_null
+2025-07-27,github-copilot,GitHub Copilot,9764,17098,,reported
+2025-07-27,goose,Goose,,0,,source_null
+2025-07-27,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-07-27,jules,Jules,726,8875,,reported
+2025-07-27,kilo-code,Kilo Code,0,0,,reported
+2025-07-27,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-07-27,kiro,Kiro,,0,,source_null
+2025-07-27,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-07-27,muse-code,Muse Code,,0,,source_null
+2025-07-27,opencode,OpenCode,,754,,source_null
+2025-07-27,openhands,OpenHands,,1764,,source_null
+2025-07-27,qwen-code,Qwen Code,,4,,source_null
+2025-07-27,replit-agent,Replit Agent,,134885,,source_null
+2025-07-27,roo-code,Roo Code,,1455,,source_null
+2025-07-27,vercel-agent,Vercel Agent,0,,,reported
+2025-07-27,warp,Warp,,2,,source_null
+2025-08-03,aider,Aider,,2661,,source_null
+2025-08-03,amazon-q-developer,Amazon Q Developer,32,,,reported
+2025-08-03,amp,Amp,,555,,source_null
+2025-08-03,antigravity,Google Antigravity,,0,,source_null
+2025-08-03,claude-code,Claude Code,8974,131456,,reported
+2025-08-03,cline,Cline,,0,,source_null
+2025-08-03,codebuff,Codebuff,,96,,source_null
+2025-08-03,coderabbit,CodeRabbit,188,,,reported
+2025-08-03,codex,OpenAI Codex,59573,,,reported
+2025-08-03,crush,Crush,,166,,source_null
+2025-08-03,cursor,Cursor,12875,,18217,reported
+2025-08-03,devin,Devin,1270,2896,,reported
+2025-08-03,factory-droid,Factory Droid,13,0,,reported
+2025-08-03,gemini-cli,Gemini CLI,,3043,,source_null
+2025-08-03,github-copilot,GitHub Copilot,10747,19415,,reported
+2025-08-03,goose,Goose,,0,,source_null
+2025-08-03,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-08-03,jules,Jules,683,8597,,reported
+2025-08-03,kilo-code,Kilo Code,0,0,,reported
+2025-08-03,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-08-03,kiro,Kiro,,3,,source_null
+2025-08-03,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-08-03,muse-code,Muse Code,,0,,source_null
+2025-08-03,opencode,OpenCode,,951,,source_null
+2025-08-03,openhands,OpenHands,,2705,,source_null
+2025-08-03,qwen-code,Qwen Code,,0,,source_null
+2025-08-03,replit-agent,Replit Agent,,132070,,source_null
+2025-08-03,roo-code,Roo Code,,1966,,source_null
+2025-08-03,vercel-agent,Vercel Agent,0,,,reported
+2025-08-03,warp,Warp,,0,,source_null
+2025-08-10,aider,Aider,,3081,,source_null
+2025-08-10,amazon-q-developer,Amazon Q Developer,47,,,reported
+2025-08-10,amp,Amp,,520,,source_null
+2025-08-10,antigravity,Google Antigravity,,0,,source_null
+2025-08-10,claude-code,Claude Code,8252,131342,,reported
+2025-08-10,cline,Cline,,0,,source_null
+2025-08-10,codebuff,Codebuff,,61,,source_null
+2025-08-10,coderabbit,CodeRabbit,188,,,reported
+2025-08-10,codex,OpenAI Codex,76243,,,reported
+2025-08-10,crush,Crush,,134,,source_null
+2025-08-10,cursor,Cursor,16307,,20895,reported
+2025-08-10,devin,Devin,1392,2843,,reported
+2025-08-10,factory-droid,Factory Droid,7,0,,reported
+2025-08-10,gemini-cli,Gemini CLI,,4147,,source_null
+2025-08-10,github-copilot,GitHub Copilot,13048,23061,,reported
+2025-08-10,goose,Goose,,0,,source_null
+2025-08-10,jetbrains-junie,JetBrains Junie,,1,,source_null
+2025-08-10,jules,Jules,2448,12276,,reported
+2025-08-10,kilo-code,Kilo Code,0,0,,reported
+2025-08-10,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-08-10,kiro,Kiro,,6,,source_null
+2025-08-10,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-08-10,muse-code,Muse Code,,0,,source_null
+2025-08-10,opencode,OpenCode,,2333,,source_null
+2025-08-10,openhands,OpenHands,,2400,,source_null
+2025-08-10,qwen-code,Qwen Code,,319,,source_null
+2025-08-10,replit-agent,Replit Agent,,135594,,source_null
+2025-08-10,roo-code,Roo Code,,1118,,source_null
+2025-08-10,vercel-agent,Vercel Agent,0,,,reported
+2025-08-10,warp,Warp,,0,,source_null
+2025-08-17,aider,Aider,,4903,,source_null
+2025-08-17,amazon-q-developer,Amazon Q Developer,37,,,reported
+2025-08-17,amp,Amp,,516,,source_null
+2025-08-17,antigravity,Google Antigravity,,0,,source_null
+2025-08-17,claude-code,Claude Code,8635,143452,,reported
+2025-08-17,cline,Cline,,6,,source_null
+2025-08-17,codebuff,Codebuff,,313,,source_null
+2025-08-17,coderabbit,CodeRabbit,166,,,reported
+2025-08-17,codex,OpenAI Codex,93569,,,reported
+2025-08-17,crush,Crush,,76,,source_null
+2025-08-17,cursor,Cursor,15482,,25961,reported
+2025-08-17,devin,Devin,994,2423,,reported
+2025-08-17,factory-droid,Factory Droid,3,0,,reported
+2025-08-17,gemini-cli,Gemini CLI,,4639,,source_null
+2025-08-17,github-copilot,GitHub Copilot,13078,24884,,reported
+2025-08-17,goose,Goose,,0,,source_null
+2025-08-17,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-08-17,jules,Jules,4093,18060,,reported
+2025-08-17,kilo-code,Kilo Code,0,0,,reported
+2025-08-17,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-08-17,kiro,Kiro,,0,,source_null
+2025-08-17,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-08-17,muse-code,Muse Code,,0,,source_null
+2025-08-17,opencode,OpenCode,,1901,,source_null
+2025-08-17,openhands,OpenHands,,2729,,source_null
+2025-08-17,qwen-code,Qwen Code,,332,,source_null
+2025-08-17,replit-agent,Replit Agent,,133980,,source_null
+2025-08-17,roo-code,Roo Code,,1206,,source_null
+2025-08-17,vercel-agent,Vercel Agent,0,,,reported
+2025-08-17,warp,Warp,,0,,source_null
+2025-08-24,aider,Aider,,2842,,source_null
+2025-08-24,amazon-q-developer,Amazon Q Developer,25,,,reported
+2025-08-24,amp,Amp,,353,,source_null
+2025-08-24,antigravity,Google Antigravity,,0,,source_null
+2025-08-24,claude-code,Claude Code,8845,144168,,reported
+2025-08-24,cline,Cline,,66,,source_null
+2025-08-24,codebuff,Codebuff,,133,,source_null
+2025-08-24,coderabbit,CodeRabbit,163,,,reported
+2025-08-24,codex,OpenAI Codex,95572,,,reported
+2025-08-24,crush,Crush,,73,,source_null
+2025-08-24,cursor,Cursor,15567,,21739,reported
+2025-08-24,devin,Devin,932,2620,,reported
+2025-08-24,factory-droid,Factory Droid,17,0,,reported
+2025-08-24,gemini-cli,Gemini CLI,,5395,,source_null
+2025-08-24,github-copilot,GitHub Copilot,18818,28863,,reported
+2025-08-24,goose,Goose,,0,,source_null
+2025-08-24,jetbrains-junie,JetBrains Junie,,2,,source_null
+2025-08-24,jules,Jules,3829,18492,,reported
+2025-08-24,kilo-code,Kilo Code,0,0,,reported
+2025-08-24,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-08-24,kiro,Kiro,,0,,source_null
+2025-08-24,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-08-24,muse-code,Muse Code,,0,,source_null
+2025-08-24,opencode,OpenCode,,447,,source_null
+2025-08-24,openhands,OpenHands,,2518,,source_null
+2025-08-24,qwen-code,Qwen Code,,500,,source_null
+2025-08-24,replit-agent,Replit Agent,,130043,,source_null
+2025-08-24,roo-code,Roo Code,,1089,,source_null
+2025-08-24,vercel-agent,Vercel Agent,0,,,reported
+2025-08-24,warp,Warp,,0,,source_null
+2025-08-31,aider,Aider,,3178,,source_null
+2025-08-31,amazon-q-developer,Amazon Q Developer,27,,,reported
+2025-08-31,amp,Amp,,283,,source_null
+2025-08-31,antigravity,Google Antigravity,,0,,source_null
+2025-08-31,claude-code,Claude Code,8234,132096,,reported
+2025-08-31,cline,Cline,,26,,source_null
+2025-08-31,codebuff,Codebuff,,52,,source_null
+2025-08-31,coderabbit,CodeRabbit,223,,,reported
+2025-08-31,codex,OpenAI Codex,89728,,,reported
+2025-08-31,crush,Crush,,37,,source_null
+2025-08-31,cursor,Cursor,12611,,18550,reported
+2025-08-31,devin,Devin,839,1988,,reported
+2025-08-31,factory-droid,Factory Droid,5,0,,reported
+2025-08-31,gemini-cli,Gemini CLI,,5099,,source_null
+2025-08-31,github-copilot,GitHub Copilot,18460,29783,,reported
+2025-08-31,goose,Goose,,0,,source_null
+2025-08-31,jetbrains-junie,JetBrains Junie,,16,,source_null
+2025-08-31,jules,Jules,3365,17836,,reported
+2025-08-31,kilo-code,Kilo Code,0,0,,reported
+2025-08-31,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-08-31,kiro,Kiro,,6,,source_null
+2025-08-31,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-08-31,muse-code,Muse Code,,0,,source_null
+2025-08-31,opencode,OpenCode,,115,,source_null
+2025-08-31,openhands,OpenHands,,2719,,source_null
+2025-08-31,qwen-code,Qwen Code,,535,,source_null
+2025-08-31,replit-agent,Replit Agent,,137572,,source_null
+2025-08-31,roo-code,Roo Code,,563,,source_null
+2025-08-31,vercel-agent,Vercel Agent,0,,,reported
+2025-08-31,warp,Warp,,0,,source_null
+2025-09-07,aider,Aider,,2759,,source_null
+2025-09-07,amazon-q-developer,Amazon Q Developer,27,,,reported
+2025-09-07,amp,Amp,,251,,source_null
+2025-09-07,antigravity,Google Antigravity,,0,,source_null
+2025-09-07,claude-code,Claude Code,7705,130812,,reported
+2025-09-07,cline,Cline,,0,,source_null
+2025-09-07,codebuff,Codebuff,,48,,source_null
+2025-09-07,coderabbit,CodeRabbit,178,,,reported
+2025-09-07,codex,OpenAI Codex,82358,,,reported
+2025-09-07,crush,Crush,,52,,source_null
+2025-09-07,cursor,Cursor,10359,,15219,reported
+2025-09-07,devin,Devin,680,1395,,reported
+2025-09-07,factory-droid,Factory Droid,3,0,,reported
+2025-09-07,gemini-cli,Gemini CLI,,4113,,source_null
+2025-09-07,github-copilot,GitHub Copilot,18989,31969,,reported
+2025-09-07,goose,Goose,,0,,source_null
+2025-09-07,jetbrains-junie,JetBrains Junie,,12,,source_null
+2025-09-07,jules,Jules,2567,16146,,reported
+2025-09-07,kilo-code,Kilo Code,0,0,,reported
+2025-09-07,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-09-07,kiro,Kiro,,0,,source_null
+2025-09-07,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-09-07,muse-code,Muse Code,,0,,source_null
+2025-09-07,opencode,OpenCode,,80,,source_null
+2025-09-07,openhands,OpenHands,,1685,,source_null
+2025-09-07,qwen-code,Qwen Code,,437,,source_null
+2025-09-07,replit-agent,Replit Agent,,153424,,source_null
+2025-09-07,roo-code,Roo Code,,723,,source_null
+2025-09-07,vercel-agent,Vercel Agent,0,,,reported
+2025-09-07,warp,Warp,,8,,source_null
+2025-09-14,aider,Aider,,2774,,source_null
+2025-09-14,amazon-q-developer,Amazon Q Developer,27,,,reported
+2025-09-14,amp,Amp,,235,,source_null
+2025-09-14,antigravity,Google Antigravity,,0,,source_null
+2025-09-14,claude-code,Claude Code,8003,127435,,reported
+2025-09-14,cline,Cline,,0,,source_null
+2025-09-14,codebuff,Codebuff,,76,,source_null
+2025-09-14,coderabbit,CodeRabbit,208,,,reported
+2025-09-14,codex,OpenAI Codex,77800,,,reported
+2025-09-14,crush,Crush,,218,,source_null
+2025-09-14,cursor,Cursor,10708,,11969,reported
+2025-09-14,devin,Devin,854,1401,,reported
+2025-09-14,factory-droid,Factory Droid,6,41,,reported
+2025-09-14,gemini-cli,Gemini CLI,,4516,,source_null
+2025-09-14,github-copilot,GitHub Copilot,21331,33093,,reported
+2025-09-14,goose,Goose,,0,,source_null
+2025-09-14,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-09-14,jules,Jules,2629,13823,,reported
+2025-09-14,kilo-code,Kilo Code,0,0,,reported
+2025-09-14,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-09-14,kiro,Kiro,,2,,source_null
+2025-09-14,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-09-14,muse-code,Muse Code,,0,,source_null
+2025-09-14,opencode,OpenCode,,43,,source_null
+2025-09-14,openhands,OpenHands,,2670,,source_null
+2025-09-14,qwen-code,Qwen Code,,490,,source_null
+2025-09-14,replit-agent,Replit Agent,,178444,,source_null
+2025-09-14,roo-code,Roo Code,,765,,source_null
+2025-09-14,vercel-agent,Vercel Agent,0,,,reported
+2025-09-14,warp,Warp,,0,,source_null
+2025-09-21,aider,Aider,,2648,,source_null
+2025-09-21,amazon-q-developer,Amazon Q Developer,14,,,reported
+2025-09-21,amp,Amp,,539,,source_null
+2025-09-21,antigravity,Google Antigravity,,0,,source_null
+2025-09-21,claude-code,Claude Code,7212,133106,,reported
+2025-09-21,cline,Cline,,11,,source_null
+2025-09-21,codebuff,Codebuff,,49,,source_null
+2025-09-21,coderabbit,CodeRabbit,178,,,reported
+2025-09-21,codex,OpenAI Codex,85446,,,reported
+2025-09-21,crush,Crush,,131,,source_null
+2025-09-21,cursor,Cursor,11370,,10028,reported
+2025-09-21,devin,Devin,738,1476,,reported
+2025-09-21,factory-droid,Factory Droid,3,8,,reported
+2025-09-21,gemini-cli,Gemini CLI,,6434,,source_null
+2025-09-21,github-copilot,GitHub Copilot,21910,31761,,reported
+2025-09-21,goose,Goose,,0,,source_null
+2025-09-21,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-09-21,jules,Jules,3273,13374,,reported
+2025-09-21,kilo-code,Kilo Code,0,0,,reported
+2025-09-21,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-09-21,kiro,Kiro,,21,,source_null
+2025-09-21,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-09-21,muse-code,Muse Code,,0,,source_null
+2025-09-21,opencode,OpenCode,,30,,source_null
+2025-09-21,openhands,OpenHands,,1925,,source_null
+2025-09-21,qwen-code,Qwen Code,,315,,source_null
+2025-09-21,replit-agent,Replit Agent,,154728,,source_null
+2025-09-21,roo-code,Roo Code,,794,,source_null
+2025-09-21,vercel-agent,Vercel Agent,0,,,reported
+2025-09-21,warp,Warp,,0,,source_null
+2025-09-28,aider,Aider,,2815,,source_null
+2025-09-28,amazon-q-developer,Amazon Q Developer,6,,,reported
+2025-09-28,amp,Amp,,340,,source_null
+2025-09-28,antigravity,Google Antigravity,,0,,source_null
+2025-09-28,claude-code,Claude Code,6477,125060,,reported
+2025-09-28,cline,Cline,,0,,source_null
+2025-09-28,codebuff,Codebuff,,92,,source_null
+2025-09-28,coderabbit,CodeRabbit,215,,,reported
+2025-09-28,codex,OpenAI Codex,94811,,,reported
+2025-09-28,crush,Crush,,123,,source_null
+2025-09-28,cursor,Cursor,10680,,8993,reported
+2025-09-28,devin,Devin,977,1628,,reported
+2025-09-28,factory-droid,Factory Droid,6,178,,reported
+2025-09-28,gemini-cli,Gemini CLI,,4916,,source_null
+2025-09-28,github-copilot,GitHub Copilot,23294,34848,,reported
+2025-09-28,goose,Goose,,0,,source_null
+2025-09-28,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-09-28,jules,Jules,3453,16577,,reported
+2025-09-28,kilo-code,Kilo Code,0,0,,reported
+2025-09-28,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-09-28,kiro,Kiro,,2,,source_null
+2025-09-28,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-09-28,muse-code,Muse Code,,0,,source_null
+2025-09-28,opencode,OpenCode,,12,,source_null
+2025-09-28,openhands,OpenHands,,1902,,source_null
+2025-09-28,qwen-code,Qwen Code,,427,,source_null
+2025-09-28,replit-agent,Replit Agent,,161159,,source_null
+2025-09-28,roo-code,Roo Code,,739,,source_null
+2025-09-28,vercel-agent,Vercel Agent,0,,,reported
+2025-09-28,warp,Warp,,2,,source_null
+2025-10-05,aider,Aider,,2649,,source_null
+2025-10-05,amazon-q-developer,Amazon Q Developer,7,,,reported
+2025-10-05,amp,Amp,,236,,source_null
+2025-10-05,antigravity,Google Antigravity,,0,,source_null
+2025-10-05,claude-code,Claude Code,8548,177663,,reported
+2025-10-05,cline,Cline,,1,,source_null
+2025-10-05,codebuff,Codebuff,,55,,source_null
+2025-10-05,coderabbit,CodeRabbit,257,,,reported
+2025-10-05,codex,OpenAI Codex,98835,,,reported
+2025-10-05,crush,Crush,,122,,source_null
+2025-10-05,cursor,Cursor,13322,,9574,reported
+2025-10-05,devin,Devin,736,1669,,reported
+2025-10-05,factory-droid,Factory Droid,36,1693,,reported
+2025-10-05,gemini-cli,Gemini CLI,,3133,,source_null
+2025-10-05,github-copilot,GitHub Copilot,25355,49379,,reported
+2025-10-05,goose,Goose,,0,,source_null
+2025-10-05,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-10-05,jules,Jules,3522,14250,,reported
+2025-10-05,kilo-code,Kilo Code,0,0,,reported
+2025-10-05,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-10-05,kiro,Kiro,,2,,source_null
+2025-10-05,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-10-05,muse-code,Muse Code,,0,,source_null
+2025-10-05,opencode,OpenCode,,11,,source_null
+2025-10-05,openhands,OpenHands,,1766,,source_null
+2025-10-05,qwen-code,Qwen Code,,167,,source_null
+2025-10-05,replit-agent,Replit Agent,,145481,,source_null
+2025-10-05,roo-code,Roo Code,,408,,source_null
+2025-10-05,vercel-agent,Vercel Agent,0,,,reported
+2025-10-05,warp,Warp,,2,,source_null
+2025-10-12,aider,Aider,,1939,,source_null
+2025-10-12,amazon-q-developer,Amazon Q Developer,44,,,reported
+2025-10-12,amp,Amp,,204,,source_null
+2025-10-12,antigravity,Google Antigravity,,0,,source_null
+2025-10-12,claude-code,Claude Code,9314,193201,,reported
+2025-10-12,cline,Cline,,2,,source_null
+2025-10-12,codebuff,Codebuff,,143,,source_null
+2025-10-12,coderabbit,CodeRabbit,333,,,reported
+2025-10-12,codex,OpenAI Codex,98433,,,reported
+2025-10-12,crush,Crush,,95,,source_null
+2025-10-12,cursor,Cursor,18375,,12859,reported
+2025-10-12,devin,Devin,900,1906,,reported
+2025-10-12,factory-droid,Factory Droid,0,2385,,reported
+2025-10-12,gemini-cli,Gemini CLI,,5012,,source_null
+2025-10-12,github-copilot,GitHub Copilot,26900,53179,,reported
+2025-10-12,goose,Goose,,0,,source_null
+2025-10-12,jetbrains-junie,JetBrains Junie,,8,,source_null
+2025-10-12,jules,Jules,5049,13862,,reported
+2025-10-12,kilo-code,Kilo Code,0,0,,reported
+2025-10-12,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-10-12,kiro,Kiro,,3,,source_null
+2025-10-12,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-10-12,muse-code,Muse Code,,0,,source_null
+2025-10-12,opencode,OpenCode,,17,,source_null
+2025-10-12,openhands,OpenHands,,1548,,source_null
+2025-10-12,qwen-code,Qwen Code,,274,,source_null
+2025-10-12,replit-agent,Replit Agent,,146058,,source_null
+2025-10-12,roo-code,Roo Code,,55,,source_null
+2025-10-12,vercel-agent,Vercel Agent,0,,,reported
+2025-10-12,warp,Warp,,4,,source_null
+2025-10-19,aider,Aider,,1561,,source_null
+2025-10-19,amazon-q-developer,Amazon Q Developer,34,,,reported
+2025-10-19,amp,Amp,,1363,,source_null
+2025-10-19,antigravity,Google Antigravity,,0,,source_null
+2025-10-19,claude-code,Claude Code,10419,198163,,reported
+2025-10-19,cline,Cline,,42,,source_null
+2025-10-19,codebuff,Codebuff,,57,,source_null
+2025-10-19,coderabbit,CodeRabbit,305,,,reported
+2025-10-19,codex,OpenAI Codex,102521,,,reported
+2025-10-19,crush,Crush,,183,,source_null
+2025-10-19,cursor,Cursor,16774,,13487,reported
+2025-10-19,devin,Devin,1033,2059,,reported
+2025-10-19,factory-droid,Factory Droid,0,3596,,reported
+2025-10-19,gemini-cli,Gemini CLI,,5740,,source_null
+2025-10-19,github-copilot,GitHub Copilot,27810,55189,,reported
+2025-10-19,goose,Goose,,0,,source_null
+2025-10-19,jetbrains-junie,JetBrains Junie,,1,,source_null
+2025-10-19,jules,Jules,3425,12034,,reported
+2025-10-19,kilo-code,Kilo Code,0,1,,reported
+2025-10-19,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-10-19,kiro,Kiro,,2,,source_null
+2025-10-19,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-10-19,muse-code,Muse Code,,0,,source_null
+2025-10-19,opencode,OpenCode,,370,,source_null
+2025-10-19,openhands,OpenHands,,1496,,source_null
+2025-10-19,qwen-code,Qwen Code,,293,,source_null
+2025-10-19,replit-agent,Replit Agent,,142555,,source_null
+2025-10-19,roo-code,Roo Code,,56,,source_null
+2025-10-19,vercel-agent,Vercel Agent,1,,,reported
+2025-10-19,warp,Warp,,0,,source_null
+2025-10-26,aider,Aider,,3796,,source_null
+2025-10-26,amazon-q-developer,Amazon Q Developer,91,,,reported
+2025-10-26,amp,Amp,,2189,,source_null
+2025-10-26,antigravity,Google Antigravity,,0,,source_null
+2025-10-26,claude-code,Claude Code,21424,307604,,reported
+2025-10-26,cline,Cline,,4,,source_null
+2025-10-26,codebuff,Codebuff,,181,,source_null
+2025-10-26,coderabbit,CodeRabbit,263,,,reported
+2025-10-26,codex,OpenAI Codex,103821,,,reported
+2025-10-26,crush,Crush,,33,,source_null
+2025-10-26,cursor,Cursor,13619,,10330,reported
+2025-10-26,devin,Devin,1047,1881,,reported
+2025-10-26,factory-droid,Factory Droid,2,1702,,reported
+2025-10-26,gemini-cli,Gemini CLI,,5402,,source_null
+2025-10-26,github-copilot,GitHub Copilot,26860,58418,,reported
+2025-10-26,goose,Goose,,0,,source_null
+2025-10-26,jetbrains-junie,JetBrains Junie,,3,,source_null
+2025-10-26,jules,Jules,3244,11363,,reported
+2025-10-26,kilo-code,Kilo Code,0,0,,reported
+2025-10-26,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-10-26,kiro,Kiro,,5,,source_null
+2025-10-26,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-10-26,muse-code,Muse Code,,0,,source_null
+2025-10-26,opencode,OpenCode,,2192,,source_null
+2025-10-26,openhands,OpenHands,,1658,,source_null
+2025-10-26,qwen-code,Qwen Code,,449,,source_null
+2025-10-26,replit-agent,Replit Agent,,138403,,source_null
+2025-10-26,roo-code,Roo Code,,441,,source_null
+2025-10-26,vercel-agent,Vercel Agent,0,,,reported
+2025-10-26,warp,Warp,,1,,source_null
+2025-11-02,aider,Aider,,1824,,source_null
+2025-11-02,amazon-q-developer,Amazon Q Developer,26,,,reported
+2025-11-02,amp,Amp,,2113,,source_null
+2025-11-02,antigravity,Google Antigravity,,0,,source_null
+2025-11-02,claude-code,Claude Code,18056,301691,,reported
+2025-11-02,cline,Cline,,9,,source_null
+2025-11-02,codebuff,Codebuff,,3,,source_null
+2025-11-02,coderabbit,CodeRabbit,257,,,reported
+2025-11-02,codex,OpenAI Codex,94673,,,reported
+2025-11-02,crush,Crush,,230,,source_null
+2025-11-02,cursor,Cursor,9547,,9277,reported
+2025-11-02,devin,Devin,892,1993,,reported
+2025-11-02,factory-droid,Factory Droid,14,1844,,reported
+2025-11-02,gemini-cli,Gemini CLI,,4169,,source_null
+2025-11-02,github-copilot,GitHub Copilot,35060,73213,,reported
+2025-11-02,goose,Goose,,0,,source_null
+2025-11-02,jetbrains-junie,JetBrains Junie,,4,,source_null
+2025-11-02,jules,Jules,3387,11507,,reported
+2025-11-02,kilo-code,Kilo Code,0,2,,reported
+2025-11-02,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-11-02,kiro,Kiro,,15,,source_null
+2025-11-02,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-11-02,muse-code,Muse Code,,0,,source_null
+2025-11-02,opencode,OpenCode,,1456,,source_null
+2025-11-02,openhands,OpenHands,,2022,,source_null
+2025-11-02,qwen-code,Qwen Code,,639,,source_null
+2025-11-02,replit-agent,Replit Agent,,156697,,source_null
+2025-11-02,roo-code,Roo Code,,588,,source_null
+2025-11-02,vercel-agent,Vercel Agent,2,,,reported
+2025-11-02,warp,Warp,,2,,source_null
+2025-11-09,aider,Aider,,1769,,source_null
+2025-11-09,amazon-q-developer,Amazon Q Developer,27,,,reported
+2025-11-09,amp,Amp,,2661,,source_null
+2025-11-09,antigravity,Google Antigravity,,0,,source_null
+2025-11-09,claude-code,Claude Code,12225,395594,,reported
+2025-11-09,cline,Cline,,1,,source_null
+2025-11-09,codebuff,Codebuff,,22,,source_null
+2025-11-09,coderabbit,CodeRabbit,345,,,reported
+2025-11-09,codex,OpenAI Codex,61056,,,reported
+2025-11-09,crush,Crush,,260,,source_null
+2025-11-09,cursor,Cursor,9897,,9846,reported
+2025-11-09,devin,Devin,1370,2326,,reported
+2025-11-09,factory-droid,Factory Droid,25,1926,,reported
+2025-11-09,gemini-cli,Gemini CLI,,3196,,source_null
+2025-11-09,github-copilot,GitHub Copilot,39445,89019,,reported
+2025-11-09,goose,Goose,,0,,source_null
+2025-11-09,jetbrains-junie,JetBrains Junie,,0,,source_null
+2025-11-09,jules,Jules,2613,11798,,reported
+2025-11-09,kilo-code,Kilo Code,0,1,,reported
+2025-11-09,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-11-09,kiro,Kiro,,14,,source_null
+2025-11-09,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-11-09,muse-code,Muse Code,,0,,source_null
+2025-11-09,opencode,OpenCode,,1832,,source_null
+2025-11-09,openhands,OpenHands,,1877,,source_null
+2025-11-09,qwen-code,Qwen Code,,433,,source_null
+2025-11-09,replit-agent,Replit Agent,,157184,,source_null
+2025-11-09,roo-code,Roo Code,,904,,source_null
+2025-11-09,vercel-agent,Vercel Agent,0,,,reported
+2025-11-09,warp,Warp,,0,,source_null
+2025-11-16,aider,Aider,,2364,,source_null
+2025-11-16,amazon-q-developer,Amazon Q Developer,9,,,reported
+2025-11-16,amp,Amp,,535,,source_null
+2025-11-16,antigravity,Google Antigravity,,0,,source_null
+2025-11-16,claude-code,Claude Code,13266,481899,,reported
+2025-11-16,cline,Cline,,0,,source_null
+2025-11-16,codebuff,Codebuff,,3,,source_null
+2025-11-16,coderabbit,CodeRabbit,254,,,reported
+2025-11-16,codex,OpenAI Codex,67452,,,reported
+2025-11-16,crush,Crush,,351,,source_null
+2025-11-16,cursor,Cursor,9289,,8203,reported
+2025-11-16,devin,Devin,834,1861,,reported
+2025-11-16,factory-droid,Factory Droid,4,1695,,reported
+2025-11-16,gemini-cli,Gemini CLI,,5152,,source_null
+2025-11-16,github-copilot,GitHub Copilot,42682,84209,,reported
+2025-11-16,goose,Goose,,1,,source_null
+2025-11-16,jetbrains-junie,JetBrains Junie,,2,,source_null
+2025-11-16,jules,Jules,7971,11216,,reported
+2025-11-16,kilo-code,Kilo Code,0,0,,reported
+2025-11-16,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-11-16,kiro,Kiro,,25,,source_null
+2025-11-16,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-11-16,muse-code,Muse Code,,0,,source_null
+2025-11-16,opencode,OpenCode,,1118,,source_null
+2025-11-16,openhands,OpenHands,,1038,,source_null
+2025-11-16,qwen-code,Qwen Code,,465,,source_null
+2025-11-16,replit-agent,Replit Agent,,145592,,source_null
+2025-11-16,roo-code,Roo Code,,325,,source_null
+2025-11-16,vercel-agent,Vercel Agent,3,,,reported
+2025-11-16,warp,Warp,,0,,source_null
+2025-11-23,aider,Aider,,3478,,source_null
+2025-11-23,amazon-q-developer,Amazon Q Developer,29,,,reported
+2025-11-23,amp,Amp,,845,,source_null
+2025-11-23,antigravity,Google Antigravity,,19,,source_null
+2025-11-23,claude-code,Claude Code,13365,496668,,reported
+2025-11-23,cline,Cline,,1,,source_null
+2025-11-23,codebuff,Codebuff,,0,,source_null
+2025-11-23,coderabbit,CodeRabbit,220,,,reported
+2025-11-23,codex,OpenAI Codex,70208,,,reported
+2025-11-23,crush,Crush,,192,,source_null
+2025-11-23,cursor,Cursor,9032,,6866,reported
+2025-11-23,devin,Devin,956,2052,,reported
+2025-11-23,factory-droid,Factory Droid,2,1409,,reported
+2025-11-23,gemini-cli,Gemini CLI,,5264,,source_null
+2025-11-23,github-copilot,GitHub Copilot,43873,95150,,reported
+2025-11-23,goose,Goose,,1,,source_null
+2025-11-23,jetbrains-junie,JetBrains Junie,,77,,source_null
+2025-11-23,jules,Jules,10129,13077,,reported
+2025-11-23,kilo-code,Kilo Code,0,0,,reported
+2025-11-23,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-11-23,kiro,Kiro,,2,,source_null
+2025-11-23,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-11-23,muse-code,Muse Code,,0,,source_null
+2025-11-23,opencode,OpenCode,,4986,,source_null
+2025-11-23,openhands,OpenHands,,1157,,source_null
+2025-11-23,qwen-code,Qwen Code,,478,,source_null
+2025-11-23,replit-agent,Replit Agent,,163843,,source_null
+2025-11-23,roo-code,Roo Code,,415,,source_null
+2025-11-23,vercel-agent,Vercel Agent,0,,,reported
+2025-11-23,warp,Warp,,3,,source_null
+2025-11-30,aider,Aider,,2407,,source_null
+2025-11-30,amazon-q-developer,Amazon Q Developer,32,,,reported
+2025-11-30,amp,Amp,,467,,source_null
+2025-11-30,antigravity,Google Antigravity,,42,,source_null
+2025-11-30,claude-code,Claude Code,17748,384290,,reported
+2025-11-30,cline,Cline,,0,,source_null
+2025-11-30,codebuff,Codebuff,,1,,source_null
+2025-11-30,coderabbit,CodeRabbit,249,,,reported
+2025-11-30,codex,OpenAI Codex,64844,,,reported
+2025-11-30,crush,Crush,,10,,source_null
+2025-11-30,cursor,Cursor,8718,,8371,reported
+2025-11-30,devin,Devin,972,2373,,reported
+2025-11-30,factory-droid,Factory Droid,4,2056,,reported
+2025-11-30,gemini-cli,Gemini CLI,,4903,,source_null
+2025-11-30,github-copilot,GitHub Copilot,43413,87193,,reported
+2025-11-30,goose,Goose,,0,,source_null
+2025-11-30,jetbrains-junie,JetBrains Junie,,15,,source_null
+2025-11-30,jules,Jules,14545,13926,,reported
+2025-11-30,kilo-code,Kilo Code,0,0,,reported
+2025-11-30,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-11-30,kiro,Kiro,,6,,source_null
+2025-11-30,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-11-30,muse-code,Muse Code,,0,,source_null
+2025-11-30,opencode,OpenCode,,2174,,source_null
+2025-11-30,openhands,OpenHands,,1006,,source_null
+2025-11-30,qwen-code,Qwen Code,,272,,source_null
+2025-11-30,replit-agent,Replit Agent,,198638,,source_null
+2025-11-30,roo-code,Roo Code,,549,,source_null
+2025-11-30,vercel-agent,Vercel Agent,4,,,reported
+2025-11-30,warp,Warp,,3,,source_null
+2025-12-07,aider,Aider,,2249,,source_null
+2025-12-07,amazon-q-developer,Amazon Q Developer,91,,,reported
+2025-12-07,amp,Amp,,360,,source_null
+2025-12-07,antigravity,Google Antigravity,,21,,source_null
+2025-12-07,claude-code,Claude Code,18804,395697,,reported
+2025-12-07,cline,Cline,,3,,source_null
+2025-12-07,codebuff,Codebuff,,0,,source_null
+2025-12-07,coderabbit,CodeRabbit,349,,,reported
+2025-12-07,codex,OpenAI Codex,59411,,,reported
+2025-12-07,crush,Crush,,2,,source_null
+2025-12-07,cursor,Cursor,9160,,7883,reported
+2025-12-07,devin,Devin,1024,2391,,reported
+2025-12-07,factory-droid,Factory Droid,0,2924,,reported
+2025-12-07,gemini-cli,Gemini CLI,,4059,,source_null
+2025-12-07,github-copilot,GitHub Copilot,45182,101236,,reported
+2025-12-07,goose,Goose,,2,,source_null
+2025-12-07,jetbrains-junie,JetBrains Junie,,7,,source_null
+2025-12-07,jules,Jules,13733,14174,,reported
+2025-12-07,kilo-code,Kilo Code,0,9,,reported
+2025-12-07,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-12-07,kiro,Kiro,,15,,source_null
+2025-12-07,mistral-vibe-code,Mistral Vibe Code,,0,,source_null
+2025-12-07,muse-code,Muse Code,,0,,source_null
+2025-12-07,opencode,OpenCode,,3848,,source_null
+2025-12-07,openhands,OpenHands,,1438,,source_null
+2025-12-07,qwen-code,Qwen Code,,365,,source_null
+2025-12-07,replit-agent,Replit Agent,,159562,,source_null
+2025-12-07,roo-code,Roo Code,,750,,source_null
+2025-12-07,vercel-agent,Vercel Agent,1032,,,reported
+2025-12-07,warp,Warp,,5,,source_null
+2025-12-14,aider,Aider,,1581,,source_null
+2025-12-14,amazon-q-developer,Amazon Q Developer,49,,,reported
+2025-12-14,amp,Amp,,882,,source_null
+2025-12-14,antigravity,Google Antigravity,,118,,source_null
+2025-12-14,claude-code,Claude Code,19807,394996,,reported
+2025-12-14,cline,Cline,,1,,source_null
+2025-12-14,codebuff,Codebuff,,10,,source_null
+2025-12-14,coderabbit,CodeRabbit,331,,,reported
+2025-12-14,codex,OpenAI Codex,53492,,,reported
+2025-12-14,crush,Crush,,2,,source_null
+2025-12-14,cursor,Cursor,9861,,8527,reported
+2025-12-14,devin,Devin,967,2862,,reported
+2025-12-14,factory-droid,Factory Droid,0,2632,,reported
+2025-12-14,gemini-cli,Gemini CLI,,4506,,source_null
+2025-12-14,github-copilot,GitHub Copilot,43261,101170,,reported
+2025-12-14,goose,Goose,,0,,source_null
+2025-12-14,jetbrains-junie,JetBrains Junie,,2,,source_null
+2025-12-14,jules,Jules,14446,17636,,reported
+2025-12-14,kilo-code,Kilo Code,1,47,,reported
+2025-12-14,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-12-14,kiro,Kiro,,73,,source_null
+2025-12-14,mistral-vibe-code,Mistral Vibe Code,,262,,source_null
+2025-12-14,muse-code,Muse Code,,0,,source_null
+2025-12-14,opencode,OpenCode,,1075,,source_null
+2025-12-14,openhands,OpenHands,,1050,,source_null
+2025-12-14,qwen-code,Qwen Code,,191,,source_null
+2025-12-14,replit-agent,Replit Agent,,152006,,source_null
+2025-12-14,roo-code,Roo Code,,768,,source_null
+2025-12-14,vercel-agent,Vercel Agent,1052,,,reported
+2025-12-14,warp,Warp,,8,,source_null
+2025-12-21,aider,Aider,,1608,,source_null
+2025-12-21,amazon-q-developer,Amazon Q Developer,30,,,reported
+2025-12-21,amp,Amp,,499,,source_null
+2025-12-21,antigravity,Google Antigravity,,35,,source_null
+2025-12-21,claude-code,Claude Code,21145,428301,,reported
+2025-12-21,cline,Cline,,4,,source_null
+2025-12-21,codebuff,Codebuff,,11,,source_null
+2025-12-21,coderabbit,CodeRabbit,379,,,reported
+2025-12-21,codex,OpenAI Codex,53429,,,reported
+2025-12-21,crush,Crush,,8,,source_null
+2025-12-21,cursor,Cursor,9239,,7729,reported
+2025-12-21,devin,Devin,1299,2967,,reported
+2025-12-21,factory-droid,Factory Droid,0,2492,,reported
+2025-12-21,gemini-cli,Gemini CLI,,5296,,source_null
+2025-12-21,github-copilot,GitHub Copilot,42348,93934,,reported
+2025-12-21,goose,Goose,,0,,source_null
+2025-12-21,jetbrains-junie,JetBrains Junie,,16,,source_null
+2025-12-21,jules,Jules,18312,20976,,reported
+2025-12-21,kilo-code,Kilo Code,11,7,,reported
+2025-12-21,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-12-21,kiro,Kiro,,4,,source_null
+2025-12-21,mistral-vibe-code,Mistral Vibe Code,,189,,source_null
+2025-12-21,muse-code,Muse Code,,0,,source_null
+2025-12-21,opencode,OpenCode,,2147,,source_null
+2025-12-21,openhands,OpenHands,,1604,,source_null
+2025-12-21,qwen-code,Qwen Code,,482,,source_null
+2025-12-21,replit-agent,Replit Agent,,128583,,source_null
+2025-12-21,roo-code,Roo Code,,541,,source_null
+2025-12-21,vercel-agent,Vercel Agent,1123,,,reported
+2025-12-21,warp,Warp,,1684,,source_null
+2025-12-28,aider,Aider,,1102,,source_null
+2025-12-28,amazon-q-developer,Amazon Q Developer,80,,,reported
+2025-12-28,amp,Amp,,559,,source_null
+2025-12-28,antigravity,Google Antigravity,,40,,source_null
+2025-12-28,claude-code,Claude Code,21956,464105,,reported
+2025-12-28,cline,Cline,,0,,source_null
+2025-12-28,codebuff,Codebuff,,12,,source_null
+2025-12-28,coderabbit,CodeRabbit,364,,,reported
+2025-12-28,codex,OpenAI Codex,51440,,,reported
+2025-12-28,crush,Crush,,1,,source_null
+2025-12-28,cursor,Cursor,7283,,7882,reported
+2025-12-28,devin,Devin,627,1802,,reported
+2025-12-28,factory-droid,Factory Droid,0,2027,,reported
+2025-12-28,gemini-cli,Gemini CLI,,2615,,source_null
+2025-12-28,github-copilot,GitHub Copilot,35482,77249,,reported
+2025-12-28,goose,Goose,,0,,source_null
+2025-12-28,jetbrains-junie,JetBrains Junie,,28,,source_null
+2025-12-28,jules,Jules,19986,20242,,reported
+2025-12-28,kilo-code,Kilo Code,4,2,,reported
+2025-12-28,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2025-12-28,kiro,Kiro,,0,,source_null
+2025-12-28,mistral-vibe-code,Mistral Vibe Code,,186,,source_null
+2025-12-28,muse-code,Muse Code,,0,,source_null
+2025-12-28,opencode,OpenCode,,2500,,source_null
+2025-12-28,openhands,OpenHands,,1271,,source_null
+2025-12-28,qwen-code,Qwen Code,,843,,source_null
+2025-12-28,replit-agent,Replit Agent,,115499,,source_null
+2025-12-28,roo-code,Roo Code,,507,,source_null
+2025-12-28,vercel-agent,Vercel Agent,1114,,,reported
+2025-12-28,warp,Warp,,1931,,source_null
+2026-01-04,aider,Aider,,1315,,source_null
+2026-01-04,amazon-q-developer,Amazon Q Developer,77,,,reported
+2026-01-04,amp,Amp,,833,,source_null
+2026-01-04,antigravity,Google Antigravity,,45,,source_null
+2026-01-04,claude-code,Claude Code,32634,601603,,reported
+2026-01-04,cline,Cline,,0,,source_null
+2026-01-04,codebuff,Codebuff,,0,,source_null
+2026-01-04,coderabbit,CodeRabbit,311,,,reported
+2026-01-04,codex,OpenAI Codex,53444,,,reported
+2026-01-04,crush,Crush,,22,,source_null
+2026-01-04,cursor,Cursor,7046,,8349,reported
+2026-01-04,devin,Devin,738,2250,,reported
+2026-01-04,factory-droid,Factory Droid,0,2962,,reported
+2026-01-04,gemini-cli,Gemini CLI,,2967,,source_null
+2026-01-04,github-copilot,GitHub Copilot,40743,92501,,reported
+2026-01-04,goose,Goose,,0,,source_null
+2026-01-04,jetbrains-junie,JetBrains Junie,,3,,source_null
+2026-01-04,jules,Jules,22274,20236,,reported
+2026-01-04,kilo-code,Kilo Code,27,1,,reported
+2026-01-04,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2026-01-04,kiro,Kiro,,3,,source_null
+2026-01-04,mistral-vibe-code,Mistral Vibe Code,,100,,source_null
+2026-01-04,muse-code,Muse Code,,0,,source_null
+2026-01-04,opencode,OpenCode,,3416,,source_null
+2026-01-04,openhands,OpenHands,,1638,,source_null
+2026-01-04,qwen-code,Qwen Code,,565,,source_null
+2026-01-04,replit-agent,Replit Agent,,117721,,source_null
+2026-01-04,roo-code,Roo Code,,368,,source_null
+2026-01-04,vercel-agent,Vercel Agent,1135,,,reported
+2026-01-04,warp,Warp,,3307,,source_null
+2026-01-11,aider,Aider,,1165,,source_null
+2026-01-11,amazon-q-developer,Amazon Q Developer,15,,,reported
+2026-01-11,amp,Amp,,1767,,source_null
+2026-01-11,antigravity,Google Antigravity,,36,,source_null
+2026-01-11,claude-code,Claude Code,33048,752577,,reported
+2026-01-11,cline,Cline,,1,,source_null
+2026-01-11,codebuff,Codebuff,,1,,source_null
+2026-01-11,coderabbit,CodeRabbit,296,,,reported
+2026-01-11,codex,OpenAI Codex,57545,,,reported
+2026-01-11,crush,Crush,,0,,source_null
+2026-01-11,cursor,Cursor,8284,,6648,reported
+2026-01-11,devin,Devin,1184,2404,,reported
+2026-01-11,factory-droid,Factory Droid,0,2837,,reported
+2026-01-11,gemini-cli,Gemini CLI,,4533,,source_null
+2026-01-11,github-copilot,GitHub Copilot,45298,106770,,reported
+2026-01-11,goose,Goose,,0,,source_null
+2026-01-11,jetbrains-junie,JetBrains Junie,,1,,source_null
+2026-01-11,jules,Jules,24185,20178,,reported
+2026-01-11,kilo-code,Kilo Code,26,0,,reported
+2026-01-11,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2026-01-11,kiro,Kiro,,16,,source_null
+2026-01-11,mistral-vibe-code,Mistral Vibe Code,,121,,source_null
+2026-01-11,muse-code,Muse Code,,0,,source_null
+2026-01-11,opencode,OpenCode,,512,,source_null
+2026-01-11,openhands,OpenHands,,2546,,source_null
+2026-01-11,qwen-code,Qwen Code,,921,,source_null
+2026-01-11,replit-agent,Replit Agent,,137353,,source_null
+2026-01-11,roo-code,Roo Code,,853,,source_null
+2026-01-11,vercel-agent,Vercel Agent,1249,,,reported
+2026-01-11,warp,Warp,,2823,,source_null
+2026-01-18,aider,Aider,,1489,,source_null
+2026-01-18,amazon-q-developer,Amazon Q Developer,23,,,reported
+2026-01-18,amp,Amp,,2799,,source_null
+2026-01-18,antigravity,Google Antigravity,,20,,source_null
+2026-01-18,claude-code,Claude Code,38474,841563,,reported
+2026-01-18,cline,Cline,,2,,source_null
+2026-01-18,codebuff,Codebuff,,10,,source_null
+2026-01-18,coderabbit,CodeRabbit,268,,,reported
+2026-01-18,codex,OpenAI Codex,58668,,,reported
+2026-01-18,crush,Crush,,2,,source_null
+2026-01-18,cursor,Cursor,9033,,8695,reported
+2026-01-18,devin,Devin,1373,3535,,reported
+2026-01-18,factory-droid,Factory Droid,0,3053,,reported
+2026-01-18,gemini-cli,Gemini CLI,,3915,,source_null
+2026-01-18,github-copilot,GitHub Copilot,44496,105110,,reported
+2026-01-18,goose,Goose,,0,,source_null
+2026-01-18,jetbrains-junie,JetBrains Junie,,84,,source_null
+2026-01-18,jules,Jules,29480,23988,,reported
+2026-01-18,kilo-code,Kilo Code,22,0,,reported
+2026-01-18,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2026-01-18,kiro,Kiro,,12,,source_null
+2026-01-18,mistral-vibe-code,Mistral Vibe Code,,188,,source_null
+2026-01-18,muse-code,Muse Code,,0,,source_null
+2026-01-18,opencode,OpenCode,,2070,,source_null
+2026-01-18,openhands,OpenHands,,2334,,source_null
+2026-01-18,qwen-code,Qwen Code,,1310,,source_null
+2026-01-18,replit-agent,Replit Agent,,141246,,source_null
+2026-01-18,roo-code,Roo Code,,420,,source_null
+2026-01-18,vercel-agent,Vercel Agent,1328,,,reported
+2026-01-18,warp,Warp,,3073,,source_null
+2026-01-25,aider,Aider,,1479,,source_null
+2026-01-25,amazon-q-developer,Amazon Q Developer,8,,,reported
+2026-01-25,amp,Amp,,2150,,source_null
+2026-01-25,antigravity,Google Antigravity,,64,,source_null
+2026-01-25,claude-code,Claude Code,43243,908388,,reported
+2026-01-25,cline,Cline,,3,,source_null
+2026-01-25,codebuff,Codebuff,,0,,source_null
+2026-01-25,coderabbit,CodeRabbit,348,,,reported
+2026-01-25,codex,OpenAI Codex,60914,,,reported
+2026-01-25,crush,Crush,,0,,source_null
+2026-01-25,cursor,Cursor,9879,,7765,reported
+2026-01-25,devin,Devin,1416,2632,,reported
+2026-01-25,factory-droid,Factory Droid,0,2087,,reported
+2026-01-25,gemini-cli,Gemini CLI,,2512,,source_null
+2026-01-25,github-copilot,GitHub Copilot,43301,99188,,reported
+2026-01-25,goose,Goose,,0,,source_null
+2026-01-25,jetbrains-junie,JetBrains Junie,,5,,source_null
+2026-01-25,jules,Jules,36966,38161,,reported
+2026-01-25,kilo-code,Kilo Code,30,0,,reported
+2026-01-25,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2026-01-25,kiro,Kiro,,18,,source_null
+2026-01-25,mistral-vibe-code,Mistral Vibe Code,,115,,source_null
+2026-01-25,muse-code,Muse Code,,0,,source_null
+2026-01-25,opencode,OpenCode,,208,,source_null
+2026-01-25,openhands,OpenHands,,2077,,source_null
+2026-01-25,qwen-code,Qwen Code,,1597,,source_null
+2026-01-25,replit-agent,Replit Agent,,143667,,source_null
+2026-01-25,roo-code,Roo Code,,752,,source_null
+2026-01-25,vercel-agent,Vercel Agent,1551,,,reported
+2026-01-25,warp,Warp,,4512,,source_null
+2026-02-01,aider,Aider,,1124,,source_null
+2026-02-01,amazon-q-developer,Amazon Q Developer,6,,,reported
+2026-02-01,amp,Amp,,5903,,source_null
+2026-02-01,antigravity,Google Antigravity,,78,,source_null
+2026-02-01,claude-code,Claude Code,48389,1031516,,reported
+2026-02-01,cline,Cline,,119,,source_null
+2026-02-01,codebuff,Codebuff,,9,,source_null
+2026-02-01,coderabbit,CodeRabbit,353,,,reported
+2026-02-01,codex,OpenAI Codex,59782,,,reported
+2026-02-01,crush,Crush,,3,,source_null
+2026-02-01,cursor,Cursor,9219,,40237,reported
+2026-02-01,devin,Devin,1279,2478,,reported
+2026-02-01,factory-droid,Factory Droid,0,2023,,reported
+2026-02-01,gemini-cli,Gemini CLI,,4076,,source_null
+2026-02-01,github-copilot,GitHub Copilot,51196,119257,,reported
+2026-02-01,goose,Goose,,2,,source_null
+2026-02-01,jetbrains-junie,JetBrains Junie,,24,,source_null
+2026-02-01,jules,Jules,41977,29778,,reported
+2026-02-01,kilo-code,Kilo Code,49,4,,reported
+2026-02-01,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2026-02-01,kiro,Kiro,,156,,source_null
+2026-02-01,mistral-vibe-code,Mistral Vibe Code,,239,,source_null
+2026-02-01,muse-code,Muse Code,,0,,source_null
+2026-02-01,opencode,OpenCode,,1160,,source_null
+2026-02-01,openhands,OpenHands,,1780,,source_null
+2026-02-01,qwen-code,Qwen Code,,2282,,source_null
+2026-02-01,replit-agent,Replit Agent,,146135,,source_null
+2026-02-01,roo-code,Roo Code,,438,,source_null
+2026-02-01,vercel-agent,Vercel Agent,1511,,,reported
+2026-02-01,warp,Warp,,3120,,source_null
+2026-02-08,aider,Aider,,1786,,source_null
+2026-02-08,amazon-q-developer,Amazon Q Developer,14,,,reported
+2026-02-08,amp,Amp,,4949,,source_null
+2026-02-08,antigravity,Google Antigravity,,251,,source_null
+2026-02-08,claude-code,Claude Code,63637,1223384,,reported
+2026-02-08,cline,Cline,,5,,source_null
+2026-02-08,codebuff,Codebuff,,1,,source_null
+2026-02-08,coderabbit,CodeRabbit,329,,,reported
+2026-02-08,codex,OpenAI Codex,92230,,,reported
+2026-02-08,crush,Crush,,0,,source_null
+2026-02-08,cursor,Cursor,9605,133277,133277,reported
+2026-02-08,devin,Devin,2186,2641,,reported
+2026-02-08,factory-droid,Factory Droid,0,1860,,reported
+2026-02-08,gemini-cli,Gemini CLI,,4267,,source_null
+2026-02-08,github-copilot,GitHub Copilot,60126,140785,,reported
+2026-02-08,goose,Goose,,1,,source_null
+2026-02-08,jetbrains-junie,JetBrains Junie,,10,,source_null
+2026-02-08,jules,Jules,43632,29008,,reported
+2026-02-08,kilo-code,Kilo Code,57,6,,reported
+2026-02-08,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2026-02-08,kiro,Kiro,,50,,source_null
+2026-02-08,mistral-vibe-code,Mistral Vibe Code,,187,,source_null
+2026-02-08,muse-code,Muse Code,,0,,source_null
+2026-02-08,opencode,OpenCode,,1380,,source_null
+2026-02-08,openhands,OpenHands,,2427,,source_null
+2026-02-08,qwen-code,Qwen Code,,2649,,source_null
+2026-02-08,replit-agent,Replit Agent,,129566,,source_null
+2026-02-08,roo-code,Roo Code,,565,,source_null
+2026-02-08,vercel-agent,Vercel Agent,1652,,,reported
+2026-02-08,warp,Warp,,2873,,source_null
+2026-02-15,aider,Aider,,1388,,source_null
+2026-02-15,amazon-q-developer,Amazon Q Developer,19,,,reported
+2026-02-15,amp,Amp,,4959,,source_null
+2026-02-15,antigravity,Google Antigravity,,194,,source_null
+2026-02-15,claude-code,Claude Code,79847,1349647,,reported
+2026-02-15,cline,Cline,,106,,source_null
+2026-02-15,codebuff,Codebuff,,0,,source_null
+2026-02-15,coderabbit,CodeRabbit,337,,,reported
+2026-02-15,codex,OpenAI Codex,117127,,,reported
+2026-02-15,crush,Crush,,2,,source_null
+2026-02-15,cursor,Cursor,10994,195947,,reported
+2026-02-15,devin,Devin,1521,2920,,reported
+2026-02-15,factory-droid,Factory Droid,0,1318,,reported
+2026-02-15,gemini-cli,Gemini CLI,,5770,,source_null
+2026-02-15,github-copilot,GitHub Copilot,63379,150213,,reported
+2026-02-15,goose,Goose,,0,,source_null
+2026-02-15,jetbrains-junie,JetBrains Junie,,11,,source_null
+2026-02-15,jules,Jules,40243,29419,,reported
+2026-02-15,kilo-code,Kilo Code,313,1,,reported
+2026-02-15,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2026-02-15,kiro,Kiro,,36,,source_null
+2026-02-15,mistral-vibe-code,Mistral Vibe Code,,121,,source_null
+2026-02-15,muse-code,Muse Code,,0,,source_null
+2026-02-15,opencode,OpenCode,,1372,,source_null
+2026-02-15,openhands,OpenHands,,1821,,source_null
+2026-02-15,qwen-code,Qwen Code,,1970,,source_null
+2026-02-15,replit-agent,Replit Agent,,127716,,source_null
+2026-02-15,roo-code,Roo Code,,384,,source_null
+2026-02-15,vercel-agent,Vercel Agent,1731,,,reported
+2026-02-15,warp,Warp,,2817,,source_null
+2026-02-22,aider,Aider,,1949,,source_null
+2026-02-22,amazon-q-developer,Amazon Q Developer,5,,,reported
+2026-02-22,amp,Amp,,4884,,source_null
+2026-02-22,antigravity,Google Antigravity,,238,,source_null
+2026-02-22,claude-code,Claude Code,95363,1635962,,reported
+2026-02-22,cline,Cline,,0,,source_null
+2026-02-22,codebuff,Codebuff,,0,,source_null
+2026-02-22,coderabbit,CodeRabbit,296,,,reported
+2026-02-22,codex,OpenAI Codex,123584,,,reported
+2026-02-22,crush,Crush,,3,,source_null
+2026-02-22,cursor,Cursor,10751,186345,,reported
+2026-02-22,devin,Devin,2179,3607,,reported
+2026-02-22,factory-droid,Factory Droid,0,1541,,reported
+2026-02-22,gemini-cli,Gemini CLI,,13662,,source_null
+2026-02-22,github-copilot,GitHub Copilot,63745,132161,,reported
+2026-02-22,goose,Goose,,3,,source_null
+2026-02-22,jetbrains-junie,JetBrains Junie,,54,,source_null
+2026-02-22,jules,Jules,47855,31978,,reported
+2026-02-22,kilo-code,Kilo Code,209,10,,reported
+2026-02-22,kimi-code-cli,Kimi Code CLI,,2,,source_null
+2026-02-22,kiro,Kiro,,20,,source_null
+2026-02-22,mistral-vibe-code,Mistral Vibe Code,,194,,source_null
+2026-02-22,muse-code,Muse Code,,0,,source_null
+2026-02-22,opencode,OpenCode,,375,,source_null
+2026-02-22,openhands,OpenHands,,1994,,source_null
+2026-02-22,qwen-code,Qwen Code,,3824,,source_null
+2026-02-22,replit-agent,Replit Agent,,131711,,source_null
+2026-02-22,roo-code,Roo Code,,479,,source_null
+2026-02-22,vercel-agent,Vercel Agent,2144,,,reported
+2026-02-22,warp,Warp,,2781,,source_null
+2026-03-01,aider,Aider,,1674,,source_null
+2026-03-01,amazon-q-developer,Amazon Q Developer,1,,,reported
+2026-03-01,amp,Amp,,5207,,source_null
+2026-03-01,antigravity,Google Antigravity,,350,,source_null
+2026-03-01,claude-code,Claude Code,108949,1804859,,reported
+2026-03-01,cline,Cline,,3,,source_null
+2026-03-01,codebuff,Codebuff,,0,,source_null
+2026-03-01,coderabbit,CodeRabbit,260,,,reported
+2026-03-01,codex,OpenAI Codex,128750,,,reported
+2026-03-01,crush,Crush,,0,,source_null
+2026-03-01,cursor,Cursor,11645,238991,,reported
+2026-03-01,devin,Devin,2366,3221,,reported
+2026-03-01,factory-droid,Factory Droid,0,2449,,reported
+2026-03-01,gemini-cli,Gemini CLI,,5506,,source_null
+2026-03-01,github-copilot,GitHub Copilot,73246,122816,,reported
+2026-03-01,goose,Goose,,0,,source_null
+2026-03-01,jetbrains-junie,JetBrains Junie,,209,,source_null
+2026-03-01,jules,Jules,49048,31753,,reported
+2026-03-01,kilo-code,Kilo Code,277,176,,reported
+2026-03-01,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2026-03-01,kiro,Kiro,,145,,source_null
+2026-03-01,mistral-vibe-code,Mistral Vibe Code,,410,,source_null
+2026-03-01,muse-code,Muse Code,,0,,source_null
+2026-03-01,opencode,OpenCode,,650,,source_null
+2026-03-01,openhands,OpenHands,,2073,,source_null
+2026-03-01,qwen-code,Qwen Code,,6655,,source_null
+2026-03-01,replit-agent,Replit Agent,,100686,,source_null
+2026-03-01,roo-code,Roo Code,,92,,source_null
+2026-03-01,vercel-agent,Vercel Agent,2643,,,reported
+2026-03-01,warp,Warp,,996,,source_null
+2026-03-08,aider,Aider,,1669,,source_null
+2026-03-08,amazon-q-developer,Amazon Q Developer,7,,,reported
+2026-03-08,amp,Amp,,3065,,source_null
+2026-03-08,antigravity,Google Antigravity,,295,,source_null
+2026-03-08,claude-code,Claude Code,119607,1663037,,reported
+2026-03-08,cline,Cline,,33,,source_null
+2026-03-08,codebuff,Codebuff,,0,,source_null
+2026-03-08,coderabbit,CodeRabbit,203,,,reported
+2026-03-08,codex,OpenAI Codex,126388,,,reported
+2026-03-08,crush,Crush,,0,,source_null
+2026-03-08,cursor,Cursor,11653,244468,,reported
+2026-03-08,devin,Devin,2645,4605,,reported
+2026-03-08,factory-droid,Factory Droid,0,2261,,reported
+2026-03-08,gemini-cli,Gemini CLI,,3965,,source_null
+2026-03-08,github-copilot,GitHub Copilot,79089,130628,,reported
+2026-03-08,goose,Goose,,0,,source_null
+2026-03-08,jetbrains-junie,JetBrains Junie,,713,,source_null
+2026-03-08,jules,Jules,43206,25023,,reported
+2026-03-08,kilo-code,Kilo Code,142,451,,reported
+2026-03-08,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2026-03-08,kiro,Kiro,,328,,source_null
+2026-03-08,mistral-vibe-code,Mistral Vibe Code,,128,,source_null
+2026-03-08,muse-code,Muse Code,,0,,source_null
+2026-03-08,opencode,OpenCode,,427,,source_null
+2026-03-08,openhands,OpenHands,,4673,,source_null
+2026-03-08,qwen-code,Qwen Code,,7277,,source_null
+2026-03-08,replit-agent,Replit Agent,,98006,,source_null
+2026-03-08,roo-code,Roo Code,,44,,source_null
+2026-03-08,vercel-agent,Vercel Agent,2827,,,reported
+2026-03-08,warp,Warp,,225,,source_null
+2026-03-15,aider,Aider,,1887,,source_null
+2026-03-15,amazon-q-developer,Amazon Q Developer,1,,,reported
+2026-03-15,amp,Amp,,2586,,source_null
+2026-03-15,antigravity,Google Antigravity,,409,,source_null
+2026-03-15,claude-code,Claude Code,136728,2204925,,reported
+2026-03-15,cline,Cline,,0,,source_null
+2026-03-15,codebuff,Codebuff,,0,,source_null
+2026-03-15,coderabbit,CodeRabbit,270,,,reported
+2026-03-15,codex,OpenAI Codex,125933,,,reported
+2026-03-15,crush,Crush,,0,,source_null
+2026-03-15,cursor,Cursor,12562,257596,,reported
+2026-03-15,devin,Devin,2593,4166,,reported
+2026-03-15,factory-droid,Factory Droid,0,2904,,reported
+2026-03-15,gemini-cli,Gemini CLI,,5045,,source_null
+2026-03-15,github-copilot,GitHub Copilot,83544,134668,,reported
+2026-03-15,goose,Goose,,36,,source_null
+2026-03-15,jetbrains-junie,JetBrains Junie,,849,,source_null
+2026-03-15,jules,Jules,47941,27510,,reported
+2026-03-15,kilo-code,Kilo Code,202,162,,reported
+2026-03-15,kimi-code-cli,Kimi Code CLI,,19,,source_null
+2026-03-15,kiro,Kiro,,188,,source_null
+2026-03-15,mistral-vibe-code,Mistral Vibe Code,,235,,source_null
+2026-03-15,muse-code,Muse Code,,0,,source_null
+2026-03-15,opencode,OpenCode,,310,,source_null
+2026-03-15,openhands,OpenHands,,3032,,source_null
+2026-03-15,qwen-code,Qwen Code,,9209,,source_null
+2026-03-15,replit-agent,Replit Agent,,106951,,source_null
+2026-03-15,roo-code,Roo Code,,8,,source_null
+2026-03-15,vercel-agent,Vercel Agent,1233,,,reported
+2026-03-15,warp,Warp,,730,,source_null
+2026-03-22,aider,Aider,,2199,,source_null
+2026-03-22,amazon-q-developer,Amazon Q Developer,7,,,reported
+2026-03-22,amp,Amp,,2327,,source_null
+2026-03-22,antigravity,Google Antigravity,,358,,source_null
+2026-03-22,claude-code,Claude Code,159567,2874490,,reported
+2026-03-22,cline,Cline,,0,,source_null
+2026-03-22,codebuff,Codebuff,,0,,source_null
+2026-03-22,coderabbit,CodeRabbit,197,,,reported
+2026-03-22,codex,OpenAI Codex,110170,,,reported
+2026-03-22,crush,Crush,,1,,source_null
+2026-03-22,cursor,Cursor,12894,263802,,reported
+2026-03-22,devin,Devin,2751,4334,,reported
+2026-03-22,factory-droid,Factory Droid,0,2687,,reported
+2026-03-22,gemini-cli,Gemini CLI,,5075,,source_null
+2026-03-22,github-copilot,GitHub Copilot,73240,116578,,reported
+2026-03-22,goose,Goose,,130,,source_null
+2026-03-22,jetbrains-junie,JetBrains Junie,,767,,source_null
+2026-03-22,jules,Jules,46303,26261,,reported
+2026-03-22,kilo-code,Kilo Code,259,191,,reported
+2026-03-22,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2026-03-22,kiro,Kiro,,145,,source_null
+2026-03-22,mistral-vibe-code,Mistral Vibe Code,,265,,source_null
+2026-03-22,muse-code,Muse Code,,0,,source_null
+2026-03-22,opencode,OpenCode,,322,,source_null
+2026-03-22,openhands,OpenHands,,3022,,source_null
+2026-03-22,qwen-code,Qwen Code,,8560,,source_null
+2026-03-22,replit-agent,Replit Agent,,113341,,source_null
+2026-03-22,roo-code,Roo Code,,30,,source_null
+2026-03-22,vercel-agent,Vercel Agent,2503,,,reported
+2026-03-22,warp,Warp,,255,,source_null
+2026-03-29,aider,Aider,,2019,,source_null
+2026-03-29,amazon-q-developer,Amazon Q Developer,7,,,reported
+2026-03-29,amp,Amp,,2213,,source_null
+2026-03-29,antigravity,Google Antigravity,,449,,source_null
+2026-03-29,claude-code,Claude Code,167784,2931870,,reported
+2026-03-29,cline,Cline,,1,,source_null
+2026-03-29,codebuff,Codebuff,,0,,source_null
+2026-03-29,coderabbit,CodeRabbit,244,,,reported
+2026-03-29,codex,OpenAI Codex,114396,,,reported
+2026-03-29,crush,Crush,,3,,source_null
+2026-03-29,cursor,Cursor,12573,277413,,reported
+2026-03-29,devin,Devin,3254,4427,,reported
+2026-03-29,factory-droid,Factory Droid,0,3590,,reported
+2026-03-29,gemini-cli,Gemini CLI,,4763,,source_null
+2026-03-29,github-copilot,GitHub Copilot,67442,112344,,reported
+2026-03-29,goose,Goose,,33,,source_null
+2026-03-29,jetbrains-junie,JetBrains Junie,,632,,source_null
+2026-03-29,jules,Jules,45883,24608,,reported
+2026-03-29,kilo-code,Kilo Code,250,166,,reported
+2026-03-29,kimi-code-cli,Kimi Code CLI,,2,,source_null
+2026-03-29,kiro,Kiro,,103,,source_null
+2026-03-29,mistral-vibe-code,Mistral Vibe Code,,125,,source_null
+2026-03-29,muse-code,Muse Code,,0,,source_null
+2026-03-29,opencode,OpenCode,,398,,source_null
+2026-03-29,openhands,OpenHands,,3828,,source_null
+2026-03-29,qwen-code,Qwen Code,,9254,,source_null
+2026-03-29,replit-agent,Replit Agent,,124277,,source_null
+2026-03-29,roo-code,Roo Code,,29,,source_null
+2026-03-29,vercel-agent,Vercel Agent,2502,,,reported
+2026-03-29,warp,Warp,,468,,source_null
+2026-04-05,aider,Aider,,2273,,source_null
+2026-04-05,amazon-q-developer,Amazon Q Developer,5,,,reported
+2026-04-05,amp,Amp,,1975,,source_null
+2026-04-05,antigravity,Google Antigravity,,372,,source_null
+2026-04-05,claude-code,Claude Code,153576,2781154,,reported
+2026-04-05,cline,Cline,,2,,source_null
+2026-04-05,codebuff,Codebuff,,0,,source_null
+2026-04-05,coderabbit,CodeRabbit,323,,,reported
+2026-04-05,codex,OpenAI Codex,114233,,,reported
+2026-04-05,crush,Crush,,71,,source_null
+2026-04-05,cursor,Cursor,12937,281753,,reported
+2026-04-05,devin,Devin,2670,4414,,reported
+2026-04-05,factory-droid,Factory Droid,0,4326,,reported
+2026-04-05,gemini-cli,Gemini CLI,,4513,,source_null
+2026-04-05,github-copilot,GitHub Copilot,68081,119131,,reported
+2026-04-05,goose,Goose,,0,,source_null
+2026-04-05,jetbrains-junie,JetBrains Junie,,917,,source_null
+2026-04-05,jules,Jules,50373,22853,,reported
+2026-04-05,kilo-code,Kilo Code,317,119,,reported
+2026-04-05,kimi-code-cli,Kimi Code CLI,,1,,source_null
+2026-04-05,kiro,Kiro,,117,,source_null
+2026-04-05,mistral-vibe-code,Mistral Vibe Code,,88,,source_null
+2026-04-05,muse-code,Muse Code,,0,,source_null
+2026-04-05,opencode,OpenCode,,417,,source_null
+2026-04-05,openhands,OpenHands,,2203,,source_null
+2026-04-05,qwen-code,Qwen Code,,11020,,source_null
+2026-04-05,replit-agent,Replit Agent,,126423,,source_null
+2026-04-05,roo-code,Roo Code,,29,,source_null
+2026-04-05,vercel-agent,Vercel Agent,2689,,,reported
+2026-04-05,warp,Warp,,162,,source_null
+2026-04-12,aider,Aider,,3101,,source_null
+2026-04-12,amazon-q-developer,Amazon Q Developer,3,,,reported
+2026-04-12,amp,Amp,,1803,,source_null
+2026-04-12,antigravity,Google Antigravity,,291,,source_null
+2026-04-12,claude-code,Claude Code,160694,2928925,,reported
+2026-04-12,cline,Cline,,0,,source_null
+2026-04-12,codebuff,Codebuff,,0,,source_null
+2026-04-12,coderabbit,CodeRabbit,398,,,reported
+2026-04-12,codex,OpenAI Codex,111522,,,reported
+2026-04-12,crush,Crush,,19,,source_null
+2026-04-12,cursor,Cursor,15001,312888,,reported
+2026-04-12,devin,Devin,4134,5160,,reported
+2026-04-12,factory-droid,Factory Droid,0,3439,,reported
+2026-04-12,gemini-cli,Gemini CLI,,4028,,source_null
+2026-04-12,github-copilot,GitHub Copilot,70113,130520,,reported
+2026-04-12,goose,Goose,,0,,source_null
+2026-04-12,jetbrains-junie,JetBrains Junie,,1281,,source_null
+2026-04-12,jules,Jules,48524,21834,,reported
+2026-04-12,kilo-code,Kilo Code,243,104,,reported
+2026-04-12,kimi-code-cli,Kimi Code CLI,,1,,source_null
+2026-04-12,kiro,Kiro,,327,,source_null
+2026-04-12,mistral-vibe-code,Mistral Vibe Code,,89,,source_null
+2026-04-12,muse-code,Muse Code,,0,,source_null
+2026-04-12,opencode,OpenCode,,712,,source_null
+2026-04-12,openhands,OpenHands,,2630,,source_null
+2026-04-12,qwen-code,Qwen Code,,14469,,source_null
+2026-04-12,replit-agent,Replit Agent,,121382,,source_null
+2026-04-12,roo-code,Roo Code,,56,,source_null
+2026-04-12,vercel-agent,Vercel Agent,2756,,,reported
+2026-04-12,warp,Warp,,61,,source_null
+2026-04-19,aider,Aider,,1895,,source_null
+2026-04-19,amazon-q-developer,Amazon Q Developer,1,,,reported
+2026-04-19,amp,Amp,,1410,,source_null
+2026-04-19,antigravity,Google Antigravity,,361,,source_null
+2026-04-19,claude-code,Claude Code,190134,3009936,,reported
+2026-04-19,cline,Cline,,3,,source_null
+2026-04-19,codebuff,Codebuff,,1,,source_null
+2026-04-19,coderabbit,CodeRabbit,307,,,reported
+2026-04-19,codex,OpenAI Codex,108018,,,reported
+2026-04-19,crush,Crush,,37,,source_null
+2026-04-19,cursor,Cursor,16129,307950,,reported
+2026-04-19,devin,Devin,5841,7693,,reported
+2026-04-19,factory-droid,Factory Droid,0,2415,,reported
+2026-04-19,gemini-cli,Gemini CLI,,2033,,source_null
+2026-04-19,github-copilot,GitHub Copilot,63263,128461,,reported
+2026-04-19,goose,Goose,,2,,source_null
+2026-04-19,jetbrains-junie,JetBrains Junie,,742,,source_null
+2026-04-19,jules,Jules,45931,20854,,reported
+2026-04-19,kilo-code,Kilo Code,330,127,,reported
+2026-04-19,kimi-code-cli,Kimi Code CLI,,2,,source_null
+2026-04-19,kiro,Kiro,,86,,source_null
+2026-04-19,mistral-vibe-code,Mistral Vibe Code,,195,,source_null
+2026-04-19,muse-code,Muse Code,,0,,source_null
+2026-04-19,opencode,OpenCode,,1171,,source_null
+2026-04-19,openhands,OpenHands,,2012,,source_null
+2026-04-19,qwen-code,Qwen Code,,6691,,source_null
+2026-04-19,replit-agent,Replit Agent,,114453,,source_null
+2026-04-19,roo-code,Roo Code,,27,,source_null
+2026-04-19,vercel-agent,Vercel Agent,2737,,,reported
+2026-04-19,warp,Warp,,72,,source_null
+2026-04-26,aider,Aider,,2213,,source_null
+2026-04-26,amazon-q-developer,Amazon Q Developer,12,,,reported
+2026-04-26,amp,Amp,,1370,,source_null
+2026-04-26,antigravity,Google Antigravity,,366,,source_null
+2026-04-26,claude-code,Claude Code,224954,2472940,,reported
+2026-04-26,cline,Cline,,23,,source_null
+2026-04-26,codebuff,Codebuff,,0,,source_null
+2026-04-26,coderabbit,CodeRabbit,227,,,reported
+2026-04-26,codex,OpenAI Codex,129524,,,reported
+2026-04-26,crush,Crush,,19,,source_null
+2026-04-26,cursor,Cursor,15813,417669,,reported
+2026-04-26,devin,Devin,10228,13445,,reported
+2026-04-26,factory-droid,Factory Droid,0,1876,,reported
+2026-04-26,gemini-cli,Gemini CLI,,2996,,source_null
+2026-04-26,github-copilot,GitHub Copilot,49720,92630,,reported
+2026-04-26,goose,Goose,,0,,source_null
+2026-04-26,jetbrains-junie,JetBrains Junie,,486,,source_null
+2026-04-26,jules,Jules,42364,19845,,reported
+2026-04-26,kilo-code,Kilo Code,274,64,,reported
+2026-04-26,kimi-code-cli,Kimi Code CLI,,6,,source_null
+2026-04-26,kiro,Kiro,,124,,source_null
+2026-04-26,mistral-vibe-code,Mistral Vibe Code,,222,,source_null
+2026-04-26,muse-code,Muse Code,,0,,source_null
+2026-04-26,opencode,OpenCode,,511,,source_null
+2026-04-26,openhands,OpenHands,,4022,,source_null
+2026-04-26,qwen-code,Qwen Code,,1825,,source_null
+2026-04-26,replit-agent,Replit Agent,,109038,,source_null
+2026-04-26,roo-code,Roo Code,,61,,source_null
+2026-04-26,vercel-agent,Vercel Agent,2852,,,reported
+2026-04-26,warp,Warp,,126,,source_null
+2026-05-03,aider,Aider,,2115,,source_null
+2026-05-03,amazon-q-developer,Amazon Q Developer,10,,,reported
+2026-05-03,amp,Amp,,1523,,source_null
+2026-05-03,antigravity,Google Antigravity,,1107,,source_null
+2026-05-03,claude-code,Claude Code,240132,2893097,,reported
+2026-05-03,cline,Cline,,25,,source_null
+2026-05-03,codebuff,Codebuff,,0,,source_null
+2026-05-03,coderabbit,CodeRabbit,253,,,reported
+2026-05-03,codex,OpenAI Codex,142158,,,reported
+2026-05-03,crush,Crush,,3,,source_null
+2026-05-03,cursor,Cursor,19270,295792,,reported
+2026-05-03,devin,Devin,11290,10835,,reported
+2026-05-03,factory-droid,Factory Droid,0,2496,,reported
+2026-05-03,gemini-cli,Gemini CLI,,2872,,source_null
+2026-05-03,github-copilot,GitHub Copilot,42859,75988,,reported
+2026-05-03,goose,Goose,,0,,source_null
+2026-05-03,jetbrains-junie,JetBrains Junie,,568,,source_null
+2026-05-03,jules,Jules,45107,17986,,reported
+2026-05-03,kilo-code,Kilo Code,219,65,,reported
+2026-05-03,kimi-code-cli,Kimi Code CLI,,17,,source_null
+2026-05-03,kiro,Kiro,,68,,source_null
+2026-05-03,mistral-vibe-code,Mistral Vibe Code,,546,,source_null
+2026-05-03,muse-code,Muse Code,,0,,source_null
+2026-05-03,opencode,OpenCode,,524,,source_null
+2026-05-03,openhands,OpenHands,,4090,,source_null
+2026-05-03,qwen-code,Qwen Code,,1732,,source_null
+2026-05-03,replit-agent,Replit Agent,,144416,,source_null
+2026-05-03,roo-code,Roo Code,,10,,source_null
+2026-05-03,vercel-agent,Vercel Agent,2853,,,reported
+2026-05-03,warp,Warp,,180,,source_null
+2026-05-10,aider,Aider,,2557,,source_null
+2026-05-10,amazon-q-developer,Amazon Q Developer,9,,,reported
+2026-05-10,amp,Amp,,1288,,source_null
+2026-05-10,antigravity,Google Antigravity,,289,,source_null
+2026-05-10,claude-code,Claude Code,268176,3164585,,reported
+2026-05-10,cline,Cline,,1,,source_null
+2026-05-10,codebuff,Codebuff,,0,,source_null
+2026-05-10,coderabbit,CodeRabbit,305,,,reported
+2026-05-10,codex,OpenAI Codex,143007,,,reported
+2026-05-10,crush,Crush,,15,,source_null
+2026-05-10,cursor,Cursor,19396,274266,,reported
+2026-05-10,devin,Devin,10183,6584,,reported
+2026-05-10,factory-droid,Factory Droid,1,2458,,reported
+2026-05-10,gemini-cli,Gemini CLI,,3424,,source_null
+2026-05-10,github-copilot,GitHub Copilot,43148,87089,,reported
+2026-05-10,goose,Goose,,3,,source_null
+2026-05-10,jetbrains-junie,JetBrains Junie,,632,,source_null
+2026-05-10,jules,Jules,48210,19639,,reported
+2026-05-10,kilo-code,Kilo Code,208,11,,reported
+2026-05-10,kimi-code-cli,Kimi Code CLI,,3,,source_null
+2026-05-10,kiro,Kiro,,191,,source_null
+2026-05-10,mistral-vibe-code,Mistral Vibe Code,,927,,source_null
+2026-05-10,muse-code,Muse Code,,0,,source_null
+2026-05-10,opencode,OpenCode,,385,,source_null
+2026-05-10,openhands,OpenHands,,4316,,source_null
+2026-05-10,qwen-code,Qwen Code,,1232,,source_null
+2026-05-10,replit-agent,Replit Agent,,99834,,source_null
+2026-05-10,roo-code,Roo Code,,11,,source_null
+2026-05-10,vercel-agent,Vercel Agent,2866,,,reported
+2026-05-10,warp,Warp,,211,,source_null
+2026-05-17,aider,Aider,,3175,,source_null
+2026-05-17,amazon-q-developer,Amazon Q Developer,13,,,reported
+2026-05-17,amp,Amp,,949,,source_null
+2026-05-17,antigravity,Google Antigravity,,282,,source_null
+2026-05-17,claude-code,Claude Code,308060,3466019,,reported
+2026-05-17,cline,Cline,,16,,source_null
+2026-05-17,codebuff,Codebuff,,1,,source_null
+2026-05-17,coderabbit,CodeRabbit,361,,,reported
+2026-05-17,codex,OpenAI Codex,152811,,,reported
+2026-05-17,crush,Crush,,0,,source_null
+2026-05-17,cursor,Cursor,21710,286194,,reported
+2026-05-17,devin,Devin,9571,5324,,reported
+2026-05-17,factory-droid,Factory Droid,2,1913,,reported
+2026-05-17,gemini-cli,Gemini CLI,,5634,,source_null
+2026-05-17,github-copilot,GitHub Copilot,38172,81055,,reported
+2026-05-17,goose,Goose,,0,,source_null
+2026-05-17,jetbrains-junie,JetBrains Junie,,634,,source_null
+2026-05-17,jules,Jules,51331,21248,,reported
+2026-05-17,kilo-code,Kilo Code,100,63,,reported
+2026-05-17,kimi-code-cli,Kimi Code CLI,,11,,source_null
+2026-05-17,kiro,Kiro,,183,,source_null
+2026-05-17,mistral-vibe-code,Mistral Vibe Code,,695,,source_null
+2026-05-17,muse-code,Muse Code,,0,,source_null
+2026-05-17,opencode,OpenCode,,670,,source_null
+2026-05-17,openhands,OpenHands,,4123,,source_null
+2026-05-17,qwen-code,Qwen Code,,936,,source_null
+2026-05-17,replit-agent,Replit Agent,,95714,,source_null
+2026-05-17,roo-code,Roo Code,,15,,source_null
+2026-05-17,vercel-agent,Vercel Agent,2941,,,reported
+2026-05-17,warp,Warp,,314,,source_null
+2026-05-24,aider,Aider,,2294,,source_null
+2026-05-24,amazon-q-developer,Amazon Q Developer,1,,,reported
+2026-05-24,amp,Amp,,1089,,source_null
+2026-05-24,antigravity,Google Antigravity,,573,,source_null
+2026-05-24,claude-code,Claude Code,320084,3820838,,reported
+2026-05-24,cline,Cline,,7,,source_null
+2026-05-24,codebuff,Codebuff,,8,,source_null
+2026-05-24,coderabbit,CodeRabbit,278,,,reported
+2026-05-24,codex,OpenAI Codex,155431,,,reported
+2026-05-24,crush,Crush,,7,,source_null
+2026-05-24,cursor,Cursor,23122,314172,,reported
+2026-05-24,devin,Devin,7993,4844,,reported
+2026-05-24,factory-droid,Factory Droid,5,1324,,reported
+2026-05-24,gemini-cli,Gemini CLI,,2668,,source_null
+2026-05-24,github-copilot,GitHub Copilot,33662,61792,,reported
+2026-05-24,goose,Goose,,0,,source_null
+2026-05-24,jetbrains-junie,JetBrains Junie,,445,,source_null
+2026-05-24,jules,Jules,54726,22117,,reported
+2026-05-24,kilo-code,Kilo Code,182,99,,reported
+2026-05-24,kimi-code-cli,Kimi Code CLI,,25,,source_null
+2026-05-24,kiro,Kiro,,196,,source_null
+2026-05-24,mistral-vibe-code,Mistral Vibe Code,,556,,source_null
+2026-05-24,muse-code,Muse Code,,0,,source_null
+2026-05-24,opencode,OpenCode,,514,,source_null
+2026-05-24,openhands,OpenHands,,3067,,source_null
+2026-05-24,qwen-code,Qwen Code,,682,,source_null
+2026-05-24,replit-agent,Replit Agent,,90869,,source_null
+2026-05-24,roo-code,Roo Code,,4,,source_null
+2026-05-24,vercel-agent,Vercel Agent,2787,,,reported
+2026-05-24,warp,Warp,,290,,source_null
+2026-05-31,aider,Aider,,1851,,source_null
+2026-05-31,amazon-q-developer,Amazon Q Developer,5,,,reported
+2026-05-31,amp,Amp,,1104,,source_null
+2026-05-31,antigravity,Google Antigravity,,813,,source_null
+2026-05-31,claude-code,Claude Code,343155,4016030,,reported
+2026-05-31,cline,Cline,,24,,source_null
+2026-05-31,codebuff,Codebuff,,3,,source_null
+2026-05-31,coderabbit,CodeRabbit,345,,,reported
+2026-05-31,codex,OpenAI Codex,136709,,,reported
+2026-05-31,crush,Crush,,30,,source_null
+2026-05-31,cursor,Cursor,28063,331841,,reported
+2026-05-31,devin,Devin,9941,4835,,reported
+2026-05-31,factory-droid,Factory Droid,6,999,,reported
+2026-05-31,gemini-cli,Gemini CLI,,3611,,source_null
+2026-05-31,github-copilot,GitHub Copilot,30301,51120,,reported
+2026-05-31,goose,Goose,,0,,source_null
+2026-05-31,jetbrains-junie,JetBrains Junie,,454,,source_null
+2026-05-31,jules,Jules,55535,20442,,reported
+2026-05-31,kilo-code,Kilo Code,149,83,,reported
+2026-05-31,kimi-code-cli,Kimi Code CLI,,11,,source_null
+2026-05-31,kiro,Kiro,,222,,source_null
+2026-05-31,mistral-vibe-code,Mistral Vibe Code,,586,,source_null
+2026-05-31,muse-code,Muse Code,,0,,source_null
+2026-05-31,opencode,OpenCode,,971,,source_null
+2026-05-31,openhands,OpenHands,,3190,,source_null
+2026-05-31,qwen-code,Qwen Code,,307,,source_null
+2026-05-31,replit-agent,Replit Agent,,74415,,source_null
+2026-05-31,roo-code,Roo Code,,0,,source_null
+2026-05-31,vercel-agent,Vercel Agent,2818,,,reported
+2026-05-31,warp,Warp,,145,,source_null
+2026-06-07,aider,Aider,,2136,,source_null
+2026-06-07,amazon-q-developer,Amazon Q Developer,43,,,reported
+2026-06-07,amp,Amp,,955,,source_null
+2026-06-07,antigravity,Google Antigravity,,721,,source_null
+2026-06-07,claude-code,Claude Code,375823,4212240,,reported
+2026-06-07,cline,Cline,,45,,source_null
+2026-06-07,codebuff,Codebuff,,1,,source_null
+2026-06-07,coderabbit,CodeRabbit,333,,,reported
+2026-06-07,codex,OpenAI Codex,138169,,,reported
+2026-06-07,crush,Crush,,37,,source_null
+2026-06-07,cursor,Cursor,25776,350505,,reported
+2026-06-07,devin,Devin,9179,4618,,reported
+2026-06-07,factory-droid,Factory Droid,9,1066,,reported
+2026-06-07,gemini-cli,Gemini CLI,,3306,,source_null
+2026-06-07,github-copilot,GitHub Copilot,22722,36861,,reported
+2026-06-07,goose,Goose,,0,,source_null
+2026-06-07,jetbrains-junie,JetBrains Junie,,528,,source_null
+2026-06-07,jules,Jules,55481,18431,,reported
+2026-06-07,kilo-code,Kilo Code,148,101,,reported
+2026-06-07,kimi-code-cli,Kimi Code CLI,,10,,source_null
+2026-06-07,kiro,Kiro,,699,,source_null
+2026-06-07,mistral-vibe-code,Mistral Vibe Code,,693,,source_null
+2026-06-07,muse-code,Muse Code,,0,,source_null
+2026-06-07,opencode,OpenCode,,881,,source_null
+2026-06-07,openhands,OpenHands,,3523,,source_null
+2026-06-07,qwen-code,Qwen Code,,949,,source_null
+2026-06-07,replit-agent,Replit Agent,,68990,,source_null
+2026-06-07,roo-code,Roo Code,,0,,source_null
+2026-06-07,vercel-agent,Vercel Agent,2959,,,reported
+2026-06-07,warp,Warp,,134,,source_null
+2026-06-14,aider,Aider,,2197,,source_null
+2026-06-14,amazon-q-developer,Amazon Q Developer,40,,,reported
+2026-06-14,amp,Amp,,675,,source_null
+2026-06-14,antigravity,Google Antigravity,,920,,source_null
+2026-06-14,claude-code,Claude Code,455078,3721584,,reported
+2026-06-14,cline,Cline,,24,,source_null
+2026-06-14,codebuff,Codebuff,,25,,source_null
+2026-06-14,coderabbit,CodeRabbit,295,,,reported
+2026-06-14,codex,OpenAI Codex,124789,,,reported
+2026-06-14,crush,Crush,,5,,source_null
+2026-06-14,cursor,Cursor,28462,353600,,reported
+2026-06-14,devin,Devin,8291,4950,,reported
+2026-06-14,factory-droid,Factory Droid,3,1292,,reported
+2026-06-14,gemini-cli,Gemini CLI,,2328,,source_null
+2026-06-14,github-copilot,GitHub Copilot,16869,24914,,reported
+2026-06-14,goose,Goose,,0,,source_null
+2026-06-14,jetbrains-junie,JetBrains Junie,,529,,source_null
+2026-06-14,jules,Jules,56720,17276,,reported
+2026-06-14,kilo-code,Kilo Code,129,42,,reported
+2026-06-14,kimi-code-cli,Kimi Code CLI,,6,,source_null
+2026-06-14,kiro,Kiro,,243,,source_null
+2026-06-14,mistral-vibe-code,Mistral Vibe Code,,614,,source_null
+2026-06-14,muse-code,Muse Code,,0,,source_null
+2026-06-14,opencode,OpenCode,,616,,source_null
+2026-06-14,openhands,OpenHands,,3076,,source_null
+2026-06-14,qwen-code,Qwen Code,,1049,,source_null
+2026-06-14,replit-agent,Replit Agent,,64304,,source_null
+2026-06-14,roo-code,Roo Code,,1,,source_null
+2026-06-14,vercel-agent,Vercel Agent,2819,,,reported
+2026-06-14,warp,Warp,,30,,source_null
+2026-06-21,aider,Aider,,2145,,source_null
+2026-06-21,amazon-q-developer,Amazon Q Developer,11,,,reported
+2026-06-21,amp,Amp,,605,,source_null
+2026-06-21,antigravity,Google Antigravity,,1272,,source_null
+2026-06-21,claude-code,Claude Code,506253,3396408,,reported
+2026-06-21,cline,Cline,,13,,source_null
+2026-06-21,codebuff,Codebuff,,46,,source_null
+2026-06-21,coderabbit,CodeRabbit,295,,,reported
+2026-06-21,codex,OpenAI Codex,141040,,,reported
+2026-06-21,crush,Crush,,11,,source_null
+2026-06-21,cursor,Cursor,30812,320490,,reported
+2026-06-21,devin,Devin,8737,4508,,reported
+2026-06-21,factory-droid,Factory Droid,3,1514,,reported
+2026-06-21,gemini-cli,Gemini CLI,,1740,,source_null
+2026-06-21,github-copilot,GitHub Copilot,14198,21221,,reported
+2026-06-21,goose,Goose,,0,,source_null
+2026-06-21,jetbrains-junie,JetBrains Junie,,424,,source_null
+2026-06-21,jules,Jules,55494,16117,,reported
+2026-06-21,kilo-code,Kilo Code,100,57,,reported
+2026-06-21,kimi-code-cli,Kimi Code CLI,,3,,source_null
+2026-06-21,kiro,Kiro,,203,,source_null
+2026-06-21,mistral-vibe-code,Mistral Vibe Code,,779,,source_null
+2026-06-21,muse-code,Muse Code,,0,,source_null
+2026-06-21,opencode,OpenCode,,719,,source_null
+2026-06-21,openhands,OpenHands,,2513,,source_null
+2026-06-21,qwen-code,Qwen Code,,386,,source_null
+2026-06-21,replit-agent,Replit Agent,,61302,,source_null
+2026-06-21,roo-code,Roo Code,,0,,source_null
+2026-06-21,vercel-agent,Vercel Agent,2882,,,reported
+2026-06-21,warp,Warp,,54,,source_null
+2026-06-28,aider,Aider,,1795,,source_null
+2026-06-28,amazon-q-developer,Amazon Q Developer,1,,,reported
+2026-06-28,amp,Amp,,823,,source_null
+2026-06-28,antigravity,Google Antigravity,,1196,,source_null
+2026-06-28,claude-code,Claude Code,511766,4054392,,reported
+2026-06-28,cline,Cline,,36,,source_null
+2026-06-28,codebuff,Codebuff,,208,,source_null
+2026-06-28,coderabbit,CodeRabbit,259,,,reported
+2026-06-28,codex,OpenAI Codex,133635,,,reported
+2026-06-28,crush,Crush,,61,,source_null
+2026-06-28,cursor,Cursor,33478,325064,,reported
+2026-06-28,devin,Devin,8834,4629,,reported
+2026-06-28,factory-droid,Factory Droid,5,1473,,reported
+2026-06-28,gemini-cli,Gemini CLI,,1750,,source_null
+2026-06-28,github-copilot,GitHub Copilot,13778,21950,,reported
+2026-06-28,goose,Goose,,61,,source_null
+2026-06-28,jetbrains-junie,JetBrains Junie,,406,,source_null
+2026-06-28,jules,Jules,56004,16921,,reported
+2026-06-28,kilo-code,Kilo Code,121,81,,reported
+2026-06-28,kimi-code-cli,Kimi Code CLI,,4,,source_null
+2026-06-28,kiro,Kiro,,166,,source_null
+2026-06-28,mistral-vibe-code,Mistral Vibe Code,,741,,source_null
+2026-06-28,muse-code,Muse Code,,0,,source_null
+2026-06-28,opencode,OpenCode,,1041,,source_null
+2026-06-28,openhands,OpenHands,,2575,,source_null
+2026-06-28,qwen-code,Qwen Code,,667,,source_null
+2026-06-28,replit-agent,Replit Agent,,67860,,source_null
+2026-06-28,roo-code,Roo Code,,1,,source_null
+2026-06-28,vercel-agent,Vercel Agent,2644,,,reported
+2026-06-28,warp,Warp,,212,,source_null
+2026-06-28,zcode,ZCode,20,0,,reported
+2026-07-05,aider,Aider,,1299,,source_null
+2026-07-05,amazon-q-developer,Amazon Q Developer,0,,,reported
+2026-07-05,amp,Amp,,656,,source_null
+2026-07-05,antigravity,Google Antigravity,,887,,source_null
+2026-07-05,claude-code,Claude Code,591265,4531700,,reported
+2026-07-05,cline,Cline,,7,,source_null
+2026-07-05,codebuff,Codebuff,,126,,source_null
+2026-07-05,coderabbit,CodeRabbit,614,,,reported
+2026-07-05,codex,OpenAI Codex,151497,,,reported
+2026-07-05,crush,Crush,,11,,source_null
+2026-07-05,cursor,Cursor,43063,353435,,reported
+2026-07-05,devin,Devin,7718,3251,,reported
+2026-07-05,factory-droid,Factory Droid,5,1849,,reported
+2026-07-05,gemini-cli,Gemini CLI,,1622,,source_null
+2026-07-05,github-copilot,GitHub Copilot,17882,24704,,reported
+2026-07-05,goose,Goose,,1,,source_null
+2026-07-05,jetbrains-junie,JetBrains Junie,,398,,source_null
+2026-07-05,jules,Jules,53820,14674,,reported
+2026-07-05,kilo-code,Kilo Code,48,34,,reported
+2026-07-05,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2026-07-05,kiro,Kiro,,167,,source_null
+2026-07-05,mistral-vibe-code,Mistral Vibe Code,,1129,,source_null
+2026-07-05,muse-code,Muse Code,,0,,source_null
+2026-07-05,opencode,OpenCode,,1286,,source_null
+2026-07-05,openhands,OpenHands,,2141,,source_null
+2026-07-05,qwen-code,Qwen Code,,596,,source_null
+2026-07-05,replit-agent,Replit Agent,,54232,,source_null
+2026-07-05,roo-code,Roo Code,,0,,source_null
+2026-07-05,vercel-agent,Vercel Agent,2475,,,reported
+2026-07-05,warp,Warp,,279,,source_null
+2026-07-05,zcode,ZCode,39,6,,reported
+2026-07-12,aider,Aider,,1935,,source_null
+2026-07-12,amazon-q-developer,Amazon Q Developer,4,,,reported
+2026-07-12,amp,Amp,,275,,source_null
+2026-07-12,antigravity,Google Antigravity,,1610,,source_null
+2026-07-12,claude-code,Claude Code,621792,4955149,,reported
+2026-07-12,cline,Cline,,77,,source_null
+2026-07-12,codebuff,Codebuff,,38,,source_null
+2026-07-12,coderabbit,CodeRabbit,230,,,reported
+2026-07-12,codex,OpenAI Codex,138886,,,reported
+2026-07-12,crush,Crush,,78,,source_null
+2026-07-12,cursor,Cursor,49010,1384275,,reported
+2026-07-12,devin,Devin,6740,3012,,reported
+2026-07-12,factory-droid,Factory Droid,5,1207,,reported
+2026-07-12,gemini-cli,Gemini CLI,,2037,,source_null
+2026-07-12,github-copilot,GitHub Copilot,17033,27669,,reported
+2026-07-12,goose,Goose,,37,,source_null
+2026-07-12,jetbrains-junie,JetBrains Junie,,497,,source_null
+2026-07-12,jules,Jules,46239,15061,,reported
+2026-07-12,kilo-code,Kilo Code,83,110,,reported
+2026-07-12,kimi-code-cli,Kimi Code CLI,,6,,source_null
+2026-07-12,kiro,Kiro,,126,,source_null
+2026-07-12,mistral-vibe-code,Mistral Vibe Code,,791,,source_null
+2026-07-12,muse-code,Muse Code,,0,,source_null
+2026-07-12,opencode,OpenCode,,2020,,source_null
+2026-07-12,openhands,OpenHands,,2829,,source_null
+2026-07-12,qwen-code,Qwen Code,,756,,source_null
+2026-07-12,replit-agent,Replit Agent,,53128,,source_null
+2026-07-12,roo-code,Roo Code,,0,,source_null
+2026-07-12,vercel-agent,Vercel Agent,2559,,,reported
+2026-07-12,warp,Warp,,276,,source_null
+2026-07-12,zcode,ZCode,36,0,,reported
+2026-07-19,aider,Aider,,1641,,source_null
+2026-07-19,amazon-q-developer,Amazon Q Developer,11,,,reported
+2026-07-19,amp,Amp,,143,,source_null
+2026-07-19,antigravity,Google Antigravity,,1001,,source_null
+2026-07-19,claude-code,Claude Code,589467,4046477,,reported
+2026-07-19,cline,Cline,,48,,source_null
+2026-07-19,codebuff,Codebuff,,536,,source_null
+2026-07-19,coderabbit,CodeRabbit,235,,,reported
+2026-07-19,codex,OpenAI Codex,183997,,,reported
+2026-07-19,crush,Crush,,48,,source_null
+2026-07-19,cursor,Cursor,56694,399072,,reported
+2026-07-19,devin,Devin,7430,3862,,reported
+2026-07-19,factory-droid,Factory Droid,8,1033,,reported
+2026-07-19,gemini-cli,Gemini CLI,,1548,,source_null
+2026-07-19,github-copilot,GitHub Copilot,15721,24206,,reported
+2026-07-19,goose,Goose,,39,,source_null
+2026-07-19,jetbrains-junie,JetBrains Junie,,474,,source_null
+2026-07-19,jules,Jules,29326,14472,,reported
+2026-07-19,kilo-code,Kilo Code,196,50,,reported
+2026-07-19,kimi-code-cli,Kimi Code CLI,,1,,source_null
+2026-07-19,kiro,Kiro,,260,,source_null
+2026-07-19,mistral-vibe-code,Mistral Vibe Code,,1354,,source_null
+2026-07-19,muse-code,Muse Code,,0,,source_null
+2026-07-19,opencode,OpenCode,,1881,,source_null
+2026-07-19,openhands,OpenHands,,2073,,source_null
+2026-07-19,qwen-code,Qwen Code,,741,,source_null
+2026-07-19,replit-agent,Replit Agent,,55823,,source_null
+2026-07-19,roo-code,Roo Code,,0,,source_null
+2026-07-19,vercel-agent,Vercel Agent,2562,,,reported
+2026-07-19,warp,Warp,,535,,source_null
+2026-07-19,zcode,ZCode,40,0,,reported
+2026-07-26,aider,Aider,,4194,,source_null
+2026-07-26,amazon-q-developer,Amazon Q Developer,2,,,reported
+2026-07-26,amp,Amp,,1165,,source_null
+2026-07-26,antigravity,Google Antigravity,,1261,,source_null
+2026-07-26,claude-code,Claude Code,563759,4625437,,reported
+2026-07-26,cline,Cline,,71,,source_null
+2026-07-26,codebuff,Codebuff,,1328,,source_null
+2026-07-26,coderabbit,CodeRabbit,253,,,reported
+2026-07-26,codex,OpenAI Codex,159856,,,reported
+2026-07-26,crush,Crush,,35,,source_null
+2026-07-26,cursor,Cursor,67153,449070,,reported
+2026-07-26,devin,Devin,7673,3584,,reported
+2026-07-26,factory-droid,Factory Droid,5,1374,,reported
+2026-07-26,gemini-cli,Gemini CLI,,1044,,source_null
+2026-07-26,github-copilot,GitHub Copilot,14826,22135,,reported
+2026-07-26,goose,Goose,,39,,source_null
+2026-07-26,jetbrains-junie,JetBrains Junie,,510,,source_null
+2026-07-26,jules,Jules,25321,14462,,reported
+2026-07-26,kilo-code,Kilo Code,137,31,,reported
+2026-07-26,kimi-code-cli,Kimi Code CLI,,13,,source_null
+2026-07-26,kiro,Kiro,,284,,source_null
+2026-07-26,mistral-vibe-code,Mistral Vibe Code,,1816,,source_null
+2026-07-26,muse-code,Muse Code,,0,,source_null
+2026-07-26,opencode,OpenCode,,1643,,source_null
+2026-07-26,openhands,OpenHands,,2187,,source_null
+2026-07-26,qwen-code,Qwen Code,,1116,,source_null
+2026-07-26,replit-agent,Replit Agent,,51475,,source_null
+2026-07-26,roo-code,Roo Code,,1,,source_null
+2026-07-26,vercel-agent,Vercel Agent,2410,,,reported
+2026-07-26,warp,Warp,,304,,source_null
+2026-07-26,zcode,ZCode,37,0,,reported
+2026-08-02,aider,Aider,,4785,,source_null
+2026-08-02,amazon-q-developer,Amazon Q Developer,11,,,reported
+2026-08-02,amp,Amp,,1687,,source_null
+2026-08-02,antigravity,Google Antigravity,,827,,source_null
+2026-08-02,claude-code,Claude Code,525826,4577647,,reported
+2026-08-02,cline,Cline,,148,,source_null
+2026-08-02,codebuff,Codebuff,,3421,,source_null
+2026-08-02,coderabbit,CodeRabbit,337,,,reported
+2026-08-02,codex,OpenAI Codex,179688,,,reported
+2026-08-02,crush,Crush,,14,,source_null
+2026-08-02,cursor,Cursor,65352,438300,,reported
+2026-08-02,devin,Devin,7036,4004,,reported
+2026-08-02,factory-droid,Factory Droid,5,1498,,reported
+2026-08-02,gemini-cli,Gemini CLI,,841,,source_null
+2026-08-02,github-copilot,GitHub Copilot,16183,22398,,reported
+2026-08-02,goose,Goose,,38,,source_null
+2026-08-02,jetbrains-junie,JetBrains Junie,,802,,source_null
+2026-08-02,jules,Jules,25210,14071,,reported
+2026-08-02,kilo-code,Kilo Code,142,51,,reported
+2026-08-02,kimi-code-cli,Kimi Code CLI,,7,,source_null
+2026-08-02,kiro,Kiro,,298,,source_null
+2026-08-02,mistral-vibe-code,Mistral Vibe Code,,905,,source_null
+2026-08-02,muse-code,Muse Code,,0,,source_null
+2026-08-02,opencode,OpenCode,,1749,,source_null
+2026-08-02,openhands,OpenHands,,2339,,source_null
+2026-08-02,qwen-code,Qwen Code,,1816,,source_null
+2026-08-02,replit-agent,Replit Agent,,43605,,source_null
+2026-08-02,roo-code,Roo Code,,3,,source_null
+2026-08-02,vercel-agent,Vercel Agent,2248,,,reported
+2026-08-02,warp,Warp,,843,,source_null
+2026-08-02,zcode,ZCode,56,0,,reported
+2026-08-09,aider,Aider,,2666,,source_null
+2026-08-09,amazon-q-developer,Amazon Q Developer,10,,,reported
+2026-08-09,amp,Amp,,1091,,source_null
+2026-08-09,antigravity,Google Antigravity,,659,,source_null
+2026-08-09,claude-code,Claude Code,513861,4537019,,reported
+2026-08-09,cline,Cline,,94,,source_null
+2026-08-09,codebuff,Codebuff,,6387,,source_null
+2026-08-09,coderabbit,CodeRabbit,383,,,reported
+2026-08-09,codex,OpenAI Codex,149719,,,reported
+2026-08-09,crush,Crush,,19,,source_null
+2026-08-09,cursor,Cursor,68935,437894,,reported
+2026-08-09,devin,Devin,8901,6518,,reported
+2026-08-09,factory-droid,Factory Droid,4,1583,,reported
+2026-08-09,gemini-cli,Gemini CLI,,544,,source_null
+2026-08-09,github-copilot,GitHub Copilot,16962,22186,,reported
+2026-08-09,goose,Goose,,13,,source_null
+2026-08-09,jetbrains-junie,JetBrains Junie,,761,,source_null
+2026-08-09,jules,Jules,23122,12921,,reported
+2026-08-09,kilo-code,Kilo Code,134,73,,reported
+2026-08-09,kimi-code-cli,Kimi Code CLI,,2,,source_null
+2026-08-09,kiro,Kiro,,301,,source_null
+2026-08-09,mistral-vibe-code,Mistral Vibe Code,,877,,source_null
+2026-08-09,muse-code,Muse Code,,0,,source_null
+2026-08-09,opencode,OpenCode,,2199,,source_null
+2026-08-09,openhands,OpenHands,,3004,,source_null
+2026-08-09,qwen-code,Qwen Code,,1088,,source_null
+2026-08-09,replit-agent,Replit Agent,,35637,,source_null
+2026-08-09,roo-code,Roo Code,,0,,source_null
+2026-08-09,vercel-agent,Vercel Agent,2399,,,reported
+2026-08-09,warp,Warp,,1020,,source_null
+2026-08-09,zcode,ZCode,37,0,,reported
+2026-08-16,aider,Aider,,2661,,source_null
+2026-08-16,amazon-q-developer,Amazon Q Developer,17,,,reported
+2026-08-16,amp,Amp,,3837,,source_null
+2026-08-16,antigravity,Google Antigravity,,964,,source_null
+2026-08-16,claude-code,Claude Code,509034,4766862,,reported
+2026-08-16,cline,Cline,,33,,source_null
+2026-08-16,codebuff,Codebuff,,30627,,source_null
+2026-08-16,coderabbit,CodeRabbit,390,,,reported
+2026-08-16,codex,OpenAI Codex,189436,,,reported
+2026-08-16,crush,Crush,,9,,source_null
+2026-08-16,cursor,Cursor,83967,450788,,reported
+2026-08-16,devin,Devin,9267,7237,,reported
+2026-08-16,factory-droid,Factory Droid,2,2098,,reported
+2026-08-16,gemini-cli,Gemini CLI,,612,,source_null
+2026-08-16,github-copilot,GitHub Copilot,14950,22194,,reported
+2026-08-16,goose,Goose,,5,,source_null
+2026-08-16,jetbrains-junie,JetBrains Junie,,873,,source_null
+2026-08-16,jules,Jules,23443,13708,,reported
+2026-08-16,kilo-code,Kilo Code,148,136,,reported
+2026-08-16,kimi-code-cli,Kimi Code CLI,,5,,source_null
+2026-08-16,kiro,Kiro,,591,,source_null
+2026-08-16,mistral-vibe-code,Mistral Vibe Code,,1491,,source_null
+2026-08-16,muse-code,Muse Code,,0,,source_null
+2026-08-16,opencode,OpenCode,,2554,,source_null
+2026-08-16,openhands,OpenHands,,5022,,source_null
+2026-08-16,qwen-code,Qwen Code,,1185,,source_null
+2026-08-16,replit-agent,Replit Agent,,25367,,source_null
+2026-08-16,roo-code,Roo Code,,0,,source_null
+2026-08-16,vercel-agent,Vercel Agent,2314,,,reported
+2026-08-16,warp,Warp,,892,,source_null
+2026-08-16,zcode,ZCode,59,0,,reported
+2026-08-23,aider,Aider,,2680,,source_null
+2026-08-23,amazon-q-developer,Amazon Q Developer,40,,,reported
+2026-08-23,amp,Amp,,3226,,source_null
+2026-08-23,antigravity,Google Antigravity,,1335,,source_null
+2026-08-23,claude-code,Claude Code,513951,2491559,,reported
+2026-08-23,cline,Cline,,40,,source_null
+2026-08-23,codebuff,Codebuff,,39496,,source_null
+2026-08-23,coderabbit,CodeRabbit,310,,,reported
+2026-08-23,codex,OpenAI Codex,172310,,,reported
+2026-08-23,crush,Crush,,28,,source_null
+2026-08-23,cursor,Cursor,89205,428362,,reported
+2026-08-23,devin,Devin,7845,5054,,reported
+2026-08-23,factory-droid,Factory Droid,2,1779,,reported
+2026-08-23,gemini-cli,Gemini CLI,,715,,source_null
+2026-08-23,github-copilot,GitHub Copilot,13954,19819,,reported
+2026-08-23,goose,Goose,,6,,source_null
+2026-08-23,jetbrains-junie,JetBrains Junie,,520,,source_null
+2026-08-23,jules,Jules,22843,14293,,reported
+2026-08-23,kilo-code,Kilo Code,115,54,,reported
+2026-08-23,kimi-code-cli,Kimi Code CLI,,1,,source_null
+2026-08-23,kiro,Kiro,,1293,,source_null
+2026-08-23,mistral-vibe-code,Mistral Vibe Code,,1118,,source_null
+2026-08-23,muse-code,Muse Code,,5,,source_null
+2026-08-23,opencode,OpenCode,,2685,,source_null
+2026-08-23,openhands,OpenHands,,4231,,source_null
+2026-08-23,qwen-code,Qwen Code,,1018,,source_null
+2026-08-23,replit-agent,Replit Agent,,25221,,source_null
+2026-08-23,roo-code,Roo Code,,0,,source_null
+2026-08-23,vercel-agent,Vercel Agent,2254,,,reported
+2026-08-23,warp,Warp,,1485,,source_null
+2026-08-23,zcode,ZCode,55,0,,reported
+2026-08-30,aider,Aider,,1863,,source_null
+2026-08-30,amazon-q-developer,Amazon Q Developer,13,,,reported
+2026-08-30,amp,Amp,,2216,,source_null
+2026-08-30,antigravity,Google Antigravity,,1173,,source_null
+2026-08-30,claude-code,Claude Code,523737,2691740,,reported
+2026-08-30,cline,Cline,,39,,source_null
+2026-08-30,codebuff,Codebuff,,42951,,source_null
+2026-08-30,coderabbit,CodeRabbit,413,,,reported
+2026-08-30,codex,OpenAI Codex,220971,,,reported
+2026-08-30,crush,Crush,,108,,source_null
+2026-08-30,cursor,Cursor,105792,442901,,reported
+2026-08-30,devin,Devin,6613,4924,,reported
+2026-08-30,factory-droid,Factory Droid,3,1384,,reported
+2026-08-30,gemini-cli,Gemini CLI,,641,,source_null
+2026-08-30,github-copilot,GitHub Copilot,13057,19372,,reported
+2026-08-30,goose,Goose,,4,,source_null
+2026-08-30,jetbrains-junie,JetBrains Junie,,533,,source_null
+2026-08-30,jules,Jules,25595,15705,,reported
+2026-08-30,kilo-code,Kilo Code,690,44,,reported
+2026-08-30,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2026-08-30,kiro,Kiro,,1021,,source_null
+2026-08-30,mistral-vibe-code,Mistral Vibe Code,,793,,source_null
+2026-08-30,muse-code,Muse Code,,0,,source_null
+2026-08-30,opencode,OpenCode,,3451,,source_null
+2026-08-30,openhands,OpenHands,,3240,,source_null
+2026-08-30,qwen-code,Qwen Code,,1229,,source_null
+2026-08-30,replit-agent,Replit Agent,,24115,,source_null
+2026-08-30,roo-code,Roo Code,,1,,source_null
+2026-08-30,vercel-agent,Vercel Agent,2251,,,reported
+2026-08-30,warp,Warp,,1589,,source_null
+2026-08-30,zcode,ZCode,51,0,,reported
+2026-09-06,aider,Aider,,1842,,source_null
+2026-09-06,amazon-q-developer,Amazon Q Developer,14,,,reported
+2026-09-06,amp,Amp,,2881,,source_null
+2026-09-06,antigravity,Google Antigravity,,1390,,source_null
+2026-09-06,claude-code,Claude Code,777756,4765221,,reported
+2026-09-06,cline,Cline,,67,,source_null
+2026-09-06,codebuff,Codebuff,,35454,,source_null
+2026-09-06,coderabbit,CodeRabbit,350,,,reported
+2026-09-06,codex,OpenAI Codex,218877,,,reported
+2026-09-06,crush,Crush,,36,,source_null
+2026-09-06,cursor,Cursor,104946,434059,,reported
+2026-09-06,devin,Devin,6743,6587,,reported
+2026-09-06,factory-droid,Factory Droid,7,1562,,reported
+2026-09-06,gemini-cli,Gemini CLI,,853,,source_null
+2026-09-06,github-copilot,GitHub Copilot,16106,24703,,reported
+2026-09-06,goose,Goose,,61,,source_null
+2026-09-06,jetbrains-junie,JetBrains Junie,,515,,source_null
+2026-09-06,jules,Jules,26081,15057,,reported
+2026-09-06,kilo-code,Kilo Code,154,26,,reported
+2026-09-06,kimi-code-cli,Kimi Code CLI,,10,,source_null
+2026-09-06,kiro,Kiro,,677,,source_null
+2026-09-06,mistral-vibe-code,Mistral Vibe Code,,1362,,source_null
+2026-09-06,muse-code,Muse Code,,7,,source_null
+2026-09-06,opencode,OpenCode,,2650,,source_null
+2026-09-06,openhands,OpenHands,,1930,,source_null
+2026-09-06,qwen-code,Qwen Code,,902,,source_null
+2026-09-06,replit-agent,Replit Agent,,27195,,source_null
+2026-09-06,roo-code,Roo Code,,0,,source_null
+2026-09-06,vercel-agent,Vercel Agent,2240,,,reported
+2026-09-06,warp,Warp,,1206,,source_null
+2026-09-06,zcode,ZCode,76,0,,reported
+2026-09-13,aider,Aider,,1860,,source_null
+2026-09-13,amazon-q-developer,Amazon Q Developer,24,,,reported
+2026-09-13,amp,Amp,,2306,,source_null
+2026-09-13,antigravity,Google Antigravity,,1656,,source_null
+2026-09-13,claude-code,Claude Code,832574,6315346,,reported
+2026-09-13,cline,Cline,,132,,source_null
+2026-09-13,codebuff,Codebuff,,23017,,source_null
+2026-09-13,coderabbit,CodeRabbit,385,,,reported
+2026-09-13,codex,OpenAI Codex,239099,,,reported
+2026-09-13,crush,Crush,,26,,source_null
+2026-09-13,cursor,Cursor,104236,441697,,reported
+2026-09-13,devin,Devin,6024,4950,,reported
+2026-09-13,factory-droid,Factory Droid,2,1506,,reported
+2026-09-13,gemini-cli,Gemini CLI,,731,,source_null
+2026-09-13,github-copilot,GitHub Copilot,14922,25723,,reported
+2026-09-13,goose,Goose,,7,,source_null
+2026-09-13,jetbrains-junie,JetBrains Junie,,368,,source_null
+2026-09-13,jules,Jules,25526,14937,,reported
+2026-09-13,kilo-code,Kilo Code,91,7,,reported
+2026-09-13,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2026-09-13,kiro,Kiro,,619,,source_null
+2026-09-13,mistral-vibe-code,Mistral Vibe Code,,1450,,source_null
+2026-09-13,muse-code,Muse Code,,46,,source_null
+2026-09-13,opencode,OpenCode,,3229,,source_null
+2026-09-13,openhands,OpenHands,,2104,,source_null
+2026-09-13,qwen-code,Qwen Code,,891,,source_null
+2026-09-13,replit-agent,Replit Agent,,20395,,source_null
+2026-09-13,roo-code,Roo Code,,4,,source_null
+2026-09-13,vercel-agent,Vercel Agent,2183,,,reported
+2026-09-13,warp,Warp,,1357,,source_null
+2026-09-13,zcode,ZCode,86,0,,reported
+2026-09-20,aider,Aider,,1391,,source_null
+2026-09-20,amazon-q-developer,Amazon Q Developer,4,,,reported
+2026-09-20,amp,Amp,,3033,,source_null
+2026-09-20,antigravity,Google Antigravity,,1099,,source_null
+2026-09-20,claude-code,Claude Code,870183,5588459,,reported
+2026-09-20,cline,Cline,,63,,source_null
+2026-09-20,codebuff,Codebuff,,31187,,source_null
+2026-09-20,coderabbit,CodeRabbit,325,,,reported
+2026-09-20,codex,OpenAI Codex,203025,,,reported
+2026-09-20,crush,Crush,,35,,source_null
+2026-09-20,cursor,Cursor,112847,432358,,reported
+2026-09-20,devin,Devin,8603,9502,,reported
+2026-09-20,factory-droid,Factory Droid,2,1541,,reported
+2026-09-20,gemini-cli,Gemini CLI,,1075,,source_null
+2026-09-20,github-copilot,GitHub Copilot,13934,26603,,reported
+2026-09-20,goose,Goose,,3,,source_null
+2026-09-20,jetbrains-junie,JetBrains Junie,,663,,source_null
+2026-09-20,jules,Jules,24910,13953,,reported
+2026-09-20,kilo-code,Kilo Code,112,13,,reported
+2026-09-20,kimi-code-cli,Kimi Code CLI,,6,,source_null
+2026-09-20,kiro,Kiro,,684,,source_null
+2026-09-20,mistral-vibe-code,Mistral Vibe Code,,1080,,source_null
+2026-09-20,muse-code,Muse Code,,50,,source_null
+2026-09-20,opencode,OpenCode,,3339,,source_null
+2026-09-20,openhands,OpenHands,,3401,,source_null
+2026-09-20,qwen-code,Qwen Code,,1005,,source_null
+2026-09-20,replit-agent,Replit Agent,,19922,,source_null
+2026-09-20,roo-code,Roo Code,,0,,source_null
+2026-09-20,vercel-agent,Vercel Agent,2071,,,reported
+2026-09-20,warp,Warp,,953,,source_null
+2026-09-20,zcode,ZCode,191,0,,reported
+2026-09-27,aider,Aider,,2153,,source_null
+2026-09-27,amazon-q-developer,Amazon Q Developer,6,,,reported
+2026-09-27,amp,Amp,,3401,,source_null
+2026-09-27,antigravity,Google Antigravity,,1483,,source_null
+2026-09-27,claude-code,Claude Code,1271667,8640146,,reported
+2026-09-27,cline,Cline,,184,,source_null
+2026-09-27,codebuff,Codebuff,,36216,,source_null
+2026-09-27,coderabbit,CodeRabbit,303,,,reported
+2026-09-27,codex,OpenAI Codex,235807,,,reported
+2026-09-27,crush,Crush,,41,,source_null
+2026-09-27,cursor,Cursor,108262,407249,,reported
+2026-09-27,devin,Devin,13357,17352,,reported
+2026-09-27,factory-droid,Factory Droid,1,1429,,reported
+2026-09-27,gemini-cli,Gemini CLI,,1142,,source_null
+2026-09-27,github-copilot,GitHub Copilot,12831,24451,,reported
+2026-09-27,goose,Goose,,0,,source_null
+2026-09-27,jetbrains-junie,JetBrains Junie,,573,,source_null
+2026-09-27,jules,Jules,25054,13932,,reported
+2026-09-27,kilo-code,Kilo Code,119,65,,reported
+2026-09-27,kimi-code-cli,Kimi Code CLI,,22,,source_null
+2026-09-27,kiro,Kiro,,858,,source_null
+2026-09-27,mistral-vibe-code,Mistral Vibe Code,,731,,source_null
+2026-09-27,muse-code,Muse Code,,10,,source_null
+2026-09-27,opencode,OpenCode,,4559,,source_null
+2026-09-27,openhands,OpenHands,,3373,,source_null
+2026-09-27,qwen-code,Qwen Code,,843,,source_null
+2026-09-27,replit-agent,Replit Agent,,17049,,source_null
+2026-09-27,roo-code,Roo Code,,2,,source_null
+2026-09-27,vercel-agent,Vercel Agent,2163,,,reported
+2026-09-27,warp,Warp,,800,,source_null
+2026-09-27,zcode,ZCode,92,0,,reported
+2026-10-04,aider,Aider,,1842,,source_null
+2026-10-04,amazon-q-developer,Amazon Q Developer,4,,,reported
+2026-10-04,amp,Amp,,4356,,source_null
+2026-10-04,antigravity,Google Antigravity,,980,,source_null
+2026-10-04,claude-code,Claude Code,1617475,9206010,,reported
+2026-10-04,cline,Cline,,254,,source_null
+2026-10-04,codebuff,Codebuff,,35564,,source_null
+2026-10-04,coderabbit,CodeRabbit,271,,,reported
+2026-10-04,codex,OpenAI Codex,284500,,,reported
+2026-10-04,crush,Crush,,7,,source_null
+2026-10-04,cursor,Cursor,98633,371853,,reported
+2026-10-04,devin,Devin,19272,19493,,reported
+2026-10-04,factory-droid,Factory Droid,1,2472,,reported
+2026-10-04,gemini-cli,Gemini CLI,,1383,,source_null
+2026-10-04,github-copilot,GitHub Copilot,15806,23982,,reported
+2026-10-04,goose,Goose,,0,,source_null
+2026-10-04,jetbrains-junie,JetBrains Junie,,814,,source_null
+2026-10-04,jules,Jules,25618,13916,,reported
+2026-10-04,kilo-code,Kilo Code,191,43,,reported
+2026-10-04,kimi-code-cli,Kimi Code CLI,,10,,source_null
+2026-10-04,kiro,Kiro,,828,,source_null
+2026-10-04,mistral-vibe-code,Mistral Vibe Code,,364,,source_null
+2026-10-04,muse-code,Muse Code,,23,,source_null
+2026-10-04,opencode,OpenCode,,7261,,source_null
+2026-10-04,openhands,OpenHands,,3897,,source_null
+2026-10-04,qwen-code,Qwen Code,,682,,source_null
+2026-10-04,replit-agent,Replit Agent,,15777,,source_null
+2026-10-04,roo-code,Roo Code,,2,,source_null
+2026-10-04,vercel-agent,Vercel Agent,2096,,,reported
+2026-10-04,warp,Warp,,843,,source_null
+2026-10-04,zcode,ZCode,134,0,,reported
+2026-10-11,aider,Aider,,1517,,source_null
+2026-10-11,amazon-q-developer,Amazon Q Developer,10,,,reported
+2026-10-11,amp,Amp,,3367,,source_null
+2026-10-11,antigravity,Google Antigravity,,1910,,source_null
+2026-10-11,claude-code,Claude Code,1821881,10162861,,reported
+2026-10-11,cline,Cline,,221,,source_null
+2026-10-11,codebuff,Codebuff,,19771,,source_null
+2026-10-11,coderabbit,CodeRabbit,261,,,reported
+2026-10-11,codex,OpenAI Codex,303258,,,reported
+2026-10-11,crush,Crush,,6,,source_null
+2026-10-11,cursor,Cursor,108653,360563,,reported
+2026-10-11,devin,Devin,14673,23771,,reported
+2026-10-11,factory-droid,Factory Droid,3,4387,,reported
+2026-10-11,gemini-cli,Gemini CLI,,1439,,source_null
+2026-10-11,github-copilot,GitHub Copilot,15062,22249,,reported
+2026-10-11,goose,Goose,,1,,source_null
+2026-10-11,jetbrains-junie,JetBrains Junie,,534,,source_null
+2026-10-11,jules,Jules,24523,14053,,reported
+2026-10-11,kilo-code,Kilo Code,277,31,,reported
+2026-10-11,kimi-code-cli,Kimi Code CLI,,14,,source_null
+2026-10-11,kiro,Kiro,,686,,source_null
+2026-10-11,mistral-vibe-code,Mistral Vibe Code,,1036,,source_null
+2026-10-11,muse-code,Muse Code,,417,,source_null
+2026-10-11,opencode,OpenCode,,5640,,source_null
+2026-10-11,openhands,OpenHands,,4681,,source_null
+2026-10-11,qwen-code,Qwen Code,,768,,source_null
+2026-10-11,replit-agent,Replit Agent,,14734,,source_null
+2026-10-11,roo-code,Roo Code,,0,,source_null
+2026-10-11,vercel-agent,Vercel Agent,2009,,,reported
+2026-10-11,warp,Warp,,723,,source_null
+2026-10-11,zcode,ZCode,173,0,,reported
+2026-10-18,aider,Aider,,433,,source_null
+2026-10-18,amazon-q-developer,Amazon Q Developer,4,,,reported
+2026-10-18,claude-code,Claude Code,1858096,10609865,,reported
+2026-10-18,codex,OpenAI Codex,324499,,,reported
+2026-10-18,cursor,Cursor,115081,382478,,reported
+2026-10-18,devin,Devin,8305,11355,,reported
+2026-10-18,gemini-cli,Gemini CLI,,2449,,source_null
+2026-10-18,github-copilot,GitHub Copilot,14118,19535,,reported
+2026-10-18,jules,Jules,25701,13666,,reported
+2026-10-18,opencode,OpenCode,,5789,,source_null
+2026-10-18,replit-agent,Replit Agent,,15450,,source_null
+2026-10-18,zcode,ZCode,101,0,,reported
+2026-10-25,aider,Aider,,550,,source_null
+2026-10-25,amazon-q-developer,Amazon Q Developer,8,,,reported
+2026-10-25,claude-code,Claude Code,1560222,11480433,,reported
+2026-10-25,codex,OpenAI Codex,333695,,,reported
+2026-10-25,cursor,Cursor,128201,375571,,reported
+2026-10-25,devin,Devin,8709,12256,,reported
+2026-10-25,gemini-cli,Gemini CLI,,2615,,source_null
+2026-10-25,github-copilot,GitHub Copilot,12966,17545,,reported
+2026-10-25,jules,Jules,27021,12548,,reported
+2026-10-25,opencode,OpenCode,,7419,,source_null
+2026-10-25,replit-agent,Replit Agent,,13607,,source_null
+2026-10-25,zcode,ZCode,162,0,,reported
+2026-11-01,aider,Aider,,1351,,source_null
+2026-11-01,amazon-q-developer,Amazon Q Developer,9,,,reported
+2026-11-01,amp,Amp,,5166,,source_null
+2026-11-01,antigravity,Google Antigravity,,2317,,source_null
+2026-11-01,claude-code,Claude Code,1586601,3040896,,reported
+2026-11-01,cline,Cline,,142,,source_null
+2026-11-01,codebuff,Codebuff,,23500,,source_null
+2026-11-01,coderabbit,CodeRabbit,265,,,reported
+2026-11-01,codex,OpenAI Codex,317820,,,reported
+2026-11-01,crush,Crush,,6,,source_null
+2026-11-01,cursor,Cursor,118737,116609,,reported
+2026-11-01,devin,Devin,10623,12837,,reported
+2026-11-01,factory-droid,Factory Droid,18,4106,,reported
+2026-11-01,gemini-cli,Gemini CLI,,2299,,source_null
+2026-11-01,github-copilot,GitHub Copilot,12025,15189,,reported
+2026-11-01,goose,Goose,,6,,source_null
+2026-11-01,jetbrains-junie,JetBrains Junie,,1409,,source_null
+2026-11-01,jules,Jules,23134,12184,,reported
+2026-11-01,kilo-code,Kilo Code,102,14,,reported
+2026-11-01,kimi-code-cli,Kimi Code CLI,,10,,source_null
+2026-11-01,kiro,Kiro,,560,,source_null
+2026-11-01,mistral-vibe-code,Mistral Vibe Code,,5179,,source_null
+2026-11-01,muse-code,Muse Code,,107,,source_null
+2026-11-01,opencode,OpenCode,,5985,,source_null
+2026-11-01,openhands,OpenHands,,4419,,source_null
+2026-11-01,qwen-code,Qwen Code,,541,,source_null
+2026-11-01,replit-agent,Replit Agent,,10153,,source_null
+2026-11-01,roo-code,Roo Code,,0,,source_null
+2026-11-01,vercel-agent,Vercel Agent,1953,,,reported
+2026-11-01,warp,Warp,,432,,source_null
+2026-11-01,zcode,ZCode,162,0,,reported
+2026-11-08,aider,Aider,,1849,,source_null
+2026-11-08,amazon-q-developer,Amazon Q Developer,1,,,reported
+2026-11-08,amp,Amp,,6901,,source_null
+2026-11-08,antigravity,Google Antigravity,,3537,,source_null
+2026-11-08,claude-code,Claude Code,1671418,3201568,,reported
+2026-11-08,cline,Cline,,128,,source_null
+2026-11-08,codebuff,Codebuff,,27074,,source_null
+2026-11-08,coderabbit,CodeRabbit,320,,,reported
+2026-11-08,codex,OpenAI Codex,293374,,,reported
+2026-11-08,crush,Crush,,14,,source_null
+2026-11-08,cursor,Cursor,115343,337320,,reported
+2026-11-08,devin,Devin,12036,18937,,reported
+2026-11-08,factory-droid,Factory Droid,69,5555,,reported
+2026-11-08,gemini-cli,Gemini CLI,,2605,,source_null
+2026-11-08,github-copilot,GitHub Copilot,10021,13725,,reported
+2026-11-08,goose,Goose,,11,,source_null
+2026-11-08,jetbrains-junie,JetBrains Junie,,1459,,source_null
+2026-11-08,jules,Jules,17194,9281,,reported
+2026-11-08,kilo-code,Kilo Code,147,22,,reported
+2026-11-08,kimi-code-cli,Kimi Code CLI,,7,,source_null
+2026-11-08,kiro,Kiro,,646,,source_null
+2026-11-08,mistral-vibe-code,Mistral Vibe Code,,6657,,source_null
+2026-11-08,muse-code,Muse Code,,144,,source_null
+2026-11-08,opencode,OpenCode,,4664,,source_null
+2026-11-08,openhands,OpenHands,,5657,,source_null
+2026-11-08,qwen-code,Qwen Code,,1527,,source_null
+2026-11-08,replit-agent,Replit Agent,,9704,,source_null
+2026-11-08,roo-code,Roo Code,,1,,source_null
+2026-11-08,vercel-agent,Vercel Agent,1757,,,reported
+2026-11-08,warp,Warp,,820,,source_null
+2026-11-08,zcode,ZCode,159,0,,reported
+2026-11-15,aider,Aider,,1367,,source_null
+2026-11-15,amazon-q-developer,Amazon Q Developer,42,,,reported
+2026-11-15,amp,Amp,,6766,,source_null
+2026-11-15,antigravity,Google Antigravity,,6535,,source_null
+2026-11-15,claude-code,Claude Code,1896316,3788182,,reported
+2026-11-15,cline,Cline,,129,,source_null
+2026-11-15,codebuff,Codebuff,,37066,,source_null
+2026-11-15,coderabbit,CodeRabbit,222,,,reported
+2026-11-15,codex,OpenAI Codex,283638,,,reported
+2026-11-15,crush,Crush,,4,,source_null
+2026-11-15,cursor,Cursor,133170,158998,,reported
+2026-11-15,devin,Devin,10658,16133,,reported
+2026-11-15,factory-droid,Factory Droid,44,3602,,reported
+2026-11-15,gemini-cli,Gemini CLI,,3768,,source_null
+2026-11-15,github-copilot,GitHub Copilot,6516,8198,,reported
+2026-11-15,goose,Goose,,6,,source_null
+2026-11-15,jetbrains-junie,JetBrains Junie,,2005,,source_null
+2026-11-15,jules,Jules,6621,4125,,reported
+2026-11-15,kilo-code,Kilo Code,118,66,,reported
+2026-11-15,kimi-code-cli,Kimi Code CLI,,51,,source_null
+2026-11-15,kiro,Kiro,,877,,source_null
+2026-11-15,mistral-vibe-code,Mistral Vibe Code,,8897,,source_null
+2026-11-15,muse-code,Muse Code,,10,,source_null
+2026-11-15,opencode,OpenCode,,11580,,source_null
+2026-11-15,openhands,OpenHands,,7808,,source_null
+2026-11-15,qwen-code,Qwen Code,,1799,,source_null
+2026-11-15,replit-agent,Replit Agent,,8943,,source_null
+2026-11-15,roo-code,Roo Code,,1,,source_null
+2026-11-15,vercel-agent,Vercel Agent,1762,,,reported
+2026-11-15,warp,Warp,,579,,source_null
+2026-11-15,zcode,ZCode,113,0,,reported
+2026-11-22,aider,Aider,,1753,,source_null
+2026-11-22,amazon-q-developer,Amazon Q Developer,8,,,reported
+2026-11-22,amp,Amp,,9208,,source_null
+2026-11-22,antigravity,Google Antigravity,,4384,,source_null
+2026-11-22,claude-code,Claude Code,1871207,3826646,,reported
+2026-11-22,cline,Cline,,184,,source_null
+2026-11-22,codebuff,Codebuff,,38688,,source_null
+2026-11-22,coderabbit,CodeRabbit,121,,,reported
+2026-11-22,codex,OpenAI Codex,283486,,,reported
+2026-11-22,crush,Crush,,5,,source_null
+2026-11-22,cursor,Cursor,112011,114910,,reported
+2026-11-22,devin,Devin,14337,33555,,reported
+2026-11-22,factory-droid,Factory Droid,36,4978,,reported
+2026-11-22,gemini-cli,Gemini CLI,,7133,,source_null
+2026-11-22,github-copilot,GitHub Copilot,917,418,,reported
+2026-11-22,goose,Goose,,2,,source_null
+2026-11-22,jetbrains-junie,JetBrains Junie,,2197,,source_null
+2026-11-22,jules,Jules,4,651,,reported
+2026-11-22,kilo-code,Kilo Code,308,33,,reported
+2026-11-22,kimi-code-cli,Kimi Code CLI,,14,,source_null
+2026-11-22,kiro,Kiro,,693,,source_null
+2026-11-22,mistral-vibe-code,Mistral Vibe Code,,9534,,source_null
+2026-11-22,muse-code,Muse Code,,3,,source_null
+2026-11-22,opencode,OpenCode,,6343,,source_null
+2026-11-22,openhands,OpenHands,,7439,,source_null
+2026-11-22,qwen-code,Qwen Code,,2338,,source_null
+2026-11-22,replit-agent,Replit Agent,,7251,,source_null
+2026-11-22,roo-code,Roo Code,,1,,source_null
+2026-11-22,vercel-agent,Vercel Agent,1638,,,reported
+2026-11-22,warp,Warp,,652,,source_null
+2026-11-22,zcode,ZCode,169,0,,reported
+2026-11-29,aider,Aider,,1303,,source_null
+2026-11-29,amazon-q-developer,Amazon Q Developer,4,,,reported
+2026-11-29,amp,Amp,,7297,,source_null
+2026-11-29,antigravity,Google Antigravity,,8602,,source_null
+2026-11-29,claude-code,Claude Code,1882063,,,reported
+2026-11-29,cline,Cline,,130,,source_null
+2026-11-29,codebuff,Codebuff,,44251,,source_null
+2026-11-29,coderabbit,CodeRabbit,213,,,reported
+2026-11-29,codex,OpenAI Codex,285706,,,reported
+2026-11-29,crush,Crush,,10,,source_null
+2026-11-29,cursor,Cursor,107185,93793,,reported
+2026-11-29,devin,Devin,14774,46114,,reported
+2026-11-29,factory-droid,Factory Droid,14,3890,,reported
+2026-11-29,gemini-cli,Gemini CLI,,18580,,source_null
+2026-11-29,github-copilot,GitHub Copilot,170,249,,reported
+2026-11-29,goose,Goose,,45,,source_null
+2026-11-29,jetbrains-junie,JetBrains Junie,,1977,,source_null
+2026-11-29,jules,Jules,9,30,,reported
+2026-11-29,kilo-code,Kilo Code,154,118,,reported
+2026-11-29,kimi-code-cli,Kimi Code CLI,,1,,source_null
+2026-11-29,kiro,Kiro,,519,,source_null
+2026-11-29,mistral-vibe-code,Mistral Vibe Code,,15219,,source_null
+2026-11-29,muse-code,Muse Code,,2,,source_null
+2026-11-29,opencode,OpenCode,,5628,,source_null
+2026-11-29,openhands,OpenHands,,10344,,source_null
+2026-11-29,qwen-code,Qwen Code,,1746,,source_null
+2026-11-29,replit-agent,Replit Agent,,5972,,source_null
+2026-11-29,roo-code,Roo Code,,45,,source_null
+2026-11-29,vercel-agent,Vercel Agent,1597,,,reported
+2026-11-29,warp,Warp,,610,,source_null
+2026-11-29,zcode,ZCode,129,0,,reported
