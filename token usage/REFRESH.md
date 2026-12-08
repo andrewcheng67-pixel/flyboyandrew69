@@ -63,6 +63,15 @@ Read-only checks on `inputs/lab_revenue_*.csv`; results are in `clean/revenue_ch
 - Rebuilt at the end of every `run_all.rb` run by `scrapers/dashboard.rb` (layout in `scrapers/dashboard_template.html`). Double-click the file to open it in your browser; it works offline (charting library bundled).
 - Sections follow the note: headline numbers, overall growth, DDOG signal (OpenAI+Anthropic vs. same week last quarter), lab share, open vs. closed, input/caching, context length, third-party hosting, use cases, Ramp corporate metrics, coding agents, revenue vs. tokens, and data status.
 - Internal working page: it stays on this Mac unless you choose to share it.
+- Charts show all history held (from Jan-2025 where available), not a trailing window. Long-history charts have a "log scale" tick box.
+- `scrapers/ddog_segments.rb` (in the daily run) builds:
+  - the long lab and open/closed history: OpenRouter's 52-week charts from 8-Dec-2025, plus the official daily dataset scaled per lab before that
+  - the Datadog segment tables (OpenAI / Anthropic / rest ex-China, quarterly and weekly)
+  - the serving-company mix (`clean/ddog_hosting_mix_monthly.csv`)
+- One-off backfills, already run; rerun only if the files are lost:
+  - `ruby scrapers/backfill_wayback_activity.rb` rebuilds per-model daily activity for 3–4 Sep and 6-Oct..2-Nov-2026 from Internet Archive captures of OpenRouter's model-activity endpoint into `clean/or_model_daily_wayback.csv`. Run it before the import below.
+  - `ruby scrapers/import_sra_history.rb` builds `clean/or_daily_totals_sra.csv` (history for the per-request, cache and token-mix charts): the senior associate's per-model Codex scrape (`inputs/codex/`, 17-May..5-Oct-2026, endpoint dates) plus the Wayback rows. Days under 70% of official tokens are dropped. The original Codex zip is in `raw/backups/codex_outputs_2026-12-08.zip`.
+  - `ruby scrapers/backfill_coding_apps.rb 2025-01-06 2025-08-25` fetches coding-app weeks before the daily scraper's start. It needs `OPENROUTER_API_KEY` and uses ~40 of the 500 daily API calls.
 
 ## Workbook refresh notes (Dec-2026)
 - `run_all.rb --build` appends new rows, extends formula ranges and chart ranges, updates the Data Status and Change Log tabs, then rebuilds the dashboard. A backup copy before each big refresh is worth keeping in `raw/`.
