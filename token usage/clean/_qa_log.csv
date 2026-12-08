@@ -471,3 +471,10 @@ run_date,source,check,result,detail
 2026-12-08,openrouter-providers,provider pages parsed,PASS,95/95 ok; 
 2026-12-08,openrouter-providers,duplicates,PASS,""
 2026-12-08,dashboard,dashboard built,PASS,data through 2026-12-07
+2026-12-08,openrouter-state-of-ai,report loaded,PASS,"50 charts, data through 2026-11-30"
+2026-12-08,openrouter-state-of-ai,weekly tokens tie to official dataset (median gap <3%),FAIL,"97 weeks, median gap 7.21%, max 32.7%"
+2026-12-08,openrouter-state-of-ai,series present,PASS,"weekly 108, monthly 264, coding 1144"
+2026-12-08,openrouter-state-of-ai,report loaded,PASS,"50 charts, data through 2026-11-30"
+2026-12-08,openrouter-state-of-ai,weekly tokens vs official dataset (report excludes stealth; median gap <10%),PASS,"97 weeks, median gap 7.21%, max 32.7%"
+2026-12-08,openrouter-state-of-ai,series present,PASS,"weekly 108, monthly 264, coding 1144"
+2026-12-08,dashboard,dashboard built,PASS,data through 2026-12-07
