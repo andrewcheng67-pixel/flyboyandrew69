@@ -102,6 +102,15 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
 <details><summary>Notes</summary>Source: OpenRouter rankings-daily dataset (prompt + completion tokens; citation: OpenRouter, openrouter.ai/rankings). The dataset starts 1-Jan-2025 and has no data for 15-Jun and 15-Jul-2025, so those two months are scaled up from 29 and 30 days. Tick "log scale" to see the 2025 growth rates. OpenRouter's growth also reflects its gaining share of the routing market; the model's Model serving share tab adjusts for Ramp adoption.</details>
 </section>
 
+<section id="scale"><h2>Where OpenRouter fits: disclosed tokens per day</h2>
+<p class="take">Company-disclosed daily token volumes compiled by tokensperday.com, with OpenRouter for scale. OpenRouter is a small, fast-growing slice of global inference, so read it as a signal of direction, not of size.</p>
+<div class="grid">
+  <div class="card"><h3>Tokens per day: disclosed by company vs. OpenRouter</h3><div class="u">Trillions / day, log scale; latest disclosure in each month</div><div class="cv"><canvas id="cTpd"></canvas></div></div>
+  <div class="card"><h3>OpenRouter as a share of estimated global tokens</h3><div class="u">% (OpenRouter monthly tokens/day ÷ tokensperday estimated total, interpolated between estimates)</div><div class="cv"><canvas id="cTpdShare"></canvas></div></div>
+</div>
+<details><summary>Notes</summary>tokensperday.com compiles public disclosures (earnings calls, blog posts) and estimates the rest; "(est.)" series are its estimates. Its last observation is <span id="tpdLast"></span>, so recent months show OpenRouter only. The global total is a modelled estimate, so the share line is indicative.</details>
+</section>
+
 <section id="ddog"><h2>Largest labs vs. the same week last quarter (DDOG "Born in AI" signal)</h2>
 <p class="take">OpenAI + Anthropic weekly tokens on OpenRouter, and growth against the same week 13 weeks earlier, as used in the Oct-26 Datadog note.</p>
 <div class="grid"><div class="card" style="grid-column:1/-1"><h3>OpenAI + Anthropic weekly tokens</h3><div class="u">Trillions (bars) · % vs same week –1Q (line)</div><div class="cv"><canvas id="cDdog"></canvas></div></div></div>
@@ -115,6 +124,21 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
   <div class="card" style="grid-column:1/-1"><h3>Weekly tokens vs. the same week last quarter</h3><div class="u">% vs 13 weeks earlier, by segment (axis capped at 600%: some early-2025 OpenAI weeks exceed it, from a tiny base)</div><div class="cv"><canvas id="cSegs"></canvas></div></div>
 </div>
 <details open><summary>Notes</summary>From OpenRouter's official daily dataset (top-50 models a day by author). "Rest ex-China" excludes Chinese labs, unattributed tokens (the dataset's "other" bucket, ~6%) and anonymous "stealth" models. OpenAI includes its open-weight gpt-oss models, which other companies host (<span id="segOss"></span>). Caveat on excluding Chinese labs: OpenRouter's provider pages show who actually serves the tokens, and <span id="segHost"></span> of Chinese-lab model tokens are served by non-Chinese inference hosts (DeepInfra, Together, Fireworks, CoreWeave and others), which are plausible Datadog customers; excluding all Chinese-lab tokens understates that group. Single launches can swamp a quarter: gpt-5.6 luna was 59% of OpenAI's Q3-26 tokens and gpt-6 luna (launched 22-Sep) is 50% of Q4 so far, and very cheap models (e.g. Tencent Hy4 flash at $0.07/M input tokens) add tokens with little spend.</details>
+</section>
+
+<section id="soai"><h2>OpenRouter State of AI 2026: agents, spend and prices</h2>
+<p class="take">From OpenRouter's annual report (data through 30-Nov-2026). Two things matter for Datadog: agents now generate most tokens, and paid spend grows far more slowly than tokens, which is why only part of token growth should be read through to revenue.</p>
+<div class="grid">
+  <div class="card"><h3>Paid tokens vs. paid spend, 2026</h3><div class="u">Index, week of 5-Jan = 1 (log scale); price per token on the same index</div><div class="cv"><canvas id="cSoaiIdx"></canvas></div></div>
+  <div class="card"><h3>Quarterly growth: paid spend vs. paid tokens</h3><div class="u">% QoQ (average weekly index), and spend growth ÷ token growth</div><div id="tSoaiQ"></div></div>
+  <div class="card"><h3>Agentic vs. human tokens</h3><div class="u">Trillions / week, by API-key type</div><div class="cv"><canvas id="cSoaiAg"></canvas></div></div>
+  <div class="card"><h3>Agentic share of tokens by lab</h3><div class="u">% of each lab's monthly tokens sent by agentic keys</div><div class="cv"><canvas id="cSoaiLab"></canvas></div></div>
+  <div class="card"><h3>Open-weight share: tokens vs. spend</h3><div class="u">% of weekly tokens and of weekly spend</div><div class="cv"><canvas id="cSoaiOC"></canvas></div></div>
+  <div class="card"><h3>Coding: share of tokens vs. share of spend by lab</h3><div class="u" id="soaiCodeU">% of programming tokens / spend</div><div class="cv"><canvas id="cSoaiCode"></canvas></div></div>
+  <div class="card"><h3>Blended price per 1M paid tokens</h3><div class="u">US$, open- vs closed-weight</div><div class="cv"><canvas id="cSoaiPrice"></canvas></div></div>
+  <div class="card"><h3>Cached share of prompt tokens</h3><div class="u">%, agentic vs human keys</div><div class="cv"><canvas id="cSoaiCache"></canvas></div></div>
+</div>
+<details><summary>Notes</summary>Source: OpenRouter, State of AI 2026 (openrouter.ai/state-of-ai/2026; data in state-of-ai-2026.json). Spend = what users were billed, excluding bring-your-own-key. Paid series exclude free models, BYOK, resellers, internal accounts and stealth models, so they differ from our token totals (the report's weekly tokens run ~5–7% below the official dataset). Agentic / mixed / human = OpenRouter's monthly score of each API key (≥0.5 / 0.25–0.5 / &lt;0.25). Coding shares are 4-week averages of the ten largest labs. Annual report: refreshed when OpenRouter publishes a new edition (scrapers/or_state_of_ai.rb).</details>
 </section>
 
 <section id="aws"><h2>AWS SSO web metric (DDOG traditional-customer signal)</h2>
@@ -278,7 +302,7 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
     kp.appendChild(el);
   });
   // key takeaways, each linked to its section
-  const links = ['#growth', '#ddog', '#oc', '#cache', '#corp'].concat(D.web ? ['#web', '#code'] : ['#code']).concat(D.industry ? ['#industry'] : []).concat(D.aws ? ['#aws'] : []).concat(D.segs ? ['#segs'] : []);
+  const links = ['#growth', '#ddog', '#oc', '#cache', '#corp'].concat(D.web ? ['#web', '#code'] : ['#code']).concat(D.industry ? ['#industry'] : []).concat(D.aws ? ['#aws'] : []).concat(D.segs ? ['#segs'] : []).concat(D.soai ? ['#soai'] : []);
   const tl = document.getElementById('takeList');
   (typeof TAKE !== 'undefined' ? TAKE : []).forEach((t, i) => {
     const li = document.createElement('li'); li.textContent = t;
@@ -343,6 +367,46 @@ mk('cDdog', { data: { labels: withEst(D.ddog.labels), datasets: [
     line('% vs same week –1Q', pad(D.ddog.vs_q).map((v, i, a) => (W && i === a.length - 1) ? (W.oa_vs_q) : v), 1, { yAxisID: 'y1', order: 1, pointRadius: 2, segment: { borderDash: c => (W && c.p1DataIndex === D.ddog.labels.length) ? [4, 3] : undefined } }) ] },
   options: { scales: { x: { stacked: true, ticks: xTicks, grid: { display: false } }, y: { stacked: true }, y1: { position: 'right', grid: { display: false }, ticks: { callback: pct } } }, plugins: { legend: { position: 'bottom', labels: { filter: () => true } } } } });
 estNote('cDdog', W && W.oa_vs_q != null ? `est. ${W.oa_vs_q > 0 ? '+' : ''}${W.oa_vs_q}% vs same week last quarter` : '');
+
+// Where OpenRouter fits (tokensperday.com)
+if (D.tpd) {
+  const T = D.tpd;
+  mk('cTpd', { data: { labels: T.labels, datasets: T.series.map((s, i) => line(s.name, s.data, i, { pointRadius: 3, borderWidth: s.name.startsWith('OpenRouter') ? 3 : (s.name.startsWith('Global') ? 2.5 : 1.5), borderDash: s.name.startsWith('Global') ? [5, 3] : undefined })) },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { type: 'logarithmic', ticks: { callback: v => [0.1, 1, 10, 100, 1000].includes(v) ? v + 'T' : '' } } }, plugins: { legend: { position: 'bottom' } } } });
+  mk('cTpdShare', { data: { labels: T.share_labels, datasets: [ line('OpenRouter % of global', T.or_share, 3, { pointRadius: 2, fill: true, backgroundColor: PAL[3] + '22' }) ] },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, ticks: { callback: v => v + '%' } } }, plugins: { legend: { display: false } } } });
+  document.getElementById('tpdLast').textContent = T.last_measured;
+} else {
+  document.querySelectorAll('#scale .cv').forEach(c => c.textContent = 'No tokensperday data loaded.');
+}
+
+// OpenRouter State of AI 2026
+if (D.soai) {
+  const S = D.soai;
+  mk('cSoaiIdx', { data: { labels: S.p_labels, datasets: [ line('Paid tokens', S.idx_tokens, 0, { borderWidth: 3 }), line('Paid spend', S.idx_spend, 3, { borderWidth: 3 }), line('Price per token', S.idx_price, 1, { borderDash: [4, 3] }) ] },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { type: 'logarithmic', ticks: { callback: v => [0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50].includes(v) ? v + '×' : '' } } }, plugins: { legend: { position: 'bottom' } } } });
+  { const tb = document.createElement('table'); const add = (cells, th) => { const tr = document.createElement('tr'); cells.forEach(c => { const td = document.createElement(th ? 'th' : 'td'); td.textContent = c; tr.appendChild(td); }); tb.appendChild(tr); };
+    add(['Quarter', 'Paid spend', 'Paid tokens', 'Spend ÷ token growth'], true);
+    S.spend_vs_tokens.forEach(r => add([r[0], (r[1] > 0 ? '+' : '') + r[1] + '%', (r[2] > 0 ? '+' : '') + r[2] + '%', r[3] + '×']));
+    document.getElementById('tSoaiQ').appendChild(tb);
+    const p = document.createElement('div'); p.className = 'u'; p.style.marginTop = '8px';
+    p.textContent = 'Read-across: if Datadog revenue tracks what AI customers spend rather than raw tokens, only ~0.25–0.8 of token growth carries through. The 0.3 conversion in the Datadog scenario sits in that range.';
+    document.getElementById('tSoaiQ').appendChild(p); }
+  { const c = stackArea([{ name: 'Agentic', data: S.agentic_t }, { name: 'Mixed', data: S.mixed_t }, { name: 'Human', data: S.human_t }], false); c.data.labels = S.a_labels; mk('cSoaiAg', c); }
+  mk('cSoaiLab', { data: { labels: S.lab_months, datasets: S.lab_agentic.map((s, i) => line(s.name, s.data, i, { pointRadius: 2 })) },
+    options: { scales: { x: { grid: { display: false } }, y: { min: 0, max: 100, ticks: { callback: pct } } }, plugins: { legend: { position: 'bottom' } } } });
+  mk('cSoaiOC', { data: { labels: S.oc_labels, datasets: [ line('Share of tokens', S.open_tok, 2, { borderWidth: 2.5 }), line('Share of spend', S.open_spend, 0, { borderWidth: 2.5 }) ] },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, max: 100, ticks: { callback: pct } } }, plugins: { legend: { position: 'bottom' } } } });
+  document.getElementById('soaiCodeU').textContent = `% of programming tokens / spend, 4-week average to week of ${S.code_week}`;
+  mk('cSoaiCode', { type: 'bar', data: { labels: S.code_labs, datasets: [ bar('Share of coding tokens', S.code_tok, 2), bar('Share of coding spend', S.code_spend, 0) ] },
+    options: { indexAxis: 'y', scales: { x: { ticks: { callback: pct } }, y: { grid: { display: false } } }, plugins: { legend: { position: 'bottom' } } } });
+  mk('cSoaiPrice', { data: { labels: S.p_labels, datasets: [ line('Closed-weight', S.price_closed, 0), line('All models (blended)', S.price_all, 1, { borderWidth: 3 }), line('Open-weight', S.price_open, 2) ] },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, ticks: { callback: v => '$' + v } } }, plugins: { legend: { position: 'bottom' } } } });
+  mk('cSoaiCache', { data: { labels: S.a_labels, datasets: [ line('Agentic keys', S.cache_agentic, 0, { borderWidth: 2.5 }), line('Human keys', S.cache_human, 3, { borderWidth: 2.5 }) ] },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, max: 100, ticks: { callback: pct } } }, plugins: { legend: { position: 'bottom' } } } });
+} else {
+  document.querySelectorAll('#soai .cv').forEach(c => c.textContent = 'State of AI report not loaded.');
+}
 
 // AWS SSO web metric
 if (D.aws) {

@@ -195,6 +195,72 @@ unless sq.empty?
   SEGT = "Datadog AI-native read-through: on OpenRouter, #{qlab.(lq)} tokens per day vs #{pq} are #{format('%+d', g.('OpenAI', lq))}% for OpenAI, #{format('%+d', g.('Anthropic', lq))}% for Anthropic and #{format('%+d', g.('Rest ex-China', lq))}% for all other non-Chinese labs (#{pq}: #{format('%+d', g.('OpenAI', pq))}%, #{format('%+d', g.('Anthropic', pq))}%, #{format('%+d', g.('Rest ex-China', pq))}%)."
 end
 
+# ---------- OpenRouter State of AI 2026 (annual report; or_state_of_ai.rb) ----------
+sw_ = csv('or_soai_weekly')
+D[:soai] = nil
+unless sw_.empty?
+  f = ->(r, k, m = 1, n = 1) { r[k].to_s == '' ? nil : r1(r[k].to_f * m, n) }
+  p26 = sw_.select { |r| r['idx_spend'].to_s != '' }
+  ag = sw_.select { |r| r['agentic_tokens'].to_s != '' }
+  mo = csv('or_soai_monthly')
+  labs_ag = %w[Anthropic OpenAI Google DeepSeek Z.ai]
+  ag_months = mo.select { |r| r['metric'] == 'agentic_share_tokens' }.map { |r| r['month'] }.uniq.sort
+  ccl = csv('or_soai_coding_labs')
+  cw_ = ccl.map { |r| r['week_start'] }.max
+  last4 = ccl.map { |r| r['week_start'] }.uniq.sort.last(1)
+  share = ->(metric, lab) { x = ccl.select { |r| last4.include?(r['week_start']) && r['metric'] == metric && r['lab'] == lab }; x.empty? ? 0 : r1(x.sum { |r| r['share'].to_f } / x.size * 100) }
+  code_labs = ccl.select { |r| r['week_start'] == cw_ && r['lab'] != 'Other' }.group_by { |r| r['lab'] }.map { |l, rs| [l, rs.sum { |r| r['share'].to_f }] }.sort_by { |_, v| -v }.first(8).map(&:first)
+  # quarterly paid spend vs paid tokens growth (2026 index; average of weekly index values per quarter)
+  qq = ->(d) { "Q#{(d[5, 2].to_i - 1) / 3 + 1}-#{d[2, 2]}" }
+  qa_ = p26.group_by { |r| qq.(r['week_start']) }.map { |k, rs| [k, rs.sum { |r| r['idx_spend'].to_f } / rs.size, rs.sum { |r| r['idx_tokens'].to_f } / rs.size, rs.size] }
+  sq_rows = qa_.each_cons(2).map { |a, b| s = b[1] / a[1] - 1; t = b[2] / a[2] - 1; [b[0] + (b[3] < 13 ? ' QTD' : ''), r1(s * 100, 0), r1(t * 100, 0), r1(s / t, 2)] }
+  D[:soai] = {
+    p_labels: p26.map { |r| r['week_start'] },
+    idx_tokens: p26.map { |r| f.(r, 'idx_tokens', 1, 2) }, idx_spend: p26.map { |r| f.(r, 'idx_spend', 1, 2) }, idx_price: p26.map { |r| f.(r, 'idx_price_per_token', 1, 3) },
+    price_open: p26.map { |r| f.(r, 'price_per_m_open_weight', 1, 3) }, price_closed: p26.map { |r| f.(r, 'price_per_m_closed_weight', 1, 3) }, price_all: p26.map { |r| f.(r, 'price_per_m_blended_price', 1, 3) },
+    spend_vs_tokens: sq_rows,
+    a_labels: ag.map { |r| r['week_start'] },
+    agentic_t: ag.map { |r| f.(r, 'agentic_tokens', 1e-12, 1) }, mixed_t: ag.map { |r| f.(r, 'mixed_tokens', 1e-12, 1) }, human_t: ag.map { |r| f.(r, 'human_tokens', 1e-12, 1) },
+    cache_agentic: ag.map { |r| f.(r, 'cached_share_agentic', 100) }, cache_human: ag.map { |r| f.(r, 'cached_share_human', 100) },
+    lab_months: ag_months,
+    lab_agentic: labs_ag.map { |l| { name: l, data: ag_months.map { |m| (x = mo.find { |r| r['metric'] == 'agentic_share_tokens' && r['series'] == l && r['month'] == m }) ? r1(x['value'].to_f * 100) : nil } } },
+    oc_labels: sw_.select { |r| r['open_share_tokens'].to_s != '' }.map { |r| r['week_start'] },
+    open_tok: sw_.select { |r| r['open_share_tokens'].to_s != '' }.map { |r| f.(r, 'open_share_tokens', 100) },
+    open_spend: sw_.select { |r| r['open_share_tokens'].to_s != '' }.map { |r| f.(r, 'open_share_spend', 100) },
+    code_week: cw_, code_labs: code_labs, code_tok: code_labs.map { |l| share.('tokens', l) }, code_spend: code_labs.map { |l| share.('spend', l) }
+  }
+  lsv = sq_rows.last; pq_ = sq_rows[-2]
+  an_ag = D[:soai][:lab_agentic].find { |s| s[:name] == 'Anthropic' }[:data].compact.last
+  oa_ag = D[:soai][:lab_agentic].find { |s| s[:name] == 'OpenAI' }[:data].compact.last
+  SOAIT = "Spend grows far slower than tokens (OpenRouter State of AI 2026): paid spend was #{format('%+d', lsv[1])}% QoQ in #{lsv[0]} vs #{format('%+d', lsv[2])}% for paid tokens (#{pq_[0]}: #{format('%+d', pq_[1])}% vs #{format('%+d', pq_[2])}%), i.e. spend growth ~#{lsv[3]}x token growth, which supports a cautious token-to-revenue conversion. Agents now send #{an_ag.round}% of Anthropic's and #{oa_ag.round}% of OpenAI's tokens; in coding, Anthropic takes #{share.('spend', 'Anthropic').round}% of spend on #{share.('tokens', 'Anthropic').round}% of tokens."
+end
+
+# ---------- tokensperday.com: company-disclosed tokens per day vs OpenRouter ----------
+tpd = csv('tokensperday_series')
+D[:tpd] = nil
+unless tpd.empty?
+  meas = tpd.select { |r| r['measured_point'] == 'true' }
+  comp = %w[Google Doubao Anthropic\ (est.) OpenAI Fireworks\ AI Microsoft]
+  tmonths = (meas.map { |r| r['date'][0, 7] } + complete_months.map(&:first)).select { |m| m >= '2024-12' }.uniq.sort
+  last_in = ->(rows, m) { (x = rows.select { |r| r['date'][0, 7] == m }.max_by { |r| r['date'] }) ? x['tokens_per_day_trillions'].to_f : nil }
+  est = meas.select { |r| r['series'] == 'Estimated total' }.map { |r| [Date.parse(r['date']), r['tokens_per_day_trillions'].to_f] }.sort
+  interp = lambda do |d|
+    a = est.select { |x, _| x <= d }.last; b = est.find { |x, _| x >= d }
+    return nil unless a && b
+    a[0] == b[0] ? a[1] : a[1] + (b[1] - a[1]) * (d - a[0]).to_f / (b[0] - a[0])
+  end
+  or_pd = complete_months.map { |m, v, n| [m, v / n / 1e12] }.to_h
+  D[:tpd] = {
+    labels: tmonths,
+    series: comp.map { |c| rows = meas.select { |r| r['series'] == c }; { name: c, data: tmonths.map { |m| (v = last_in.(rows, m)) ? r1(v, 1) : nil } } } +
+            [{ name: 'Global estimate (tokensperday)', data: tmonths.map { |m| (v = last_in.(meas.select { |r| r['series'] == 'Estimated total' }, m)) ? r1(v, 0) : nil } },
+             { name: 'OpenRouter (official dataset)', data: tmonths.map { |m| or_pd[m] && r1(or_pd[m], 1) } }],
+    share_labels: or_pd.keys.select { |m| (d = Date.parse(m + '-15')) && interp.(d) },
+    or_share: or_pd.keys.select { |m| interp.(Date.parse(m + '-15')) }.map { |m| r1(or_pd[m] / interp.(Date.parse(m + '-15')) * 100, 1) },
+    last_measured: meas.map { |r| r['date'] }.max
+  }
+end
+
 # ---------- Use case snapshot ----------
 ts = csv('or_task_share_snapshots').select { |r| r['level'] == 'macro' }
 ls = ts.map { |r| r['snapshot_date'] }.max
@@ -434,7 +500,8 @@ TAKE = [
   "Coding agents are concentrated: Claude Code accounts for #{k_cc[:value]}% of agent-marked GitHub PRs (#{k_cc[:label]}).",
   (D[:industry] ? INDT : nil),
   (D[:aws] ? AWST : nil),
-  (D[:segs] ? SEGT : nil)
+  (D[:segs] ? SEGT : nil),
+  (D[:soai] ? SOAIT : nil)
 ].compact
 meta = { built: Time.now.strftime('%Y-%m-%d %H:%M'), through: last_day.iso8601, mtd: k_mtd }
 html = File.read(File.join(__dir__, 'dashboard_template.html'))

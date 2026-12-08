@@ -120,6 +120,22 @@ unless sq.empty?
               'Datadog AI-native segment tables (OpenAI / Anthropic / rest ex-China), serving-company mix, and the long weekly lab and open/closed history. Rebuilt every refresh by scrapers/load_history_tabs.rb.', 'None on existing tabs.'] if REWRITE
 end
 
+# ---------- OpenRouter State of AI 2026 (annual report; scrapers/or_state_of_ai.rb) ----------
+sw = TU.read_csv('or_soai_weekly')
+unless sw.empty?
+  hdr = sw.first.keys
+  numv = ->(v) { v.to_s == '' ? nil : v.to_f }
+  add_data_tab('Data_SoAI_Weekly', hdr, sw.map { |r| [r['week_start']] + hdr[1..].map { |k| numv.(r[k]) } },
+               "OpenRouter State of AI 2026 (openrouter.ai/state-of-ai/2026), weekly: tokens and requests (all models); open-weight share of tokens and spend; agentic / mixed / human tokens and cached share of prompt tokens; 2026 paid tokens / spend / price-per-token index (week of 5-Jan = 1); blended $ per 1M paid tokens. Paid series exclude free models, BYOK, resellers, internal accounts and stealth models.")
+  mo = TU.read_csv('or_soai_monthly')
+  add_data_tab('Data_SoAI_Monthly', %w[month metric series value], mo.map { |r| [r['month'], r['metric'], r['series'], numv.(r['value'])] },
+               'OpenRouter State of AI 2026, monthly: agentic share of tokens / spend / keys / generations; agentic share of tokens by lab; prompt tokens per request by key type.')
+  co = TU.read_csv('or_soai_coding_labs')
+  add_data_tab('Data_SoAI_Coding_Labs', %w[week_start metric lab share], co.map { |r| [r['week_start'], r['metric'], r['lab'], numv.(r['share'])] },
+               'OpenRouter State of AI 2026: share of programming tokens and of programming spend by lab (4-week rolling average, ten largest labs).')
+  osa(tell("set number format of range \"B4:C200\" of worksheet \"Data_SoAI_Weekly\" of wb to \"#,##0\""), 'nf_soai') rescue nil
+end
+
 # Change Log (only for the one-off rewrite; daily rebuilds of data tabs are not logged)
 unless changes.empty?
   cl = sheet_info('Change Log', 'A', 24, 600)
