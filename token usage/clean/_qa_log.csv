@@ -365,3 +365,109 @@ run_date,source,check,result,detail
 2026-12-07,aws_sso,"matches DDOG note Exhibit 2 (Q3-26, first 6 weeks, within 2pt)",PASS,max gap 1.2pt
 2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
 2026-12-07,dashboard,dashboard built,PASS,data through 2026-12-06
+2026-12-08,openrouter,weekly top models duplicates,PASS,""
+2026-12-08,openrouter,weekly top models coverage,PASS,2025-12-15..2026-12-07 (52 weeks)
+2026-12-08,openrouter,weekly author share duplicates,PASS,""
+2026-12-08,openrouter,weekly author share coverage,PASS,2025-12-15..2026-12-07 (52 weeks)
+2026-12-08,openrouter,weekly open/closed duplicates,PASS,""
+2026-12-08,openrouter,weekly open/closed coverage,PASS,2025-12-22..2026-12-07 (51 weeks)
+2026-12-08,openrouter,weekly text requests by lab duplicates,PASS,""
+2026-12-08,openrouter,weekly text requests by lab coverage,PASS,2025-12-22..2026-12-07 (51 weeks)
+2026-12-08,openrouter,task-spend macro token shares sum,PASS,1.0000
+2026-12-08,openrouter,latest-day model activity rows,PASS,"720 models, date 2026-12-07 00:00:00"
+2026-12-08,openrouter,model-activity fetch errors,PASS,0 errors / 1170 models
+2026-12-08,openrouter,model daily duplicates,PASS,""
+2026-12-08,openrouter,model daily coverage,PASS,"2026-11-08..2026-12-07, 17474 rows"
+2026-12-08,openrouter-providers,provider pages parsed,FAIL,73/96 ok; minimax: Failed to open TCP connection to openrouter.ai:443 (getaddri; ambient: Failed to open TCP connection to openrouter.ai:443 (getaddri; baidu: Failed to open TCP connection to openrouter.ai:443 (getaddri
+2026-12-08,openrouter-providers,duplicates,PASS,""
+2026-12-08,openrouter-datasets,or_rankings_daily_all duplicates,PASS,""
+2026-12-08,openrouter-datasets,or_rankings_daily_all coverage,PASS,2025-01-01..2026-12-07
+2026-12-08,openrouter-datasets,or_rankings_daily_text duplicates,PASS,""
+2026-12-08,openrouter-datasets,or_rankings_daily_text coverage,PASS,2025-01-01..2026-12-07
+2026-12-08,openrouter-datasets,coding apps weekly,PASS,200 rows from 2026-11-23
+2026-12-08,vercel,lab shares sum to 100%,PASS,min 100.0 max 100.0
+2026-12-08,vercel,lab share duplicates,PASS,""
+2026-12-08,vercel,open+closed derivations agree (within 1pt),PASS,0 day-metrics off
+2026-12-08,vercel,open/closed coverage,PASS,2025-10-01..2026-12-07
+2026-12-08,ramp,page dataset adoptionOverall,PASS,40 rows 2023-07-01..2026-10-01
+2026-12-08,ramp,page dataset adoptionVendor,PASS,200 rows 2023-07-01..2026-10-01
+2026-12-08,ramp,page dataset adoptionIndustry,PASS,800 rows 2023-07-01..2026-10-01
+2026-12-08,ramp,page dataset adoptionSize,PASS,160 rows 2023-07-01..2026-10-01
+2026-12-08,ramp,page dataset adoptionState,PASS,2017 rows 2023-07-01..2026-10-01
+2026-12-08,ramp,page dataset spendPerEmployee,PASS,40 rows 2023-07-01..2026-10-01
+2026-12-08,ramp,page dataset spendPerEmployeeCurated,PASS,868 rows 2023-07-01..2026-10-01
+2026-12-08,ramp,page dataset overall,PASS,40 rows 2023-07-01..2026-10-01
+2026-12-08,ramp,page dataset sector,PASS,781 rows 2023-07-01..2026-10-01
+2026-12-08,ramp,token dataset tokenVolumes,PASS,12312 rows 2025-01-04..2026-11-21
+2026-12-08,ramp,token dataset tokenTypes,PASS,495 rows 2025-01-04..2026-11-21
+2026-12-08,ramp,token dataset tokenPrices,PASS,6210 rows 2025-01-07..2026-11-27
+2026-12-08,ramp,token dataset tokenDiscounts,PASS,174 rows 2026-10-01..2026-11-27
+2026-12-08,coding-agents,amplifying daily duplicates,PASS,""
+2026-12-08,coding-agents,amplifying daily coverage,PASS,2026-05-11..2026-12-06
+2026-12-08,coding-agents,amplifying weekly duplicates,PASS,""
+2026-12-08,coding-agents,amplifying weekly coverage,PASS,2025-02-09..2026-12-06
+2026-12-08,coding-agents,amplifying agent pages,PASS,"31 agents with weekly PR series; 4 pages without one (deepseek-harness, pi, windsurf, augment-code)"
+2026-12-08,coding-agents,amplifying agent weekly duplicates,PASS,""
+2026-12-08,coding-agents,agent pages vs trends chart (Claude Code),PASS,0 mismatched weeks of 96
+2026-12-08,coding-agents,npm weekly,PASS,"2025-02-03..2026-11-30, 13 agents"
+2026-12-08,coding-agents,huggingface daily,PASS,3414 rows 2026-04-01..2026-09-30
+2026-12-08,coding-agents,huggingface monthly,PASS,119 rows 2026-04..2026-09
+2026-12-08,web-misc,linear charts,PASS,"2 charts, 444 points, through 2026-08-03"
+2026-12-08,web-misc,tokensperday,PASS,157 points; estimate anchored at 360.4T on 2026-07-16 (growth 2.2x/yr: Goldman Sachs: ~24x by 2030 (~2.2x/yr))
+2026-12-08,web-misc,epoch usage reports,PASS,51 disclosures
+2026-12-08,similarweb,monthly no duplicate date/country/domain,PASS,""
+2026-12-08,similarweb,monthly visits present and non-negative,PASS,"550 rows, 2024-11-01..2026-11-01"
+2026-12-08,similarweb,daily no duplicate date/country/domain,PASS,""
+2026-12-08,similarweb,daily visits present and non-negative,PASS,"3414 rows, 2024-11-01..2026-12-04"
+2026-12-08,similarweb,US visits <= worldwide visits,PASS,""
+2026-12-08,aws_sso,weekly AWS SSO metric built,PASS,"99 weeks, latest week starting 2026-11-22"
+2026-12-08,aws_sso,"matches DDOG note Exhibit 2 (Q3-26, first 6 weeks, within 2pt)",PASS,max gap 1.2pt
+2026-12-08,revenue-checks,EDGAR watcher,PASS,no new financial filings (0 other new filings)
+2026-12-08,revenue-checks,Anthropic 2026-06-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $46.2B; run-rate $18.9B (2026-03-31) -> $58.3B (2026-06-30)
+2026-12-08,revenue-checks,Anthropic 2026-09-30 revenue x4 vs run-rates,PASS,quarterly revenue annualized $67.8B; run-rate $58.3B (2026-06-30) -> $71.0B (2026-09-30)
+2026-12-08,revenue-checks,OpenAI $40.0B (2026-08-14) corroboration,PASS,"4 outlets: Bloomberg.com, Quartz, Semafor, PYMNTS.com"
+2026-12-08,revenue-checks,OpenAI $50.0B (2026-09-30) corroboration,PASS,"30 outlets: Reuters, TechCrunch, The Information, Quartz"
+2026-12-08,revenue-checks,OpenAI $68.0B (2026-09-30) corroboration,PASS,"10 outlets: Bloomberg.com, Reuters, Axios, Quartz"
+2026-12-08,revenue-checks,OpenAI $50.0B (2026-11-10) corroboration,PASS,"30 outlets: Reuters, TechCrunch, The Information, Quartz"
+2026-12-08,revenue-checks,Anthropic $47.0B (2026-05 (early)) corroboration,PASS,older than the 120-day news window - not re-checked
+2026-12-08,revenue-checks,Anthropic $65.0B (2026-07-31) corroboration,PASS,older than the 120-day news window - not re-checked
+2026-12-08,revenue-checks,Anthropic $71.0B (2026-09-30) corroboration,PASS,verified in SEC filing - headline count not needed
+2026-12-08,revenue-checks,Anthropic $81.0B (2026-10-31) corroboration,PASS,verified in SEC filing - headline count not needed
+2026-12-08,revenue-checks,OpenAI newer figures in headlines,PASS,none above our latest $68.0B in the last 45 days
+2026-12-08,revenue-checks,Anthropic newer figures in headlines,PASS,none above our latest $89.1B in the last 45 days
+2026-12-08,dashboard,dashboard built,PASS,data through 2026-12-07
+2026-12-08,openrouter-datasets,coding apps backfill duplicates,PASS,""
+2026-12-08,sra-history,duplicates,PASS,""
+2026-12-08,sra-history,coverage,PASS,text_models 2026-05-16..2026-09-02 (110); closed_weight 2026-05-16..2026-09-02 (110); open_weight 2026-05-16..2026-09-02 (110)
+2026-12-08,sra-history,duplicates,PASS,""
+2026-12-08,sra-history,coverage,PASS,text_models 2026-05-16..2026-09-02 (110); closed_weight 2026-05-16..2026-09-02 (110); open_weight 2026-05-16..2026-09-02 (110)
+2026-12-08,sra-history,open+closed input = text input (±2%),PASS,0 days off
+2026-12-08,ddog-segments,"splice scale factors (page/dataset, 8 overlap weeks)",PASS,"openai 1.14, anthropic 1.02, google 1.02, deepseek 1.09, tencent 1.0"
+2026-12-08,ddog-segments,lab_weekly_spliced duplicates,PASS,""
+2026-12-08,ddog-segments,"open share: dataset vs page, 12 overlap weeks (pts)",PASS,mean 2.0 max 3.1
+2026-12-08,ddog-segments,segments coverage,PASS,Q1-25..Q4-26 (Q4-26 = 68 days); weeks 2025-01-06..2026-11-30
+2026-12-08,dashboard,dashboard built,PASS,data through 2026-12-07
+2026-12-08,dashboard,dashboard built,PASS,data through 2026-12-07
+2026-12-08,dashboard,dashboard built,PASS,data through 2026-12-07
+2026-12-08,dashboard,dashboard built,PASS,data through 2026-12-07
+2026-12-08,similarweb,monthly no duplicate date/country/domain,PASS,""
+2026-12-08,similarweb,monthly visits present and non-negative,PASS,"550 rows, 2024-11-01..2026-11-01"
+2026-12-08,similarweb,daily no duplicate date/country/domain,PASS,""
+2026-12-08,similarweb,daily visits present and non-negative,PASS,"4568 rows, 2024-11-01..2026-12-04"
+2026-12-08,similarweb,US visits <= worldwide visits,PASS,""
+2026-12-08,dashboard,dashboard built,PASS,data through 2026-12-07
+2026-12-08,aws_sso,weekly AWS SSO metric built,PASS,"114 weeks, latest week starting 2026-11-22"
+2026-12-08,aws_sso,"matches DDOG note Exhibit 2 (Q3-26, first 6 weeks, within 2pt)",PASS,max gap 1.2pt
+2026-12-08,dashboard,dashboard built,PASS,data through 2026-12-07
+2026-12-08,history-import,duplicates,PASS,""
+2026-12-08,history-import,coverage,PASS,"2026-05-17..2026-10-05, 140 days; dropped as partial (<70% of official tokens): 2026-09-03, 2026-10-06"
+2026-12-08,wayback-activity,wayback fetch errors,PASS,14 errors / 681 fetches
+2026-12-08,wayback-activity,duplicates,PASS,""
+2026-12-08,wayback-activity,coverage vs official daily totals,PASS,"09-03 90%, 09-04 90%, 10-06 91%, 10-07 91%, 10-08 92%, 10-09 93%, 10-10 93%, 10-11 92%, 10-12 92%, 10-13 92%, 10-14 92%, 10-15 90%, 10-16 92%, 10-17 93%, 10-18 94%, 10-19 95%, 10-20 95%, 10-21 95%, 10-22 95%, 10-23 94%, 10-24 93%, 10-25 94%, 10-26 92%, 10-27 91%, 10-28 92%, 10-29 92%, 10-30 89%, 10-31 88%, 11-01 91%, 11-02 83%"
+2026-12-08,history-import,duplicates,PASS,""
+2026-12-08,history-import,coverage,PASS,"2026-05-17..2026-11-02, 170 days; dropped as partial (<70% of official tokens): "
+2026-12-08,dashboard,dashboard built,PASS,data through 2026-12-07
+2026-12-08,dashboard,dashboard built,PASS,data through 2026-12-07
+2026-12-08,openrouter-providers,provider pages parsed,PASS,95/95 ok; 
+2026-12-08,openrouter-providers,duplicates,PASS,""
+2026-12-08,dashboard,dashboard built,PASS,data through 2026-12-07

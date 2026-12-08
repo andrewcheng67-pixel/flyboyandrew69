@@ -125,7 +125,7 @@
   },
   "or_open_share_requests_nov": 0.506,
   "or_open_share_weekday_vs_weekend": {
-    "weekday": 0.762,
+    "weekday": 0.759,
     "weekend": 0.768
   },
   "vercel_open_monthly": {
@@ -196,10 +196,10 @@
       "closed_vs_open_cost_per_token_x": 5.6
     },
     "2026-12": {
-      "open_tokens": 0.595,
-      "open_requests": 0.244,
-      "open_spend": 0.151,
-      "closed_vs_open_cost_per_token_x": 8.3
+      "open_tokens": 0.598,
+      "open_requests": 0.246,
+      "open_spend": 0.166,
+      "closed_vs_open_cost_per_token_x": 7.5
     }
   },
   "nov_text_mix": {
@@ -219,7 +219,7 @@
     "2026-09": 0.443,
     "2026-10": 0.503,
     "2026-11": 0.489,
-    "2026-12": 0.601
+    "2026-12": 0.624
   },
   "anthropic_tokens_by_host_nov": {
     "Claude Platform on AWS": 0.339,
@@ -232,18 +232,18 @@
     "tokens": {
       "Assistance": 0.056,
       "Creative": 0.036,
-      "Data": 0.242,
-      "Information": 0.101,
+      "Data": 0.243,
+      "Information": 0.1,
       "Media": 0.012,
       "Retrieval": 0.005,
-      "Software": 0.499,
+      "Software": 0.498,
       "Writing": 0.048
     },
     "spend": {
       "Assistance": 0.06,
       "Creative": 0.058,
       "Data": 0.244,
-      "Information": 0.131,
+      "Information": 0.132,
       "Media": 0.043,
       "Retrieval": 0.002,
       "Software": 0.394,
@@ -361,29 +361,29 @@
     }
   },
   "amplifying_pr_share": {
-    "2026-08-30": {
-      "Claude Code": 0.585,
-      "Codex": 0.247,
-      "Copilot agent": 0.015,
-      "Cursor agents": 0.118,
-      "Devin": 0.007,
-      "Jules": 0.029
-    },
-    "2026-11-29": {
-      "Claude Code": 0.822,
-      "Codex": 0.125,
-      "Copilot agent": 0.0,
-      "Cursor agents": 0.047,
+    "2026-09-06": {
+      "Claude Code": 0.676,
+      "Codex": 0.19,
+      "Copilot agent": 0.014,
+      "Cursor agents": 0.091,
       "Devin": 0.006,
+      "Jules": 0.023
+    },
+    "2026-12-06": {
+      "Claude Code": 0.808,
+      "Codex": 0.135,
+      "Copilot agent": 0.0,
+      "Cursor agents": 0.049,
+      "Devin": 0.007,
       "Jules": 0.0
     }
   },
   "amplifying_claude_code_weekly_prs": {
-    "2026-10-25": "1560222",
     "2026-11-01": "1586601",
     "2026-11-08": "1671418",
     "2026-11-15": "1896316",
     "2026-11-22": "1871207",
-    "2026-11-29": "1882063"
+    "2026-11-29": "1882063",
+    "2026-12-06": "1810545"
   }
 }

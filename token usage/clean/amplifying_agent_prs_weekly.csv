@@ -2834,3 +2834,34 @@ week_ending,agent_slug,agent,prs,commits,commits_early_estimate,value_status
 2026-11-29,vercel-agent,Vercel Agent,1597,,,reported
 2026-11-29,warp,Warp,,610,,source_null
 2026-11-29,zcode,ZCode,129,0,,reported
+2026-12-06,aider,Aider,,1903,,source_null
+2026-12-06,amazon-q-developer,Amazon Q Developer,3,,,reported
+2026-12-06,amp,Amp,,6911,,source_null
+2026-12-06,antigravity,Google Antigravity,,10939,,source_null
+2026-12-06,claude-code,Claude Code,1810545,,,reported
+2026-12-06,cline,Cline,,62,,source_null
+2026-12-06,codebuff,Codebuff,,57781,,source_null
+2026-12-06,coderabbit,CodeRabbit,273,,,reported
+2026-12-06,codex,OpenAI Codex,302524,,,reported
+2026-12-06,crush,Crush,,18,,source_null
+2026-12-06,cursor,Cursor,109851,95882,,reported
+2026-12-06,devin,Devin,16508,36299,,reported
+2026-12-06,factory-droid,Factory Droid,18,4205,,reported
+2026-12-06,gemini-cli,Gemini CLI,,19833,,source_null
+2026-12-06,github-copilot,GitHub Copilot,172,202,,reported
+2026-12-06,goose,Goose,,1,,source_null
+2026-12-06,jetbrains-junie,JetBrains Junie,,1599,,source_null
+2026-12-06,jules,Jules,9,32,,reported
+2026-12-06,kilo-code,Kilo Code,93,102,,reported
+2026-12-06,kimi-code-cli,Kimi Code CLI,,0,,source_null
+2026-12-06,kiro,Kiro,,1573,,source_null
+2026-12-06,mistral-vibe-code,Mistral Vibe Code,,17162,,source_null
+2026-12-06,muse-code,Muse Code,,3,,source_null
+2026-12-06,opencode,OpenCode,,6541,,source_null
+2026-12-06,openhands,OpenHands,,9069,,source_null
+2026-12-06,qwen-code,Qwen Code,,1793,,source_null
+2026-12-06,replit-agent,Replit Agent,,5520,,source_null
+2026-12-06,roo-code,Roo Code,,14,,source_null
+2026-12-06,vercel-agent,Vercel Agent,1581,,,reported
+2026-12-06,warp,Warp,,591,,source_null
+2026-12-06,zcode,ZCode,53,0,,reported

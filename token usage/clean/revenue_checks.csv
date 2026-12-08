@@ -1,14 +1,14 @@
 run_date,check,status,detail
-2026-12-07,EDGAR watcher,OK,no new financial filings (0 other new filings)
-2026-12-07,Anthropic 2026-06-30 revenue x4 vs run-rates,OK,quarterly revenue annualized $46.2B; run-rate $18.9B (2026-03-31) -> $58.3B (2026-06-30)
-2026-12-07,Anthropic 2026-09-30 revenue x4 vs run-rates,OK,quarterly revenue annualized $67.8B; run-rate $58.3B (2026-06-30) -> $71.0B (2026-09-30)
-2026-12-07,OpenAI $40.0B (2026-08-14) corroboration,OK,"4 outlets: Bloomberg.com, Quartz, Semafor, PYMNTS.com"
-2026-12-07,OpenAI $50.0B (2026-09-30) corroboration,OK,"29 outlets: Reuters, TechCrunch, The Information, Quartz"
-2026-12-07,OpenAI $68.0B (2026-09-30) corroboration,OK,"10 outlets: Bloomberg, Reuters, Axios, Quartz"
-2026-12-07,OpenAI $50.0B (2026-11-10) corroboration,OK,"29 outlets: Reuters, TechCrunch, The Information, Quartz"
-2026-12-07,Anthropic $47.0B (2026-05 (early)) corroboration,INFO,older than the 120-day news window - not re-checked
-2026-12-07,Anthropic $65.0B (2026-07-31) corroboration,INFO,older than the 120-day news window - not re-checked
-2026-12-07,Anthropic $71.0B (2026-09-30) corroboration,OK,verified in SEC filing - headline count not needed
-2026-12-07,Anthropic $81.0B (2026-10-31) corroboration,OK,verified in SEC filing - headline count not needed
-2026-12-07,OpenAI newer figures in headlines,OK,none above our latest $68.0B in the last 45 days
-2026-12-07,Anthropic newer figures in headlines,OK,none above our latest $89.1B in the last 45 days
+2026-12-08,EDGAR watcher,OK,no new financial filings (0 other new filings)
+2026-12-08,Anthropic 2026-06-30 revenue x4 vs run-rates,OK,quarterly revenue annualized $46.2B; run-rate $18.9B (2026-03-31) -> $58.3B (2026-06-30)
+2026-12-08,Anthropic 2026-09-30 revenue x4 vs run-rates,OK,quarterly revenue annualized $67.8B; run-rate $58.3B (2026-06-30) -> $71.0B (2026-09-30)
+2026-12-08,OpenAI $40.0B (2026-08-14) corroboration,OK,"4 outlets: Bloomberg.com, Quartz, Semafor, PYMNTS.com"
+2026-12-08,OpenAI $50.0B (2026-09-30) corroboration,OK,"30 outlets: Reuters, TechCrunch, The Information, Quartz"
+2026-12-08,OpenAI $68.0B (2026-09-30) corroboration,OK,"10 outlets: Bloomberg.com, Reuters, Axios, Quartz"
+2026-12-08,OpenAI $50.0B (2026-11-10) corroboration,OK,"30 outlets: Reuters, TechCrunch, The Information, Quartz"
+2026-12-08,Anthropic $47.0B (2026-05 (early)) corroboration,INFO,older than the 120-day news window - not re-checked
+2026-12-08,Anthropic $65.0B (2026-07-31) corroboration,INFO,older than the 120-day news window - not re-checked
+2026-12-08,Anthropic $71.0B (2026-09-30) corroboration,OK,verified in SEC filing - headline count not needed
+2026-12-08,Anthropic $81.0B (2026-10-31) corroboration,OK,verified in SEC filing - headline count not needed
+2026-12-08,OpenAI newer figures in headlines,OK,none above our latest $68.0B in the last 45 days
+2026-12-08,Anthropic newer figures in headlines,OK,none above our latest $89.1B in the last 45 days
