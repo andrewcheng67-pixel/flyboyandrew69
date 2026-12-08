@@ -99,27 +99,40 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
   <div class="card"><h3>Monthly tokens</h3><div class="u">Trillions (bars) · MoM growth % (line)</div><div class="cv"><canvas id="cMonthly"></canvas></div></div>
   <div class="card"><h3>Weekly tokens</h3><div class="u">Trillions, complete weeks (Mon start)</div><div class="cv"><canvas id="cWeekly"></canvas></div></div>
 </div>
-<details><summary>Notes</summary>Source: OpenRouter rankings-daily dataset (prompt + completion tokens; citation: OpenRouter, openrouter.ai/rankings). OpenRouter's growth also reflects its gaining share of the routing market; the model's Model serving share tab adjusts for Ramp adoption.</details>
+<details><summary>Notes</summary>Source: OpenRouter rankings-daily dataset (prompt + completion tokens; citation: OpenRouter, openrouter.ai/rankings). The dataset starts 1-Jan-2025 and has no data for 15-Jun and 15-Jul-2025, so those two months are scaled up from 29 and 30 days. Tick "log scale" to see the 2025 growth rates. OpenRouter's growth also reflects its gaining share of the routing market; the model's Model serving share tab adjusts for Ramp adoption.</details>
 </section>
 
 <section id="ddog"><h2>Largest labs vs. the same week last quarter (DDOG "Born in AI" signal)</h2>
 <p class="take">OpenAI + Anthropic weekly tokens on OpenRouter, and growth against the same week 13 weeks earlier, as used in the Oct-26 Datadog note.</p>
 <div class="grid"><div class="card" style="grid-column:1/-1"><h3>OpenAI + Anthropic weekly tokens</h3><div class="u">Trillions (bars) · % vs same week –1Q (line)</div><div class="cv"><canvas id="cDdog"></canvas></div></div></div>
-<details><summary>Notes</summary>From OpenRouter's author-share chart (complete weeks). OpenRouter captures developer and indie traffic. Anthropic's enterprise revenue grew much faster than its OpenRouter tokens in Q3, so read this as directional.</details>
+<details><summary>Notes</summary>From OpenRouter's author-share chart (complete weeks) from 8-Dec-2025. Earlier weeks use OpenRouter's official daily dataset (top-50 models a day), scaled per lab to match the chart over the first 8 overlapping weeks (OpenAI ×1.14, Anthropic ×1.02), because the dataset misses each lab's long tail of small models. OpenRouter captures developer and indie traffic. Anthropic's enterprise revenue grew much faster than its OpenRouter tokens in Q3, so read this as directional.</details>
+</section>
+
+<section id="segs"><h2>Datadog AI-native segments: OpenAI, Anthropic and everyone else</h2>
+<p class="take">Token growth for the three groups that map to the Datadog model's AI-native segments: OpenAI, Anthropic, and all other labs excluding the Chinese labs. Quarterly growth compares average tokens per day, so the current quarter-to-date is comparable.</p>
+<div class="grid">
+  <div class="card" style="grid-column:1/-1"><h3>QoQ growth in tokens per day</h3><div class="u">OpenRouter: % vs prior quarter, with average tokens per day (T) in grey below each row</div><div id="tSegs"></div></div>
+  <div class="card" style="grid-column:1/-1"><h3>Weekly tokens vs. the same week last quarter</h3><div class="u">% vs 13 weeks earlier, by segment (axis capped at 600%: some early-2025 OpenAI weeks exceed it, from a tiny base)</div><div class="cv"><canvas id="cSegs"></canvas></div></div>
+</div>
+<details open><summary>Notes</summary>From OpenRouter's official daily dataset (top-50 models a day by author). "Rest ex-China" excludes Chinese labs, unattributed tokens (the dataset's "other" bucket, ~6%) and anonymous "stealth" models. OpenAI includes its open-weight gpt-oss models, which other companies host (<span id="segOss"></span>). Caveat on excluding Chinese labs: OpenRouter's provider pages show who actually serves the tokens, and <span id="segHost"></span> of Chinese-lab model tokens are served by non-Chinese inference hosts (DeepInfra, Together, Fireworks, CoreWeave and others), which are plausible Datadog customers; excluding all Chinese-lab tokens understates that group. Single launches can swamp a quarter: gpt-5.6 luna was 59% of OpenAI's Q3-26 tokens and gpt-6 luna (launched 22-Sep) is 50% of Q4 so far, and very cheap models (e.g. Tencent Hy4 flash at $0.07/M input tokens) add tokens with little spend.</details>
 </section>
 
 <section id="aws"><h2>AWS SSO web metric (DDOG traditional-customer signal)</h2>
 <p class="take">Weekly visits to AWS's single sign-on login portals (awsapps.com) vs. the prior quarter's average, as in Exhibits 1–3 of the Oct and Nov Datadog notes. This quarter's activity has historically signalled next quarter's Datadog revenue.</p>
 <div class="grid">
-  <div class="card"><h3 id="awsCurT">This quarter</h3><div class="u">% change vs prior-quarter average daily visits, Sun–Sat weeks</div><div class="cv"><canvas id="cAwsCur"></canvas></div></div>
-  <div class="card"><h3 id="awsPrevT">Last quarter</h3><div class="u">% change vs prior-quarter average daily visits, Sun–Sat weeks</div><div class="cv"><canvas id="cAwsPrev"></canvas></div></div>
+  <div class="card" style="grid-column:1/-1"><h3>Every quarter, Q1-25 to date</h3><div class="u">Weekly % change vs the prior quarter's average daily visits (weeks 1–13 of each quarter)</div><div class="cv"><canvas id="cAwsAll"></canvas></div></div>
+  <div class="card"><h3 id="awsQ0T">Q</h3><div class="u">% vs prior-quarter average, by year</div><div class="cv"><canvas id="cAwsQ0"></canvas></div></div>
+  <div class="card"><h3 id="awsQ1T">Q</h3><div class="u">% vs prior-quarter average, by year</div><div class="cv"><canvas id="cAwsQ1"></canvas></div></div>
+  <div class="card"><h3 id="awsQ2T">Q</h3><div class="u">% vs prior-quarter average, by year</div><div class="cv"><canvas id="cAwsQ2"></canvas></div></div>
+  <div class="card"><h3 id="awsQ3T">Q</h3><div class="u">% vs prior-quarter average, by year</div><div class="cv"><canvas id="cAwsQ3"></canvas></div></div>
 </div>
-<details><summary>Notes</summary>Similarweb daily visits to awsapps.com, worldwide, desktop + mobile web. Week 1 is the Sunday–Saturday week containing the quarter's first day; lines run up to 15 weeks. Method matched to the published charts (week-to-week moves correlate 0.97–0.99); the notes' Q3 chart also drops the week of 16-Aug-2026 to align holidays, which we don't. Similarweb history starts Nov-2024 on our plan, so 2023–24 lines aren't shown. From 9-Nov-2026 awsapps.com visits stepped down ~19% with no matching change in other AWS domains; treat Q4-26 with caution until explained.</details>
+<details><summary>Notes</summary>Similarweb daily visits to awsapps.com, worldwide, desktop + mobile web. Week 1 is the Sunday–Saturday week containing the quarter's first day; the by-quarter charts run up to 15 weeks (13 for Q4, stopping before Christmas). Method matched to the published charts (week-to-week moves correlate 0.97–0.99); the notes' Q3 chart also drops the week of 16-Aug-2026 to align holidays, which we don't. Our Similarweb plan's history starts 1-Nov-2024, so 2023–24 lines aren't available. Q1-25 is <b>estimated</b>: its Q4-24 baseline has only Nov–Dec, scaled to a full-quarter average using the Q4-25 ratio of full-quarter to Nov–Dec visits. From 9-Nov-2026 awsapps.com visits stepped down ~19% with no matching change in other AWS domains; treat Q4-26 with caution until explained.</details>
 </section>
 
 <section id="labs"><h2>Share by lab</h2>
 <p class="take">Share of OpenRouter tokens by model author, weekly. Open-weight Chinese labs (DeepSeek, Tencent) have taken most of the recent share.</p>
 <div class="grid"><div class="card" style="grid-column:1/-1"><h3>Token share by lab</h3><div class="u">% of weekly tokens, top 8 labs + others</div><div class="cv" style="height:300px"><canvas id="cLabs"></canvas></div></div></div>
+<details><summary>Notes</summary>From 8-Dec-2025, OpenRouter's author-share chart; earlier weeks from the official daily dataset scaled per lab (see the DDOG section notes). <b>Tencent in November:</b> Hy4 replaced Hy4 preview on 4-Nov (Tencent ~2T → ~3.2T tokens/day, 6% → 11% share). Hy4 flash launched 16-Nov at about a tenth of Hy4's price ($0.07/M input, $0.003/M cached); for 17–20 Nov it ran 22–25T tokens/day, ~45% of all OpenRouter tokens, as requests jumped from ~14M to ~190M/day with the same agent-style profile (~120K tokens/request, 95% cached, ~0.9 tool calls). None of the tracked coding apps picked it up, consistent with a burst of cheap bulk agent traffic; it faded to ~3.5T/day by 25-Nov.</details>
 </section>
 
 <section id="oc"><h2>Open-weight vs. closed-weight models</h2>
@@ -129,16 +142,16 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
   <div class="card"><h3>Vercel: open-weight share</h3><div class="u">% of tokens / requests / spend, 7-day average</div><div class="cv"><canvas id="cVercel"></canvas></div></div>
   <div class="card"><h3>Tokens per request</h3><div class="u">Thousands, OpenRouter daily</div><div class="cv"><canvas id="cTPR"></canvas></div></div>
 </div>
-<details><summary>Notes</summary>Vercel's open/closed split is derived exactly from its leaderboard API (DeepSeek, which is all open-weight, and Anthropic, which is all closed, give independent estimates that sum to 100%). On OpenRouter, a model counts as open-weight when it lists a Hugging Face repo. The per-request view only covers the rolling ~30-day window collected since 3-Dec.</details>
+<details><summary>Notes</summary>Vercel's open/closed split is derived exactly from its leaderboard API (DeepSeek, which is all open-weight, and Anthropic, which is all closed, give independent estimates that sum to 100%). On OpenRouter, a model counts as open-weight when it lists a Hugging Face repo; before 8-Dec-2025 the weekly split comes from the official daily dataset classified by model (within ~2 pts of OpenRouter's chart where they overlap). <b>Vercel, Sep-26:</b> DeepSeek V4.1 Flash launched 10-Sep and DeepSeek's share of Vercel tokens jumped from ~35% to 60–70% through 27-Sep (open-weight spend share peaked at 33% on 22-Sep), then fell back to 36% overnight on 28-Sep while DeepSeek kept growing on OpenRouter, so the drop is Vercel-specific: likely one large customer switching or a Vercel promotion ending. Tokens per request: 17-May to 5-Oct from the senior associate's per-model scrape (Codex outputs), 6-Oct to 2-Nov rebuilt from Internet Archive captures of the same OpenRouter endpoint (archived models, 83–95% of official daily tokens, about the same as a live scrape), our own collection from 3-Nov.</details>
 </section>
 
 <section id="cache"><h2>Input, caching and tool use</h2>
 <p class="take">Nearly all tokens are input, and a rising share of that input is cached context re-sent each turn (agent harnesses, long sessions), not new prompts.</p>
 <div class="grid">
   <div class="card"><h3>Cached share of input · tool calls per request</h3><div class="u">% (left) · calls per request (right), text models</div><div class="cv"><canvas id="cCache"></canvas></div></div>
-  <div class="card"><h3>Average tokens per request by type</h3><div class="u">Thousands, text models</div><div class="cv"><canvas id="cTypes"></canvas></div></div>
+  <div class="card"><h3>Token mix by type</h3><div class="u">% of total tokens, text models (hover for tokens per request)</div><div class="cv"><canvas id="cTypes"></canvas></div></div>
 </div>
-<details><summary>Notes</summary>From OpenRouter per-model daily activity: input = prompt tokens (including cached), output = completion minus reasoning. Earlier history (May–early Sep) is in the model's "Daily Input vs. Output" tab; Sep–Oct is a known gap.</details>
+<details><summary>Notes</summary>From OpenRouter per-model daily activity: input = prompt tokens (including cached), output = completion minus reasoning. 17-May to 5-Oct comes from the senior associate's per-model scrape (Codex outputs; dates are OpenRouter's endpoint dates, which match the official daily totals, so they sit one day later than in the old model's tabs). 6-Oct to 2-Nov (and 3–4 Sep) are rebuilt from Internet Archive captures of the same endpoint: archived models only, but 83–95% of official daily tokens, about the same as a live scrape. Our own collection starts 3-Nov. Days where the scrape captured under 70% of OpenRouter's official tokens are left out. Nothing usable exists before mid-May (only scattered snapshots of a few models). <b>5-Dec low:</b> a mix effect, not a behaviour change. That Saturday gpt-oss-20b added ~186M near-empty requests (no tokens, no tool calls), which pulls down tool calls and tokens per request; without them tool calls/request were ~0.22 (a normal weekend), back to 0.28 on Monday. The cached share is drifting gently from ~90% to ~85%, with no break.</details>
 </section>
 
 <section id="ctx"><h2>Context length</h2>
@@ -183,10 +196,10 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
 <p class="take">Claude Code dominates agent-attributed GitHub PRs. On OpenRouter, open-source agents (Hermes, Kilo, pi) are among the largest token users.</p>
 <div class="grid three">
   <div class="card"><h3>Agent-marked PRs per week (Amplifying)</h3><div class="u">PRs, top 5 agents</div><div class="cv"><canvas id="cPRs"></canvas></div></div>
-  <div class="card"><h3>Coding-app tokens on OpenRouter</h3><div class="u">Trillions / week, top 6 apps</div><div class="cv"><canvas id="cApps"></canvas></div></div>
-  <div class="card"><h3>CLI downloads (npm)</h3><div class="u">Millions / week</div><div class="cv"><canvas id="cNpm"></canvas></div></div>
+  <div class="card"><h3>Coding-app tokens on OpenRouter</h3><div class="u">Trillions / week: top 6 apps + all other coding apps (stack = total, also shown as a line)</div><div class="cv"><canvas id="cApps"></canvas></div></div>
+  <div class="card"><h3>CLI downloads (npm)</h3><div class="u">Millions / week (axis capped at 40M; see notes)</div><div class="cv"><canvas id="cNpm"></canvas></div></div>
 </div>
-<details><summary>Notes</summary>Amplifying: bot/workflow output is exact, declared attribution is estimated. The GitHub Copilot and Jules collapses are likely attribution changes. npm downloads include CI and auto-updates.</details>
+<details><summary>Notes</summary>Amplifying: bot/workflow output is exact, declared attribution is estimated. The GitHub Copilot and Jules collapses are likely attribution changes. npm downloads include CI and auto-updates. @openai/codex logged 20–46M downloads a day from 30-Apr to 6-May-2026 (normally ~1M), about 200M in a week: a download anomaly (CI or mirror loop), not adoption, so the axis is capped.</details>
 </section>
 
 <section id="rev"><h2>Revenue vs. tokens</h2>
@@ -265,7 +278,7 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
     kp.appendChild(el);
   });
   // key takeaways, each linked to its section
-  const links = ['#growth', '#ddog', '#oc', '#cache', '#corp'].concat(D.web ? ['#web', '#code'] : ['#code']).concat(D.industry ? ['#industry'] : []).concat(D.aws ? ['#aws'] : []);
+  const links = ['#growth', '#ddog', '#oc', '#cache', '#corp'].concat(D.web ? ['#web', '#code'] : ['#code']).concat(D.industry ? ['#industry'] : []).concat(D.aws ? ['#aws'] : []).concat(D.segs ? ['#segs'] : []);
   const tl = document.getElementById('takeList');
   (typeof TAKE !== 'undefined' ? TAKE : []).forEach((t, i) => {
     const li = document.createElement('li'); li.textContent = t;
@@ -338,8 +351,17 @@ if (D.aws) {
     mk(id, { data: { labels: c.labels, datasets: c.series.map((s, i) => line(s.name, s.data, [1, 3, 0][i % 3], { pointRadius: 2, borderWidth: i === c.series.length - 1 ? 3 : 2 })) },
       options: { scales: { x: { ticks: { maxRotation: 0, autoSkip: true, maxTicksLimit: 8 }, grid: { display: false } }, y: { ticks: { callback: pct } } }, plugins: { legend: { position: 'bottom' } } } });
   };
-  awsChart('cAwsCur', 'awsCurT', D.aws.cur);
-  awsChart('cAwsPrev', 'awsPrevT', D.aws.prev);
+  D.aws.by_q.forEach((c, i) => {
+    const t = Object.assign({}, c, { title: c.title + (D.aws.est.some(e => e.endsWith('Q' + c.q)) ? ' (2025 estimated)' : '') });
+    awsChart('cAwsQ' + i, 'awsQ' + i + 'T', t);
+  });
+  { // full history: one line, coloured by quarter, with quarter labels on the axis
+    const L = D.aws.tl_labels, Q = D.aws.tl_q;
+    mk('cAwsAll', { data: { labels: L, datasets: [ line('% vs prior-quarter average', D.aws.tl_data, 1, { pointRadius: 2, fill: { target: { value: 0 }, above: PAL[1] + '22', below: PAL[3] + '22' },
+        segment: { borderDash: c => D.aws.est.includes(Q[c.p1DataIndex].replace(/Q(\d)-(\d\d)/, '20$2-Q$1')) ? [4, 3] : undefined } }) ] },
+      options: { scales: { x: { grid: { display: false }, ticks: { maxRotation: 0, autoSkip: false, callback: (v, i) => (i === 0 || Q[i] !== Q[i - 1]) ? Q[i] : '' } }, y: { ticks: { callback: pct } } },
+        plugins: { legend: { display: false }, tooltip: { callbacks: { title: it => `${Q[it[0].dataIndex]}, week of ${L[it[0].dataIndex]}` } } } } });
+  }
 } else {
   document.querySelectorAll('#aws .cv').forEach(c => c.textContent = 'No AWS SSO data loaded.');
 }
@@ -359,14 +381,18 @@ estNote('cOC', W && W.open_share != null ? `est. open-weight share ${W.open_shar
 mk('cVercel'
 , { data: { labels: D.vercel.labels, datasets: [ line('Tokens', D.vercel.tokens, 2), line('Requests', D.vercel.requests, 0), line('Spend', D.vercel.spend, 1) ] },
     options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, ticks: { callback: pct } } }, plugins: { legend: { position: 'bottom' } } } });
-  mk('cTPR', { data: { labels: D.tpr.labels, datasets: [ line('Open-weight', D.tpr.open_k, 2), line('Closed-weight', D.tpr.closed_k, 0) ] },
+  mk('cTPR', { data: { labels: D.tpr.labels, datasets: [ line('Open-weight', D.tpr.open_k, 2, { spanGaps: false }), line('Closed-weight', D.tpr.closed_k, 0, { spanGaps: false }) ] },
     options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, title: { display: true, text: 'K tokens' } } }, plugins: { legend: { position: 'bottom' } } } });
 
   // Cache
-  mk('cCache', { data: { labels: D.cache.labels, datasets: [ line('Cached % of input', D.cache.cached_pct, 0, { yAxisID: 'y' }), line('Tool calls / request', D.cache.tools, 1, { yAxisID: 'y1' }) ] },
+  mk('cCache', { data: { labels: D.cache.labels, datasets: [ line('Cached % of input', D.cache.cached_pct, 0, { yAxisID: 'y', spanGaps: false }), line('Tool calls / request', D.cache.tools, 1, { yAxisID: 'y1', spanGaps: false }) ] },
     options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { ticks: { callback: pct } }, y1: { position: 'right', grid: { display: false } } }, plugins: { legend: { position: 'bottom' } } } });
-  { const c = stackArea([{ name: 'Cached input', data: D.cache.cached_k }, { name: 'Non-cached input', data: D.cache.noncached_k }, { name: 'Reasoning', data: D.cache.reasoning_k }, { name: 'Output', data: D.cache.output_k }], false);
-    c.data.labels = D.cache.labels; mk('cTypes', c); }
+  { const c = stackArea([{ name: 'Cached input', data: D.cache.cached_s }, { name: 'Non-cached input', data: D.cache.noncached_s }, { name: 'Reasoning', data: D.cache.reasoning_s }, { name: 'Output', data: D.cache.output_s }], true);
+    c.data.labels = D.cache.labels;
+    c.options.scales.y.min = 50; // input is ~95%+ of tokens; start at 50% so the output/reasoning slivers are visible
+    c.options.plugins.tooltip = { callbacks: { label: t => `${t.dataset.label}: ${t.raw == null ? '–' : t.raw + '%'}`,
+      footer: items => { const v = D.cache.tpr_k[items[0].dataIndex]; return v == null ? '' : `Avg tokens per request: ${v}K`; } } };
+    mk('cTypes', c); }
 
   // Context
   { const c = stackArea(D.context.series, true); c.data.labels = D.context.labels; mk('cCtx', c); }
@@ -404,9 +430,11 @@ if (D.web) {
 
   // Coding
   { const c = stackArea(D.prs.series, false); c.data.labels = D.prs.labels; mk('cPRs', c); }
-  { const c = stackArea(D.apps.series, false); c.data.labels = D.apps.labels; mk('cApps', c); }
+  { const c = stackArea(D.apps.series, false); c.data.labels = D.apps.labels;
+    c.data.datasets.push({ type: 'line', label: 'Total, all coding apps', data: D.apps.total_t, stack: 'total', fill: false, borderColor: ink, backgroundColor: ink, borderWidth: 2, borderDash: [4, 3], pointRadius: 0, tension: 0 });
+    mk('cApps', c); }
   mk('cNpm', { data: { labels: D.npm.labels, datasets: D.npm.series.map((s, i) => line(s.name, s.data, i)) },
-    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0 } }, plugins: { legend: { position: 'bottom' } } } });
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, max: 40 } }, plugins: { legend: { position: 'bottom' } } } });
 
   // Tables
   const table = (el, head, rows) => {
@@ -434,6 +462,33 @@ if (D.industry) {
 } else {
   document.querySelectorAll('#industry .cv').forEach(c => c.textContent = 'No Gartner / IDC files loaded.');
 }
+// Datadog AI-native segments
+if (D.segs) {
+  const S = D.segs;
+  const segRows = [];
+  S.rows.forEach(r => {
+    segRows.push([r.name + ' QoQ'].concat(r.qoq.map(sp)));
+    segRows.push([r.name + ' T/day'].concat(r.tpd.map(v => v == null ? null : v)));
+  });
+  table('tSegs', ['Segment'].concat(S.quarters), segRows);
+  { const tb = document.querySelector('#tSegs table'); if (tb) { tb.style.fontSize = '11px'; tb.querySelectorAll('tr').forEach((tr, i) => { if (i > 0 && i % 2 === 0) tr.style.color = muted; }); }
+    const wrap = document.getElementById('tSegs'); wrap.style.overflowX = 'auto'; }
+  mk('cSegs', { data: { labels: S.w_labels, datasets: S.w_series.map((s, i) => line(s.name, s.data, [0, 1, 3][i])) },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { max: 600, ticks: { callback: pct } } }, plugins: { legend: { position: 'bottom' } } } });
+  const oss = S.oss.map((v, i) => v == null ? null : `${S.quarters[i]} ${Math.round(v)}%`).filter(x => x);
+  document.getElementById('segOss').textContent = 'gpt-oss share of OpenAI tokens: ' + oss.slice(-4).join(', ');
+  document.getElementById('segHost').textContent = S.hosting.filter(h => h[1] != null).map(h => `${Math.round(+h[1])}% (${h[0]})`).join(', ');
+}
+  // Log-scale toggle for long-history charts (early 2025 values are tiny on a linear axis)
+  const logToggle = (id, axis) => {
+    const ch = Chart.getChart(id); const cv = document.getElementById(id); if (!ch || !cv) return;
+    const h = cv.closest('.card').querySelector('h3');
+    const lab = document.createElement('label'); lab.style.cssText = 'float:right;font-weight:400;font-size:11px;color:' + muted + ';cursor:pointer';
+    const cb = document.createElement('input'); cb.type = 'checkbox'; cb.style.verticalAlign = 'middle';
+    cb.addEventListener('change', () => { ch.options.scales[axis].type = cb.checked ? 'logarithmic' : 'linear'; ch.update(); });
+    lab.appendChild(cb); lab.appendChild(document.createTextNode(' log scale')); h.appendChild(lab);
+  };
+  [['cMonthly', 'y'], ['cWeekly', 'y'], ['cDdog', 'y'], ['cOC', 'y'], ['cApps', 'y']].forEach(([id, ax]) => logToggle(id, ax));
   table('tStatus', ['Source', 'Latest'], D.status);
   table('tQA', ['Checks', 'Result'], [['Passed', D.qa.pass], ['Failed', D.qa.fail]].concat(D.qa.fails.map(f => ['Failed check', f])));
 })();

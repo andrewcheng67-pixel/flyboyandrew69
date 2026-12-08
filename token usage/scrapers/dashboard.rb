@@ -16,10 +16,15 @@ last_day = Date.parse(daily.last[0])
 weekly = daily.group_by { |d, _| wk(d) }.select { |w, ds| ds.size == 7 }.map { |w, ds| [w, ds.sum { |_, v| v }] }.sort
 monthly = daily.group_by { |d, _| d[0, 7] }.map { |m, ds| [m, ds.sum { |_, v| v }, ds.size] }.sort
 complete_months = monthly.select { |m, _, n| n == Date.new(m[0, 4].to_i, m[5, 2].to_i, -1).day }
-cm = complete_months.last(13)
+# Charts show the full history we hold (the official dataset starts 1-Jan-2025), not a trailing window.
+HIST_FROM = '2025-01-01'
+# OpenRouter's dataset has no rows for 15-Jun-2025 and 15-Jul-2025; months missing one day are scaled to a full month
+mdays = ->(m) { Date.new(m[0, 4].to_i, m[5, 2].to_i, -1).day }
+cm = monthly.select { |m, _, n| m >= HIST_FROM[0, 7] && n >= mdays.(m) - 1 && m < monthly.last[0] || (m == monthly.last[0] && n == mdays.(m)) }
+            .map { |m, v, n| [m, v * mdays.(m) / n, n] }
 D[:monthly] = { labels: cm.map(&:first), tokens_t: cm.map { |_, v, _| r1(v / 1e12) },
                 mom: cm.each_cons(2).map { |a, b| r1((b[1] / a[1] - 1) * 100) }.unshift(nil) }
-w52 = weekly.last(52)
+w52 = weekly.select { |w, _| w >= HIST_FROM }
 D[:weekly] = { labels: w52.map(&:first), tokens_t: w52.map { |_, v| r1(v / 1e12) } }
 lw = weekly.last
 k_week = { value: r1(lw[1] / 1e12), label: "week of #{lw[0]}", wow: r1((lw[1] / weekly[-2][1] - 1) * 100),
@@ -30,58 +35,70 @@ mtd = monthly.last
 k_mtd = mtd[2] < Date.new(mtd[0][0, 4].to_i, mtd[0][5, 2].to_i, -1).day ? { month: mtd[0], days: mtd[2], per_day_t: r1(mtd[1] / mtd[2] / 1e12) } : nil
 
 # ---------- DDOG signal: OpenAI + Anthropic weekly tokens vs same week -1Q ----------
-aw = csv('or_weekly_author_tokens').select { |r| r['complete_week'] == 'true' }
-by_w = aw.group_by { |r| r['week_start'] }
-oa = by_w.map { |w, rs| [w, rs.select { |r| %w[openai anthropic].include?(r['series']) }.sum { |r| r['value'].to_f }] }.sort.to_h
-sig = oa.keys.sort.map { |w| p = (Date.parse(w) - 91).iso8601; [w, oa[w], oa[p] && oa[p] > 0 ? (oa[w] / oa[p] - 1) * 100 : nil] }.select { |_, _, g| g }.last(26)
-D[:ddog] = { labels: sig.map(&:first), tokens_t: sig.map { |_, v, _| r1(v / 1e12) }, vs_q: sig.map { |_, _, g| r1(g, 0) } }
+# Weekly by lab: OpenRouter's author chart from 8-Dec-2025, scaled official dataset before (ddog_segments.rb)
+ls_rows = csv('lab_weekly_spliced')
+by_w = ls_rows.group_by { |r| r['week_start'] }
+lab_wk = ->(w, a) { (x = by_w[w].find { |r| r['author'] == a }) ? x['tokens'].to_f : 0.0 }
+SPLICE_WK = ls_rows.select { |r| r['source'] == 'page' }.map { |r| r['week_start'] }.min
+oa = by_w.keys.sort.map { |w| [w, lab_wk.(w, 'openai') + lab_wk.(w, 'anthropic')] }.to_h
+sig = oa.keys.sort.map { |w| p = (Date.parse(w) - 91).iso8601; [w, oa[w], oa[p] && oa[p] > 0 ? (oa[w] / oa[p] - 1) * 100 : nil] }
+D[:ddog] = { labels: sig.map(&:first), tokens_t: sig.map { |_, v, _| r1(v / 1e12, 2) }, vs_q: sig.map { |_, _, g| r1(g, 0) }, splice: SPLICE_WK }
 k_ddog = { value: sig.last[2].round, label: "week of #{sig.last[0]}" }
 
 # ---------- Lab share (weekly author share) ----------
-weeks_a = by_w.keys.sort.last(26)
-tot_a = weeks_a.map { |w| [w, by_w[w].sum { |r| r['value'].to_f }] }.to_h
-labs = aw.select { |r| weeks_a.include?(r['week_start']) && r['series'] != 'Others' }.group_by { |r| r['series'] }
-         .map { |s, rs| [s, rs.sum { |r| r['value'].to_f }] }.sort_by { |_, v| -v }.first(8).map(&:first)
+weeks_a = by_w.keys.sort
+tot_a = weeks_a.map { |w| [w, lab_wk.(w, 'TOTAL')] }.to_h
+labs = ls_rows.select { |r| weeks_a.last(26).include?(r['week_start']) && r['author'] != 'TOTAL' }.group_by { |r| r['author'] }
+              .map { |s, rs| [s, rs.sum { |r| r['tokens'].to_f }] }.sort_by { |_, v| -v }.first(8).map(&:first)
 NICE = { 'deepseek' => 'DeepSeek', 'tencent' => 'Tencent', 'openai' => 'OpenAI', 'z-ai' => 'Z.ai', 'anthropic' => 'Anthropic', 'google' => 'Google', 'xiaomi' => 'Xiaomi', 'nvidia' => 'NVIDIA', 'moonshotai' => 'Moonshot', 'minimax' => 'MiniMax', 'stepfun' => 'StepFun', 'qwen' => 'Qwen', 'x-ai' => 'xAI', 'stealth' => 'Stealth', 'typesafe' => 'Typesafe', 'meta-llama' => 'Meta', 'xai' => 'xAI', 'cursor' => 'Cursor' }.freeze
-D[:labshare] = { labels: weeks_a, series: labs.map { |s| { name: NICE[s] || s, data: weeks_a.map { |w| x = by_w[w].find { |r| r['series'] == s }; x ? r1(x['value'].to_f / tot_a[w] * 100) : 0 } } } +
-                 [{ name: 'Others', data: weeks_a.map { |w| r1(100 - labs.sum { |s| (x = by_w[w].find { |r| r['series'] == s }) ? x['value'].to_f / tot_a[w] * 100 : 0 }) } }] }
+lshare = ->(w, s) { tot_a[w] > 0 ? [lab_wk.(w, s) / tot_a[w] * 100, 100].min : 0 }
+D[:labshare] = { labels: weeks_a, series: labs.map { |s| { name: NICE[s] || s, data: weeks_a.map { |w| r1(lshare.(w, s)) } } } +
+                 [{ name: 'Others', data: weeks_a.map { |w| r1([100 - labs.sum { |s| lshare.(w, s) }, 0].max) } }] }
 
 # ---------- Open vs closed ----------
-oc = csv('or_weekly_open_closed').select { |r| r['complete_week'] == 'true' }.group_by { |r| r['week_start'] }
-ocw = oc.keys.sort.last(52)
-ocv = ocw.map { |w| o = oc[w].find { |r| r['series'] == 'open' }['value'].to_f; c = oc[w].find { |r| r['series'] == 'closed' }['value'].to_f; [o, c] }
+ocs = csv('open_closed_weekly_spliced')
+ocw = ocs.map { |r| r['week_start'] }
+ocv = ocs.map { |r| [r['open'].to_f, r['closed'].to_f] }
 D[:openclosed] = { labels: ocw, open_t: ocv.map { |o, _| r1(o / 1e12) }, closed_t: ocv.map { |_, c| r1(c / 1e12) }, open_share: ocv.map { |o, c| r1(o / (o + c) * 100) } }
 k_open = { value: D[:openclosed][:open_share].last.round, label: "week of #{ocw.last}", chg: (D[:openclosed][:open_share].last - D[:openclosed][:open_share][-14]).round }
 vo = csv('vercel_open_closed_daily')
-vdays = vo.map { |r| r['date'] }.uniq.sort.select { |d| d >= (today - 180).iso8601 }
+vdays = vo.map { |r| r['date'] }.uniq.sort
 vmap = vo.group_by { |r| [r['date'], r['metric']] }
 roll = lambda do |metric|
   vals = vdays.map { |d| (x = vmap[[d, metric]]) ? x.first['open_weight_share'].to_f * 100 : nil }
   vals.each_index.map { |i| w = vals[[0, i - 6].max..i].compact; w.empty? ? nil : r1(w.sum / w.size) }
 end
 D[:vercel] = { labels: vdays, tokens: roll.('tokens'), requests: roll.('requests'), spend: roll.('cost') }
-dt = csv('or_daily_totals')
+# Per-request and token-type history: senior associate's scrape (16-May to 2-Sep-2026, import_sra_history.rb)
+# + our per-model collection (3-Nov onward). 3-Sep..2-Nov is a known gap, shown as a break in the lines.
+dt = csv('or_daily_totals_sra') + csv('or_daily_totals')
 dseg = ->(s) { dt.select { |r| r['segment'] == s }.map { |r| [r['date'], r] }.to_h }
 op = dseg.('open_weight'); cl = dseg.('closed_weight'); tx = dseg.('text_models')
-ddays = (op.keys & cl.keys).sort
-D[:tpr] = { labels: ddays, open_k: ddays.map { |d| r1(op[d]['total_tokens'].to_f / op[d]['requests'].to_f / 1000) },
-            closed_k: ddays.map { |d| r1(cl[d]['total_tokens'].to_f / cl[d]['requests'].to_f / 1000) } }
+span = ->(keys) { k = keys.sort; k.empty? ? [] : (Date.parse(k.first)..Date.parse(k.last)).map(&:iso8601) }
+ddays = span.((op.keys & cl.keys))
+tpr = ->(m, d) { m[d] && m[d]['requests'].to_f > 0 ? r1(m[d]['total_tokens'].to_f / m[d]['requests'].to_f / 1000) : nil }
+D[:tpr] = { labels: ddays, open_k: ddays.map { |d| tpr.(op, d) }, closed_k: ddays.map { |d| tpr.(cl, d) } }
 
 # ---------- Input / caching / tool calls (text models) ----------
-tdays = tx.keys.sort
-D[:cache] = { labels: tdays,
-              cached_pct: tdays.map { |d| r1(tx[d]['cached_input_tokens'].to_f / tx[d]['input_tokens'].to_f * 100) },
-              cached_k: tdays.map { |d| r1(tx[d]['cached_input_tokens'].to_f / tx[d]['requests'].to_f / 1000, 2) },
-              noncached_k: tdays.map { |d| r1((tx[d]['input_tokens'].to_f - tx[d]['cached_input_tokens'].to_f) / tx[d]['requests'].to_f / 1000, 2) },
-              output_k: tdays.map { |d| r1(tx[d]['output_visible_tokens'].to_f / tx[d]['requests'].to_f / 1000, 2) },
-              reasoning_k: tdays.map { |d| r1(tx[d]['reasoning_tokens'].to_f / tx[d]['requests'].to_f / 1000, 2) },
-              tools: tdays.map { |d| r1(tx[d]['tool_calls'].to_f / tx[d]['requests'].to_f, 3) } }
+tdays = tx.keys.sort                 # days with data (for KPIs)
+cdays = span.(tdays)                 # continuous axis (gap = nulls)
+txv = ->(d, &f) { tx[d] ? f.(tx[d]) : nil }
+tshare = ->(d, &f) { txv.(d) { |r| r1(f.(r) / r['total_tokens'].to_f * 100, 2) } }
+D[:cache] = { labels: cdays,
+              cached_pct: cdays.map { |d| txv.(d) { |r| r1(r['cached_input_tokens'].to_f / r['input_tokens'].to_f * 100) } },
+              tools: cdays.map { |d| txv.(d) { |r| r1(r['tool_calls'].to_f / r['requests'].to_f, 3) } },
+              # composition of all tokens (% of total): cached input, non-cached input, reasoning, visible output
+              cached_s: cdays.map { |d| tshare.(d) { |r| r['cached_input_tokens'].to_f } },
+              noncached_s: cdays.map { |d| tshare.(d) { |r| r['input_tokens'].to_f - r['cached_input_tokens'].to_f } },
+              reasoning_s: cdays.map { |d| tshare.(d) { |r| r['reasoning_tokens'].to_f } },
+              output_s: cdays.map { |d| tshare.(d) { |r| r['output_visible_tokens'].to_f } },
+              tpr_k: cdays.map { |d| txv.(d) { |r| r1(r['total_tokens'].to_f / r['requests'].to_f / 1000, 1) } } }
 l7 = tdays.last(7)
 k_cache = { value: (l7.sum { |d| tx[d]['cached_input_tokens'].to_f } / l7.sum { |d| tx[d]['input_tokens'].to_f } * 100).round, label: "last 7 days to #{tdays.last}" }
 
 # ---------- Context length ----------
 cx = csv('or_context_bucket_weekly').select { |r| Date.parse(r['date']) + 7 <= today }.group_by { |r| r['date'] }
-cxw = cx.keys.sort.last(52)
+cxw = cx.keys.sort.select { |w| w >= HIST_FROM }
 buckets = [%w[1K <1K], %w[10K 1K–10K], %w[100K 10K–100K], %w[1M 100K–1M], %w[10M 1M+]]
 D[:context] = { labels: cxw, series: buckets.map { |b, name| { name: name, data: cxw.map { |w| t = cx[w].sum { |r| r['total_tokens'].to_f }; x = cx[w].find { |r| r['context_bucket'] == b }; x ? r1(x['total_tokens'].to_f / t * 100) : 0 } } } }
 
@@ -91,38 +108,41 @@ pdd = pd.keys.sort
 D[:routing] = { labels: pdd, indirect: pdd.map { |d| t = pd[d].sum { |r| r['total_tokens'].to_f }; r1(pd[d].sum { |r| r['indirect_tokens_est'].to_f } / t * 100) } }
 
 # ---------- Ramp (corporate) ----------
-ao = csv('ramp_adoption_overall').sort_by { |r| r['date_month'] }.last(24)
+ao = csv('ramp_adoption_overall').sort_by { |r| r['date_month'] }
 av = csv('ramp_adoption_vendor').group_by { |r| r['vendor'] }
 D[:ramp_adopt] = { labels: ao.map { |r| r['date_month'][0, 7] }, overall: ao.map { |r| r1(r['adoption_rate_pct'].to_f) },
                    vendors: %w[OpenAI Anthropic xAI].map { |v| { name: v, data: ao.map { |r| (x = (av[v] || []).find { |y| y['date_month'] == r['date_month'] }) ? r1(x['adoption_rate_pct'].to_f) : nil } } } }
 k_adopt = { value: r1(ao.last['adoption_rate_pct'].to_f), label: Date.parse(ao.last['date_month']).strftime('%b %Y'), yoy: r1(ao.last['adoption_rate_pct'].to_f - ao[-13]['adoption_rate_pct'].to_f) }
-sp = csv('ramp_spend_per_employee').sort_by { |r| r['date_month'] }.last(24)
+sp = csv('ramp_spend_per_employee').sort_by { |r| r['date_month'] }
 D[:ramp_spend] = { labels: sp.map { |r| r['date_month'][0, 7] }, median: sp.map { |r| r1(r['median_pepm'].to_f) },
                    top10: sp.map { |r| r1(r['top_10_percent_median_pepm'].to_f, 0) }, top1: sp.map { |r| r1(r['top_1_percent_median_pepm'].to_f, 0) } }
 tv = csv('ramp_token_volume_spend_weekly').select { |r| r['dimension_type'] == 'maker' && r['metric_key'] == 'token_spend' }.group_by { |r| r['period_start'] }
-tvw = tv.keys.sort.last(26)
+tvw = tv.keys.sort.select { |w| w >= HIST_FROM }
 D[:ramp_share] = { labels: tvw, series: %w[anthropic openai google xai].map { |m| { name: NICE[m] || m, data: tvw.map { |w| t = tv[w].sum { |r| r['metric_value'].to_f }; x = tv[w].find { |r| r['series_key'] == m }; x ? r1(x['metric_value'].to_f / t * 100) : 0 } } } }
 tp = csv('ramp_token_prices_daily').select { |r| r['token_type'] == 'all_tokens' }.group_by { |r| r['series_key'] }
-pdays = tp['blend'].map { |r| r['usage_date'] }.sort.select { |d| d >= (today - 180).iso8601 }
+pdays = tp['blend'].map { |r| r['usage_date'] }.sort.select { |d| d >= HIST_FROM }
 D[:ramp_price] = { labels: pdays, series: %w[blend openai anthropic].map { |k| m = (tp[k] || []).map { |r| [r['usage_date'], r['price_per_million'].to_f] }.to_h; { name: { 'blend' => 'All makers (blend)', 'openai' => 'OpenAI', 'anthropic' => 'Anthropic' }[k], data: pdays.map { |d| r1(m[d], 2) } } } }
 
 # ---------- Coding agents ----------
 ap = csv('amplifying_agent_prs_weekly')
-apw = ap.map { |r| r['week_ending'] }.uniq.sort.last(26)
+apw = ap.map { |r| r['week_ending'] }.uniq.sort.select { |w| w >= HIST_FROM }
 apb = ap.group_by { |r| [r['week_ending'], r['agent']] }
-top_agents = ap.select { |r| apw.include?(r['week_ending']) }.group_by { |r| r['agent'] }.map { |a, rs| [a, rs.sum { |r| r['prs'].to_f }] }.sort_by { |_, v| -v }.first(5).map(&:first)
+top_agents = ap.select { |r| apw.last(26).include?(r['week_ending']) }.group_by { |r| r['agent'] }.map { |a, rs| [a, rs.sum { |r| r['prs'].to_f }] }.sort_by { |_, v| -v }.first(5).map(&:first)
 D[:prs] = { labels: apw, series: top_agents.map { |a| { name: a, data: apw.map { |w| (x = (apb[[w, a]] || []).first) && x['prs'].to_s != '' ? x['prs'].to_i : nil } } } }
 lwp = apw.last
 tot_p = ap.select { |r| r['week_ending'] == lwp }.sum { |r| r['prs'].to_f }
 k_cc = { value: ((apb[[lwp, 'Claude Code']] || []).first.to_h['prs'].to_f / tot_p * 100).round, label: "week ending #{lwp}" }
 ca = csv('or_coding_apps_weekly')
-caw = ca.map { |r| r['week_start'] }.uniq.sort.select { |w| Date.parse(w) + 7 <= today }.last(26)
+caw = ca.map { |r| r['week_start'] }.uniq.sort.select { |w| Date.parse(w) + 7 <= today && w >= HIST_FROM }
 cab = ca.group_by { |r| [r['week_start'], r['app_name']] }
+caw_tot = ca.group_by { |r| r['week_start'] }.transform_values { |rs| rs.sum { |r| r['total_tokens'].to_f } }
 top_apps = ca.select { |r| caw.last(4).include?(r['week_start']) }.group_by { |r| r['app_name'] }.map { |a, rs| [a, rs.sum { |r| r['total_tokens'].to_f }] }.sort_by { |_, v| -v }.first(6).map(&:first)
-D[:apps] = { labels: caw, series: top_apps.map { |a| { name: a, data: caw.map { |w| (x = (cab[[w, a]] || []).first) ? r1(x['total_tokens'].to_f / 1e12, 2) : nil } } },
-             total_t: caw.map { |w| r1(ca.select { |r| r['week_start'] == w }.sum { |r| r['total_tokens'].to_f } / 1e12, 1) } }
+app_t = ->(w, a) { (x = (cab[[w, a]] || []).first) ? x['total_tokens'].to_f : 0.0 }
+D[:apps] = { labels: caw, series: top_apps.map { |a| { name: a, data: caw.map { |w| (x = (cab[[w, a]] || []).first) ? r1(x['total_tokens'].to_f / 1e12, 2) : 0 } } } +
+                                  [{ name: 'All other coding apps', data: caw.map { |w| r1((caw_tot[w] - top_apps.sum { |a| app_t.(w, a) }) / 1e12, 2) } }],
+             total_t: caw.map { |w| r1(caw_tot[w] / 1e12, 2) } }
 nw = csv('npm_weekly').group_by { |r| r['agent'] }
-npw = csv('npm_weekly').map { |r| r['week_start'] }.uniq.sort.last(26)
+npw = csv('npm_weekly').map { |r| r['week_start'] }.uniq.sort.select { |w| w >= HIST_FROM }
 D[:npm] = { labels: npw, series: ['OpenAI Codex', 'Claude Code', 'Pi', 'opencode', 'GitHub Copilot', 'DeepSeek dsh'].map { |a| m = (nw[a] || []).map { |r| [r['week_start'], r['downloads'].to_f] }.to_h; { name: a, data: npw.map { |w| m[w] ? r1(m[w] / 1e6, 2) : nil } } } }
 
 # ---------- Revenue vs tokens ----------
@@ -146,6 +166,34 @@ D[:revenue] = {
   runrate: harm.map { |r| [r['lab'], r['period_end'], r['reported_usd_bn'], r['net_of_channel_usd_bn'], r['verification']] }
 }
 k_rev = harm.select { |r| r['lab'] == 'Anthropic' }.max_by { |r| r['period_end'] }
+
+# ---------- Datadog AI-native segments (ddog_segments.rb) ----------
+sq = csv('ddog_segments_quarterly')
+SEG3 = ['OpenAI', 'Anthropic', 'Rest ex-China'].freeze
+D[:segs] = nil
+unless sq.empty?
+  sqq = sq.map { |r| r['quarter'] }.uniq
+  sqd = sq.map { |r| [r['quarter'], r['days']] }.to_h
+  qlab = lambda do |q|
+    qs0 = Date.new(2000 + q[3, 2].to_i, 3 * (q[1].to_i - 1) + 1, 1)
+    q == sqd.keys.last && last_day < (qs0 >> 3) - 1 ? "#{q} QTD" : q
+  end
+  sget = ->(q, s, f) { (x = sq.find { |r| r['quarter'] == q && r['segment'] == s }) && x[f].to_s != '' ? x[f].to_f : nil }
+  sw = csv('ddog_segments_weekly')
+  sww = sw.map { |r| r['week_start'] }.uniq.sort.select { |w| sw.any? { |r| r['week_start'] == w && r['vs_q_pct'].to_s != '' } }
+  swg = sw.map { |r| [[r['week_start'], r['segment']], r] }.to_h
+  hmx = csv('ddog_hosting_mix_monthly')
+  D[:segs] = {
+    quarters: sqq.map { |q| qlab.(q) },
+    rows: (SEG3 + ['Chinese labs']).map { |s| { name: s, tpd: sqq.map { |q| (v = sget.(q, s, 'tokens_per_day')) ? r1(v / 1e12, 2) : nil }, qoq: sqq.map { |q| (v = sget.(q, s, 'qoq_pct')) ? v.round : nil } } },
+    oss: sqq.map { |q| sget.(q, 'OpenAI', 'openai_open_weight_share') },
+    w_labels: sww, w_series: SEG3.map { |s| { name: s, data: sww.map { |w| (x = swg[[w, s]]) && x['vs_q_pct'].to_s != '' ? x['vs_q_pct'].to_f.round : nil } } },
+    hosting: hmx.map { |r| [r['month'], r['pct_chinese_models_served_outside_china'], r['pct_all_tokens_on_non_chinese_hosts']] }
+  }
+  lq = sqq.last; pq = sqq[-2]
+  g = ->(s, q) { sget.(q, s, 'qoq_pct')&.round }
+  SEGT = "Datadog AI-native read-through: on OpenRouter, #{qlab.(lq)} tokens per day vs #{pq} are #{format('%+d', g.('OpenAI', lq))}% for OpenAI, #{format('%+d', g.('Anthropic', lq))}% for Anthropic and #{format('%+d', g.('Rest ex-China', lq))}% for all other non-Chinese labs (#{pq}: #{format('%+d', g.('OpenAI', pq))}%, #{format('%+d', g.('Anthropic', pq))}%, #{format('%+d', g.('Rest ex-China', pq))}%)."
+end
 
 # ---------- Use case snapshot ----------
 ts = csv('or_task_share_snapshots').select { |r| r['level'] == 'macro' }
@@ -246,7 +294,14 @@ unless aw.empty?
     { q: q, title: "Q#{q}: % vs Q#{q == 1 ? 4 : q - 1} average", labels: labels,
       series: yrs.map { |yy| { name: yy.to_s, data: (1..n).map { |i| (x = aw.find { |r| r['year'].to_i == yy && r['quarter'].to_i == q && r['week_no'].to_i == i }) ? r1(x['pct_vs_prior_q'].to_f) : nil } } } }
   end
-  D[:aws] = { cur: chart.(cur), prev: chart.(prev) }
+  # one chart per calendar quarter (each overlays every year we have), current quarter first
+  qorder = (0..3).map { |k| ((cur[1] - 1 - k) % 4) + 1 }
+  by_q = qorder.map { |q| chart.(qk.select { |_, qq| qq == q }.last) }
+  est = aw.select { |r| r['baseline_note'].to_s != '' }.map { |r| "#{r['year']}-Q#{r['quarter']}" }.uniq
+  tl = aw.sort_by { |r| r['week_start'] }.reject { |r| r['week_no'].to_i > 13 } # weeks 14-15 overlap the next quarter
+  D[:aws] = { cur: chart.(cur), prev: chart.(prev), by_q: by_q, est: est,
+              tl_labels: tl.map { |r| r['week_start'] }, tl_q: tl.map { |r| "Q#{r['quarter']}-#{r['year'].to_s[2, 2]}" },
+              tl_data: tl.map { |r| r1(r['pct_vs_prior_q'].to_f) } }
   cw = aw.select { |r| r['year'].to_i == cur[0] && r['quarter'].to_i == cur[1] }.sort_by { |r| r['week_no'].to_i }
   ly = aw.select { |r| r['year'].to_i == cur[0] - 1 && r['quarter'].to_i == cur[1] }.map { |r| [r['week_no'].to_i, r['pct_vs_prior_q'].to_f] }.to_h
   l3 = cw.last(3)
@@ -276,7 +331,7 @@ D[:status] = [
   ['Gartner / IDC (manual download)', (x = lastv.('gartner_ai_spending', 'edition')) ? "Gartner #{x} forecasts; 2025 vendor shares" : 'not loaded'],
   ['Similarweb web traffic (manual export)', (x = lastv.('similarweb_monthly', 'date')) ? "#{x[0, 7]} monthly; #{lastv.('similarweb_daily', 'date')} daily" : 'not loaded']
 ]
-qa = csv('_qa_log').select { |r| r['run_date'] == today.iso8601 }
+qa = csv('_qa_log').select { |r| r['run_date'] == today.iso8601 }.group_by { |r| [r['source'], r['check']] }.map { |_, rs| rs.last } # latest result per check (a rerun that passes clears an earlier failure)
 D[:qa] = { pass: qa.count { |r| r['result'] == 'PASS' }, fail: qa.count { |r| r['result'] == 'FAIL' }, fails: qa.select { |r| r['result'] == 'FAIL' }.map { |r| "#{r['source']}: #{r['check']}" }.first(5) }
 
 # ---------- Week-to-date estimate ("This week (est.)") ----------
@@ -378,7 +433,8 @@ TAKE = [
   (D[:web] ? "#{WEBT[:m6] < 10 ? 'Consumer chat usage is flattening while tokens compound' : 'Consumer chat usage is growing far more slowly than tokens'}: AI-assistant websites drew #{WEBT[:visits_b]}B visits in #{WEBT[:month]} (#{format('%+d', WEBT[:m6])}% since #{WEBT[:since]}, #{format('%+d', WEBT[:yoy])}% YoY) while OpenRouter tokens grew #{WEBT[:tok_x6]}x over the same months. ChatGPT web visits are #{format('%+d', WEBT[:gpt_yoy])}% YoY; claude.ai is up #{WEBT[:claude_x]}x." : nil),
   "Coding agents are concentrated: Claude Code accounts for #{k_cc[:value]}% of agent-marked GitHub PRs (#{k_cc[:label]}).",
   (D[:industry] ? INDT : nil),
-  (D[:aws] ? AWST : nil)
+  (D[:aws] ? AWST : nil),
+  (D[:segs] ? SEGT : nil)
 ].compact
 meta = { built: Time.now.strftime('%Y-%m-%d %H:%M'), through: last_day.iso8601, mtd: k_mtd }
 html = File.read(File.join(__dir__, 'dashboard_template.html'))

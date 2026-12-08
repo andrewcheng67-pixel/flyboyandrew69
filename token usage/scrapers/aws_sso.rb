@@ -19,19 +19,31 @@ if v.empty?
 end
 first, last = v.keys.min, v.keys.max
 rows = []
-qs = Date.new(first.year, ((first.month - 1) / 3) * 3 + 1, 1) >> 3 # first quarter with a full prior quarter in the data
+qs = Date.new(first.year, ((first.month - 1) / 3) * 3 + 1, 1) >> 3 # first quarter whose prior quarter is (at least partly) in the data
 while qs <= last
   ps = qs << 3
-  base = (ps...qs).map { |d| v[d] }.compact
-  if base.size >= ((qs - ps).to_i - 2) # need (almost) the whole prior quarter
-    avg = base.sum / base.size
+  base_days = (ps...qs).select { |d| v[d] }
+  base = base_days.map { |d| v[d] }
+  full = base.size >= ((qs - ps).to_i - 2)
+  # Partial baseline (Q1-25: Similarweb on our plan starts 1-Nov-2024, so Q4-24 has Nov-Dec only). Scale the
+  # partial average to a full-quarter equivalent using the same quarter a year later:
+  # full-quarter avg / avg over the same calendar days.
+  if !full && base.size >= 55
+    ny = base_days.map { |d| d >> 12 }
+    ny_full = ((ps >> 12)...(qs >> 12)).map { |d| v[d] }.compact
+    ny_part = ny.map { |d| v[d] }.compact
+    scale = ny_full.size >= 88 && ny_part.size == ny.size ? (ny_full.sum / ny_full.size) / (ny_part.sum / ny_part.size) : nil
+  end
+  if full || scale
+    avg = base.sum / base.size * (full ? 1 : scale)
     w = qs - qs.wday # Sunday on/before quarter start
     15.times do |i|
       days = (w..w + 6).map { |d| v[d] }
       break if days.any?(&:nil?)
       a = days.sum / 7
       rows << { 'year' => qs.year, 'quarter' => (qs.month - 1) / 3 + 1, 'week_no' => i + 1, 'week_start' => w.iso8601,
-                'avg_daily_visits' => a.round, 'baseline_avg' => avg.round, 'pct_vs_prior_q' => ((a / avg - 1) * 100).round(2) }
+                'avg_daily_visits' => a.round, 'baseline_avg' => avg.round, 'pct_vs_prior_q' => ((a / avg - 1) * 100).round(2),
+                'baseline_days' => base.size, 'baseline_note' => full ? '' : "estimated: #{base.size}-day prior-quarter baseline scaled by the next year's full/partial ratio (#{scale.round(3)})" }
       w += 7
     end
   end

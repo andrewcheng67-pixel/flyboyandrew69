@@ -5,7 +5,7 @@ require_relative 'common'
 
 # vercel.rb: cleared by compliance (2026-12-07). Set DISABLE_VERCEL=1 to skip.
 SCRIPTS = (%w[or_rankings.rb or_model_activity.rb or_providers.rb or_keyed.rb] + (ENV['DISABLE_VERCEL'] == '1' ? [] : %w[vercel.rb]) +
-           %w[ramp.rb coding_agents.rb web_misc.rb similarweb.rb aws_sso.rb revenue_checks.rb]).freeze
+           %w[ramp.rb coding_agents.rb web_misc.rb similarweb.rb aws_sso.rb ddog_segments.rb revenue_checks.rb]).freeze
 failed = []
 run = lambda do |s|
   puts "\n=== #{s}"
