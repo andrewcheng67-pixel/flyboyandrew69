@@ -62,6 +62,8 @@ SPEC = {
   'Data_Similarweb' => { fmt: {} },
   'Data_Gartner_IDC' => { fmt: {} }, # number formats set by load_industry.rb
   'Data_AWS_SSO' => { fmt: {} }, # number formats set by load_similarweb.rb # number formats (mmm-yy dates, #,##0.0) are set by load_similarweb.rb
+  'Data_DDOG_Segments' => { fmt: {} }, 'Data_DDOG_Segments_Weekly' => { fmt: {} }, 'Data_OR_Hosting_Mix' => { fmt: {} },
+  'Data_OR_Lab_Weekly_Long' => { fmt: {} }, 'Data_OR_OpenClosed_Long' => { fmt: {} }, # number formats set by load_history_tabs.rb
   'Data Status' => { width: { 'A' => 46, 'B' => 26, 'C' => 22, 'D' => 70 } },
   'External Link Register' => { hdr: 3, width: { 'A' => 26, 'B' => 10, 'C' => 44, 'D' => 100, 'E' => 18 } },
   'Change Log' => { hdr: 4, width: { 'A' => 9, 'B' => 26, 'C' => 30, 'D' => 26, 'E' => 90, 'F' => 40 } }

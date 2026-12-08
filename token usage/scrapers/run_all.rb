@@ -20,6 +20,7 @@ if ARGV.include?('--build')
   run.('load_keyed.rb') unless ENV['OPENROUTER_API_KEY'].to_s.empty? # official totals, coding agents
   run.('load_amplifying_agents.rb')                                  # rebuilds the Amplifying tab, then closes the workbook
   run.('load_similarweb.rb')                                         # OpenAI/Anthropic web-traffic tabs + Data_Similarweb (from inputs/similarweb exports)
+  run.('load_history_tabs.rb')                                       # Datadog segment tables + long lab/open-closed history (Data_DDOG_*, Data_OR_*_Long)
   run.('format_workbook.rb')                                         # readable headers, number formats, frozen panes on supporting tabs
   system('osascript', '-e', 'tell application "Microsoft Excel" to close (every workbook whose name is "Token-Tracker_Dec-2026.xlsx") saving yes')
   run.('extend_charts.rb')                                           # charts follow the new last rows (file must be closed)

@@ -1,0 +1,130 @@
+# Loads the longer history and the Datadog segment tables into Token-Tracker_Dec-2026.xlsx.
+#  Every run (daily, from run_all.rb --build): rebuilds the data tabs
+#    Data_DDOG_Segments          quarterly tokens/day and QoQ for OpenAI / Anthropic / rest ex-China / Chinese labs
+#    Data_DDOG_Segments_Weekly   weekly tokens and % vs the same week 13 weeks earlier, by segment
+#    Data_OR_Hosting_Mix         share of Chinese-lab model tokens served by non-Chinese hosts (monthly)
+#    Data_OR_Lab_Weekly_Long     weekly tokens by lab since Jan-2025 (52-week author chart + scaled official dataset)
+#    Data_OR_OpenClosed_Long     weekly open- vs closed-weight tokens since Jan-2025
+#  With --rewrite-history (one-off, 8-Dec-2026): rewrites the date rows of 'Daily Input vs. Output' and 'Open Closed'
+#    as one contiguous daily grid from 17-May-2026: senior associate's Codex per-model scrape (endpoint dates, which
+#    match OpenRouter's official totals; the old rows were one day early), Internet Archive captures for 3-4 Sep and
+#    6-Oct..2-Nov, our own collection from 3-Nov. Re-applies the formula columns, widens the monthly summary
+#    (Open Closed AL12:AM20) and logs chart extensions for extend_charts.rb.
+require_relative 'build_workbook'
+
+REWRITE = ARGV.include?('--rewrite-history')
+osa(<<~AS, 'open_hist')
+  tell application "Microsoft Excel"
+    set display alerts to false
+    try
+      set wb to workbook "#{WB}"
+    on error
+      open (POSIX file "#{OUT_XLSX}")
+    end try
+    set calculation to calculation manual
+  end tell
+AS
+
+def set_col_formula(sheet, col, r0, r1, f)
+  osa(tell("set formula of range #{q("#{col}#{r0}:#{col}#{r1}")} of worksheet #{q(sheet)} of wb to #{q(f)}"), "hf_#{sheet}_#{col}")
+end
+
+def copy_fmt(sheet, src, rng, last_col)
+  osa(tell("set ws to worksheet #{q(sheet)} of wb\ncopy range range #{q("A#{src}:#{last_col}#{src}")} of ws\npaste special range #{q(rng)} of ws what paste formats"), "hfmt_#{sheet}")
+rescue => e
+  warn "format copy skipped for #{sheet}: #{e.message[0, 80]}"
+end
+
+charts = []
+changes = []
+
+if REWRITE
+  hist = TU.read_csv('or_daily_totals_sra') + TU.read_csv('or_daily_totals').select { |r| r['date'] >= '2026-11-03' && Date.parse(r['date']) < TU::TODAY }
+  by = hist.group_by { |r| [r['date'], r['segment']] }
+  dates = hist.map { |r| r['date'] }.uniq.sort
+  span = (Date.parse(dates.first)..Date.parse(dates.last)).map(&:iso8601)
+  missing = span - dates
+  abort "history not contiguous, missing: #{missing.first(10).join(', ')}" unless missing.empty?
+  n = dates.size
+
+  # ---- Daily Input vs. Output (text models; tokens in billions, requests/tool calls in millions), rows 4.. ----
+  sh = 'Daily Input vs. Output'
+  old_last = sheet_info(sh, 'A', 4, 400)
+  r0 = 4; r1 = r0 + n - 1
+  m = dates.map do |d|
+    x = by[[d, 'text_models']].first
+    [d, x['input_tokens'].to_f / 1e9, x['output_visible_tokens'].to_f / 1e9, x['reasoning_tokens'].to_f / 1e9,
+     x['cached_input_tokens'].to_f / 1e9, x['total_tokens'].to_f / 1e9, x['requests'].to_f / 1e6, x['tool_calls'].to_f / 1e6]
+  end
+  write_block(sh, r0, 'A', m)
+  dt_row = 4 + (Date.parse(dates.first) - Date.new(2025, 12, 22)).to_i # Daily Total Token_Lab row for the first date
+  { 'J' => '=+B4/$F4', 'K' => '=+C4/$F4', 'L' => '=+D4/$F4', 'M' => '=+E4/B4', 'N' => "=+F4*(10^9)/'Daily Total Token_Lab'!CA#{dt_row}",
+    'P' => '=+B4/$G4', 'Q' => '=+C4/$G4', 'R' => '=+D4/$G4', 'S' => '=+F4/$G4', 'T' => '=+H4/G4', 'U' => '=+(B4-E4)/G4', 'V' => '=+E4/G4' }
+    .each { |c, f| set_col_formula(sh, c, r0, r1, f) }
+  { 'Y' => '=AVERAGE(B4:B10)', 'Z' => '=AVERAGE(C4:C10)', 'AA' => '=AVERAGE(D4:D10)', 'AB' => '=AVERAGE(F4:F10)' }.each { |c, f| set_col_formula(sh, c, r0 + 6, r1, f) }
+  osa(tell("set value of range #{q("Y#{r0}:AB#{r0 + 5}")} of worksheet #{q(sh)} of wb to \"\""), 'hclear_dio')
+  copy_fmt(sh, old_last, "A#{r0}:AB#{r1}", 'AB')
+  [old_last, 90, 91].uniq.each { |o| charts << [sh, o, r1] }
+  changes << [sh, "A#{r0}:AB#{r1}", 'Gap 3-Sep..2-Nov-2026; old rows (16-May..2-Sep) dated one day early (website chart date)',
+              "Rewrote as one contiguous daily grid #{dates.first}..#{dates.last}: senior associate's Codex per-model scrape (17-May..5-Oct, endpoint dates = OpenRouter official dates), Internet Archive captures of the same endpoint (3-4 Sep, 6-Oct..2-Nov; 83-95% of official tokens), our collection from 3-Nov. Formula columns J:V, N and 7-day averages Y:AB re-applied; charts extended.",
+              'Dates shift one day later vs the old tab; Sep-Oct now filled. Ratios (cached share, tool calls/request) continuous.']
+
+  # ---- Open Closed (closed B:H, open J:P; raw units), rows 5.. ----
+  sh = 'Open Closed'
+  old_last = sheet_info(sh, 'A', 5, 600)
+  r0 = 5; r1 = r0 + n - 1
+  seg = ->(d, s) { x = by[[d, s]].first; [x['input_tokens'], x['output_visible_tokens'], x['reasoning_tokens'], x['cached_input_tokens'], x['total_tokens'], x['requests'], x['tool_calls']].map(&:to_f) }
+  write_block(sh, r0, 'A', dates.map { |d| [d] + seg.(d, 'closed_weight') + [nil] + seg.(d, 'open_weight') })
+  { 'R' => '=+F5/(F5+N5)', 'S' => '=+N5/(F5+N5)', 'T' => '=G5/(G5+O5)', 'U' => '=+O5/(O5+G5)',
+    'W' => '=+B5/$F5', 'X' => '=+C5/$F5', 'Y' => '=+D5/$F5', 'Z' => '=+E5/B5', 'AA' => '=+F5/G5', 'AB' => '=+H5/G5',
+    'AD' => '=+J5/$N5', 'AE' => '=+K5/$N5', 'AF' => '=+L5/$N5', 'AG' => '=+M5/J5', 'AH' => '=+N5/O5', 'AI' => '=+P5/O5' }
+    .each { |c, f| set_col_formula(sh, c, r0, r1, f) }
+  copy_fmt(sh, old_last, "A#{r0}:AI#{r1}", 'AI')
+  extend_refs(sh, 'AK12:AQ20', 146, r1) # monthly summary SUMPRODUCT ranges ($A$5:$A$146 -> new last row)
+  [old_last, 114].uniq.each { |o| charts << [sh, o, r1] }
+  changes << [sh, "A#{r0}:AI#{r1}", 'Sep-3..Nov-2 had totals only (or nothing); old rows dated one day early',
+              "Rewrote #{dates.first}..#{dates.last} with full open/closed components from the same sources as 'Daily Input vs. Output'. Ratio columns R:AI re-applied for every row; monthly summary AL12:AM20 now sums through row #{r1}; charts extended.",
+              'Open/closed split, tokens per request and tool calls/request now continuous from mid-May.']
+end
+
+# ---------- data tabs (rebuilt every run) ----------
+sq = TU.read_csv('ddog_segments_quarterly')
+unless sq.empty?
+  add_data_tab('Data_DDOG_Segments', ['Quarter', 'Days of data', 'Segment', 'Tokens per day', 'QoQ % (tokens per day)', 'gpt-oss share of OpenAI tokens %'],
+               sq.map { |r| [r['quarter'], r['days'].to_i, r['segment'], r['tokens_per_day'].to_f, r['qoq_pct'].to_s == '' ? nil : r['qoq_pct'].to_f, r['openai_open_weight_share'].to_s == '' ? nil : r['openai_open_weight_share'].to_f] },
+               "Datadog AI-native segments on OpenRouter (official daily dataset, top-50 models/day by author). Rest ex-China excludes Chinese labs, the unattributed 'other' bucket and anonymous stealth models. Tokens per day so a partial quarter compares fairly. Source: scrapers/ddog_segments.rb; see FINDINGS.md.")
+  sw = TU.read_csv('ddog_segments_weekly')
+  segs = sw.map { |r| r['segment'] }.uniq
+  wk = sw.group_by { |r| r['week_start'] }
+  add_data_tab('Data_DDOG_Segments_Weekly', ['Week starting'] + segs.map { |s| "#{s} tokens" } + segs.map { |s| "#{s} % vs same week -13" },
+               wk.keys.sort.map { |w| x = wk[w].map { |r| [r['segment'], r] }.to_h; [w] + segs.map { |s| x[s] && x[s]['tokens'].to_f } + segs.map { |s| x[s] && x[s]['vs_q_pct'].to_s != '' ? x[s]['vs_q_pct'].to_f : nil } },
+               'Weekly OpenRouter tokens by Datadog segment and growth vs the same week 13 weeks earlier (the DDOG note method). Complete Mon-Sun weeks.')
+  hm = TU.read_csv('ddog_hosting_mix_monthly')
+  add_data_tab('Data_OR_Hosting_Mix', ['Month', 'All tokens (provider pages)', 'Chinese-lab model tokens', '% of Chinese-lab model tokens served outside China', '% of all tokens on non-Chinese hosts'],
+               hm.map { |r| [r['month'], r['all_tokens'].to_f, r['chinese_model_tokens'].to_f, r['pct_chinese_models_served_outside_china'].to_f, r['pct_all_tokens_on_non_chinese_hosts'].to_f] },
+               'Who serves the tokens (OpenRouter provider pages, from Sep-2026). Non-Chinese inference hosts (DeepInfra, Together, Fireworks, CoreWeave...) are plausible Datadog customers even when the model is Chinese.')
+  lw = TU.read_csv('lab_weekly_spliced')
+  tot = lw.select { |r| r['author'] != 'TOTAL' }.group_by { |r| r['author'] }.map { |a, rs| [a, rs.sum { |r| r['tokens'].to_f }] }.sort_by { |_, v| -v }.first(20).map(&:first)
+  lwk = lw.group_by { |r| r['week_start'] }
+  add_data_tab('Data_OR_Lab_Weekly_Long', ['Week starting', 'Source', 'Total'] + tot,
+               lwk.keys.sort.map { |w| x = lwk[w].map { |r| [r['author'], r] }.to_h; [w, x['TOTAL'] && x['TOTAL']['source'], x['TOTAL'] && x['TOTAL']['tokens'].to_f] + tot.map { |a| x[a] && x[a]['tokens'].to_f } },
+               "Weekly OpenRouter tokens by lab (top 20 labs) since Jan-2025. From 8-Dec-2025: OpenRouter's author-share chart; earlier: official daily dataset scaled per lab to the chart over 8 overlapping weeks (OpenAI x1.14, Anthropic x1.02).")
+  oc = TU.read_csv('open_closed_weekly_spliced')
+  add_data_tab('Data_OR_OpenClosed_Long', ['Week starting', 'Open-weight tokens', 'Closed-weight tokens', 'Open-weight share %', 'Source'],
+               oc.map { |r| o = r['open'].to_f; c = r['closed'].to_f; [r['week_start'], o, c, (o + c) > 0 ? (o / (o + c) * 100).round(2) : nil, r['source']] },
+               "Weekly OpenRouter open- vs closed-weight tokens since Jan-2025. From 8-Dec-2025 OpenRouter's open-closed chart; earlier the official daily dataset classified by model (within ~2 pts of the chart where they overlap).")
+  { 'Data_DDOG_Segments' => 'D4:D200', 'Data_DDOG_Segments_Weekly' => 'B4:E200', 'Data_OR_Hosting_Mix' => 'B4:C50', 'Data_OR_Lab_Weekly_Long' => 'C4:W200', 'Data_OR_OpenClosed_Long' => 'B4:C200' }.each do |t, rng|
+    osa(tell("set number format of range #{q(rng)} of worksheet #{q(t)} of wb to \"#,##0\""), "nf_#{t}") rescue nil
+  end
+  changes << ['Data_DDOG_Segments (+ _Weekly, Data_OR_Hosting_Mix, Data_OR_Lab_Weekly_Long, Data_OR_OpenClosed_Long)', 'new tabs', 'New analysis (8-Dec review comments)',
+              'Datadog AI-native segment tables (OpenAI / Anthropic / rest ex-China), serving-company mix, and the long weekly lab and open/closed history. Rebuilt every refresh by scrapers/load_history_tabs.rb.', 'None on existing tabs.'] if REWRITE
+end
+
+# Change Log (only for the one-off rewrite; daily rebuilds of data tabs are not logged)
+unless changes.empty?
+  cl = sheet_info('Change Log', 'A', 24, 600)
+  write_block('Change Log', cl + 1, 'A', changes.each_with_index.map { |c, i| ["#{TU::TODAY.strftime('%m%d')}-H#{i + 1}"] + c })
+end
+File.write(File.join(TU::RAW, 'build_log_history.json'), JSON.pretty_generate(log: changes, charts: charts))
+osa(tell("set calculation to calculation automatic\ncalculate full\nsave wb"), "hist_save") # run_all closes the workbook later
+puts "history tabs loaded#{REWRITE ? " (rewrite: #{charts.size} chart extensions logged)" : ''}"
