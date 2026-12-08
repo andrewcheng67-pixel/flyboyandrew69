@@ -220,3 +220,10 @@ Average OpenRouter tokens per day, QoQ (official daily dataset; "rest" excludes 
 2. ~~Similarweb exports~~ **Done (7-Dec)** for web traffic (worldwide + US, 12 domains, monthly to Nov-26; daily ChatGPT/Claude Jun–Nov). AWS SSO series rebuilt 7-Dec (method matched to the notes; see its section). Still open: the current Anthropic console domain.
 3. **The associate's Codex output folder** (`.../2026-06-11/i-want-to-extract-the-top/outputs`): fills the Sep–Oct daily token-type gap and explains the old routing series.
 4. **Latest OpenAI/Anthropic revenue and ARR figures:** needed for the token-vs-revenue exhibits.
+
+## OpenRouter State of AI 2026 and tokensperday (added 8-Dec)
+- **Spend grows far more slowly than tokens.** On OpenRouter, paid spend vs paid tokens, QoQ: Q2-26 +104% vs +134%; Q3-26 +59% vs +209%; Q4-26 QTD +40% vs +163%. Spend growth is ~0.25–0.3x token growth since Q3 (blended price per 1M paid tokens fell ~84% in 2026). If Datadog's AI-native revenue tracks what customers spend rather than raw tokens, this independently supports the cautious 0.3 conversion in the Datadog scenario.
+- **Agents now dominate.** Agentic API keys sent 79% of tokens in Nov-26 (19% in Dec-25); agentic tokens passed human tokens in the week of 2-Feb-2026. By lab, agentic share of tokens in Nov-26: DeepSeek 85%, Anthropic 77%, OpenAI 61%, Google 42%. Agentic requests average ~86K tokens vs ~3.5K for human keys, and read >90% of input from cache.
+- **Coding: tokens understate Anthropic's economic weight.** In the 4 weeks to 23-Nov, Anthropic had 34% of programming spend on 4% of programming tokens; DeepSeek had 36% of tokens and 10% of spend; OpenAI 13% of spend on 6% of tokens.
+- **Open-weight models win volume, not dollars.** ~73–78% of tokens in Nov-26 but ~28–31% of spend.
+- **Scale (tokensperday.com).** OpenRouter was ~2% of estimated global tokens per day in Jul-2026 (0.7% in Feb). Company disclosures: Google 105T/day (May-26), Doubao 180T (Jun-26), OpenAI 21.6T (Mar-26), Anthropic ~26T (May-26, estimate). OpenRouter is a small, fast-growing sample: read it for direction, not size.

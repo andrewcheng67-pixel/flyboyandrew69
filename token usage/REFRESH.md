@@ -131,3 +131,12 @@ Peter's Gartner and IDC logins, used through Claude in Chrome (each download nee
 - `inputs/similarweb/sw_aws_daily_ww.xlsx`: Last 25 Months, daily (760 rows)
 - `inputs/similarweb/sw_aws_daily_recent_ww.xlsx`: Last 28 days, daily (gets the current month; Similarweb's daily data lags ~3 days)
 Both are parsed by `similarweb.rb` into `clean/similarweb_daily.csv` (overlapping days are identical).
+
+## OpenRouter State of AI report (annual)
+- `ruby scrapers/or_state_of_ai.rb` downloads the report's chart data (https://openrouter.ai/state-of-ai-2026.json; also saved as `inputs/openrouter_state_of_ai_2026.json`) into:
+  - `clean/or_soai_weekly.csv`: tokens and requests; open-weight share of tokens and spend; agentic / mixed / human tokens; cached share; the 2026 paid tokens / spend / price index; blended price
+  - `clean/or_soai_monthly.csv`
+  - `clean/or_soai_coding_labs.csv`
+- Run it once per edition; it isn't part of the daily refresh. The dashboard's "State of AI" section and the workbook's Data_SoAI_* tabs are rebuilt from those files on every refresh.
+- The report excludes stealth models and some account types, so its weekly tokens run ~5–7% below the official dataset. The quality check allows for that.
+- **tokensperday.com** is already scraped daily (`web_misc.rb`). As of 8-Dec its latest observation is still 16-Jul-2026. The dashboard's "Where OpenRouter fits" section charts its company disclosures against OpenRouter.
