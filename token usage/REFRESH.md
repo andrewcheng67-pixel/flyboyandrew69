@@ -71,6 +71,7 @@ Read-only checks on `inputs/lab_revenue_*.csv`; results are in `clean/revenue_ch
 - One-off backfills, already run; rerun only if the files are lost:
   - `ruby scrapers/backfill_wayback_activity.rb` rebuilds per-model daily activity for 3–4 Sep and 6-Oct..2-Nov-2026 from Internet Archive captures of OpenRouter's model-activity endpoint into `clean/or_model_daily_wayback.csv`. Run it before the import below.
   - `ruby scrapers/import_sra_history.rb` builds `clean/or_daily_totals_sra.csv` (history for the per-request, cache and token-mix charts): the senior associate's per-model Codex scrape (`inputs/codex/`, 17-May..5-Oct-2026, endpoint dates) plus the Wayback rows. Days under 70% of official tokens are dropped. The original Codex zip is in `raw/backups/codex_outputs_2026-12-08.zip`.
+  - `ruby scrapers/load_history_tabs.rb --rewrite-history` (run once, 8-Dec) rewrote the workbook's "Daily Input vs. Output" and "Open Closed" tabs as one contiguous daily grid from 17-May-2026 (true dates, Sep–Oct gap filled). Without the flag, it runs in every `--build` and rebuilds Data_DDOG_Segments, Data_DDOG_Segments_Weekly, Data_OR_Hosting_Mix, Data_OR_Lab_Weekly_Long and Data_OR_OpenClosed_Long.
   - `ruby scrapers/backfill_coding_apps.rb 2025-01-06 2025-08-25` fetches coding-app weeks before the daily scraper's start. It needs `OPENROUTER_API_KEY` and uses ~40 of the 500 daily API calls.
 
 ## Workbook refresh notes (Dec-2026)
