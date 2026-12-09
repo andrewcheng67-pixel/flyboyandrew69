@@ -142,7 +142,7 @@ Both are parsed by `similarweb.rb` into `clean/similarweb_daily.csv` (overlappin
 - **tokensperday.com** is already scraped daily (`web_misc.rb`). As of 8-Dec its latest observation is still 16-Jul-2026. The dashboard's "Where OpenRouter fits" section charts its company disclosures against OpenRouter.
 
 ## Hyperscaler cut (Bedrock / AWS / Vertex / Azure, BYOK): added 9-Dec
-- `scrapers/or_hyperscalers.rb` runs in the daily refresh. It builds the files below from data already collected (provider pages from Sep-2026; per-model activity from 3-Nov-2026), complete weeks only:
+- `scrapers/or_hyperscalers.rb` runs in the daily refresh. It builds the files below from data already collected, complete weeks only: provider pages from Sep-2026, with earlier weeks (from mid-Dec-2025) from the senior associate's Codex scrape in `inputs/codex/openrouter_provider_chart_daily_totals_extended.csv`; per-model activity from 3-Nov-2026. Shares use OpenRouter's official weekly total.
   - `clean/or_hyperscaler_weekly.csv`: who served OpenRouter tokens, and what runs on Bedrock
   - `clean/or_anthropic_serving_weekly.csv`: which providers serve Anthropic models
   - `clean/or_byok_weekly.csv`: bring-your-own-key share of prompt tokens by lab
