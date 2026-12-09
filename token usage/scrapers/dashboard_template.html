@@ -141,6 +141,17 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
 <details><summary>Notes</summary>Source: OpenRouter, State of AI 2026 (openrouter.ai/state-of-ai/2026; data in state-of-ai-2026.json). Spend = what users were billed, excluding bring-your-own-key. Paid series exclude free models, BYOK, resellers, internal accounts and stealth models, so they differ from our token totals (the report's weekly tokens run ~5–7% below the official dataset). Agentic / mixed / human = OpenRouter's monthly score of each API key (≥0.5 / 0.25–0.5 / &lt;0.25). Coding shares are 4-week averages of the ten largest labs. Annual report: refreshed when OpenRouter publishes a new edition (scrapers/or_state_of_ai.rb).</details>
 </section>
 
+<section id="cloud"><h2>Hyperscalers on OpenRouter: Amazon Bedrock and enterprise keys</h2>
+<p class="take">How much OpenRouter traffic runs on the big clouds' AI services (Amazon Bedrock, Google Vertex, Azure), and how much is sent with customers' own provider keys. Enterprises mostly use these clouds directly, outside OpenRouter, so this is a window on the enterprise channel and a check on how representative OpenRouter stays as enterprise adoption ramps.</p>
+<div class="grid">
+  <div class="card"><h3>Share of OpenRouter tokens served by hyperscalers</h3><div class="u">% of weekly tokens (provider pages)</div><div class="cv"><canvas id="cCloudShare"></canvas></div></div>
+  <div class="card"><h3>What runs on Amazon Bedrock</h3><div class="u">Trillions / week served by Bedrock, by model type</div><div class="cv"><canvas id="cBedrock"></canvas></div></div>
+  <div class="card"><h3>Who serves Anthropic (Claude) models</h3><div class="u">% of weekly Anthropic-model tokens on OpenRouter, by provider</div><div class="cv"><canvas id="cAnServe"></canvas></div></div>
+  <div class="card"><h3>Bring-your-own-key share of prompt tokens</h3><div class="u">% of weekly prompt tokens sent with the customer's own provider key</div><div class="cv"><canvas id="cByok"></canvas></div></div>
+</div>
+<details><summary>Notes</summary>From OpenRouter's provider pages (who served each model's tokens, from Sep-2026) and per-model daily activity (BYOK, from 3-Nov-2026); complete Mon–Sun weeks only. "Claude Platform on AWS" is listed by OpenRouter as a separate provider from Amazon Bedrock. Bring-your-own-key (BYOK) means the customer pays through their own Anthropic / Bedrock / Vertex / Azure / OpenAI account and OpenRouter only routes the request; OpenRouter does not say which cloud a key belongs to, so Bedrock-keyed traffic cannot be isolated. The 16-Nov BYOK spike in "All models" is the Tencent Hy4 flash launch week. OpenRouter is ~2% of global tokens, so these shares describe OpenRouter's mix, not the clouds' total AI volume. Source: scrapers/or_hyperscalers.rb.</details>
+</section>
+
 <section id="aws"><h2>AWS SSO web metric (DDOG traditional-customer signal)</h2>
 <p class="take">Weekly visits to AWS's single sign-on login portals (awsapps.com) vs. the prior quarter's average, as in Exhibits 1–3 of the Oct and Nov Datadog notes. This quarter's activity has historically signalled next quarter's Datadog revenue.</p>
 <div class="grid">
@@ -302,7 +313,7 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
     kp.appendChild(el);
   });
   // key takeaways, each linked to its section
-  const links = ['#growth', '#ddog', '#oc', '#cache', '#corp'].concat(D.web ? ['#web', '#code'] : ['#code']).concat(D.industry ? ['#industry'] : []).concat(D.aws ? ['#aws'] : []).concat(D.segs ? ['#segs'] : []).concat(D.soai ? ['#soai'] : []);
+  const links = ['#growth', '#ddog', '#oc', '#cache', '#corp'].concat(D.web ? ['#web', '#code'] : ['#code']).concat(D.industry ? ['#industry'] : []).concat(D.aws ? ['#aws'] : []).concat(D.segs ? ['#segs'] : []).concat(D.soai ? ['#soai'] : []).concat(D.cloud ? ['#cloud'] : []);
   const tl = document.getElementById('takeList');
   (typeof TAKE !== 'undefined' ? TAKE : []).forEach((t, i) => {
     const li = document.createElement('li'); li.textContent = t;
@@ -406,6 +417,19 @@ if (D.soai) {
     options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, max: 100, ticks: { callback: pct } } }, plugins: { legend: { position: 'bottom' } } } });
 } else {
   document.querySelectorAll('#soai .cv').forEach(c => c.textContent = 'State of AI report not loaded.');
+}
+
+// Hyperscalers on OpenRouter (Bedrock etc.)
+if (D.cloud) {
+  const C = D.cloud;
+  mk('cCloudShare', { data: { labels: C.labels, datasets: [ line('Amazon Bedrock', C.bedrock, 1, { borderWidth: 3, pointRadius: 2 }), line('AWS total (Bedrock + Claude Platform on AWS)', C.aws_all, 1, { borderDash: [5, 3], pointRadius: 0 }), line('Google Vertex', C.vertex, 2, { pointRadius: 2 }), line('Azure', C.azure, 0, { pointRadius: 2 }) ] },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, ticks: { callback: v => v + '%' } } }, plugins: { legend: { position: 'bottom' } } } });
+  { const c = stackArea(C.bed_series, false); c.data.labels = C.labels; c.options.scales.y.ticks = { callback: v => v + 'T' }; mk('cBedrock', c); }
+  { const c = stackArea(C.an_series, true); c.data.labels = C.an_labels; mk('cAnServe', c); }
+  mk('cByok', { data: { labels: C.byok_labels, datasets: C.byok.map((s, i) => line(s.name, s.data, [0, 1, 2, 3][i], { pointRadius: 3, borderWidth: s.name === 'All models' ? 1.5 : 2.5, borderDash: s.name === 'All models' ? [4, 3] : undefined })) },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, ticks: { callback: pct } } }, plugins: { legend: { position: 'bottom' } } } });
+} else {
+  document.querySelectorAll('#cloud .cv').forEach(c => c.textContent = 'No provider data loaded.');
 }
 
 // AWS SSO web metric

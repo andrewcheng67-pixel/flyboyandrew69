@@ -235,6 +235,30 @@ unless sw_.empty?
   SOAIT = "Spend grows far slower than tokens (OpenRouter State of AI 2026): paid spend was #{format('%+d', lsv[1])}% QoQ in #{lsv[0]} vs #{format('%+d', lsv[2])}% for paid tokens (#{pq_[0]}: #{format('%+d', pq_[1])}% vs #{format('%+d', pq_[2])}%), i.e. spend growth ~#{lsv[3]}x token growth, which supports a cautious token-to-revenue conversion. Agents now send #{an_ag.round}% of Anthropic's and #{oa_ag.round}% of OpenAI's tokens; in coding, Anthropic takes #{share.('spend', 'Anthropic').round}% of spend on #{share.('tokens', 'Anthropic').round}% of tokens."
 end
 
+# ---------- Hyperscalers on OpenRouter: Bedrock, AWS, Vertex, Azure; BYOK (or_hyperscalers.rb) ----------
+hy = csv('or_hyperscaler_weekly')
+D[:cloud] = nil
+unless hy.empty?
+  pctf = ->(r, k) { r['total'].to_f > 0 ? r1(r[k].to_f / r['total'].to_f * 100, 2) : nil }
+  asv = csv('or_anthropic_serving_weekly')
+  aw_ = asv.map { |r| r['week_start'] }.uniq.sort
+  provs = ['Anthropic (own API)', 'Claude Platform on AWS', 'Amazon Bedrock', 'Google Vertex', 'Azure', 'Other']
+  bk = csv('or_byok_weekly')
+  bkw = bk.map { |r| r['week_start'] }.uniq.sort
+  D[:cloud] = {
+    labels: hy.map { |r| r['week_start'] },
+    bedrock: hy.map { |r| pctf.(r, 'bedrock') }, aws_all: hy.map { |r| r['total'].to_f > 0 ? r1((r['bedrock'].to_f + r['claude_on_aws'].to_f) / r['total'].to_f * 100, 2) : nil },
+    vertex: hy.map { |r| pctf.(r, 'vertex') }, azure: hy.map { |r| pctf.(r, 'azure') },
+    bed_series: [%w[bedrock_anthropic Anthropic], %w[bedrock_openai OpenAI], %w[bedrock_open_weight Open-weight\ (incl.\ Amazon\ ergo)], %w[bedrock_amazon Amazon\ (closed)], %w[bedrock_other Other]]
+                  .map { |k, n| { name: n, data: hy.map { |r| r1(r[k].to_f / 1e12, 2) } } },
+    an_labels: aw_, an_series: provs.map { |p| { name: p, data: aw_.map { |w| (x = asv.find { |r| r['week_start'] == w && r['provider'] == p }) ? r1(x['share'].to_f * 100) : 0 } } },
+    byok_labels: bkw, byok: %w[anthropic openai google all].map { |l| { name: { 'anthropic' => 'Anthropic', 'openai' => 'OpenAI', 'google' => 'Google', 'all' => 'All models' }[l], data: bkw.map { |w| (x = bk.find { |r| r['week_start'] == w && r['lab'] == l }) && x['byok_share'].to_s != '' ? r1(x['byok_share'].to_f * 100) : nil } } }
+  }
+  f0 = hy.first; l0 = hy.last
+  aws_an = asv.select { |r| r['week_start'] == aw_.last && ['Claude Platform on AWS', 'Amazon Bedrock'].include?(r['provider']) }.sum { |r| r['share'].to_f } * 100
+  CLOUDT = "Hyperscalers on OpenRouter: Amazon Bedrock served #{(l0['bedrock'].to_f / l0['total'].to_f * 100).round(1)}% of OpenRouter tokens in the week of #{l0['week_start']} (#{(f0['bedrock'].to_f / f0['total'].to_f * 100).round(1)}% in the week of #{f0['week_start']}), and AWS (Bedrock + Claude Platform on AWS) served #{aws_an.round}% of Anthropic-model tokens. Enterprise AI mostly runs on these clouds directly, outside OpenRouter, so a rising cloud share is a sign OpenRouter-based signals will under-read enterprise adoption."
+end
+
 # ---------- tokensperday.com: company-disclosed tokens per day vs OpenRouter ----------
 tpd = csv('tokensperday_series')
 D[:tpd] = nil
@@ -501,7 +525,8 @@ TAKE = [
   (D[:industry] ? INDT : nil),
   (D[:aws] ? AWST : nil),
   (D[:segs] ? SEGT : nil),
-  (D[:soai] ? SOAIT : nil)
+  (D[:soai] ? SOAIT : nil),
+  (D[:cloud] ? CLOUDT : nil)
 ].compact
 meta = { built: Time.now.strftime('%Y-%m-%d %H:%M'), through: last_day.iso8601, mtd: k_mtd }
 html = File.read(File.join(__dir__, 'dashboard_template.html'))

@@ -136,6 +136,31 @@ unless sw.empty?
   osa(tell("set number format of range \"B4:C200\" of worksheet \"Data_SoAI_Weekly\" of wb to \"#,##0\""), 'nf_soai') rescue nil
 end
 
+# ---------- Hyperscalers on OpenRouter: Bedrock / AWS / Vertex / Azure, Anthropic serving split, BYOK (or_hyperscalers.rb) ----------
+hy = TU.read_csv('or_hyperscaler_weekly')
+unless hy.empty?
+  asv = TU.read_csv('or_anthropic_serving_weekly').group_by { |r| r['week_start'] }
+  provs = ['Anthropic (own API)', 'Claude Platform on AWS', 'Amazon Bedrock', 'Google Vertex', 'Azure', 'Other']
+  byk = TU.read_csv('or_byok_weekly').group_by { |r| r['week_start'] }
+  labs = %w[anthropic openai google all]
+  pct = ->(a, b) { b.to_f > 0 ? (a.to_f / b.to_f * 100).round(2) : nil }
+  header = ['Week starting', 'Total tokens (provider pages)', 'Amazon Bedrock tokens', 'Claude Platform on AWS tokens', 'Google Vertex tokens', 'Azure tokens',
+            'Bedrock % of all', 'AWS (Bedrock + Claude on AWS) % of all', 'Vertex % of all', 'Azure % of all',
+            'Bedrock: Anthropic', 'Bedrock: OpenAI', 'Bedrock: open-weight', 'Bedrock: Amazon closed', 'Bedrock: other'] +
+           provs.map { |p| "Anthropic tokens served by #{p} %" } + labs.map { |l| "BYOK % of prompt tokens: #{l}" }
+  rows = hy.map do |r|
+    t = r['total']
+    [r['week_start'], t.to_f, r['bedrock'].to_f, r['claude_on_aws'].to_f, r['vertex'].to_f, r['azure'].to_f,
+     pct.(r['bedrock'], t), pct.(r['bedrock'].to_f + r['claude_on_aws'].to_f, t), pct.(r['vertex'], t), pct.(r['azure'], t),
+     r['bedrock_anthropic'].to_f, r['bedrock_openai'].to_f, r['bedrock_open_weight'].to_f, r['bedrock_amazon'].to_f, r['bedrock_other'].to_f] +
+      provs.map { |p| (x = (asv[r['week_start']] || []).find { |y| y['provider'] == p }) ? (x['share'].to_f * 100).round(2) : nil } +
+      labs.map { |l| (x = (byk[r['week_start']] || []).find { |y| y['lab'] == l }) && x['byok_share'].to_s != '' ? (x['byok_share'].to_f * 100).round(2) : nil }
+  end
+  add_data_tab('Data_OR_Hyperscalers', header, rows,
+               "OpenRouter traffic served by the big clouds' AI services (Amazon Bedrock, Claude Platform on AWS, Google Vertex, Azure), what runs on Bedrock, who serves Anthropic models, and the bring-your-own-key (BYOK) share of prompt tokens (from Nov-2026). Complete weeks. OpenRouter does not say which cloud a BYOK key belongs to. Source: scrapers/or_hyperscalers.rb.")
+  osa(tell("set number format of range \"B4:F100\" of worksheet \"Data_OR_Hyperscalers\" of wb to \"#,##0\"\nset number format of range \"K4:O100\" of worksheet \"Data_OR_Hyperscalers\" of wb to \"#,##0\""), 'nf_hyper') rescue nil
+end
+
 # Change Log (only for the one-off rewrite; daily rebuilds of data tabs are not logged)
 unless changes.empty?
   cl = sheet_info('Change Log', 'A', 24, 600)
