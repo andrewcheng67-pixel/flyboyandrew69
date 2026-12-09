@@ -574,3 +574,13 @@ run_date,source,check,result,detail
 2026-12-09,sensortower,daily DAU duplicates,PASS,""
 2026-12-09,sensortower,daily DAU coverage,PASS,"8 apps, 2025-12-09..2026-12-08"
 2026-12-09,dashboard,dashboard built,PASS,data through 2026-12-08
+2026-12-09,users_intensity,monthly rows,PASS,"69 rows, 2025-01..2026-11"
+2026-12-09,users_intensity,monthly rows,PASS,"69 rows, 2025-01..2026-11"
+2026-12-09,users_intensity,split computed,PASS,12m OpenAI tok 30.41x reach 1.41x; 12m Anthropic tok 18.61x reach 10.08x; 12m Google tok 7.62x reach 1.83x; 6m OpenAI tok 6.39x reach 1.17x; 6m Anthropic tok 3.34x reach 1.75x; 6m Google tok 2.24x reach 1.21x
+2026-12-09,users_intensity,monthly rows,PASS,"69 rows, 2025-01..2026-11"
+2026-12-09,users_intensity,split computed,PASS,12m OpenAI tok 30.41x reach 1.41x; 12m Anthropic tok 18.61x reach 10.08x; 12m Google tok 7.62x reach 1.83x; 6m OpenAI tok 6.39x reach 1.17x; 6m Anthropic tok 3.34x reach 1.75x; 6m Google tok 2.24x reach 1.21x
+2026-12-09,users_intensity,monthly rows,PASS,"69 rows, 2025-01..2026-11"
+2026-12-09,users_intensity,split computed,PASS,12m OpenAI tok 30.41x reach 1.41x; 12m Anthropic tok 18.61x reach 10.08x; 12m Google tok 7.62x reach 1.83x; 6m OpenAI tok 6.39x reach 1.17x; 6m Anthropic tok 3.34x reach 1.75x; 6m Google tok 2.24x reach 1.21x; announced points Google tok 6.65x reach 2.76x; announced points Anthropic tok 43.0x reach 12.95x; announced points OpenAI tok 2.51x reach 1.17x
+2026-12-09,dashboard,dashboard built,PASS,data through 2026-12-08
+2026-12-09,dashboard,dashboard built,PASS,data through 2026-12-08
+2026-12-09,dashboard,dashboard built,PASS,data through 2026-12-08
