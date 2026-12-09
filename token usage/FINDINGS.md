@@ -37,6 +37,18 @@ Draft for Andrew and Peter to edit. Each section follows the draft note's order.
   | Top-1% median | $3,127 | $10,130 | 3.2x |
 
   The top 1% spend about 600x the median. [Data_Ramp_SpendPerEmployee]
+- **Users × usage per user: where token growth comes from (added 9-Dec).** Tokens = people reached × tokens per person. Reach = the assistant's app monthly users (Sensor Tower) + web monthly unique visitors (Similarweb). [Data_Users_Intensity; dashboard "Consumer apps"]
+
+  | Lab (companies' own token counts) | Period | Tokens | Reach | Tokens per user | Share of growth from reach |
+  |---|---|---|---|---|---|
+  | OpenAI (announced) | Oct-25 → Mar-26 | 2.5x | 1.17x | 2.1x | 17% |
+  | Google (announced; incl. Search AI Overviews) | May-25 → May-26 | 6.6x | 2.8x | 2.4x | 54% |
+  | Anthropic (tokensperday estimates) | Dec-24 → May-26 | 43x | 13x | 3.3x | 68% |
+
+  - **Usage per person is rising at every lab** (2–3x over the periods shown). How much of the growth it explains depends on how saturated the lab's reach is: about 80% for OpenAI (ChatGPT reach +17%), about half for Google, about a third for Anthropic (Claude's reach is still multiplying).
+  - **Read-through:** for OpenAI, the most mature consumer franchise, token growth is now mostly heavier use (agents, coding, longer context), so it no longer depends on adding users. Anthropic still has both drivers. Business adoption tells the same story: on Ramp, Anthropic's share of paying US businesses rose 2.7x in the year to Oct-26 while OpenAI's was flat (1.0x).
+  - **OpenRouter lens (direction only):** over the last 6 months OpenAI's tokens on OpenRouter rose 6.4x against reach of 1.17x; Anthropic 3.3x vs. 1.75x; Google 2.2x vs. 1.2x. But OpenRouter as a whole grew 8.7x in those months (39x over 12 months) and every lab lost OpenRouter share, so per-user growth on OpenRouter mostly reflects OpenRouter's own growth.
+  - *Caveats: company token counts are sparse (2–7 points per lab) and cover apps + API, while reach is consumer only. App and web audiences overlap, so reach levels are overstated, but growth rates are what matter. Anthropic's points are third-party estimates.*
 - **Country view ([ex5]):** tokensperday.com country series is in Data_TokensPerDay. *That site's last measured point is 16-Jul-2026; everything after is its own 2.2x/yr extrapolation. Exhibit 5 should say so or end at July.*
 - **Corporate token spend vs. volume by lab (Ramp, week of 21-Nov):** Anthropic has 61% of spend and 58% of volume; OpenAI 35% and 40%. OpenRouter looks very different (Anthropic about 6%, DeepSeek 37%). This is the clearest evidence that enterprise buyers (Ramp) and developer/indie traffic (OpenRouter) are different markets.
 

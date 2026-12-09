@@ -26,6 +26,7 @@ Uses the Mac's built-in Ruby (no installs). The `--build` step opens Excel and d
 | `coding_agents.rb` (+ `load_amplifying_agents.rb`) | Amplifying (Trends chart + every agent page), npm registry, Hugging Face | `amplifying_*` (incl. `amplifying_agent_prs_weekly` - all ~31 agents, PRs + commits), `npm_*`, `hf_agent_usage_*` | PR by Agent, Data_Amplifying_AgentPRs (last 6 months), npm downloads |
 | `web_misc.rb` | linear.app/data, tokensperday.com, Epoch AI | `linear_charts`, `tokensperday_series`, `epoch_ai_usage_reports` | Data_TokensPerDay |
 | `sensortower.rb` (+ `load_history_tabs.rb`) | Sensor Tower CSV exports in `inputs/sensortower/` (manual, monthly) | `st_monthly`, `st_dau_daily` | Data_SensorTower_Apps, Data_SensorTower_DAU; dashboard "Consumer apps" |
+| `users_intensity.rb` (+ `load_history_tabs.rb`) | Derived: lab weekly tokens, Sensor Tower MAU, Similarweb unique visitors, Ramp vendor adoption, tokensperday company points | `users_intensity_monthly`, `users_intensity_company`, `users_intensity_split` | Data_Users_Intensity; dashboard "Consumer apps" (users × usage per user) |
 | `similarweb.rb` + `load_similarweb.rb` | Similarweb Pro exports in `inputs/similarweb/` (manual) | `similarweb_monthly`, `similarweb_daily` | OpenAI, Anthropic (engaged visits, appended monthly), Data_Similarweb |
 | `analysis.rb` | clean/*.csv | `_findings_numbers.json` | numbers for FINDINGS.md |
 
