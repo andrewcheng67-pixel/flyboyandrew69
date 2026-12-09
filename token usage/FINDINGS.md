@@ -227,3 +227,13 @@ Average OpenRouter tokens per day, QoQ (official daily dataset; "rest" excludes 
 - **Coding: tokens understate Anthropic's economic weight.** In the 4 weeks to 23-Nov, Anthropic had 34% of programming spend on 4% of programming tokens; DeepSeek had 36% of tokens and 10% of spend; OpenAI 13% of spend on 6% of tokens.
 - **Open-weight models win volume, not dollars.** ~73–78% of tokens in Nov-26 but ~28–31% of spend.
 - **Scale (tokensperday.com).** OpenRouter was ~2% of estimated global tokens per day in Jul-2026 (0.7% in Feb). Company disclosures: Google 105T/day (May-26), Doubao 180T (Jun-26), OpenAI 21.6T (Mar-26), Anthropic ~26T (May-26, estimate). OpenRouter is a small, fast-growing sample: read it for direction, not size.
+
+## Hyperscalers / Bedrock on OpenRouter (added 9-Dec, team request)
+- **Bedrock's share of OpenRouter tokens is rising:** 1.4% (week of 7-Sep) to 2.5% (week of 30-Nov), ~6T tokens/week. With Claude Platform on AWS, AWS served 2.5–5.8% of all tokens. Google Vertex was 2.4–5.4%; Azure ~1–2.4%.
+- **About half of Anthropic-model tokens on OpenRouter run on AWS:** Claude Platform on AWS 30–46% plus Bedrock ~20–21% (51% in the week of 30-Nov). Anthropic's own API 21–35%, Vertex 8–15%, Azure ≤3%.
+- **Open-weight models on Bedrock are growing:** 0–7% of Bedrock tokens through mid-Nov, 24% in the week of 30-Nov, mostly Amazon's ergo-1.0 plus GLM and Kimi. This supports the team's read on self-hosted / open models on Bedrock.
+- **Bring-your-own-key:** ~26–29% of Anthropic prompt tokens and 16–21% of OpenAI's (Nov). This is enterprise-style traffic, but the cloud behind the key is not disclosed.
+- **Implication for the OpenRouter → Datadog link:**
+  - Enterprise AI mostly runs on Bedrock / Vertex / Azure directly, outside OpenRouter (~2% of global tokens).
+  - Where the clouds run the inference, Datadog's revenue comes from monitoring the enterprise's own applications, i.e. traditional-customer revenue, not AI-native.
+  - As enterprise adoption ramps, OpenRouter tokens should keep tracking the AI-native cohort but will under-read enterprise AI. Pair them with the hyperscaler share and the AWS SSO metric.

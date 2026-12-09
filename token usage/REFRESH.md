@@ -140,3 +140,11 @@ Both are parsed by `similarweb.rb` into `clean/similarweb_daily.csv` (overlappin
 - Run it once per edition; it isn't part of the daily refresh. The dashboard's "State of AI" section and the workbook's Data_SoAI_* tabs are rebuilt from those files on every refresh.
 - The report excludes stealth models and some account types, so its weekly tokens run ~5–7% below the official dataset. The quality check allows for that.
 - **tokensperday.com** is already scraped daily (`web_misc.rb`). As of 8-Dec its latest observation is still 16-Jul-2026. The dashboard's "Where OpenRouter fits" section charts its company disclosures against OpenRouter.
+
+## Hyperscaler cut (Bedrock / AWS / Vertex / Azure, BYOK): added 9-Dec
+- `scrapers/or_hyperscalers.rb` runs in the daily refresh. It builds the files below from data already collected (provider pages from Sep-2026; per-model activity from 3-Nov-2026), complete weeks only:
+  - `clean/or_hyperscaler_weekly.csv`: who served OpenRouter tokens, and what runs on Bedrock
+  - `clean/or_anthropic_serving_weekly.csv`: which providers serve Anthropic models
+  - `clean/or_byok_weekly.csv`: bring-your-own-key share of prompt tokens by lab
+- It feeds the dashboard section "Hyperscalers on OpenRouter" and the workbook tab Data_OR_Hyperscalers.
+- Limitation: OpenRouter does not say which cloud a BYOK key belongs to, so Bedrock-keyed traffic can't be isolated. The Bedrock figures are tokens Bedrock served for OpenRouter requests.
