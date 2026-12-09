@@ -584,3 +584,17 @@ run_date,source,check,result,detail
 2026-12-09,dashboard,dashboard built,PASS,data through 2026-12-08
 2026-12-09,dashboard,dashboard built,PASS,data through 2026-12-08
 2026-12-09,dashboard,dashboard built,PASS,data through 2026-12-08
+2026-12-09,ramp,page dataset adoptionOverall,PASS,41 rows 2023-07-01..2026-11-01
+2026-12-09,ramp,page dataset adoptionVendor,PASS,205 rows 2023-07-01..2026-11-01
+2026-12-09,ramp,page dataset adoptionIndustry,PASS,820 rows 2023-07-01..2026-11-01
+2026-12-09,ramp,page dataset adoptionSize,PASS,164 rows 2023-07-01..2026-11-01
+2026-12-09,ramp,page dataset adoptionState,PASS,2068 rows 2023-07-01..2026-11-01
+2026-12-09,ramp,page dataset spendPerEmployee,PASS,41 rows 2023-07-01..2026-11-01
+2026-12-09,ramp,page dataset spendPerEmployeeCurated,PASS,891 rows 2023-07-01..2026-11-01
+2026-12-09,ramp,page dataset overall,PASS,41 rows 2023-07-01..2026-11-01
+2026-12-09,ramp,page dataset sector,PASS,801 rows 2023-07-01..2026-11-01
+2026-12-09,ramp,token dataset tokenVolumes,PASS,12569 rows 2025-01-04..2026-11-28
+2026-12-09,ramp,token dataset tokenTypes,PASS,500 rows 2025-01-04..2026-11-28
+2026-12-09,ramp,token dataset tokenPrices,PASS,6273 rows 2025-01-07..2026-12-04
+2026-12-09,ramp,token dataset tokenDiscounts,PASS,195 rows 2026-10-01..2026-12-04
+2026-12-09,ramp,model serving category snapshot,PASS,"2026-12: category 2.5%, 18 vendors, OpenRouter listed: false"
