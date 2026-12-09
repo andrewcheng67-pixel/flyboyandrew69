@@ -86,3 +86,39 @@ By segment, the conservative case vs the model:
 **Corrections to the standalone view above:**
 - **Anthropic** sits **below** the model at the 0.3 conversion once the model's discount mechanics apply. Its 60% before-discount input for Q1-27 is above the token-implied 54%. Anthropic only shows upside at conversions above ~0.35. The whole gap at 0.3 comes from Other AI-native.
 - **Total Datadog revenue does not change with the switch.** Total revenue comes from the ARR build, and the AI Cohort only splits it into AI and ex-AI. A higher AI-native line implies either a higher total (if Peter raises the ARR drivers) or a lower ex-AI line.
+
+## Update 9-Dec: new evidence (OpenRouter State of AI 2026; Bedrock / hyperscaler cut)
+Model figures above are unchanged; they use OpenRouter data through 7-Dec.
+
+**1. The conversion question now has independent evidence.** OpenRouter's State of AI 2026 report gives paid spend alongside paid tokens:
+
+| Quarter | Paid spend QoQ | Paid tokens QoQ | Spend ÷ token growth |
+|---|---|---|---|
+| Q2-26 | +104% | +134% | 0.77x |
+| Q3-26 | +59% | +209% | 0.28x |
+| Q4-26 QTD | +40% | +163% | 0.25x |
+
+- The blended price per 1M paid tokens fell ~80–84% in 2026.
+- If Datadog's AI-native revenue follows what customers spend (and the infrastructure behind it) rather than raw tokens, the recent relationship is ~0.25–0.3x. That backs the 0.3 conversion used in the base scenario and argues against the 0.65 upper bound.
+
+**2. Agents dominate usage.**
+- Agentic API keys sent 79% of OpenRouter tokens in Nov-26, up from 19% in Dec-25: 77% of Anthropic's and 61% of OpenAI's.
+- Agentic requests average ~86K tokens vs ~3.5K for human keys.
+- These are long-running, tool-heavy workloads, a qualitative positive for Datadog's AI observability attach.
+
+**3. Tokens understate premium labs' economics.**
+- In coding (4 weeks to 23-Nov), Anthropic had 34% of spend on 4% of tokens; DeepSeek had 36% of tokens and 10% of spend.
+- Open-weight models are ~75% of tokens but ~30% of spend.
+- So for the Anthropic segment, token growth may understate the spend (and infrastructure) behind it.
+
+**4. Enterprise channel: Bedrock and the hyperscalers** (provider pages, complete weeks 7-Sep to 30-Nov).
+- Amazon Bedrock served 1.4% → 2.5% of OpenRouter tokens.
+- AWS (Bedrock + Claude Platform on AWS) served ~51% of Claude-model tokens on OpenRouter in the week of 30-Nov; Anthropic's own API ~31%, Vertex ~15%, Azure ~3%.
+- Open-weight models rose to 24% of Bedrock's OpenRouter traffic in that week (mainly Amazon ergo-1.0), consistent with team colour on self-hosted models on Bedrock.
+- Bring-your-own-key traffic is ~26% of Claude prompt tokens and ~20% of OpenAI's (Nov). OpenRouter does not disclose which cloud a key belongs to, so Bedrock-keyed traffic cannot be isolated.
+- **Implication for the model:**
+  - Enterprise AI largely runs on Bedrock / Vertex / Azure directly, outside OpenRouter (~2% of global tokens).
+  - Where the cloud runs inference, Datadog's revenue comes from monitoring the enterprise's own applications, i.e. the traditional cohort, not the AI-native cohort.
+  - The OpenRouter → AI-native link should hold for labs and AI startups, but OpenRouter will under-read enterprise AI as adoption ramps.
+  - Track the hyperscaler share (dashboard "Hyperscalers on OpenRouter", workbook Data_OR_Hyperscalers) and the AWS SSO metric for the traditional side.
+- **Added question for Peter:** should enterprise AI on Bedrock / Vertex be modeled within the traditional cohort, with OpenRouter used only for AI-native?
