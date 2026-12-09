@@ -564,3 +564,8 @@ run_date,source,check,result,detail
 2026-12-09,dashboard,dashboard built,PASS,data through 2026-12-08
 2026-12-09,openrouter-hyperscalers,hyperscaler weekly built,PASS,13 weeks 2026-09-07..2026-11-30; Bedrock 2.53% of tokens in the latest week
 2026-12-09,dashboard,dashboard built,PASS,data through 2026-12-08
+2026-12-09,openrouter-hyperscalers,Bedrock history (Codex + ours) contiguous,PASS,"2025-11-10..2026-11-30, 56 weeks"
+2026-12-09,openrouter-hyperscalers,hyperscaler weekly built,PASS,56 weeks 2026-09-07..2026-11-30; Bedrock 2.53% of tokens in the latest week
+2026-12-09,openrouter-hyperscalers,Bedrock history (Codex + ours) contiguous,PASS,"2025-11-10..2026-11-30, 56 weeks"
+2026-12-09,openrouter-hyperscalers,hyperscaler weekly built,PASS,56 weeks 2025-11-10..2026-11-30; Bedrock 2.52% of official tokens in the latest week
+2026-12-09,dashboard,dashboard built,PASS,data through 2026-12-08
