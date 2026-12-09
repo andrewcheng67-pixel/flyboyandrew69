@@ -25,6 +25,7 @@ Uses the Mac's built-in Ruby (no installs). The `--build` step opens Excel and d
 | `ramp.rb` | ramp.com/data/ai-index (+ token-data feeds) | `ramp_*` | Tokenomics, Data_Ramp_* |
 | `coding_agents.rb` (+ `load_amplifying_agents.rb`) | Amplifying (Trends chart + every agent page), npm registry, Hugging Face | `amplifying_*` (incl. `amplifying_agent_prs_weekly` - all ~31 agents, PRs + commits), `npm_*`, `hf_agent_usage_*` | PR by Agent, Data_Amplifying_AgentPRs (last 6 months), npm downloads |
 | `web_misc.rb` | linear.app/data, tokensperday.com, Epoch AI | `linear_charts`, `tokensperday_series`, `epoch_ai_usage_reports` | Data_TokensPerDay |
+| `sensortower.rb` (+ `load_history_tabs.rb`) | Sensor Tower CSV exports in `inputs/sensortower/` (manual, monthly) | `st_monthly`, `st_dau_daily` | Data_SensorTower_Apps, Data_SensorTower_DAU; dashboard "Consumer apps" |
 | `similarweb.rb` + `load_similarweb.rb` | Similarweb Pro exports in `inputs/similarweb/` (manual) | `similarweb_monthly`, `similarweb_daily` | OpenAI, Anthropic (engaged visits, appended monthly), Data_Similarweb |
 | `analysis.rb` | clean/*.csv | `_findings_numbers.json` | numbers for FINDINGS.md |
 
@@ -117,7 +118,17 @@ Notes:
 - **console.anthropic.com** is small (~0.2M visits/month) because Anthropic's developer console moved to another domain; do not read it as falling developer usage. Find the current console domain before using it.
 - **Daily export** ends at the last whole month (the date picker only offers whole months); "Last 28 days" is the alternative if you need the current month.
 - The URL's country and date parameters are ignored when you paste a link; set them with the on-page filters.
-- Web only: mobile-app usage is not included (Sensor Tower would add it).
+- Web only: mobile-app usage is not included; see the Sensor Tower section below.
+
+## Sensor Tower exports (manual, monthly; access from 9-Dec-2026)
+Sensor Tower is a paid login, so nothing is scraped and its internal API is **not** used: export with the CSV report builder by hand (or with Claude in Chrome) in the first week of each month, alongside the Similarweb files. Where: Sensor Tower → Workspace → CSV Reports → New Custom CSV. Set **Unified** (iOS + Android), All Countries/Regions, All Devices, Breakdown = Unified Apps + Dates. Apps (8): ChatGPT, Claude by Anthropic, Google Gemini, Grok AI, DeepSeek - Your AI Assistant, Perplexity: AI Agent & Search, Meta AI, Microsoft Copilot.
+
+| File | Metrics | Granularity / range |
+|---|---|---|
+| `inputs/sensortower/st_monthly_ww.csv` | Downloads (Absolute), Revenue (Absolute), MAU (Absolute) | Month; 1-Jan-2024 to the end of the last whole month |
+| `inputs/sensortower/st_dau_daily_ww.csv` | DAU (Absolute) | Day; Last 12 Months preset |
+
+Click **Download CSV**; the file lands in Downloads as `CSV Report (date).csv`. Rename it to the name above (overwriting last month's). The files are UTF-16 tab-separated; `sensortower.rb` handles that. Then run the normal refresh (`--build` to refresh the workbook tabs). Notes: "Microsoft Copilot" includes the Microsoft 365 app, so it is inflated; revenue is in-app purchases only, gross of store fees; Android in China is not covered.
 
 ## Gartner / IDC (licensed reference data, on new editions)
 Peter's Gartner and IDC logins, used through Claude in Chrome (each download needs your OK). Not part of the daily refresh: these change quarterly or annually.
