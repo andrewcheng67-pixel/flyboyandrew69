@@ -125,7 +125,7 @@
   },
   "or_open_share_requests_nov": 0.506,
   "or_open_share_weekday_vs_weekend": {
-    "weekday": 0.759,
+    "weekday": 0.757,
     "weekend": 0.768
   },
   "vercel_open_monthly": {
@@ -196,10 +196,10 @@
       "closed_vs_open_cost_per_token_x": 5.6
     },
     "2026-12": {
-      "open_tokens": 0.598,
-      "open_requests": 0.246,
-      "open_spend": 0.166,
-      "closed_vs_open_cost_per_token_x": 7.5
+      "open_tokens": 0.597,
+      "open_requests": 0.253,
+      "open_spend": 0.171,
+      "closed_vs_open_cost_per_token_x": 7.2
     }
   },
   "nov_text_mix": {
@@ -219,7 +219,7 @@
     "2026-09": 0.443,
     "2026-10": 0.503,
     "2026-11": 0.489,
-    "2026-12": 0.624
+    "2026-12": 0.616
   },
   "anthropic_tokens_by_host_nov": {
     "Claude Platform on AWS": 0.339,
@@ -230,9 +230,9 @@
   },
   "usecase_macro": {
     "tokens": {
-      "Assistance": 0.056,
+      "Assistance": 0.057,
       "Creative": 0.036,
-      "Data": 0.243,
+      "Data": 0.244,
       "Information": 0.1,
       "Media": 0.012,
       "Retrieval": 0.005,
@@ -242,12 +242,12 @@
     "spend": {
       "Assistance": 0.06,
       "Creative": 0.058,
-      "Data": 0.244,
-      "Information": 0.132,
-      "Media": 0.043,
+      "Data": 0.242,
+      "Information": 0.135,
+      "Media": 0.042,
       "Retrieval": 0.002,
-      "Software": 0.394,
-      "Writing": 0.069
+      "Software": 0.393,
+      "Writing": 0.068
     }
   },
   "ramp_adoption": {

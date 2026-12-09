@@ -1,0 +1,79 @@
+week_start,provider,share
+2026-09-07,Anthropic (own API),0.2972
+2026-09-07,Claude Platform on AWS,0.3338
+2026-09-07,Amazon Bedrock,0.2914
+2026-09-07,Google Vertex,0.0776
+2026-09-07,Azure,0.0
+2026-09-07,Other,0.0
+2026-09-14,Anthropic (own API),0.3484
+2026-09-14,Claude Platform on AWS,0.3624
+2026-09-14,Amazon Bedrock,0.2104
+2026-09-14,Google Vertex,0.0771
+2026-09-14,Azure,0.0016
+2026-09-14,Other,0.0
+2026-09-21,Anthropic (own API),0.3464
+2026-09-21,Claude Platform on AWS,0.4094
+2026-09-21,Amazon Bedrock,0.1946
+2026-09-21,Google Vertex,0.0488
+2026-09-21,Azure,0.0008
+2026-09-21,Other,0.0
+2026-09-28,Anthropic (own API),0.2988
+2026-09-28,Claude Platform on AWS,0.439
+2026-09-28,Amazon Bedrock,0.2142
+2026-09-28,Google Vertex,0.0369
+2026-09-28,Azure,0.0111
+2026-09-28,Other,0.0
+2026-10-05,Anthropic (own API),0.2053
+2026-10-05,Claude Platform on AWS,0.4595
+2026-10-05,Amazon Bedrock,0.2055
+2026-10-05,Google Vertex,0.1172
+2026-10-05,Azure,0.0126
+2026-10-05,Other,0.0
+2026-10-12,Anthropic (own API),0.2274
+2026-10-12,Claude Platform on AWS,0.4341
+2026-10-12,Amazon Bedrock,0.2024
+2026-10-12,Google Vertex,0.1219
+2026-10-12,Azure,0.0142
+2026-10-12,Other,0.0
+2026-10-19,Anthropic (own API),0.2124
+2026-10-19,Claude Platform on AWS,0.4366
+2026-10-19,Amazon Bedrock,0.2036
+2026-10-19,Google Vertex,0.1359
+2026-10-19,Azure,0.0115
+2026-10-19,Other,0.0
+2026-10-26,Anthropic (own API),0.2735
+2026-10-26,Claude Platform on AWS,0.3871
+2026-10-26,Amazon Bedrock,0.1952
+2026-10-26,Google Vertex,0.1318
+2026-10-26,Azure,0.0123
+2026-10-26,Other,0.0
+2026-11-02,Anthropic (own API),0.2546
+2026-11-02,Claude Platform on AWS,0.3526
+2026-11-02,Amazon Bedrock,0.2597
+2026-11-02,Google Vertex,0.1173
+2026-11-02,Azure,0.0158
+2026-11-02,Other,0.0
+2026-11-09,Anthropic (own API),0.2746
+2026-11-09,Claude Platform on AWS,0.3291
+2026-11-09,Amazon Bedrock,0.2224
+2026-11-09,Google Vertex,0.1472
+2026-11-09,Azure,0.0267
+2026-11-09,Other,0.0
+2026-11-16,Anthropic (own API),0.2796
+2026-11-16,Claude Platform on AWS,0.3458
+2026-11-16,Amazon Bedrock,0.1975
+2026-11-16,Google Vertex,0.1499
+2026-11-16,Azure,0.0271
+2026-11-16,Other,0.0
+2026-11-23,Anthropic (own API),0.2789
+2026-11-23,Claude Platform on AWS,0.3249
+2026-11-23,Amazon Bedrock,0.2208
+2026-11-23,Google Vertex,0.1351
+2026-11-23,Azure,0.0403
+2026-11-23,Other,0.0
+2026-11-30,Anthropic (own API),0.308
+2026-11-30,Claude Platform on AWS,0.2989
+2026-11-30,Amazon Bedrock,0.2146
+2026-11-30,Google Vertex,0.147
+2026-11-30,Azure,0.0315
+2026-11-30,Other,0.0

@@ -1241,3 +1241,9 @@ date,agent,prs,value_status
 2026-12-06,Cursor agents,15034,reported
 2026-12-06,Devin,2554,reported
 2026-12-06,Jules,2,reported
+2026-12-07,Claude Code,267828,reported
+2026-12-07,Codex,35263,reported
+2026-12-07,Copilot agent,21,reported
+2026-12-07,Cursor agents,17492,reported
+2026-12-07,Devin,2735,reported
+2026-12-07,Jules,,source_null
