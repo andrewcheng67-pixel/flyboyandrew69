@@ -569,3 +569,8 @@ run_date,source,check,result,detail
 2026-12-09,openrouter-hyperscalers,Bedrock history (Codex + ours) contiguous,PASS,"2025-11-10..2026-11-30, 56 weeks"
 2026-12-09,openrouter-hyperscalers,hyperscaler weekly built,PASS,56 weeks 2025-11-10..2026-11-30; Bedrock 2.52% of official tokens in the latest week
 2026-12-09,dashboard,dashboard built,PASS,data through 2026-12-08
+2026-12-09,sensortower,monthly duplicates,PASS,""
+2026-12-09,sensortower,monthly coverage,PASS,"8 apps, 2024-01..2026-11"
+2026-12-09,sensortower,daily DAU duplicates,PASS,""
+2026-12-09,sensortower,daily DAU coverage,PASS,"8 apps, 2025-12-09..2026-12-08"
+2026-12-09,dashboard,dashboard built,PASS,data through 2026-12-08
