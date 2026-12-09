@@ -46,6 +46,9 @@ Dir.mktmpdir do |dir|
     next if !apply || skip.include?(cname)
     refs.each do |f, _, col, e|
       xml = xml.gsub("<c:f>#{f}</c:f>", "<c:f>#{f.sub(/\$#{col}\$#{e}\z/, "$#{col}$#{e + delta}")}</c:f>")
+      # Filtered charts keep the full range in <c15:fullRef><c15:sqref>; Excel rebuilds <c:f> from it on save, so move it too.
+      sheet_part = f[/\A.*!/]
+      xml = xml.gsub(%r{<c15:sqref>(#{Regexp.escape(sheet_part)}\$#{col}\$\d+:\$#{col}\$)#{e}</c15:sqref>}) { "<c15:sqref>#{Regexp.last_match(1)}#{e + delta}</c15:sqref>" }
     end
     File.write(path, xml)
   end

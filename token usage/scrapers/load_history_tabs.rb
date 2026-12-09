@@ -165,6 +165,34 @@ unless hy.empty?
   osa(tell("set number format of range \"B4:F100\" of worksheet \"Data_OR_Hyperscalers\" of wb to \"#,##0\"\nset number format of range \"K4:O100\" of worksheet \"Data_OR_Hyperscalers\" of wb to \"#,##0\""), 'nf_hyper') rescue nil
 end
 
+# Weekly Total Token, OpenAI + Anthropic block (rows from w/c 18-May-26; charts "OpenAI and Anthropic's share", "OAI % of
+# OAI + Anthropic", "growth vs. June 8th", "growth since May"). The senior associate filled H (OpenAI) and I (Anthropic) by hand
+# from a per-model daily pull saved 9-Aug-26, which stopped at w/c 3-Aug and caught only part of Sunday 9-Aug (and probably
+# missed some OpenAI models in May-Jun). Since 9-Dec H and I come from our OpenRouter weekly lab totals (lab_weekly_spliced,
+# billions) for every week of the block, and the block's formulas are filled down to the last week with a total. Columns
+# S, T, AE, AF are not filled: they compare with inputs (R, AD) that only exist for the old weeks.
+lab_w = TU.read_csv('lab_weekly_spliced') rescue []
+unless lab_w.empty?
+  WTT = 'Weekly Total Token'; WTT_FIRST = 160; WTT_SRC = 171
+  lw = lab_w.map { |r| [[r['week_start'], r['author']], r['tokens'].to_f / 1e9] }.to_h
+  avals = osa(tell("set ws to worksheet #{q(WTT)} of wb\nset o to \"\"\nrepeat with i from #{WTT_FIRST} to #{WTT_FIRST + 150}\nset o to o & (formula of range (\"A\" & i) of ws) & \";\" & (formula of range (\"B\" & i) of ws) & \"|\"\nend repeat\nreturn o"), 'wtt_dates')
+  rows_hi = []
+  avals.split('|').each_with_index do |cell, k|
+    a, b = cell.split(';')
+    break if a.to_s.strip == '' || b.to_s.strip == ''
+    wk = (Date.new(1899, 12, 30) + a.to_f.round).iso8601
+    o = lw[[wk, 'openai']]; an = lw[[wk, 'anthropic']]
+    break unless o && an
+    rows_hi << [o.round(6), an.round(6)]
+  end
+  if rows_hi.size > WTT_SRC - WTT_FIRST
+    last = WTT_FIRST + rows_hi.size - 1
+    write_block(WTT, WTT_FIRST, 'H', rows_hi)
+    fill_down(WTT, %w[J K L M O V W X AA AB], WTT_SRC, last)
+    puts "Weekly Total Token: H/I refilled rows #{WTT_FIRST}-#{last} (w/c 18-May-26 onward), formulas to row #{last}"
+  end
+end
+
 # Sensor Tower mobile-app data (monthly MAU / downloads / revenue, wide by app; daily DAU, wide by app)
 stm = TU.read_csv('st_monthly') rescue []
 unless stm.empty?
