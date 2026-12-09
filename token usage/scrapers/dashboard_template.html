@@ -235,6 +235,13 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
   <div class="card"><h3>Monthly in-app revenue by app</h3><div class="u">US$ millions (App Store + Google Play, gross of store fees)</div><div class="cv"><canvas id="cAppRev"></canvas></div></div>
 </div>
 <details><summary>Notes</summary>Sensor Tower estimates, exported by hand each month from the CSV report builder into inputs/sensortower/ (st_monthly_ww.csv, st_dau_daily_ww.csv) and cleaned by scrapers/sensortower.rb. Unified apps = iOS + Android combined; 112 countries/regions (China Android not covered). Revenue is consumer in-app purchases only (subscriptions bought in the app), not web subscriptions or API. "Microsoft Copilot" here includes the Microsoft 365 (formerly Office) app, so its user counts are inflated. Apps appear from launch (DeepSeek Jan-2025, Grok Jan-2025 worldwide).</details>
+<h3 style="margin-top:18px">Users × usage per user: where token growth comes from</h3>
+<p class="take">Token growth = growth in people reached × growth in tokens per person. Reach = assistant app monthly users (Sensor Tower) + web monthly unique visitors (Similarweb).</p>
+<div class="grid two">
+  <div class="card"><h3>Growth multiple: tokens vs. reach vs. tokens per user</h3><div class="u">× over the period shown (log scale). Company = tokens/day the company announced; OpenRouter = last 6 months</div><div class="cv"><canvas id="cUsplit"></canvas></div></div>
+  <div class="card"><h3>Split by lab and lens</h3><div class="u">Share of growth from reach = ln(reach ×) / ln(tokens ×); Ramp = change in share of US businesses paying the vendor</div><div id="tUsplit" style="overflow-x:auto"></div></div>
+</div>
+<details><summary>Notes</summary>scrapers/users_intensity.rb. Company-announced token counts (tokensperday.com collection) are the cleanest like-for-like: they cover the whole company, apps and API, while reach is consumer only. Google's count also includes Search AI Overviews and other Google surfaces; Anthropic's points are tokensperday estimates. The OpenRouter lens compares API tokens with consumer reach, and OpenRouter itself grew far faster than any lab over the period (every lab lost OpenRouter share), so its "per user" growth mostly reflects OpenRouter's own growth: read it as direction only. App and web audiences overlap, so reach levels are overstated; the growth rates are what matter. Workbook: Data_Users_Intensity.</details>
 </section>
 
 <section id="code"><h2>Coding agents</h2>
@@ -531,7 +538,9 @@ if (D.apps_st) {
   mk('cAppMau', { data: { labels: A.labels, datasets: appLines(A.mau) }, options: appOpts });
   mk('cAppDl', { data: { labels: A.labels, datasets: appLines(A.downloads) }, options: appOpts });
   mk('cAppRev', { data: { labels: A.labels, datasets: appLines(A.revenue) }, options: appOpts });
-  mk('cAppDau', { data: { labels: A.dau_labels, datasets: A.dau.map((s, i) => line(s.name, s.data, [0, 1, 2][i])) }, options: appOpts });
+if (D.usplit) mk('cUsplit', { data: { labels: D.usplit.labels, datasets: [ bar('Tokens', D.usplit.tokens, 0), bar('Reach (users)', D.usplit.reach, 3), bar('Tokens per user', D.usplit.per_user, 2) ] },
+  options: { indexAxis: 'y', scales: { x: { type: 'logarithmic', ticks: { callback: v => [1, 2, 5, 10, 20, 50].includes(v) ? v + 'x' : '' } }, y: { grid: { display: false } } }, plugins: { legend: { position: 'bottom' } } } });
+mk('cAppDau', { data: { labels: A.dau_labels, datasets: A.dau.map((s, i) => line(s.name, s.data, [0, 1, 2][i])) }, options: appOpts });
 } else {
   document.querySelectorAll('#apps .cv').forEach(c => c.textContent = 'No Sensor Tower exports loaded yet.');
 }
@@ -551,7 +560,8 @@ if (D.apps_st) {
     rows.forEach(r => { const row = document.createElement('tr'); r.forEach(c => { const td = document.createElement('td'); td.textContent = c == null || c === '' ? '–' : c; row.appendChild(td); }); t.appendChild(row); });
     document.getElementById(el).appendChild(t);
   };
-  const sp = v => v == null ? null : (v > 0 ? '+' : '') + v + '%';
+const sp = v => v == null ? null : (v > 0 ? '+' : '') + v + '%';
+if (D.usplit) table('tUsplit', ['Lens', 'Period', 'Lab', 'Tokens', 'Reach', 'Per user', 'From reach', 'Ramp adoption'], D.usplit.rows);
   table('tRev', ['Quarter', 'Anthropic tokens', 'Anthropic revenue', 'OpenAI tokens', 'OpenAI revenue'], D.revenue.rows.map(r => [r[0], sp(r[1]), sp(r[2]), sp(r[3]), sp(r[4])]));
   table('tRR', ['Lab', 'As of', 'Reported', 'Net of channel', 'Status'], D.revenue.runrate.map(r => [r[0], r[1], r[2], r[3], (r[4] || '').slice(0, 34)]));
 // Industry context (Gartner / IDC)

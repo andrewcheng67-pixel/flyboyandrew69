@@ -361,6 +361,22 @@ unless stm.empty?
            claude_rev_m: (sget2[['Claude', lm]]['revenue_usd'].to_f / 1e6).round }
 end
 
+# ---------- Users x usage per user (users_intensity.rb) ----------
+uis = csv('users_intensity_split')
+D[:usplit] = nil
+unless uis.empty?
+  mlab = ->(m) { Date.parse(m + '-01').strftime('%b-%y') }
+  pick = uis.select { |r| r['lens'] != 'OpenRouter' } + uis.select { |r| r['lens'] == 'OpenRouter' && r['window'] == '6m' }
+  D[:usplit] = {
+    labels: pick.map { |r| "#{r['lab']} #{r['lens'] == 'OpenRouter' ? '(OpenRouter)' : (r['lens'].include?('estimate') ? '(est.)' : '(company)')} #{mlab.(r['from'])}→#{mlab.(r['to'])}" },
+    tokens: pick.map { |r| r['tokens_x'].to_f }, reach: pick.map { |r| r['consumer_reach_x'].to_f }, per_user: pick.map { |r| r['tokens_per_user_x'].to_f },
+    rows: uis.map { |r| [r['lens'], "#{mlab.(r['from'])}→#{mlab.(r['to'])}", r['lab'], "#{r['tokens_x']}x", "#{r['consumer_reach_x']}x", "#{r['tokens_per_user_x']}x",
+                         r['share_of_growth_from_reach_pct'] && "#{r['share_of_growth_from_reach_pct']}%", r['ramp_adoption_x'].to_s == '' ? nil : "#{r['ramp_adoption_x']}x"] }
+  }
+  cg = ->(lab) { uis.find { |r| r['lens'].start_with?('Company') && r['lab'] == lab } }
+  UIT = { g: cg.('Google'), o: cg.('OpenAI'), a: cg.('Anthropic') }
+end
+
 # ---------- Industry context (Gartner / IDC, licensed - internal use) ----------
 D[:industry] = nil
 gv = csv('gartner_vendor_share')
@@ -549,6 +565,7 @@ TAKE = [
   "Open-weight models drive the growth: #{k_open[:value]}% of OpenRouter tokens#{open_inc ? ", and about #{open_inc}% of the increase since August" : ''}. Top labs by share: #{tops.map { |n, v| "#{n} #{v.round}%" }.join(', ')}.",
   "Usage is getting heavier, not just broader: #{k_cache[:value]}% of input tokens are cached context re-sent each turn, and most tokens now come from requests with 100K+ context.",
   "Corporate demand keeps broadening slowly: #{k_adopt[:value]}% of US businesses pay for AI (#{format('%+.1f', k_adopt[:yoy])} pts YoY)#{price_chg ? ", while the realized blended token price moved #{format('%+d', price_chg)}% over the last ~90 days (Ramp)" : ''}.",
+  (D[:usplit] && UIT[:g] && UIT[:o] ? "Tokens per user are rising at every lab, and the more saturated a lab's reach, the more of its growth comes from heavier use per person. On the companies' own token counts, OpenAI's tokens grew #{UIT[:o]['tokens_x']}x (#{Date.parse(UIT[:o]['from'] + '-01').strftime('%b-%y')}→#{Date.parse(UIT[:o]['to'] + '-01').strftime('%b-%y')}) while ChatGPT's app + web reach grew #{UIT[:o]['consumer_reach_x']}x, so tokens per user rose #{UIT[:o]['tokens_per_user_x']}x. Google: tokens #{UIT[:g]['tokens_x']}x, Gemini reach #{UIT[:g]['consumer_reach_x']}x, per user #{UIT[:g]['tokens_per_user_x']}x. Anthropic still gets most of its growth from new users#{UIT[:a] ? " (Claude reach #{UIT[:a]['consumer_reach_x']}x vs. tokens #{UIT[:a]['tokens_x']}x, estimated)" : ''}." : nil),
   (D[:apps_st] ? "Mobile apps are still growing where web is flat: ChatGPT's app reached #{APPT[:gpt_mau_b]}B monthly users in #{APPT[:month]} (#{format('%+d', APPT[:gpt_mau_yoy])}% YoY) and $#{APPT[:gpt_rev_m].round}M of in-app revenue (#{format('%+d', APPT[:gpt_rev_yoy])}% YoY). Claude's app has #{APPT[:claude_mau_m]}M monthly users#{APPT[:claude_x] ? " (#{APPT[:claude_x]}x a year ago)" : ''} and $#{APPT[:claude_rev_m]}M of in-app revenue (Sensor Tower)." : nil),
   (D[:web] ? "#{WEBT[:m6] < 10 ? 'Consumer chat usage is flattening while tokens compound': 'Consumer chat usage is growing far more slowly than tokens'}: AI-assistant websites drew #{WEBT[:visits_b]}B visits in #{WEBT[:month]} (#{format('%+d', WEBT[:m6])}% since #{WEBT[:since]}, #{format('%+d', WEBT[:yoy])}% YoY) while OpenRouter tokens grew #{WEBT[:tok_x6]}x over the same months. ChatGPT web visits are #{format('%+d', WEBT[:gpt_yoy])}% YoY; claude.ai is up #{WEBT[:claude_x]}x." : nil),
   "Coding agents are concentrated: Claude Code accounts for #{k_cc[:value]}% of agent-marked GitHub PRs (#{k_cc[:label]}).",

@@ -187,6 +187,23 @@ unless stm.empty?
   end
 end
 
+# Users x usage-per-user split (users_intensity.rb): summary table on top, monthly detail and company points below
+uis = TU.read_csv('users_intensity_split') rescue []
+unless uis.empty?
+  cols = %w[lens window from to lab tokens_x consumer_reach_x tokens_per_user_x share_of_growth_from_reach_pct or_total_market_x lab_or_share_x ramp_adoption_x ramp_window]
+  head = ['Lens', 'Window', 'From', 'To', 'Lab', 'Tokens growth (x)', 'Consumer reach growth (x)', 'Tokens per user growth (x)', 'Share of growth from reach %',
+          'OpenRouter total growth (x)', 'Lab OpenRouter share change (x)', 'Ramp business adoption growth (x)', 'Ramp window']
+  num = ->(v) { v.to_s == '' ? nil : (v =~ /\A-?\d+(\.\d+)?\z/ ? v.to_f : v) }
+  rows = uis.map { |r| cols.map { |c| num.(r[c]) } }
+  um = TU.read_csv('users_intensity_monthly'); uc = TU.read_csv('users_intensity_company')
+  rows << Array.new(head.size); rows << ['Monthly detail (OpenRouter lens)', 'Month', 'Lab', 'OR tokens/day', 'App MAU', 'Web unique visitors', 'Consumer reach', 'OR tokens per reached user/day', 'Ramp adoption %'] + [nil] * 4
+  um.each { |r| rows << [nil, r['month'], r['lab'], num.(r['or_tokens_per_day']), num.(r['app_mau']), num.(r['web_unique_visitors']), num.(r['consumer_reach']), num.(r['or_tokens_per_reached_user_day']), num.(r['ramp_business_adoption_pct'])] + [nil] * 4 }
+  rows << Array.new(head.size); rows << ['Company-announced points', 'Date', 'Lab', 'Company tokens/day', 'Consumer reach', 'Tokens per reached user/day', 'Estimate?'] + [nil] * 6
+  uc.each { |r| rows << [nil, r['date'], r['lab'], num.(r['company_tokens_per_day']), num.(r['consumer_reach']), num.(r['tokens_per_reached_user_day']), r['is_estimate']] + [nil] * 6 }
+  add_data_tab('Data_Users_Intensity', head, rows,
+               "Where token growth comes from: tokens = people reached x tokens per person. Reach = assistant app monthly users (Sensor Tower) + web monthly unique visitors (Similarweb); app and web audiences overlap, so levels are overstated but growth rates hold. Company lens = tokens/day the companies announced (tokensperday.com; Anthropic = estimates; Google includes Search AI Overviews). OpenRouter lens = API tokens, and OpenRouter grew faster than every lab, so its per-user growth is direction only. Share from reach = ln(reach x)/ln(tokens x). Source: scrapers/users_intensity.rb.")
+end
+
 # Change Log (only for the one-off rewrite; daily rebuilds of data tabs are not logged)
 unless changes.empty?
   cl = sheet_info('Change Log', 'A', 24, 600)
