@@ -79,6 +79,12 @@ Read-only checks on `inputs/lab_revenue_*.csv`; results are in `clean/revenue_ch
 ## Workbook refresh notes (Dec-2026)
 - `run_all.rb --build` appends new rows, extends formula ranges and chart ranges, updates the Data Status and Change Log tabs, then rebuilds the dashboard. A backup copy before each big refresh is worth keeping in `raw/`.
 - Excel sometimes returns dates as serials in scientific notation ("4.6358E+4"); the loader handles this. If a step fails, rerun just that step: `ruby scrapers/build_workbook.rb "<Tab name>"` (workbook open in Excel), then close it and run `ruby scrapers/extend_charts.rb`.
+- **Chart catch-up (`scrapers/catchup_charts.rb`, added 9-Dec, runs in `--build` after `extend_charts.rb`).** `extend_charts.rb` only moves chart ranges that end exactly where a loader appended rows, so charts that were already behind in the original workbook never moved. The catch-up moves each chart down by the number of rows of data that continue directly below *every* one of its series (so series stay aligned and nothing runs into a blank or another block). Run it with no flag for a dry run; `--apply` edits the file (Excel closed); `--force=chartN:rows` for a chart whose series have gaps (used once for "Lab share in closed", chart45, +18 rows); `--skip=chartN` to leave one alone. Back up first (`raw/backups/`).
+- **Charts still short on 9-Dec (inputs missing, not chart ranges):**
+  - *Weekly Total Token*, the OpenAI + Anthropic share/growth charts (rows 160-171): the OpenAI and Anthropic weekly inputs (columns H, I) stop at w/c 3-Aug-26. Our OpenRouter lab totals are 6-7% above those values for the same week (a different measure), so they were not spliced in. Open decision.
+  - *Ramp tabs* (AI Index Spend, Model serving share): the newest month's derived columns (K, S, W on AI Index Spend; W, X, AA, AB, AE on Model serving share) are blank because their Ramp inputs for Aug-26 are not in the tab.
+  - *Linear Data*: Aug-26 has issues/PRs (R, S) but not the per-team inputs (Z, AD), so the derived columns stop at Jul-26.
+  - *Tokenomics*: a static quarterly analysis that ends in 2025; left as is.
 
 ## Automatic daily refresh (set up 7-Dec-2026)
 - A macOS LaunchAgent (`~/Library/LaunchAgents/com.tokenusage.refresh.plist`) runs `scrapers/scheduled_refresh.sh` every day at **07:00**:
