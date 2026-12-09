@@ -339,6 +339,28 @@ unless swm.empty?
            claude_x: r1(swb[[lm_sw, "claude.ai"]] / swb[[smonths[-13], "claude.ai"]], 1) }
 end
 
+# ---------- Consumer usage: AI assistant mobile apps (Sensor Tower exports; sensortower.rb) ----------
+stm = csv('st_monthly')
+D[:apps_st] = nil
+unless stm.empty?
+  APP_ORDER = ['ChatGPT', 'Gemini', 'Claude', 'Microsoft Copilot (incl. M365 app)', 'DeepSeek', 'Meta AI', 'Grok', 'Perplexity'].freeze
+  stmo = stm.map { |r| r['month'] }.uniq.sort
+  sget2 = stm.map { |r| [[r['app'], r['month']], r] }.to_h
+  ser = ->(field, div, nd) { APP_ORDER.map { |a| { name: a, data: stmo.map { |m| (x = sget2[[a, m]]) && x[field].to_s != '' ? r1(x[field].to_f / div, nd) : nil } } } }
+  dd = csv('st_dau_daily')
+  ddates = dd.map { |r| r['date'] }.uniq.sort
+  dmap = dd.map { |r| [[r['app'], r['date']], r['dau'].to_f] }.to_h
+  roll7d = ->(a) { v = ddates.map { |d| dmap[[a, d]] }; v.each_index.map { |i| w = v[[0, i - 6].max..i].compact; i < 6 || w.empty? ? nil : r1(w.sum / w.size / 1e6, 1) } }
+  D[:apps_st] = { labels: stmo, mau: ser.('mau', 1e6, 0), downloads: ser.('downloads', 1e6, 1), revenue: ser.('revenue_usd', 1e6, 1),
+                  dau_labels: ddates, dau: %w[ChatGPT Gemini Claude].map { |a| { name: a, data: roll7d.(a) } } }
+  lm = stmo.last; ly = (Date.parse(lm + '-01') << 12).strftime('%Y-%m')
+  g = ->(a, f) { x = sget2[[a, lm]]; y = sget2[[a, ly]]; x && y && y[f].to_f > 0 ? x[f].to_f / y[f].to_f : nil }
+  APPT = { month: Date.parse(lm + '-01').strftime('%b %Y'), gpt_mau_b: r1(sget2[['ChatGPT', lm]]['mau'].to_f / 1e9, 2), gpt_mau_yoy: ((g.('ChatGPT', 'mau') - 1) * 100).round,
+           gpt_rev_m: sget2[['ChatGPT', lm]]['revenue_usd'].to_f / 1e6, gpt_rev_yoy: ((g.('ChatGPT', 'revenue_usd') - 1) * 100).round,
+           claude_mau_m: (sget2[['Claude', lm]]['mau'].to_f / 1e6).round, claude_x: g.('Claude', 'mau') && g.('Claude', 'mau').round(1),
+           claude_rev_m: (sget2[['Claude', lm]]['revenue_usd'].to_f / 1e6).round }
+end
+
 # ---------- Industry context (Gartner / IDC, licensed - internal use) ----------
 D[:industry] = nil
 gv = csv('gartner_vendor_share')
@@ -527,7 +549,8 @@ TAKE = [
   "Open-weight models drive the growth: #{k_open[:value]}% of OpenRouter tokens#{open_inc ? ", and about #{open_inc}% of the increase since August" : ''}. Top labs by share: #{tops.map { |n, v| "#{n} #{v.round}%" }.join(', ')}.",
   "Usage is getting heavier, not just broader: #{k_cache[:value]}% of input tokens are cached context re-sent each turn, and most tokens now come from requests with 100K+ context.",
   "Corporate demand keeps broadening slowly: #{k_adopt[:value]}% of US businesses pay for AI (#{format('%+.1f', k_adopt[:yoy])} pts YoY)#{price_chg ? ", while the realized blended token price moved #{format('%+d', price_chg)}% over the last ~90 days (Ramp)" : ''}.",
-  (D[:web] ? "#{WEBT[:m6] < 10 ? 'Consumer chat usage is flattening while tokens compound' : 'Consumer chat usage is growing far more slowly than tokens'}: AI-assistant websites drew #{WEBT[:visits_b]}B visits in #{WEBT[:month]} (#{format('%+d', WEBT[:m6])}% since #{WEBT[:since]}, #{format('%+d', WEBT[:yoy])}% YoY) while OpenRouter tokens grew #{WEBT[:tok_x6]}x over the same months. ChatGPT web visits are #{format('%+d', WEBT[:gpt_yoy])}% YoY; claude.ai is up #{WEBT[:claude_x]}x." : nil),
+  (D[:apps_st] ? "Mobile apps are still growing where web is flat: ChatGPT's app reached #{APPT[:gpt_mau_b]}B monthly users in #{APPT[:month]} (#{format('%+d', APPT[:gpt_mau_yoy])}% YoY) and $#{APPT[:gpt_rev_m].round}M of in-app revenue (#{format('%+d', APPT[:gpt_rev_yoy])}% YoY). Claude's app has #{APPT[:claude_mau_m]}M monthly users#{APPT[:claude_x] ? " (#{APPT[:claude_x]}x a year ago)" : ''} and $#{APPT[:claude_rev_m]}M of in-app revenue (Sensor Tower)." : nil),
+  (D[:web] ? "#{WEBT[:m6] < 10 ? 'Consumer chat usage is flattening while tokens compound': 'Consumer chat usage is growing far more slowly than tokens'}: AI-assistant websites drew #{WEBT[:visits_b]}B visits in #{WEBT[:month]} (#{format('%+d', WEBT[:m6])}% since #{WEBT[:since]}, #{format('%+d', WEBT[:yoy])}% YoY) while OpenRouter tokens grew #{WEBT[:tok_x6]}x over the same months. ChatGPT web visits are #{format('%+d', WEBT[:gpt_yoy])}% YoY; claude.ai is up #{WEBT[:claude_x]}x." : nil),
   "Coding agents are concentrated: Claude Code accounts for #{k_cc[:value]}% of agent-marked GitHub PRs (#{k_cc[:label]}).",
   (D[:industry] ? INDT : nil),
   (D[:aws] ? AWST : nil),

@@ -165,6 +165,28 @@ unless hy.empty?
   osa(tell("set number format of range \"B4:F100\" of worksheet \"Data_OR_Hyperscalers\" of wb to \"#,##0\"\nset number format of range \"K4:O100\" of worksheet \"Data_OR_Hyperscalers\" of wb to \"#,##0\""), 'nf_hyper') rescue nil
 end
 
+# Sensor Tower mobile-app data (monthly MAU / downloads / revenue, wide by app; daily DAU, wide by app)
+stm = TU.read_csv('st_monthly') rescue []
+unless stm.empty?
+  apps = ['ChatGPT', 'Gemini', 'Claude', 'Microsoft Copilot (incl. M365 app)', 'DeepSeek', 'Meta AI', 'Grok', 'Perplexity']
+  g = stm.map { |r| [[r['app'], r['month']], r] }.to_h
+  months = stm.map { |r| r['month'] }.uniq.sort
+  cell = ->(a, m, f) { (x = g[[a, m]]) && x[f].to_s != '' ? x[f].to_f : nil }
+  header = ['Month'] + apps.map { |a| "MAU: #{a}" } + apps.map { |a| "Downloads: #{a}" } + apps.map { |a| "In-app revenue US$: #{a}" }
+  rows = months.map { |m| [m] + %w[mau downloads revenue_usd].flat_map { |f| apps.map { |a| cell.(a, m, f) } } }
+  add_data_tab('Data_SensorTower_Apps', header, rows,
+               "Sensor Tower estimates for the 8 main AI assistant mobile apps: monthly active users, downloads and in-app revenue (US$, gross), iOS + Android combined, 112 countries/regions, from Jan-2024. Exported by hand from the Sensor Tower CSV report builder (inputs/sensortower/st_monthly_ww.csv); source: scrapers/sensortower.rb. 'Microsoft Copilot' includes the Microsoft 365 app, so it is inflated. Blank = app not yet launched.")
+  osa(tell("set number format of range \"B4:Y60\" of worksheet \"Data_SensorTower_Apps\" of wb to \"#,##0\""), 'nf_st') rescue nil
+  dd = TU.read_csv('st_dau_daily') rescue []
+  unless dd.empty?
+    dm = dd.map { |r| [[r['app'], r['date']], r['dau'].to_f] }.to_h
+    rows = dd.map { |r| r['date'] }.uniq.sort.map { |d| [d] + apps.map { |a| dm[[a, d]] } }
+    add_data_tab('Data_SensorTower_DAU', ['Date'] + apps.map { |a| "DAU: #{a}" }, rows,
+                 "Sensor Tower daily active users for the same 8 AI assistant apps (iOS + Android, worldwide), last 12 months of the latest export (inputs/sensortower/st_dau_daily_ww.csv). Source: scrapers/sensortower.rb.")
+    osa(tell("set number format of range \"B4:I400\" of worksheet \"Data_SensorTower_DAU\" of wb to \"#,##0\""), 'nf_st_dau') rescue nil
+  end
+end
+
 # Change Log (only for the one-off rewrite; daily rebuilds of data tabs are not logged)
 unless changes.empty?
   cl = sheet_info('Change Log', 'A', 24, 600)

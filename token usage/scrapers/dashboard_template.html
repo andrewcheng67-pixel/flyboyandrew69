@@ -85,7 +85,7 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
 <nav>
   <a href="#growth">Growth</a><a href="#ddog">DDOG signal</a><a href="#aws">AWS SSO</a><a href="#labs">Lab share</a><a href="#oc">Open vs closed</a>
   <a href="#cache">Input &amp; caching</a><a href="#ctx">Context</a><a href="#route">Hosting</a><a href="#use">Use cases</a>
-  <a href="#corp">Corporate (Ramp)</a><a href="#web">Consumer web</a><a href="#code">Coding agents</a><a href="#rev">Revenue vs tokens</a><a href="#industry">Industry (Gartner/IDC)</a><a href="#status">Data status</a><a href="#glossary">Definitions</a>
+  <a href="#corp">Corporate (Ramp)</a><a href="#web">Consumer web</a><a href="#apps">Consumer apps</a><a href="#code">Coding agents</a><a href="#rev">Revenue vs tokens</a><a href="#industry">Industry (Gartner/IDC)</a><a href="#status">Data status</a><a href="#glossary">Definitions</a>
 </nav>
 
 <div class="kpis" id="kpis"></div>
@@ -225,6 +225,16 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
   <div class="card"><h3>Daily web visits, ChatGPT vs. Claude</h3><div class="u">Millions / day, 7-day average, worldwide</div><div class="cv"><canvas id="cWebDaily"></canvas></div></div>
 </div>
 <details><summary>Notes</summary>Similarweb Pro estimates (panel + modelled data), exported by hand each month into inputs/similarweb/. Web only: mobile-app usage is not included, and app users are a large share for ChatGPT, so treat levels as a lower bound and focus on trends. Visits = all visits. The model's OpenAI and Anthropic tabs use engaged visits (more than one page viewed), which are about 70% of all visits. <span id="webUS"></span></details>
+</section>
+<section id="apps"><h2>Consumer usage: AI assistant mobile apps (Sensor Tower)</h2>
+<p class="take">Mobile app users, downloads and in-app revenue for the 8 main AI assistants, iOS + Android combined, worldwide. Fills the gap in the web data above, which misses app users.</p>
+<div class="grid two">
+  <div class="card"><h3>Monthly active users by app</h3><div class="u">Millions, iOS + Android, worldwide</div><div class="cv"><canvas id="cAppMau"></canvas></div></div>
+  <div class="card"><h3>Daily active users, ChatGPT vs. Gemini vs. Claude</h3><div class="u">Millions / day, 7-day average, last 12 months</div><div class="cv"><canvas id="cAppDau"></canvas></div></div>
+  <div class="card"><h3>Monthly downloads by app</h3><div class="u">Millions of new installs</div><div class="cv"><canvas id="cAppDl"></canvas></div></div>
+  <div class="card"><h3>Monthly in-app revenue by app</h3><div class="u">US$ millions (App Store + Google Play, gross of store fees)</div><div class="cv"><canvas id="cAppRev"></canvas></div></div>
+</div>
+<details><summary>Notes</summary>Sensor Tower estimates, exported by hand each month from the CSV report builder into inputs/sensortower/ (st_monthly_ww.csv, st_dau_daily_ww.csv) and cleaned by scrapers/sensortower.rb. Unified apps = iOS + Android combined; 112 countries/regions (China Android not covered). Revenue is consumer in-app purchases only (subscriptions bought in the app), not web subscriptions or API. "Microsoft Copilot" here includes the Microsoft 365 (formerly Office) app, so its user counts are inflated. Apps appear from launch (DeepSeek Jan-2025, Grok Jan-2025 worldwide).</details>
 </section>
 
 <section id="code"><h2>Coding agents</h2>
@@ -514,6 +524,16 @@ if (D.web) {
   document.getElementById('webUS').textContent = `US share of worldwide visits, ${D.web.latest}: ` + D.web.us_share.filter(x => x[1] != null).map(x => `${x[0]} ${x[1]}%`).join(', ') + '.';
 } else {
   document.querySelectorAll('#web .cv').forEach(c => c.textContent = 'No Similarweb exports loaded yet.');
+}
+if (D.apps_st) {
+  const A = D.apps_st, appLines = arr => arr.map((s, i) => line(s.name, s.data, i));
+  const appOpts = { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0 } }, plugins: { legend: { position: 'bottom' } } };
+  mk('cAppMau', { data: { labels: A.labels, datasets: appLines(A.mau) }, options: appOpts });
+  mk('cAppDl', { data: { labels: A.labels, datasets: appLines(A.downloads) }, options: appOpts });
+  mk('cAppRev', { data: { labels: A.labels, datasets: appLines(A.revenue) }, options: appOpts });
+  mk('cAppDau', { data: { labels: A.dau_labels, datasets: A.dau.map((s, i) => line(s.name, s.data, [0, 1, 2][i])) }, options: appOpts });
+} else {
+  document.querySelectorAll('#apps .cv').forEach(c => c.textContent = 'No Sensor Tower exports loaded yet.');
 }
 
   // Coding
