@@ -122,3 +122,10 @@ Model figures above are unchanged; they use OpenRouter data through 7-Dec.
   - The OpenRouter → AI-native link should hold for labs and AI startups, but OpenRouter will under-read enterprise AI as adoption ramps.
   - Track the hyperscaler share (dashboard "Hyperscalers on OpenRouter", workbook Data_OR_Hyperscalers) and the AWS SSO metric for the traditional side.
 - **Added question for Peter:** should enterprise AI on Bedrock / Vertex be modeled within the traditional cohort, with OpenRouter used only for AI-native?
+
+**Update 9-Dec (later): Bedrock share history extended to mid-Dec-2025.** Peter flagged Bedrock's share of OpenRouter tokens as the key series.
+- **Source:** the senior associate's Codex scrape of the same provider pages, which matches ours exactly where they overlap.
+- **Share of OpenRouter's official weekly tokens:** 3.5% (week of 15-Dec-25), a 12.0% peak (13-Apr-26), a 0.9% low (21-Sep-26), then 2.5% (30-Nov-26).
+- **Volume:** Bedrock's own tokens grew ~29x over the same period (0.21T to 6.0T a week).
+- **Why the share fell:** the mid-2026 decline is dilution from the surge in cheap open-weight models (DeepSeek, Tencent and others), not Bedrock weakness. Read the share alongside the volume.
+- **Where:** dashboard "Hyperscalers on OpenRouter"; workbook Data_OR_Hyperscalers.
