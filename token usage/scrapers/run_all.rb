@@ -24,6 +24,7 @@ if ARGV.include?('--build')
   run.('format_workbook.rb')                                         # readable headers, number formats, frozen panes on supporting tabs
   system('osascript', '-e', 'tell application "Microsoft Excel" to close (every workbook whose name is "Token-Tracker_Dec-2026.xlsx") saving yes')
   run.('extend_charts.rb')                                           # charts follow the new last rows (file must be closed)
+  system('ruby', File.join(__dir__, 'catchup_charts.rb'), '--apply')  # charts that were already behind their data catch up (contiguous data only)
 end
 run.('dashboard.rb') if File.exist?(File.join(__dir__, 'dashboard.rb'))
 
