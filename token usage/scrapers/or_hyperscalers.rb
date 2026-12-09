@@ -42,9 +42,45 @@ pm.each do |r|
   end
   an[w][slug] += v if r['author'] == 'anthropic'
 end
+# Earlier history (9-Dec-2026): the senior associate's Codex scrape of the same provider pages
+# (inputs/codex/openrouter_provider_chart_daily_totals_extended.csv, 9-Nov-2025..3-Nov-2026; matches ours exactly
+# where they overlap). Used for complete weeks before our own provider collection starts. Provider totals only,
+# so the Bedrock-by-model split is blank for those weeks.
+CODEX_PROV = File.join(TU::ROOT, 'inputs', 'codex', 'openrouter_provider_chart_daily_totals_extended.csv')
+if File.exist?(CODEX_PROV)
+  cx = CSV.read(CODEX_PROV, headers: true).map(&:to_h)
+  cweeks = cx.map { |r| r['date'] }.uniq.group_by { |d| wk.(d) }.select { |_, ds| ds.size == 7 }.keys.sort - weeks
+  cweeks = cweeks.select { |w| w < weeks.first.to_s }
+  # a provider counts only from the first complete week the Codex scrape covered it (earlier zeros are coverage gaps)
+  first_seen = cx.group_by { |r| r['provider_slug'] }.transform_values { |rs| rs.map { |r| r['date'] }.min }
+  covered = ->(slug, w) { (d = first_seen[slug]) && Date.parse(w) >= Date.parse(d) }
+  cx.each do |r|
+    w = wk.(r['date']); next unless cweeks.include?(w)
+    v = r['tokens_processed'].to_f
+    agg[w]['total'] += v
+    (k = HYPER[r['provider_slug']]) && agg[w][k] += v
+  end
+  uncovered = cweeks.flat_map { |w| HYPER.reject { |slug, _| covered.(slug, w) }.values.map { |k| [w, k] } }
+  src = weeks.map { |w| [w, 'our provider pages'] }.to_h.merge(cweeks.map { |w| [w, 'senior associate Codex scrape'] }.to_h)
+  weeks_all = (cweeks + weeks).sort
+else
+  src = weeks.map { |w| [w, 'our provider pages'] }.to_h
+  weeks_all = weeks
+  uncovered = []
+end
+# Denominator: OpenRouter's official daily total (complete, independent of how many provider pages were scraped)
+off = TU.read_csv('or_rankings_daily_all_totals').map { |r| [r['date'], r['total_tokens'].to_f] }.to_h
+offw = Hash.new(0.0); off.each { |d, v| offw[wk.(d)] += v }
 fields = %w[total bedrock claude_on_aws vertex azure bedrock_anthropic bedrock_openai bedrock_amazon bedrock_open_weight bedrock_other]
-rows = weeks.map { |w| { 'week_start' => w }.merge(fields.map { |f| [f, agg[w][f].round] }.to_h) }
+rows = weeks_all.map do |w|
+  split = weeks.include?(w)
+  { 'week_start' => w, 'official_total' => offw[w].round }
+    .merge(fields.map { |f| [f, (f.start_with?('bedrock_') && !split) || uncovered.include?([w, f]) ? nil : agg[w][f].round] }.to_h)
+    .merge('source' => src[w])
+end
 TU.write_csv('or_hyperscaler_weekly', rows)
+TU.qa(SRC, 'Bedrock history (Codex + ours) contiguous', (weeks_all.each_cons(2).all? { |a, b| (Date.parse(b) - Date.parse(a)).to_i == 7 }),
+      "#{weeks_all.first}..#{weeks_all.last}, #{weeks_all.size} weeks")
 
 serve = []
 weeks.each do |w|
@@ -69,5 +105,5 @@ byok = b.keys.sort.map { |(w, k)| x = b[[w, k]]; { 'week_start' => w, 'lab' => k
 TU.write_csv('or_byok_weekly', byok)
 
 l = rows.last
-TU.qa(SRC, 'hyperscaler weekly built', rows.size >= 4, "#{rows.size} weeks #{weeks.first}..#{weeks.last}; Bedrock #{(l['bedrock'].to_f / l['total'] * 100).round(2)}% of tokens in the latest week")
+TU.qa(SRC, 'hyperscaler weekly built', rows.size >= 4, "#{rows.size} weeks #{weeks_all.first}..#{weeks_all.last}; Bedrock #{(l['bedrock'].to_f / l['official_total'].to_f * 100).round(2)}% of official tokens in the latest week")
 puts "or_hyperscalers: #{rows.size} weeks, Anthropic serving #{serve.size} rows, BYOK #{byok.size} rows"

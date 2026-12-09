@@ -144,20 +144,24 @@ unless hy.empty?
   byk = TU.read_csv('or_byok_weekly').group_by { |r| r['week_start'] }
   labs = %w[anthropic openai google all]
   pct = ->(a, b) { b.to_f > 0 ? (a.to_f / b.to_f * 100).round(2) : nil }
-  header = ['Week starting', 'Total tokens (provider pages)', 'Amazon Bedrock tokens', 'Claude Platform on AWS tokens', 'Google Vertex tokens', 'Azure tokens',
+  hy = hy.drop_while { |r| r['bedrock'].to_s == '' } # first week with Bedrock coverage (mid-Dec-2025)
+  header = ['Week starting', 'OpenRouter official tokens', 'Amazon Bedrock tokens', 'Claude Platform on AWS tokens', 'Google Vertex tokens', 'Azure tokens',
             'Bedrock % of all', 'AWS (Bedrock + Claude on AWS) % of all', 'Vertex % of all', 'Azure % of all',
             'Bedrock: Anthropic', 'Bedrock: OpenAI', 'Bedrock: open-weight', 'Bedrock: Amazon closed', 'Bedrock: other'] +
-           provs.map { |p| "Anthropic tokens served by #{p} %" } + labs.map { |l| "BYOK % of prompt tokens: #{l}" }
+           provs.map { |p| "Anthropic tokens served by #{p} %" } + labs.map { |l| "BYOK % of prompt tokens: #{l}" } + ['Source']
+  numv = ->(v) { v.to_s == '' ? nil : v.to_f }
   rows = hy.map do |r|
-    t = r['total']
-    [r['week_start'], t.to_f, r['bedrock'].to_f, r['claude_on_aws'].to_f, r['vertex'].to_f, r['azure'].to_f,
-     pct.(r['bedrock'], t), pct.(r['bedrock'].to_f + r['claude_on_aws'].to_f, t), pct.(r['vertex'], t), pct.(r['azure'], t),
-     r['bedrock_anthropic'].to_f, r['bedrock_openai'].to_f, r['bedrock_open_weight'].to_f, r['bedrock_amazon'].to_f, r['bedrock_other'].to_f] +
+    t = r['official_total']
+    aws = r['claude_on_aws'].to_s == '' ? nil : r['bedrock'].to_f + r['claude_on_aws'].to_f
+    [r['week_start'], t.to_f, numv.(r['bedrock']), numv.(r['claude_on_aws']), numv.(r['vertex']), numv.(r['azure']),
+     r['bedrock'].to_s == '' ? nil : pct.(r['bedrock'], t), aws && pct.(aws, t), r['vertex'].to_s == '' ? nil : pct.(r['vertex'], t), r['azure'].to_s == '' ? nil : pct.(r['azure'], t),
+     numv.(r['bedrock_anthropic']), numv.(r['bedrock_openai']), numv.(r['bedrock_open_weight']), numv.(r['bedrock_amazon']), numv.(r['bedrock_other'])] +
       provs.map { |p| (x = (asv[r['week_start']] || []).find { |y| y['provider'] == p }) ? (x['share'].to_f * 100).round(2) : nil } +
-      labs.map { |l| (x = (byk[r['week_start']] || []).find { |y| y['lab'] == l }) && x['byok_share'].to_s != '' ? (x['byok_share'].to_f * 100).round(2) : nil }
+      labs.map { |l| (x = (byk[r['week_start']] || []).find { |y| y['lab'] == l }) && x['byok_share'].to_s != '' ? (x['byok_share'].to_f * 100).round(2) : nil } +
+      [r['source']]
   end
   add_data_tab('Data_OR_Hyperscalers', header, rows,
-               "OpenRouter traffic served by the big clouds' AI services (Amazon Bedrock, Claude Platform on AWS, Google Vertex, Azure), what runs on Bedrock, who serves Anthropic models, and the bring-your-own-key (BYOK) share of prompt tokens (from Nov-2026). Complete weeks. OpenRouter does not say which cloud a BYOK key belongs to. Source: scrapers/or_hyperscalers.rb.")
+               "OpenRouter traffic served by the big clouds' AI services (Amazon Bedrock, Claude Platform on AWS, Google Vertex, Azure), as a share of OpenRouter's official weekly total, from mid-Dec-2025 (senior associate's Codex scrape of the provider pages until early Sep-2026, our own collection after; they match where they overlap). Also: what runs on Bedrock and who serves Anthropic models (from Sep-2026), and the bring-your-own-key (BYOK) share of prompt tokens (from Nov-2026). Blank = not covered. OpenRouter does not say which cloud a BYOK key belongs to. Source: scrapers/or_hyperscalers.rb.")
   osa(tell("set number format of range \"B4:F100\" of worksheet \"Data_OR_Hyperscalers\" of wb to \"#,##0\"\nset number format of range \"K4:O100\" of worksheet \"Data_OR_Hyperscalers\" of wb to \"#,##0\""), 'nf_hyper') rescue nil
 end
 

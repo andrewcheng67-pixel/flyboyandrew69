@@ -239,7 +239,9 @@ end
 hy = csv('or_hyperscaler_weekly')
 D[:cloud] = nil
 unless hy.empty?
-  pctf = ->(r, k) { r['total'].to_f > 0 ? r1(r[k].to_f / r['total'].to_f * 100, 2) : nil }
+  # shares use OpenRouter's official weekly total; blank where a provider was not yet covered (Codex history)
+  pctf = ->(r, k) { r[k].to_s == '' || r['official_total'].to_f <= 0 ? nil : r1(r[k].to_f / r['official_total'].to_f * 100, 2) }
+  hy = hy.drop_while { |r| r['bedrock'].to_s == '' } # start at the first week with Bedrock coverage
   asv = csv('or_anthropic_serving_weekly')
   aw_ = asv.map { |r| r['week_start'] }.uniq.sort
   provs = ['Anthropic (own API)', 'Claude Platform on AWS', 'Amazon Bedrock', 'Google Vertex', 'Azure', 'Other']
@@ -247,16 +249,21 @@ unless hy.empty?
   bkw = bk.map { |r| r['week_start'] }.uniq.sort
   D[:cloud] = {
     labels: hy.map { |r| r['week_start'] },
-    bedrock: hy.map { |r| pctf.(r, 'bedrock') }, aws_all: hy.map { |r| r['total'].to_f > 0 ? r1((r['bedrock'].to_f + r['claude_on_aws'].to_f) / r['total'].to_f * 100, 2) : nil },
+    bedrock: hy.map { |r| pctf.(r, 'bedrock') },
+    aws_all: hy.map { |r| r['claude_on_aws'].to_s == '' ? nil : r1((r['bedrock'].to_f + r['claude_on_aws'].to_f) / r['official_total'].to_f * 100, 2) },
     vertex: hy.map { |r| pctf.(r, 'vertex') }, azure: hy.map { |r| pctf.(r, 'azure') },
+    bedrock_t: hy.map { |r| r['bedrock'].to_s == '' ? nil : r1(r['bedrock'].to_f / 1e12, 2) },
+    split_labels: hy.select { |r| r['bedrock_anthropic'].to_s != '' }.map { |r| r['week_start'] },
     bed_series: [%w[bedrock_anthropic Anthropic], %w[bedrock_openai OpenAI], %w[bedrock_open_weight Open-weight\ (incl.\ Amazon\ ergo)], %w[bedrock_amazon Amazon\ (closed)], %w[bedrock_other Other]]
-                  .map { |k, n| { name: n, data: hy.map { |r| r1(r[k].to_f / 1e12, 2) } } },
+                  .map { |k, n| { name: n, data: hy.select { |r| r['bedrock_anthropic'].to_s != '' }.map { |r| r1(r[k].to_f / 1e12, 2) } } },
     an_labels: aw_, an_series: provs.map { |p| { name: p, data: aw_.map { |w| (x = asv.find { |r| r['week_start'] == w && r['provider'] == p }) ? r1(x['share'].to_f * 100) : 0 } } },
     byok_labels: bkw, byok: %w[anthropic openai google all].map { |l| { name: { 'anthropic' => 'Anthropic', 'openai' => 'OpenAI', 'google' => 'Google', 'all' => 'All models' }[l], data: bkw.map { |w| (x = bk.find { |r| r['week_start'] == w && r['lab'] == l }) && x['byok_share'].to_s != '' ? r1(x['byok_share'].to_f * 100) : nil } } }
   }
   f0 = hy.first; l0 = hy.last
+  bsh = ->(r) { r['bedrock'].to_f / r['official_total'].to_f * 100 }
+  pk = hy.max_by { |r| bsh.(r) }; lo = hy.select { |r| r['week_start'] > pk['week_start'] }.min_by { |r| bsh.(r) }
   aws_an = asv.select { |r| r['week_start'] == aw_.last && ['Claude Platform on AWS', 'Amazon Bedrock'].include?(r['provider']) }.sum { |r| r['share'].to_f } * 100
-  CLOUDT = "Hyperscalers on OpenRouter: Amazon Bedrock served #{(l0['bedrock'].to_f / l0['total'].to_f * 100).round(1)}% of OpenRouter tokens in the week of #{l0['week_start']} (#{(f0['bedrock'].to_f / f0['total'].to_f * 100).round(1)}% in the week of #{f0['week_start']}), and AWS (Bedrock + Claude Platform on AWS) served #{aws_an.round}% of Anthropic-model tokens. Enterprise AI mostly runs on these clouds directly, outside OpenRouter, so a rising cloud share is a sign OpenRouter-based signals will under-read enterprise adoption."
+  CLOUDT = "Amazon Bedrock on OpenRouter: Bedrock served #{(l0['bedrock'].to_f / 1e12).round(1)}T tokens in the week of #{l0['week_start']} vs #{(f0['bedrock'].to_f / 1e12).round(2)}T in the week of #{f0['week_start']}, but its share of OpenRouter tokens went #{bsh.(f0).round(1)}% -> #{bsh.(pk).round(1)}% (peak, week of #{pk['week_start']}) -> #{bsh.(lo).round(1)}% (#{lo['week_start']}) -> #{bsh.(l0).round(1)}% now, diluted by the surge in cheap open-weight models. AWS (Bedrock + Claude Platform on AWS) serves #{aws_an.round}% of Anthropic-model tokens. Enterprise AI mostly runs on these clouds directly, outside OpenRouter, so OpenRouter-based signals will under-read enterprise adoption."
 end
 
 # ---------- tokensperday.com: company-disclosed tokens per day vs OpenRouter ----------
