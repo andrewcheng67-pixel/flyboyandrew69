@@ -64,7 +64,7 @@ Read-only checks on `inputs/lab_revenue_*.csv`; results are in `clean/revenue_ch
 ## Dashboard (`dashboard/index.html`)
 - Rebuilt at the end of every `run_all.rb` run by `scrapers/dashboard.rb` (layout in `scrapers/dashboard_template.html`). Double-click the file to open it in your browser; it works offline (charting library bundled).
 - Sections follow the note: headline numbers, overall growth, DDOG signal (OpenAI+Anthropic vs. same week last quarter), lab share, open vs. closed, input/caching, context length, third-party hosting, use cases, Ramp corporate metrics, coding agents, revenue vs. tokens, and data status.
-- **Exhibit numbers (added 10-Dec):** every chart/table card is numbered in page order at render time ("Exhibit 1: Monthly OpenRouter tokens" … currently 60); Data status and Definitions are not numbered. Adding or moving a card renumbers everything after it, so refresh the note-to-exhibit guide in FINDINGS.md ("Presentation guide") when the layout changes.
+- **Exhibit numbers (added 10-Dec):** every chart/table card is numbered in page order at render time ("Exhibit 1: Monthly OpenRouter tokens" … currently 66); Data status and Definitions are not numbered. Adding or moving a card renumbers everything after it, so refresh the note-to-exhibit guide in FINDINGS.md ("Presentation guide") when the layout changes.
 - Internal working page: it stays on this Mac unless you choose to share it.
 - Charts show all history held (from Jan-2025 where available), not a trailing window. Long-history charts have a "log scale" tick box.
 - `scrapers/ddog_segments.rb` (in the daily run) builds:

@@ -39,7 +39,7 @@ Each hypothesis in the draft note, scored against the data. ✅ supported · �
 | — | Incremental growth is plateauing | 🟡 | Not through Nov (+57% Sep, +32% Oct, +39% Nov MoM). December to the 9th: 33.6T/day, −5% vs Nov; +10% excluding Tencent's Nov spike (29.2T → 32.2T/day); Dec 5–6 weekend ~25T/day, Dec 9 39.4T. Decelerating; 2–3 more weeks to tell holidays from a real slowdown | Exhibit 1 (Dash Ex. 1, 2) |
 
 ### Presentation guide: note points → dashboard exhibits (updated 10-Dec)
-The dashboard numbers every chart and table card in page order ("Exhibit 1: Monthly OpenRouter tokens" … "Exhibit 60"). **"Dash Ex." below means those numbers.** Elsewhere in this file, "Exhibit N" still means the draft note's own exhibit numbers. Country and Ramp industry / weekly-spend charts were added 10-Dec (Dash Ex. 5–6, 40–42).
+The dashboard numbers every chart and table card in page order ("Exhibit 1: Monthly OpenRouter tokens" … "Exhibit 66"). **"Dash Ex." below means those numbers.** Elsewhere in this file, "Exhibit N" still means the draft note's own exhibit numbers. Country and Ramp industry / weekly-spend charts were added 10-Dec (Dash Ex. 5–6, 40–42).
 
 | Note point | Verdict | Dash Ex. |
 |---|---|---|
@@ -63,9 +63,45 @@ The dashboard numbers every chart and table card in page order ("Exhibit 1: Mont
 | Coding agents | ✅ Claude Code leads | 52, 53, 54, 15 |
 | Context length | ✅ long context dominant | 33 |
 | Use cases (taxonomy break) | — | 35 |
-| Datadog link | — | 7, 8, 9, 22–26, 55 |
+| Datadog link | — | 7, 8, 9, 22–26, 61 |
+| Non-coding vs coding growth | ❌ lately (personal agents first, coding since Aug) | 57 |
+| Consumer side (OpenAI vs API) | ChatGPT re-accelerating, API flat | 59 |
+| Why price fell / budgets absorb cuts | mix, not list prices / volume not spend | 55, 56 |
+| Human rhythm (delegation limit) | weekend ≈ 80–86% of weekday | 58 |
+| Model turnover | 85% of tokens on models <3 months old | 60 |
 
-Suggested short deck: Dash Ex. 1 (growth), 50 (users × usage), 12 (agents), 10/16 (spend vs tokens, price), 27 vs 38 (two markets), 42 (no quarterly budget step).
+Suggested short deck: Dash Ex. 1 (growth), 50 (users × usage), 57 (two agent waves), 59 (OpenAI consumer vs API), 55–56 (why price fell; budgets absorb cuts), 58 (human rhythm), 27 vs 38 (two markets).
+
+### Deeper findings (added 10-Dec; Dash Ex. 55–60)
+**Is growth coming from non-coding use cases?** On the API side, not lately: non-coding agents came first and coding took over from August.
+- *Two waves of agents (Dash Ex. 57).* Personal assistant agents (Hermes Agent family, OpenClaw) were over half of agent-app tokens on OpenRouter through July. They peaked at 15–17T/week in Aug–Oct and slipped to 13T (w/c 30-Nov), while coding agents grew from 17.5T to 43T/week. Hermes alone (56T/month) is level with Claude Code.
+- *Coding's share is steady to rising.* Coding apps have held ~23–27% of all OpenRouter tokens since mid-2026. On OpenRouter's old taxonomy, Code rose 31% → 35% (Jul → Oct) while General fell 28.5% → 25%; on the new one, Software is 51%.
+- *Non-coding use is concentrated at the slowest-growing labs.* Software is 36% of OpenAI's tokens and 17% of Google's (Data 38% / 31%, Google Creative 21%), vs 51% for Anthropic, 60% DeepSeek, 72% Moonshot (State of AI I.7).
+- *The biggest non-coding agent use is bulk data processing:* classification/tagging is ~16% of classified tokens with the most requests (13M). TypeSafe, 21% of the Datadog "rest ex-China" group, is 99% data tasks.
+- *Other non-coding agents (top apps, month to 10-Dec):* ISEKAI ZERO (game) 3.5T, HighLevel (CRM automation) 2.3T, Hello Minds (companion) 2.2T, LangChain 1.5T; all run agent-sized requests (30–150K tokens). History exists only for Hermes/OpenClaw; full top-app snapshots started 3-Dec.
+- *Next test outside OpenRouter:* Ramp now splits business AI spend into subscriptions / coding agents / tokens & APIs; adding that series to ramp.rb would test coding vs non-coding on corporate data.
+
+**Consumer side (Similarweb + Sensor Tower), QoQ — Dash Ex. 59**
+
+| | Q2-26 | Q3-26 | Q4-26 to date |
+|---|---|---|---|
+| ChatGPT web visits | −2% | +3% | +5% |
+| ChatGPT app daily users | +9% | +10% | +13% |
+| ChatGPT in-app revenue | +13% | +15% | +20% |
+| OpenAI API tokens (OpenRouter) | +82% | +335% | +51% (flat exit) |
+| Claude web visits | +146% | +8% | +36% |
+| Claude app daily users | +263% | +34% | +48% |
+| Gemini web visits | +26% | −7% | −3% |
+| Gemini app daily users | +40% | +16% | +18% |
+
+- *OpenAI's growth has moved to consumers:* ChatGPT is re-accelerating (676M app DAU, in-app revenue +20% QoQ) while its API tokens on OpenRouter have been flat since September. For the Datadog model, use consumer usage for OpenAI (Peter's "add web/app usage" step; planned for the Q4-close refresh) and tokens + consumer for Anthropic.
+- *Claude monetizes ~4x more per daily user* (~$3.08 vs $0.71 per DAU per month in-app) and its DAU/MAU is rising (21% → 27%); ChatGPT's habit is the strongest (DAU/MAU steady at 44%); Gemini is buying reach (web falling, app growing, ~no in-app revenue because it is bundled).
+
+**Four more findings**
+1. **Price per token fell through usage mix, not price cuts (Dash Ex. 55).** OpenRouter's blended price fell $0.88 → $0.17 per 1M paid tokens (Jan → Nov). State of AI's decomposition: caching −$0.33, shift to open-weight −$0.28, input-heavy agent mix −$0.16, newer models −$0.03, same-model list prices **+$0.01**. Reframe "price drives share" as "cheap usage patterns drive price": revenue per token keeps falling as long as agents and caching grow.
+2. **Corporate budgets absorb price cuts as volume (Dash Ex. 56).** Ramp business tokens Aug → Nov: volume 2.0x, spend +8%, implied price −46%; Nov-25 → Nov-26: volume 11.6x, spend 4.5x. OpenRouter enterprise accounts agree: of those using more tokens in Nov than Jun, 31% spent the same or less (State of AI V.9). Budgets, not price, are the binding constraint; Datadog revenue follows spend, not tokens (supports k = 0.3).
+3. **People still set the rhythm (Dash Ex. 58).** Weekend tokens have been 80–86% of weekday levels in every month since early 2025, even as agentic share rose from 19% to 79%: agents still run when people work. A measurable proxy for "limited by what people can delegate": a ratio moving toward 100% would mean agents running autonomously. Early Dec dipped to 69%.
+4. **Model share is rented, not owned (Dash Ex. 60).** 85% of November tokens went to models less than three months old (52% a year earlier). Developer-market leadership flips within a month, so OpenRouter lab share is a weak predictor of next quarter, and the "waves" are getting shorter.
 
 ### Key takeaways
 1. **Machines, not people, now generate most tokens.** Agentic API keys sent 79% of OpenRouter tokens in Nov-26 (19% in Dec-25); agentic requests average ~86K tokens vs ~3.5K for human ones.
