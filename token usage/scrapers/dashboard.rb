@@ -419,6 +419,67 @@ unless uis.empty?
   UIT = { g: cg.('Google'), o: cg.('OpenAI'), a: cg.('Anthropic') }
 end
 
+# ---------- Deeper trends behind the note (added 10-Dec-2026) ----------
+D[:deep] = {}
+begin
+  soai = JSON.parse(File.read(File.join(TU::ROOT, 'inputs', 'openrouter_state_of_ai_2026.json')))
+  wf = soai['chart_data'].find { |c| c['id'] == 'III.2' }
+  if wf
+    D[:deep][:price_wf] = { start: [wf['start'][0], r1(wf['start'][1], 3)], end: [wf['end'][0], r1(wf['end'][1], 3)],
+                            steps: wf['steps'].map { |n, v, note| [n, r1(v, 3), note] } }
+  end
+  age = soai['chart_data'].find { |c| c['id'] == 'II.8' }
+  if age
+    D[:deep][:model_age] = { labels: age['x'], series: age['series'].map { |s| { name: s['name'], data: age['x'].map { |m| (p = s['pts'].find { |x| x[0] == m }) ? r1(p[1] * 100, 1) : nil } } } }
+  end
+rescue => e
+  warn "deep trends (State of AI): #{e.message[0, 80]}"
+end
+# Ramp: monthly business token volume vs spend vs implied price (index, Nov-2025 = 100)
+rwm = csv('ramp_token_volume_spend_weekly').select { |r| r['dimension_type'] == 'maker' }
+unless rwm.empty?
+  wk = Hash.new(0.0); rwm.each { |r| wk[[r['metric_key'], r['period_start']]] += r['metric_value'].to_f }
+  mo = Hash.new { |h, k| h[k] = [] }
+  wk.each { |(m, w), v| mo[[m, w[0, 7]]] << v }
+  mths = mo.keys.map(&:last).uniq.sort
+  mths.pop if mths.last && mo[['token_spend', mths.last]].size < 3 # drop a month with <3 weeks
+  avg = ->(m, k) { a = mo[[m, k]]; a.empty? ? nil : a.sum / a.size }
+  base = '2025-11'
+  if avg.('token_volume', base) && avg.('token_spend', base)
+    vol = mths.map { |k| avg.('token_volume', k) / avg.('token_volume', base) * 100 }
+    spd = mths.map { |k| avg.('token_spend', k) / avg.('token_spend', base) * 100 }
+    D[:deep][:ramp_elastic] = { labels: mths, volume: vol.map { |v| r1(v, 0) }, spend: spd.map { |v| r1(v, 0) }, price: vol.each_index.map { |i| r1(spd[i] / vol[i] * 100, 0) } }
+  end
+end
+# Personal agents (Hermes family, OpenClaw) vs coding agents, OpenRouter coding-app ranking, weekly
+ocw = csv('or_coding_apps_weekly')
+unless ocw.empty?
+  pw = Hash.new(0.0); cw2 = Hash.new(0.0)
+  ocw.each { |r| (r['app_name'] =~ /Hermes|OpenClaw/i ? pw : cw2)[r['week_start']] += r['total_tokens'].to_f }
+  ws = (pw.keys + cw2.keys).uniq.sort.select { |w| w >= '2025-06-01' }
+  D[:deep][:agents2] = { labels: ws, personal: ws.map { |w| r1(pw[w] / 1e12, 2) }, coding: ws.map { |w| r1(cw2[w] / 1e12, 2) } }
+end
+# Weekend / weekday token ratio by month (official daily totals) + agentic share of tokens (State of AI)
+odt = csv('or_rankings_daily_all_totals')
+unless odt.empty?
+  bym = Hash.new { |h, k| h[k] = { we: [], wd: [] } }
+  odt.each { |r| d = Date.parse(r['date']); bym[d.strftime('%Y-%m')][(d.saturday? || d.sunday?) ? :we : :wd] << r['total_tokens'].to_f }
+  ms = bym.keys.sort.select { |m| !bym[m][:we].empty? && !bym[m][:wd].empty? }
+  ag = csv('or_soai_monthly').select { |r| r['metric'] == 'agentic_share_tokens' && r['series'] == 'all' }.map { |r| [r['month'], r['value'].to_f] }.to_h
+  D[:deep][:weekend] = { labels: ms, ratio: ms.map { |m| r1(bym[m][:we].sum / bym[m][:we].size / (bym[m][:wd].sum / bym[m][:wd].size) * 100, 0) },
+                         agentic: ms.map { |m| ag[m] && r1(ag[m] * 100, 0) }, partial: ms.last == TU::TODAY.strftime('%Y-%m') }
+end
+# OpenAI: API tokens (OpenRouter) vs consumer usage (Sensor Tower app DAU, Similarweb web visits, in-app revenue), QoQ
+qn = ->(m) { y, mm = m.split('-').map(&:to_i); "Q#{(mm - 1) / 3 + 1}-#{y % 100}" }
+seg = csv('ddog_segments_quarterly').select { |r| r['segment'] == 'OpenAI' }.map { |r| [r['quarter'], r['qoq_pct'].to_f] }.to_h
+qa = Hash.new { |h, k| h[k] = Hash.new { |hh, kk| hh[kk] = [] } }
+csv('similarweb_monthly').select { |r| r['country'] == 'Worldwide' && r['domain'] == 'chatgpt.com' }.each { |r| qa[qn.(r['date'][0, 7])][:web] << r['visits'].to_f }
+csv('st_dau_daily').select { |r| r['app'] == 'ChatGPT' }.each { |r| qa[qn.(r['date'][0, 7])][:dau] << r['dau'].to_f }
+csv('st_monthly').select { |r| r['app'] == 'ChatGPT' }.each { |r| qa[qn.(r['month'])][:rev] << r['revenue_usd'].to_f }
+oq = %w[Q1-26 Q2-26 Q3-26 Q4-26]
+qg = ->(f) { oq.each_cons(2).map { |a, b| x = qa[a][f]; y = qa[b][f]; x.empty? || y.empty? ? nil : r1(((y.sum / y.size) / (x.sum / x.size) - 1) * 100, 0) } }
+D[:deep][:oai_split] = { labels: oq[1..], api: oq[1..].map { |q| seg[q] && r1(seg[q], 0) }, dau: qg.(:dau), web: qg.(:web), rev: qg.(:rev) }
+
 # ---------- Industry context (Gartner / IDC, licensed - internal use) ----------
 D[:industry] = nil
 gv = csv('gartner_vendor_share')

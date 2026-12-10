@@ -86,7 +86,7 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
 <nav>
   <a href="#growth">Growth</a><a href="#ddog">DDOG signal</a><a href="#aws">AWS SSO</a><a href="#labs">Lab share</a><a href="#oc">Open vs closed</a>
   <a href="#cache">Input &amp; caching</a><a href="#ctx">Context</a><a href="#route">Hosting</a><a href="#use">Use cases</a>
-  <a href="#geo">By country</a><a href="#corp">Corporate (Ramp)</a><a href="#web">Consumer web</a><a href="#apps">Consumer apps</a><a href="#code">Coding agents</a><a href="#rev">Revenue vs tokens</a><a href="#industry">Industry (Gartner/IDC)</a><a href="#status">Data status</a><a href="#glossary">Definitions</a>
+  <a href="#geo">By country</a><a href="#corp">Corporate (Ramp)</a><a href="#web">Consumer web</a><a href="#apps">Consumer apps</a><a href="#code">Coding agents</a><a href="#deep">Deeper trends</a><a href="#rev">Revenue vs tokens</a><a href="#industry">Industry (Gartner/IDC)</a><a href="#status">Data status</a><a href="#glossary">Definitions</a>
 </nav>
 
 <div class="kpis" id="kpis"></div>
@@ -266,6 +266,18 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
 <details><summary>Notes</summary>Amplifying: bot/workflow output is exact, declared attribution is estimated. The GitHub Copilot and Jules collapses are likely attribution changes. npm downloads include CI and auto-updates. @openai/codex logged 20–46M downloads a day from 30-Apr to 6-May-2026 (normally ~1M), about 200M in a week: a download anomaly (CI or mirror loop), not adoption, so the axis is capped.</details>
 </section>
 
+<section id="deep"><h2>Deeper trends behind the note</h2>
+<p class="take">Six findings that sharpen the note's hypotheses: price falls through usage mix, not price cuts; corporate budgets absorb price cuts as volume; AI agents came in two waves (personal, then coding); people still set the work-week rhythm; OpenAI's growth has moved to consumers; and model share turns over within months.</p>
+<div class="grid">
+  <div class="card"><h3>Why price per token fell (OpenRouter, Jan–Nov 2026)</h3><div class="u" id="wfU">US$ per 1M paid tokens: contribution of each driver</div><div class="cv"><canvas id="cWf"></canvas></div></div>
+  <div class="card"><h3>Ramp: business token volume vs spend vs price</h3><div class="u">Index, Nov-2025 = 100 (log scale); price = spend ÷ volume</div><div class="cv"><canvas id="cElastic"></canvas></div></div>
+  <div class="card"><h3>Two waves of AI agents: personal assistants, then coding</h3><div class="u">Trillions of tokens / week on OpenRouter; personal = Hermes Agent family + OpenClaw</div><div class="cv"><canvas id="cAgents2"></canvas></div></div>
+  <div class="card"><h3>People still set the rhythm: weekend vs weekday tokens</h3><div class="u" id="wkndU">Weekend daily tokens as % of weekday (left) · agentic share of tokens (right)</div><div class="cv"><canvas id="cWeekend"></canvas></div></div>
+  <div class="card"><h3>OpenAI: API tokens vs consumer usage</h3><div class="u">QoQ growth, %; API = OpenAI tokens on OpenRouter; consumer = ChatGPT app daily users, web visits, in-app revenue (Q4 to date)</div><div class="cv"><canvas id="cOaiSplit"></canvas></div></div>
+  <div class="card"><h3>Tokens flow to new models: share by model age</h3><div class="u">% of OpenRouter tokens each month, by how long the model had been out</div><div class="cv"><canvas id="cModelAge"></canvas></div></div>
+</div>
+<details><summary>Notes</summary>Price decomposition and model age: OpenRouter State of AI 2026 (charts III.2 and II.8; Shapley decomposition of the change in blended price per 1M paid tokens, Jan 5 → Nov 9). Ramp: AI Token Spend Management weekly index (sum of model makers), monthly averages; a month with fewer than three weeks is dropped. Agents: OpenRouter coding-app ranking, which includes the personal agents Hermes Agent (and its variants) and OpenClaw. Weekend ratio: OpenRouter official daily totals; the current month is partial. OpenAI split: API from the Datadog-segment quarterly series; consumer from Sensor Tower (app daily users, in-app revenue) and Similarweb (chatgpt.com worldwide visits).</details>
+</section>
 <section id="rev"><h2>Revenue vs. tokens</h2>
 <p class="take">Quarter-over-quarter growth in OpenRouter tokens vs. revenue. Anthropic uses recognized revenue from its SEC filing; OpenAI uses its press-reported net run-rate.</p>
 <div class="grid">
@@ -583,6 +595,27 @@ mk('cAppDau', { data: { labels: A.dau_labels, datasets: A.dau.map((s, i) => line
   mk('cNpm', { data: { labels: D.npm.labels, datasets: D.npm.series.map((s, i) => line(s.name, s.data, i)) },
     options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, max: 40 } }, plugins: { legend: { position: 'bottom' } } } });
 
+if (D.deep) {
+  const X = D.deep;
+  if (X.price_wf) {
+    document.getElementById('wfU').textContent = `US$ per 1M paid tokens: ${X.price_wf.start[0]} $${X.price_wf.start[1]} → ${X.price_wf.end[0]} $${X.price_wf.end[1]}; contribution of each driver`;
+    mk('cWf', { data: { labels: X.price_wf.steps.map(s => s[0]), datasets: [ bar('Change in $ per 1M tokens', X.price_wf.steps.map(s => s[1]), 3) ] },
+      options: { indexAxis: 'y', scales: { x: { ticks: { callback: v => '$' + v } }, y: { grid: { display: false } } }, plugins: { legend: { display: false }, tooltip: { callbacks: { afterLabel: c => X.price_wf.steps[c.dataIndex][2] } } } } });
+  }
+  if (X.ramp_elastic) mk('cElastic', { data: { labels: X.ramp_elastic.labels, datasets: [ line('Token volume', X.ramp_elastic.volume, 0, { borderWidth: 3 }), line('Token spend', X.ramp_elastic.spend, 2, { borderWidth: 3 }), line('Implied price', X.ramp_elastic.price, 3) ] },
+    options: { scales: { x: { grid: { display: false } }, y: { type: 'logarithmic', ticks: { callback: v => [10, 30, 100, 300, 1000].includes(v) ? v : '' } } }, plugins: { legend: { position: 'bottom' } } } });
+  if (X.agents2) mk('cAgents2', { data: { labels: X.agents2.labels, datasets: [ line('Personal agents', X.agents2.personal, 1, { borderWidth: 3 }), line('Coding agents', X.agents2.coding, 0, { borderWidth: 3 }) ] },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, ticks: { callback: v => v + 'T' } } }, plugins: { legend: { position: 'bottom' } } } });
+  if (X.weekend) {
+    if (X.weekend.partial) document.getElementById('wkndU').textContent += ' · latest month partial';
+    mk('cWeekend', { data: { labels: X.weekend.labels, datasets: [ line('Weekend ÷ weekday', X.weekend.ratio, 0, { borderWidth: 3, yAxisID: 'y' }), line('Agentic share of tokens', X.weekend.agentic, 2, { yAxisID: 'y1' }) ] },
+      options: { scales: { x: { grid: { display: false } }, y: { min: 50, max: 110, ticks: { callback: v => v + '%' } }, y1: { min: 0, max: 100, position: 'right', grid: { display: false }, ticks: { callback: v => v + '%' } } }, plugins: { legend: { position: 'bottom' } } } });
+  }
+  if (X.oai_split) mk('cOaiSplit', { data: { labels: X.oai_split.labels, datasets: [ bar('API tokens (OpenRouter)', X.oai_split.api, 0), bar('ChatGPT app daily users', X.oai_split.dau, 2), bar('ChatGPT web visits', X.oai_split.web, 4), bar('ChatGPT in-app revenue', X.oai_split.rev, 3) ] },
+    options: { scales: { x: { grid: { display: false } }, y: { ticks: { callback: v => v + '%' } } }, plugins: { legend: { position: 'bottom' }, tooltip: { callbacks: { label: c => `${c.dataset.label}: ${c.raw > 0 ? '+' : ''}${c.raw}%` } } } } });
+  if (X.model_age) mk('cModelAge', { data: { labels: X.model_age.labels, datasets: X.model_age.series.map((s, i) => bar(s.name, s.data, i)) },
+    options: { scales: { x: { stacked: true, grid: { display: false } }, y: { stacked: true, max: 100, ticks: { callback: v => v + '%' } } }, plugins: { legend: { position: 'bottom' } } } });
+}
   // Tables
   const table = (el, head, rows) => {
     const t = document.createElement('table');
