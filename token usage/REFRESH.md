@@ -91,9 +91,9 @@ Read-only checks on `inputs/lab_revenue_*.csv`; results are in `clean/revenue_ch
 ## Automatic daily refresh (set up 7-Dec-2026)
 - A macOS LaunchAgent (`~/Library/LaunchAgents/com.tokenusage.refresh.plist`) runs `scrapers/scheduled_refresh.sh` every day at **07:00**:
   - **Every day:** scrape all sources, run the revenue checks, update the Excel model (new rows, formula and chart ranges, formatting) and rebuild `dashboard/index.html`. The Excel update runs at most once per day.
-  - **Backups:** before each Excel update the workbook is copied to `raw/backups/` (last 14 kept). To roll back, copy one of them over `Token-Tracker_Dec-2026.xlsx`.
+  - **Backups:** before each Excel update the workbook is copied to `raw/backups/Token-Tracker_Dec-2026_<date>.xlsx` (last 14 dated copies kept). Named backups taken before manual edits (`..._BEFORE-<change>_<date>.xlsx`, `..._pre-<change>_...`) are never rotated out (fixed 10-Dec; the old rule would have deleted them). To roll back, copy one of them over `Token-Tracker_Dec-2026.xlsx`.
   - **Change Log:** Mondays add one detailed row per tab; other days add a single summary row.
-  - If the Mac is asleep at 07:00 it runs on wake; if it is off, that day is skipped.
+  - If the Mac is asleep at 07:00 it runs on wake; if it is off, that day is skipped. On wake it first waits up to 10 minutes for the network (added 10-Dec, after a run that started before Wi-Fi was up lost Vercel, Ramp and Amplifying). If a source still fails, re-run that scraper and its workbook steps by hand (e.g. `ruby scrapers/vercel.rb`, then `ruby scrapers/build_workbook.rb "Open vs Closed" "Data tabs"` with the workbook open), then close the workbook and run `extend_charts.rb`, `catchup_charts.rb --apply` and `dashboard.rb`.
 - Logs: `raw/logs/refresh_<date>.log`. Failed checks also show in the dashboard's Data Status section.
 - The first unattended run may trigger a macOS prompt asking to let `zsh`/`osascript` control Microsoft Excel. Click **OK** once.
 - Close the workbook at the end of the day: if it's still open at 07:00 the refresh updates and saves the open copy, including any unsaved edits.
