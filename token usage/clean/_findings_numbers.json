@@ -125,7 +125,7 @@
   },
   "or_open_share_requests_nov": 0.506,
   "or_open_share_weekday_vs_weekend": {
-    "weekday": 0.757,
+    "weekday": 0.754,
     "weekend": 0.768
   },
   "vercel_open_monthly": {
@@ -219,7 +219,7 @@
     "2026-09": 0.443,
     "2026-10": 0.503,
     "2026-11": 0.489,
-    "2026-12": 0.616
+    "2026-12": 0.62
   },
   "anthropic_tokens_by_host_nov": {
     "Claude Platform on AWS": 0.339,
@@ -232,103 +232,103 @@
     "tokens": {
       "Assistance": 0.057,
       "Creative": 0.036,
-      "Data": 0.244,
-      "Information": 0.1,
+      "Data": 0.245,
+      "Information": 0.099,
       "Media": 0.012,
       "Retrieval": 0.005,
       "Software": 0.498,
       "Writing": 0.048
     },
     "spend": {
-      "Assistance": 0.06,
-      "Creative": 0.058,
-      "Data": 0.242,
+      "Assistance": 0.059,
+      "Creative": 0.057,
+      "Data": 0.243,
       "Information": 0.135,
       "Media": 0.042,
       "Retrieval": 0.002,
-      "Software": 0.393,
+      "Software": 0.394,
       "Writing": 0.068
     }
   },
   "ramp_adoption": {
-    "2025-10-01": 43.5,
-    "2026-07-01": 54.7,
-    "2026-10-01": 56.8
+    "2025-11-01": 44.3,
+    "2026-08-01": 55.1,
+    "2026-11-01": 57.8
   },
   "ramp_vendor_adoption_latest": {
-    "OpenAI": 40.5,
-    "Anthropic": 44.7,
+    "OpenAI": 40.6,
+    "Anthropic": 45.6,
     "DeepSeek": 0.2,
     "Mistral AI": 0.2,
-    "xAI": 6.3
+    "xAI": 8.2
   },
   "ramp_spend_per_employee": {
-    "2025-10-01": {
+    "2025-11-01": {
       "median": 5.3,
-      "top10": 222,
-      "top1": 3127
+      "top10": 214,
+      "top1": 2693
     },
-    "2026-10-01": {
-      "median": 16.2,
-      "top10": 792,
-      "top1": 10130
+    "2026-11-01": {
+      "median": 16.1,
+      "top10": 740,
+      "top1": 9656
     }
   },
   "ramp_token_types_latest": {
     "uncached_input": {
-      "volume_share": 0.036,
-      "spend_share": 0.093
+      "volume_share": 0.037,
+      "spend_share": 0.097
     },
     "output": {
       "volume_share": 0.011,
-      "spend_share": 0.194
+      "spend_share": 0.207
     },
     "cache_read_input": {
-      "volume_share": 0.876,
-      "spend_share": 0.253
+      "volume_share": 0.877,
+      "spend_share": 0.251
     },
     "cache_creation_input": {
-      "volume_share": 0.077,
-      "spend_share": 0.373
+      "volume_share": 0.075,
+      "spend_share": 0.353
     },
     "unattributed": {
       "volume_share": null,
-      "spend_share": 0.087
+      "spend_share": 0.092
     }
   },
   "ramp_blend_price": {
     "blend": {
-      "2026-08-29": 0.71,
-      "2026-11-27": 0.42
+      "2026-09-05": 0.7,
+      "2026-12-04": 0.43
     },
     "openai": {
-      "2026-08-29": 0.53,
-      "2026-11-27": 0.32
+      "2026-09-05": 0.53,
+      "2026-12-04": 0.35
     },
     "anthropic": {
-      "2026-08-29": 0.82,
-      "2026-11-27": 0.48
+      "2026-09-05": 0.81,
+      "2026-12-04": 0.48
     }
   },
   "ramp_token_volume_share_latest": {
-    "anthropic": 0.584,
-    "openai": 0.395,
-    "xai": 0.012,
-    "google": 0.007,
+    "anthropic": 0.613,
+    "openai": 0.36,
+    "xai": 0.014,
+    "google": 0.01,
     "deepseek": 0.001,
     "moonshot": 0.0
   },
   "ramp_token_spend_share_latest": {
     "anthropic": 0.607,
-    "openai": 0.352,
-    "xai": 0.023,
-    "google": 0.017,
+    "openai": 0.342,
+    "xai": 0.026,
+    "google": 0.023,
     "cursor": 0.001,
     "deepseek": 0.0
   },
   "ramp_discount": {
-    "2026-10-01": 0.113,
-    "2026-11-27": 0.131
+    "2026-10-01": 0.114,
+    "2026-12-04": 0.124
   },
   "npm_weekly_latest_vs_13wk": {
     "Claude Code": {

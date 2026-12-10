@@ -136,6 +136,7 @@ baseten/joey-1-20261029,baseten/joey-1,baseten,Baseten: Joey 1,true,baselabs/joe
 baseten/mammoth-1-20261021,baseten/mammoth-1,baseten,Baseten: Mammoth 1,true,baselabs/mammoth-1,false,false,2026-10-21T22:42:58.770Z,baseten/mammoth-1
 bigcode/starcoder2-15b-instruct,bigcode/starcoder2-15b-instruct,bigcode,StarCoder2 15B Instruct,true,bigcode/starcoder2-15b-instruct-v0.1,true,false,2024-06-09T00:00:00.000Z,bigcode/starcoder2-15b-instruct
 black-forest-labs/flux-3-1-image-20261203,black-forest-labs/flux-3-1-image,black-forest-labs,Black Forest Labs: FLUX 3.1 Image,false,,false,false,2026-12-03T18:47:12.831Z,black-forest-labs/flux-3-1-image
+black-forest-labs/flux-3-1-video-20261209,black-forest-labs/flux-3-1-video,black-forest-labs,Black Forest Labs: FLUX 3.1 Video,false,,false,false,2026-12-09T15:57:05.222Z,black-forest-labs/flux-3-1-video
 black-forest-labs/flux-3-image-20261001,black-forest-labs/flux-3-image,black-forest-labs,Black Forest Labs: FLUX 3 Image,false,,false,false,2026-10-01T20:16:47.210Z,black-forest-labs/flux-3-image
 black-forest-labs/flux-3-image-klein-20261015,black-forest-labs/flux-3-image-klein,black-forest-labs,Black Forest Labs: FLUX 3 Image Klein,false,,false,false,2026-10-15T17:04:23.865Z,black-forest-labs/flux-3-image-klein
 black-forest-labs/flux-3-video-20260804,black-forest-labs/flux-3-video,black-forest-labs,Black Forest Labs: FLUX 3 Video,false,,false,false,2026-08-04T15:53:51.654Z,black-forest-labs/flux-3-video

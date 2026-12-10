@@ -1,782 +1,802 @@
 my_date,ai_share_of_tpv,naics_sector
-2023-07-01,0.000416546577135875,Accommodation & Food
-2023-08-01,0.000903792067047091,Accommodation & Food
-2023-09-01,0.001529732633771351,Accommodation & Food
+2023-07-01,0.0004165465771358749,Accommodation & Food
+2023-08-01,0.0009037920670470909,Accommodation & Food
+2023-09-01,0.00152973263377135,Accommodation & Food
 2023-10-01,0.001021509720654716,Accommodation & Food
-2023-11-01,0.001932290939445871,Accommodation & Food
+2023-11-01,0.00193229093944587,Accommodation & Food
 2023-12-01,0.0010941285773703,Accommodation & Food
-2024-01-01,0.00127044810961452,Accommodation & Food
+2024-01-01,0.001270448109614521,Accommodation & Food
 2024-02-01,0.00149106551351841,Accommodation & Food
 2024-03-01,0.001088000750629451,Accommodation & Food
-2024-04-01,0.001450226426253685,Accommodation & Food
-2024-05-01,0.001604845484300319,Accommodation & Food
+2024-04-01,0.001450226426253684,Accommodation & Food
+2024-05-01,0.001604845484300318,Accommodation & Food
 2024-06-01,0.001182771064927112,Accommodation & Food
-2024-07-01,0.0006992045907506599,Accommodation & Food
+2024-07-01,0.00069920459075066,Accommodation & Food
 2024-08-01,0.001640991886764224,Accommodation & Food
-2024-09-01,0.00208087736694398,Accommodation & Food
-2024-10-01,0.002115256237744974,Accommodation & Food
+2024-09-01,0.002080877366943979,Accommodation & Food
+2024-10-01,0.002115256237744973,Accommodation & Food
 2024-11-01,0.002078557607317188,Accommodation & Food
-2024-12-01,0.004222819469056206,Accommodation & Food
+2024-12-01,0.004222819469056207,Accommodation & Food
 2025-01-01,0.001508392113372796,Accommodation & Food
 2025-02-01,0.002881996031263574,Accommodation & Food
-2025-03-01,0.001357602808725488,Accommodation & Food
+2025-03-01,0.001357602808725489,Accommodation & Food
 2025-04-01,0.00126533449342849,Accommodation & Food
 2025-05-01,0.00146748590252423,Accommodation & Food
 2025-06-01,0.001236218503259272,Accommodation & Food
 2025-07-01,0.002146307346308156,Accommodation & Food
-2025-08-01,0.002996255146766027,Accommodation & Food
-2025-09-01,0.002083055002207024,Accommodation & Food
+2025-08-01,0.002991394428661183,Accommodation & Food
+2025-09-01,0.002083055002207023,Accommodation & Food
 2025-10-01,0.002488869110581654,Accommodation & Food
-2025-11-01,0.001612215382132537,Accommodation & Food
+2025-11-01,0.001601764175065543,Accommodation & Food
 2025-12-01,0.001455640121059609,Accommodation & Food
-2026-01-01,0.001576661445918471,Accommodation & Food
-2026-02-01,0.002263548639541278,Accommodation & Food
-2026-03-01,0.002772494540039485,Accommodation & Food
-2026-04-01,0.003428741836929507,Accommodation & Food
-2026-05-01,0.003282961496442457,Accommodation & Food
-2026-06-01,0.003000696714810271,Accommodation & Food
-2026-07-01,0.00249025205213532,Accommodation & Food
-2026-08-01,0.002935134789999416,Accommodation & Food
-2026-09-01,0.002400027511532648,Accommodation & Food
-2026-10-01,0.003380287557665684,Accommodation & Food
-2023-07-01,0.0024901595221914,Administrative and Support and Waste Management and Remediation Services
+2026-01-01,0.00157666144591847,Accommodation & Food
+2026-02-01,0.002263046567355115,Accommodation & Food
+2026-03-01,0.002772389783326351,Accommodation & Food
+2026-04-01,0.003428741836929511,Accommodation & Food
+2026-05-01,0.003282955085751914,Accommodation & Food
+2026-06-01,0.003000685090657396,Accommodation & Food
+2026-07-01,0.002490155086572848,Accommodation & Food
+2026-08-01,0.002935117218024347,Accommodation & Food
+2026-09-01,0.002399614003323671,Accommodation & Food
+2026-10-01,0.003379775598934505,Accommodation & Food
+2026-11-01,0.002893551794687615,Accommodation & Food
+2023-07-01,0.002490159522191398,Administrative and Support and Waste Management and Remediation Services
 2023-08-01,0.01775769316268399,Administrative and Support and Waste Management and Remediation Services
 2023-09-01,0.00870832088535593,Administrative and Support and Waste Management and Remediation Services
-2023-10-01,0.01057330365603834,Administrative and Support and Waste Management and Remediation Services
+2023-10-01,0.01057330365603833,Administrative and Support and Waste Management and Remediation Services
 2023-11-01,0.006870324449981896,Administrative and Support and Waste Management and Remediation Services
-2023-12-01,0.01680739444594768,Administrative and Support and Waste Management and Remediation Services
-2024-01-01,0.008103644257741046,Administrative and Support and Waste Management and Remediation Services
-2024-02-01,0.005442807540652825,Administrative and Support and Waste Management and Remediation Services
-2024-03-01,0.01011506535651881,Administrative and Support and Waste Management and Remediation Services
-2024-04-01,0.01029264985499559,Administrative and Support and Waste Management and Remediation Services
-2024-05-01,0.008717473085590004,Administrative and Support and Waste Management and Remediation Services
-2024-06-01,0.00935740988858912,Administrative and Support and Waste Management and Remediation Services
-2024-07-01,0.01017284480534945,Administrative and Support and Waste Management and Remediation Services
-2024-08-01,0.008489852965956798,Administrative and Support and Waste Management and Remediation Services
-2024-09-01,0.006757997470857239,Administrative and Support and Waste Management and Remediation Services
-2024-10-01,0.006673556660271502,Administrative and Support and Waste Management and Remediation Services
-2024-11-01,0.006184076306573094,Administrative and Support and Waste Management and Remediation Services
-2024-12-01,0.01121799494683608,Administrative and Support and Waste Management and Remediation Services
-2025-01-01,0.007472725272891189,Administrative and Support and Waste Management and Remediation Services
-2025-02-01,0.006569405530964462,Administrative and Support and Waste Management and Remediation Services
-2025-03-01,0.01005208083778318,Administrative and Support and Waste Management and Remediation Services
-2025-04-01,0.008407845301094122,Administrative and Support and Waste Management and Remediation Services
-2025-05-01,0.008470039500422322,Administrative and Support and Waste Management and Remediation Services
-2025-06-01,0.01050944771711255,Administrative and Support and Waste Management and Remediation Services
-2025-07-01,0.00957094537300964,Administrative and Support and Waste Management and Remediation Services
-2025-08-01,0.0115240008776925,Administrative and Support and Waste Management and Remediation Services
-2025-09-01,0.008798197847589286,Administrative and Support and Waste Management and Remediation Services
-2025-10-01,0.0101929752299616,Administrative and Support and Waste Management and Remediation Services
-2025-11-01,0.008784542257734273,Administrative and Support and Waste Management and Remediation Services
-2025-12-01,0.01678344560909882,Administrative and Support and Waste Management and Remediation Services
-2026-01-01,0.01123172430113108,Administrative and Support and Waste Management and Remediation Services
-2026-02-01,0.009520409814457884,Administrative and Support and Waste Management and Remediation Services
-2026-03-01,0.01231781814141895,Administrative and Support and Waste Management and Remediation Services
-2026-04-01,0.01733877774199438,Administrative and Support and Waste Management and Remediation Services
-2026-05-01,0.01758363014941879,Administrative and Support and Waste Management and Remediation Services
-2026-06-01,0.01842371459783406,Administrative and Support and Waste Management and Remediation Services
-2026-07-01,0.0276444443219638,Administrative and Support and Waste Management and Remediation Services
-2026-08-01,0.02315349105353571,Administrative and Support and Waste Management and Remediation Services
-2026-09-01,0.04231317843560081,Administrative and Support and Waste Management and Remediation Services
-2026-10-01,0.04855184482530862,Administrative and Support and Waste Management and Remediation Services
-2023-07-01,0.002341875073859359,"Agriculture, Forestry, Fishing and Hunting"
-2023-08-01,0.002869141663798759,"Agriculture, Forestry, Fishing and Hunting"
-2023-09-01,0.002261841555807156,"Agriculture, Forestry, Fishing and Hunting"
-2023-10-01,0.002071545118353449,"Agriculture, Forestry, Fishing and Hunting"
-2023-11-01,0.005817664979444006,"Agriculture, Forestry, Fishing and Hunting"
-2023-12-01,0.00293423956619911,"Agriculture, Forestry, Fishing and Hunting"
-2024-01-01,0.002837817377780881,"Agriculture, Forestry, Fishing and Hunting"
-2024-02-01,0.003780963777724766,"Agriculture, Forestry, Fishing and Hunting"
-2024-03-01,0.0007708717720387823,"Agriculture, Forestry, Fishing and Hunting"
-2024-04-01,0.001480089795555136,"Agriculture, Forestry, Fishing and Hunting"
-2024-05-01,0.00220858682292125,"Agriculture, Forestry, Fishing and Hunting"
-2024-06-01,0.0010701065550683,"Agriculture, Forestry, Fishing and Hunting"
-2024-07-01,0.0009266657805394395,"Agriculture, Forestry, Fishing and Hunting"
-2024-08-01,0.01530268181468381,"Agriculture, Forestry, Fishing and Hunting"
-2024-09-01,0.01811242656889354,"Agriculture, Forestry, Fishing and Hunting"
-2024-10-01,0.002466091224951165,"Agriculture, Forestry, Fishing and Hunting"
-2024-11-01,0.002103448151225637,"Agriculture, Forestry, Fishing and Hunting"
-2024-12-01,0.00207692714770258,"Agriculture, Forestry, Fishing and Hunting"
-2025-01-01,0.001305763803679022,"Agriculture, Forestry, Fishing and Hunting"
-2025-02-01,0.001449167623823326,"Agriculture, Forestry, Fishing and Hunting"
-2025-03-01,0.002709618746731663,"Agriculture, Forestry, Fishing and Hunting"
-2025-04-01,0.003505133059864754,"Agriculture, Forestry, Fishing and Hunting"
-2025-05-01,0.003688829596178768,"Agriculture, Forestry, Fishing and Hunting"
-2025-06-01,0.001888108576114192,"Agriculture, Forestry, Fishing and Hunting"
-2025-07-01,0.004462248507254449,"Agriculture, Forestry, Fishing and Hunting"
-2025-08-01,0.001453981859670524,"Agriculture, Forestry, Fishing and Hunting"
-2025-09-01,0.002339838260290763,"Agriculture, Forestry, Fishing and Hunting"
-2025-10-01,0.00128028914188329,"Agriculture, Forestry, Fishing and Hunting"
-2025-11-01,0.002047434270147876,"Agriculture, Forestry, Fishing and Hunting"
-2025-12-01,0.003298606956518524,"Agriculture, Forestry, Fishing and Hunting"
-2026-01-01,0.00200357633131711,"Agriculture, Forestry, Fishing and Hunting"
-2026-02-01,0.003545565180288346,"Agriculture, Forestry, Fishing and Hunting"
-2026-03-01,0.002427474884671315,"Agriculture, Forestry, Fishing and Hunting"
-2026-04-01,0.002236874767083061,"Agriculture, Forestry, Fishing and Hunting"
-2026-05-01,0.003400444556512353,"Agriculture, Forestry, Fishing and Hunting"
-2026-06-01,0.003240097114936275,"Agriculture, Forestry, Fishing and Hunting"
-2026-07-01,0.002748568065830936,"Agriculture, Forestry, Fishing and Hunting"
-2026-08-01,0.003848181152675628,"Agriculture, Forestry, Fishing and Hunting"
-2026-09-01,0.003494606107915956,"Agriculture, Forestry, Fishing and Hunting"
-2026-10-01,0.002581742764430048,"Agriculture, Forestry, Fishing and Hunting"
+2023-12-01,0.01680740387517288,Administrative and Support and Waste Management and Remediation Services
+2024-01-01,0.008116286848856253,Administrative and Support and Waste Management and Remediation Services
+2024-02-01,0.005445253557889339,Administrative and Support and Waste Management and Remediation Services
+2024-03-01,0.0101224993045426,Administrative and Support and Waste Management and Remediation Services
+2024-04-01,0.01028498493974954,Administrative and Support and Waste Management and Remediation Services
+2024-05-01,0.008720972237355525,Administrative and Support and Waste Management and Remediation Services
+2024-06-01,0.009360389284512893,Administrative and Support and Waste Management and Remediation Services
+2024-07-01,0.01018091181677862,Administrative and Support and Waste Management and Remediation Services
+2024-08-01,0.008491978603408931,Administrative and Support and Waste Management and Remediation Services
+2024-09-01,0.006762035988948235,Administrative and Support and Waste Management and Remediation Services
+2024-10-01,0.006677422174999554,Administrative and Support and Waste Management and Remediation Services
+2024-11-01,0.006187807475417385,Administrative and Support and Waste Management and Remediation Services
+2024-12-01,0.01122368573265167,Administrative and Support and Waste Management and Remediation Services
+2025-01-01,0.007474307331418205,Administrative and Support and Waste Management and Remediation Services
+2025-02-01,0.006567486141416303,Administrative and Support and Waste Management and Remediation Services
+2025-03-01,0.01004769253046841,Administrative and Support and Waste Management and Remediation Services
+2025-04-01,0.008394944781332346,Administrative and Support and Waste Management and Remediation Services
+2025-05-01,0.008471307601062097,Administrative and Support and Waste Management and Remediation Services
+2025-06-01,0.01051154362318083,Administrative and Support and Waste Management and Remediation Services
+2025-07-01,0.009544786864382782,Administrative and Support and Waste Management and Remediation Services
+2025-08-01,0.01152647147087469,Administrative and Support and Waste Management and Remediation Services
+2025-09-01,0.008799128547618402,Administrative and Support and Waste Management and Remediation Services
+2025-10-01,0.01011401343811654,Administrative and Support and Waste Management and Remediation Services
+2025-11-01,0.008785720225901076,Administrative and Support and Waste Management and Remediation Services
+2025-12-01,0.01678591942728368,Administrative and Support and Waste Management and Remediation Services
+2026-01-01,0.01123538314682017,Administrative and Support and Waste Management and Remediation Services
+2026-02-01,0.009520605167076972,Administrative and Support and Waste Management and Remediation Services
+2026-03-01,0.01231865970251458,Administrative and Support and Waste Management and Remediation Services
+2026-04-01,0.01734037901316286,Administrative and Support and Waste Management and Remediation Services
+2026-05-01,0.0175886615972907,Administrative and Support and Waste Management and Remediation Services
+2026-06-01,0.01842099561510006,Administrative and Support and Waste Management and Remediation Services
+2026-07-01,0.02764686407844627,Administrative and Support and Waste Management and Remediation Services
+2026-08-01,0.02315772918406048,Administrative and Support and Waste Management and Remediation Services
+2026-09-01,0.04232308262456962,Administrative and Support and Waste Management and Remediation Services
+2026-10-01,0.04855889554469747,Administrative and Support and Waste Management and Remediation Services
+2026-11-01,0.07186858786747521,Administrative and Support and Waste Management and Remediation Services
+2023-07-01,0.002348319132693782,"Agriculture, Forestry, Fishing and Hunting"
+2023-08-01,0.002873410538025502,"Agriculture, Forestry, Fishing and Hunting"
+2023-09-01,0.002263573266719764,"Agriculture, Forestry, Fishing and Hunting"
+2023-10-01,0.002075089711761896,"Agriculture, Forestry, Fishing and Hunting"
+2023-11-01,0.005821087759383794,"Agriculture, Forestry, Fishing and Hunting"
+2023-12-01,0.0029351978414397,"Agriculture, Forestry, Fishing and Hunting"
+2024-01-01,0.002844003700545631,"Agriculture, Forestry, Fishing and Hunting"
+2024-02-01,0.003783540578454042,"Agriculture, Forestry, Fishing and Hunting"
+2024-03-01,0.0007721004004895307,"Agriculture, Forestry, Fishing and Hunting"
+2024-04-01,0.001482890426364992,"Agriculture, Forestry, Fishing and Hunting"
+2024-05-01,0.002215656831041968,"Agriculture, Forestry, Fishing and Hunting"
+2024-06-01,0.001072591765382335,"Agriculture, Forestry, Fishing and Hunting"
+2024-07-01,0.0009293571370048144,"Agriculture, Forestry, Fishing and Hunting"
+2024-08-01,0.01533851715781738,"Agriculture, Forestry, Fishing and Hunting"
+2024-09-01,0.0181420044053123,"Agriculture, Forestry, Fishing and Hunting"
+2024-10-01,0.002470178092668131,"Agriculture, Forestry, Fishing and Hunting"
+2024-11-01,0.002107082387621813,"Agriculture, Forestry, Fishing and Hunting"
+2024-12-01,0.002078486077563441,"Agriculture, Forestry, Fishing and Hunting"
+2025-01-01,0.001307908133768994,"Agriculture, Forestry, Fishing and Hunting"
+2025-02-01,0.0014510807863978,"Agriculture, Forestry, Fishing and Hunting"
+2025-03-01,0.002713599135146611,"Agriculture, Forestry, Fishing and Hunting"
+2025-04-01,0.003508689793492152,"Agriculture, Forestry, Fishing and Hunting"
+2025-05-01,0.003694249110173363,"Agriculture, Forestry, Fishing and Hunting"
+2025-06-01,0.001890883488368727,"Agriculture, Forestry, Fishing and Hunting"
+2025-07-01,0.00446625690219125,"Agriculture, Forestry, Fishing and Hunting"
+2025-08-01,0.001457301405261449,"Agriculture, Forestry, Fishing and Hunting"
+2025-09-01,0.002341914463156564,"Agriculture, Forestry, Fishing and Hunting"
+2025-10-01,0.001282009654630846,"Agriculture, Forestry, Fishing and Hunting"
+2025-11-01,0.002049373853367081,"Agriculture, Forestry, Fishing and Hunting"
+2025-12-01,0.003309136162161207,"Agriculture, Forestry, Fishing and Hunting"
+2026-01-01,0.00200545827478459,"Agriculture, Forestry, Fishing and Hunting"
+2026-02-01,0.003555800129508341,"Agriculture, Forestry, Fishing and Hunting"
+2026-03-01,0.002430139738130438,"Agriculture, Forestry, Fishing and Hunting"
+2026-04-01,0.002238945884868942,"Agriculture, Forestry, Fishing and Hunting"
+2026-05-01,0.003403859325433506,"Agriculture, Forestry, Fishing and Hunting"
+2026-06-01,0.003244785154253524,"Agriculture, Forestry, Fishing and Hunting"
+2026-07-01,0.002751707597102438,"Agriculture, Forestry, Fishing and Hunting"
+2026-08-01,0.003855218301815042,"Agriculture, Forestry, Fishing and Hunting"
+2026-09-01,0.003498412110116455,"Agriculture, Forestry, Fishing and Hunting"
+2026-10-01,0.002579094833726216,"Agriculture, Forestry, Fishing and Hunting"
+2026-11-01,0.003524308234180339,"Agriculture, Forestry, Fishing and Hunting"
 2023-07-01,0.000629488412590581,"Arts, Entertainment, and Recreation"
 2023-08-01,0.001265613905893153,"Arts, Entertainment, and Recreation"
-2023-09-01,0.0006858430646272723,"Arts, Entertainment, and Recreation"
-2023-10-01,0.0005012611981546911,"Arts, Entertainment, and Recreation"
-2023-11-01,0.00144584204784678,"Arts, Entertainment, and Recreation"
+2023-09-01,0.0006858430646272721,"Arts, Entertainment, and Recreation"
+2023-10-01,0.0005012611981546914,"Arts, Entertainment, and Recreation"
+2023-11-01,0.001445842047846781,"Arts, Entertainment, and Recreation"
 2023-12-01,0.003085008223447408,"Arts, Entertainment, and Recreation"
-2024-01-01,0.0008306894763253663,"Arts, Entertainment, and Recreation"
-2024-02-01,0.0007345408343430377,"Arts, Entertainment, and Recreation"
+2024-01-01,0.0008306894763253662,"Arts, Entertainment, and Recreation"
+2024-02-01,0.000734540834343038,"Arts, Entertainment, and Recreation"
 2024-03-01,0.004972044637455652,"Arts, Entertainment, and Recreation"
-2024-04-01,0.005315072280370025,"Arts, Entertainment, and Recreation"
+2024-04-01,0.005315072280370027,"Arts, Entertainment, and Recreation"
 2024-05-01,0.003223722830535279,"Arts, Entertainment, and Recreation"
-2024-06-01,0.002097061816330382,"Arts, Entertainment, and Recreation"
-2024-07-01,0.001958721795104308,"Arts, Entertainment, and Recreation"
-2024-08-01,0.001596686220411795,"Arts, Entertainment, and Recreation"
+2024-06-01,0.002097061816330381,"Arts, Entertainment, and Recreation"
+2024-07-01,0.001958721795104309,"Arts, Entertainment, and Recreation"
+2024-08-01,0.001596686220411796,"Arts, Entertainment, and Recreation"
 2024-09-01,0.003097509164523993,"Arts, Entertainment, and Recreation"
 2024-10-01,0.001020110906695041,"Arts, Entertainment, and Recreation"
-2024-11-01,0.0008942192525504335,"Arts, Entertainment, and Recreation"
-2024-12-01,0.001681937332392982,"Arts, Entertainment, and Recreation"
-2025-01-01,0.001301243750251401,"Arts, Entertainment, and Recreation"
-2025-02-01,0.001183111093078199,"Arts, Entertainment, and Recreation"
-2025-03-01,0.00179060664505086,"Arts, Entertainment, and Recreation"
-2025-04-01,0.001210509250134908,"Arts, Entertainment, and Recreation"
-2025-05-01,0.001720935030643199,"Arts, Entertainment, and Recreation"
-2025-06-01,0.001827451885774283,"Arts, Entertainment, and Recreation"
-2025-07-01,0.001462833995251848,"Arts, Entertainment, and Recreation"
-2025-08-01,0.002597740748662932,"Arts, Entertainment, and Recreation"
-2025-09-01,0.00794833409948487,"Arts, Entertainment, and Recreation"
-2025-10-01,0.002388539934218104,"Arts, Entertainment, and Recreation"
-2025-11-01,0.006682276460243162,"Arts, Entertainment, and Recreation"
-2025-12-01,0.006804178301847198,"Arts, Entertainment, and Recreation"
-2026-01-01,0.002832883505570262,"Arts, Entertainment, and Recreation"
-2026-02-01,0.003004595474750166,"Arts, Entertainment, and Recreation"
-2026-03-01,0.003184967552895164,"Arts, Entertainment, and Recreation"
-2026-04-01,0.002383710780068994,"Arts, Entertainment, and Recreation"
-2026-05-01,0.002005924934252968,"Arts, Entertainment, and Recreation"
-2026-06-01,0.002788595878990062,"Arts, Entertainment, and Recreation"
-2026-07-01,0.004846156968218696,"Arts, Entertainment, and Recreation"
-2026-08-01,0.003404102885547287,"Arts, Entertainment, and Recreation"
-2026-09-01,0.007425767100282297,"Arts, Entertainment, and Recreation"
-2026-10-01,0.007716775235740027,"Arts, Entertainment, and Recreation"
-2023-07-01,0.0005526216315699744,Construction
-2023-08-01,0.0006560705777177715,Construction
-2023-09-01,0.000752124815241891,Construction
-2023-10-01,0.0004553604863914534,Construction
-2023-11-01,0.001151655255359678,Construction
-2023-12-01,0.0005507637676222787,Construction
-2024-01-01,0.0005309734915955523,Construction
-2024-02-01,0.0004022727150768369,Construction
-2024-03-01,0.0004861319622765105,Construction
-2024-04-01,0.0008901462198864483,Construction
-2024-05-01,0.0007333653641053252,Construction
-2024-06-01,0.0006291388412025457,Construction
-2024-07-01,0.000688460629987564,Construction
-2024-08-01,0.001081590661913388,Construction
-2024-09-01,0.0004714665436164488,Construction
-2024-10-01,0.001085489846819457,Construction
-2024-11-01,0.001539520923176638,Construction
-2024-12-01,0.0006466155593176863,Construction
-2025-01-01,0.0007599668076080349,Construction
-2025-02-01,0.003043510499247104,Construction
-2025-03-01,0.001850574605133709,Construction
-2025-04-01,0.003115828514338328,Construction
-2025-05-01,0.002702871269618722,Construction
-2025-06-01,0.002562203718099761,Construction
-2025-07-01,0.003921992964081036,Construction
-2025-08-01,0.01118302745888531,Construction
-2025-09-01,0.01543466703334783,Construction
-2025-10-01,0.007345747425223502,Construction
-2025-11-01,0.004720618060207773,Construction
-2025-12-01,0.00360691285241967,Construction
-2026-01-01,0.004654512963694937,Construction
-2026-02-01,0.005269793187423716,Construction
-2026-03-01,0.00619303706778554,Construction
-2026-04-01,0.002470471646889235,Construction
-2026-05-01,0.004566026293154872,Construction
-2026-06-01,0.002736545329129481,Construction
-2026-07-01,0.004573735772170779,Construction
-2026-08-01,0.00359657165202945,Construction
-2026-09-01,0.002974464676753066,Construction
-2026-10-01,0.00356759573831969,Construction
-2023-07-01,0.01107494149706345,Educational Services
-2023-08-01,0.006227009573472975,Educational Services
-2023-09-01,0.005949791597852856,Educational Services
-2023-10-01,0.006775232677887755,Educational Services
-2023-11-01,0.008483557834238131,Educational Services
-2023-12-01,0.008466904269612437,Educational Services
-2024-01-01,0.005288346365468368,Educational Services
-2024-02-01,0.003702085173989377,Educational Services
-2024-03-01,0.006193300623389385,Educational Services
-2024-04-01,0.005716521419699959,Educational Services
-2024-05-01,0.006016511848960224,Educational Services
-2024-06-01,0.004834098104722099,Educational Services
-2024-07-01,0.004544263055681664,Educational Services
-2024-08-01,0.004291161913909669,Educational Services
-2024-09-01,0.004600083195009959,Educational Services
-2024-10-01,0.003970747137040802,Educational Services
-2024-11-01,0.00467880389667828,Educational Services
-2024-12-01,0.005879879350910612,Educational Services
-2025-01-01,0.005762138604471939,Educational Services
-2025-02-01,0.00696054596454558,Educational Services
-2025-03-01,0.005310044165128035,Educational Services
-2025-04-01,0.007766146459167189,Educational Services
-2025-05-01,0.005693839824787949,Educational Services
-2025-06-01,0.00766470699206966,Educational Services
-2025-07-01,0.005327366537764463,Educational Services
-2025-08-01,0.005729864649610935,Educational Services
-2025-09-01,0.005112242252806705,Educational Services
-2025-10-01,0.007421889728393124,Educational Services
-2025-11-01,0.009196562493257386,Educational Services
-2025-12-01,0.00902954058880627,Educational Services
-2026-01-01,0.00713160606470228,Educational Services
-2026-02-01,0.01059098279986248,Educational Services
-2026-03-01,0.009230791523391183,Educational Services
-2026-04-01,0.01096539360694428,Educational Services
-2026-05-01,0.01192590966695464,Educational Services
-2026-06-01,0.009870610991312758,Educational Services
-2026-07-01,0.01224421442559058,Educational Services
-2026-08-01,0.01139437313997724,Educational Services
-2026-09-01,0.01195962450675826,Educational Services
-2026-10-01,0.01186187077961091,Educational Services
+2024-11-01,0.0008941230620973773,"Arts, Entertainment, and Recreation"
+2024-12-01,0.001681756143151285,"Arts, Entertainment, and Recreation"
+2025-01-01,0.001300859613765513,"Arts, Entertainment, and Recreation"
+2025-02-01,0.001182723780401719,"Arts, Entertainment, and Recreation"
+2025-03-01,0.001790355388558636,"Arts, Entertainment, and Recreation"
+2025-04-01,0.001210416703086698,"Arts, Entertainment, and Recreation"
+2025-05-01,0.001720700237993586,"Arts, Entertainment, and Recreation"
+2025-06-01,0.001826896075575143,"Arts, Entertainment, and Recreation"
+2025-07-01,0.001462663502354006,"Arts, Entertainment, and Recreation"
+2025-08-01,0.002593973038839484,"Arts, Entertainment, and Recreation"
+2025-09-01,0.007948269715293598,"Arts, Entertainment, and Recreation"
+2025-10-01,0.002389472707506208,"Arts, Entertainment, and Recreation"
+2025-11-01,0.006707207818506423,"Arts, Entertainment, and Recreation"
+2025-12-01,0.006833069938888383,"Arts, Entertainment, and Recreation"
+2026-01-01,0.002839942488145372,"Arts, Entertainment, and Recreation"
+2026-02-01,0.003016668644981229,"Arts, Entertainment, and Recreation"
+2026-03-01,0.003200803553931717,"Arts, Entertainment, and Recreation"
+2026-04-01,0.002391738331064424,"Arts, Entertainment, and Recreation"
+2026-05-01,0.002036144324779453,"Arts, Entertainment, and Recreation"
+2026-06-01,0.002848551032291608,"Arts, Entertainment, and Recreation"
+2026-07-01,0.004935223063187063,"Arts, Entertainment, and Recreation"
+2026-08-01,0.003438650393472549,"Arts, Entertainment, and Recreation"
+2026-09-01,0.00753069643801672,"Arts, Entertainment, and Recreation"
+2026-10-01,0.007829859674621737,"Arts, Entertainment, and Recreation"
+2026-11-01,0.004559362134640253,"Arts, Entertainment, and Recreation"
+2023-07-01,0.0005531549882719897,Construction
+2023-08-01,0.000656007934719825,Construction
+2023-09-01,0.000752061364890821,Construction
+2023-10-01,0.0004553191853953649,Construction
+2023-11-01,0.001152481192204487,Construction
+2023-12-01,0.0005511361687386182,Construction
+2024-01-01,0.0005309926662952338,Construction
+2024-02-01,0.0004020614865537964,Construction
+2024-03-01,0.0004860328205769437,Construction
+2024-04-01,0.0008911662420503843,Construction
+2024-05-01,0.0007349947060993134,Construction
+2024-06-01,0.0006295614647264945,Construction
+2024-07-01,0.0006889533598573619,Construction
+2024-08-01,0.001083464238753516,Construction
+2024-09-01,0.0004720559764041239,Construction
+2024-10-01,0.001088511703308361,Construction
+2024-11-01,0.001545610542924999,Construction
+2024-12-01,0.0006444400110164657,Construction
+2025-01-01,0.0007660168019496147,Construction
+2025-02-01,0.003066681023409369,Construction
+2025-03-01,0.001862552056349472,Construction
+2025-04-01,0.003125259526928891,Construction
+2025-05-01,0.002732350723658451,Construction
+2025-06-01,0.002573348392380387,Construction
+2025-07-01,0.003953371038437976,Construction
+2025-08-01,0.01142267131182347,Construction
+2025-09-01,0.01551119279165301,Construction
+2025-10-01,0.007400683900111591,Construction
+2025-11-01,0.004733552877982404,Construction
+2025-12-01,0.003623247576255046,Construction
+2026-01-01,0.00468402655498442,Construction
+2026-02-01,0.005289323665445278,Construction
+2026-03-01,0.006213546257401377,Construction
+2026-04-01,0.002470858494491985,Construction
+2026-05-01,0.004570908060736414,Construction
+2026-06-01,0.002741849559669911,Construction
+2026-07-01,0.004597363313344371,Construction
+2026-08-01,0.003605434567385947,Construction
+2026-09-01,0.002976849796528246,Construction
+2026-10-01,0.003571039565619292,Construction
+2026-11-01,0.00352716449348838,Construction
+2023-07-01,0.01124313065255123,Educational Services
+2023-08-01,0.006323273463942134,Educational Services
+2023-09-01,0.006010593431452057,Educational Services
+2023-10-01,0.006736776959632654,Educational Services
+2023-11-01,0.008552238640621067,Educational Services
+2023-12-01,0.008546609085049235,Educational Services
+2024-01-01,0.005334382397925459,Educational Services
+2024-02-01,0.003729253513129241,Educational Services
+2024-03-01,0.006237180168243575,Educational Services
+2024-04-01,0.005732481039810004,Educational Services
+2024-05-01,0.006047150621488284,Educational Services
+2024-06-01,0.004868063250955294,Educational Services
+2024-07-01,0.00458150074085183,Educational Services
+2024-08-01,0.004321117353523378,Educational Services
+2024-09-01,0.004629005891052733,Educational Services
+2024-10-01,0.003932644592215111,Educational Services
+2024-11-01,0.004712172215817989,Educational Services
+2024-12-01,0.00590546618641341,Educational Services
+2025-01-01,0.005788863921466744,Educational Services
+2025-02-01,0.00698119637106829,Educational Services
+2025-03-01,0.005325344153650794,Educational Services
+2025-04-01,0.007813908902786831,Educational Services
+2025-05-01,0.005704648219508203,Educational Services
+2025-06-01,0.007690392113918775,Educational Services
+2025-07-01,0.005340205708673545,Educational Services
+2025-08-01,0.005739205798073627,Educational Services
+2025-09-01,0.005091560506407418,Educational Services
+2025-10-01,0.007432998728607506,Educational Services
+2025-11-01,0.009207206022824195,Educational Services
+2025-12-01,0.009039775944076607,Educational Services
+2026-01-01,0.0071488200494145,Educational Services
+2026-02-01,0.0106097051659832,Educational Services
+2026-03-01,0.009246381138105221,Educational Services
+2026-04-01,0.01098738031361635,Educational Services
+2026-05-01,0.01193777415775664,Educational Services
+2026-06-01,0.009894100159965273,Educational Services
+2026-07-01,0.01226063426461533,Educational Services
+2026-08-01,0.01141351960585326,Educational Services
+2026-09-01,0.01194796628290728,Educational Services
+2026-10-01,0.01188574289446787,Educational Services
+2026-11-01,0.01227870089461068,Educational Services
 2023-07-01,0.01325466276002851,Finance & Insurance
 2023-08-01,0.02129406829883037,Finance & Insurance
 2023-09-01,0.01477303285767736,Finance & Insurance
-2023-10-01,0.009289436398023588,Finance & Insurance
-2023-11-01,0.01491390829642429,Finance & Insurance
+2023-10-01,0.009289436398023593,Finance & Insurance
+2023-11-01,0.01491390829642428,Finance & Insurance
 2023-12-01,0.01577638933258908,Finance & Insurance
-2024-01-01,0.007110607799492914,Finance & Insurance
-2024-02-01,0.01315687620960784,Finance & Insurance
-2024-03-01,0.01234247832793122,Finance & Insurance
+2024-01-01,0.007110607799492913,Finance & Insurance
+2024-02-01,0.01315687620960783,Finance & Insurance
+2024-03-01,0.01234247832793121,Finance & Insurance
 2024-04-01,0.01029513128389478,Finance & Insurance
-2024-05-01,0.01873333767929564,Finance & Insurance
-2024-06-01,0.01045824750222907,Finance & Insurance
-2024-07-01,0.009822806573583925,Finance & Insurance
-2024-08-01,0.0185495025069452,Finance & Insurance
-2024-09-01,0.0122153206705245,Finance & Insurance
-2024-10-01,0.01161621392883758,Finance & Insurance
-2024-11-01,0.01254676708698319,Finance & Insurance
-2024-12-01,0.02323515800113409,Finance & Insurance
-2025-01-01,0.01549668517517132,Finance & Insurance
-2025-02-01,0.0148415253465529,Finance & Insurance
-2025-03-01,0.01267599019170328,Finance & Insurance
-2025-04-01,0.0131481896551036,Finance & Insurance
-2025-05-01,0.02029118880637085,Finance & Insurance
-2025-06-01,0.02006421497871801,Finance & Insurance
-2025-07-01,0.01309998307852505,Finance & Insurance
-2025-08-01,0.01837611982849732,Finance & Insurance
-2025-09-01,0.01601815628337853,Finance & Insurance
-2025-10-01,0.01257800182844838,Finance & Insurance
-2025-11-01,0.01817996489601351,Finance & Insurance
-2025-12-01,0.01893075769980085,Finance & Insurance
-2026-01-01,0.01073452078154578,Finance & Insurance
-2026-02-01,0.01587524871948207,Finance & Insurance
-2026-03-01,0.01709344754581956,Finance & Insurance
-2026-04-01,0.01809456060105884,Finance & Insurance
-2026-05-01,0.02050192311309584,Finance & Insurance
-2026-06-01,0.02071432577989324,Finance & Insurance
-2026-07-01,0.01812603228846886,Finance & Insurance
-2026-08-01,0.06681119416126895,Finance & Insurance
-2026-09-01,0.02840499479918372,Finance & Insurance
-2026-10-01,0.04508907238920255,Finance & Insurance
-2023-07-01,0.01043340004550902,Healthcare
-2023-08-01,0.01678369992934986,Healthcare
-2023-09-01,0.005745548495101418,Healthcare
-2023-10-01,0.00608661606130843,Healthcare
-2023-11-01,0.005575680504425206,Healthcare
-2023-12-01,0.01207806781523819,Healthcare
-2024-01-01,0.005785285578026596,Healthcare
-2024-02-01,0.004501710319446631,Healthcare
-2024-03-01,0.005579725904598584,Healthcare
-2024-04-01,0.00447665465391719,Healthcare
-2024-05-01,0.00790108909493985,Healthcare
-2024-06-01,0.005458507880506783,Healthcare
-2024-07-01,0.006113999402474756,Healthcare
-2024-08-01,0.006016021116764298,Healthcare
-2024-09-01,0.005967451871351877,Healthcare
-2024-10-01,0.008342948894415853,Healthcare
-2024-11-01,0.009401419219919013,Healthcare
-2024-12-01,0.006295726876341363,Healthcare
-2025-01-01,0.006376031156989618,Healthcare
-2025-02-01,0.006333847704257055,Healthcare
-2025-03-01,0.006633209372890637,Healthcare
-2025-04-01,0.005411529992675035,Healthcare
-2025-05-01,0.005407413427780623,Healthcare
-2025-06-01,0.00644409099407684,Healthcare
-2025-07-01,0.007963786464013484,Healthcare
-2025-08-01,0.00759861068941379,Healthcare
-2025-09-01,0.00714066226931295,Healthcare
-2025-10-01,0.007975922920073682,Healthcare
-2025-11-01,0.007230350977638579,Healthcare
-2025-12-01,0.01004072292773009,Healthcare
-2026-01-01,0.009513880955247233,Healthcare
-2026-02-01,0.009593801174879806,Healthcare
-2026-03-01,0.009867681404336266,Healthcare
-2026-04-01,0.008478910845334088,Healthcare
-2026-05-01,0.0190054384386445,Healthcare
-2026-06-01,0.01032698718001743,Healthcare
-2026-07-01,0.01213342331007018,Healthcare
-2026-08-01,0.01057161711534963,Healthcare
-2026-09-01,0.0109239502438243,Healthcare
-2026-10-01,0.01225352128900946,Healthcare
-2023-07-01,0.01497698200458536,Information
-2023-08-01,0.01786824356772286,Information
-2023-09-01,0.01687034126155791,Information
-2023-10-01,0.04348570849159594,Information
-2023-11-01,0.02215656130783881,Information
-2023-12-01,0.02543916731273145,Information
-2024-01-01,0.0324500534583133,Information
-2024-02-01,0.02158501361002806,Information
-2024-03-01,0.02605692542549393,Information
-2024-04-01,0.04121056465150375,Information
-2024-05-01,0.03697545188222141,Information
-2024-06-01,0.03382871198548015,Information
-2024-07-01,0.04702730063418959,Information
-2024-08-01,0.05939969568914771,Information
-2024-09-01,0.02879464683542465,Information
-2024-10-01,0.04529442138655677,Information
-2024-11-01,0.04530404156384924,Information
-2024-12-01,0.05120365376795619,Information
-2025-01-01,0.04649347042796561,Information
-2025-02-01,0.07233595321167208,Information
-2025-03-01,0.06256127345322568,Information
-2025-04-01,0.05519740233426112,Information
-2025-05-01,0.0703521014987958,Information
-2025-06-01,0.05608401037456862,Information
-2025-07-01,0.06854897442161248,Information
-2025-08-01,0.08321518295691815,Information
-2025-09-01,0.08695269976140346,Information
-2025-10-01,0.09118649109696435,Information
-2025-11-01,0.0730877535071976,Information
-2025-12-01,0.08292048172025161,Information
-2026-01-01,0.07029301809220931,Information
-2026-02-01,0.09684867147525837,Information
-2026-03-01,0.1097756775796533,Information
-2026-04-01,0.09944539851959075,Information
-2026-05-01,0.09205347837896793,Information
-2026-06-01,0.1382169115586215,Information
-2026-07-01,0.1270791311453932,Information
-2026-08-01,0.1193032332012886,Information
-2026-09-01,0.1247503599356372,Information
-2026-10-01,0.1455330102265227,Information
-2023-07-01,0.002557593146645316,Management of Companies and Enterprises
+2024-05-01,0.01873727488488636,Finance & Insurance
+2024-06-01,0.01045928200685881,Finance & Insurance
+2024-07-01,0.009824204353014093,Finance & Insurance
+2024-08-01,0.01855396777310889,Finance & Insurance
+2024-09-01,0.0122177816151689,Finance & Insurance
+2024-10-01,0.0116197471650462,Finance & Insurance
+2024-11-01,0.01255005020652791,Finance & Insurance
+2024-12-01,0.02329244575500232,Finance & Insurance
+2025-01-01,0.01549971115100317,Finance & Insurance
+2025-02-01,0.01489086630375784,Finance & Insurance
+2025-03-01,0.01266836587780725,Finance & Insurance
+2025-04-01,0.01314852194237005,Finance & Insurance
+2025-05-01,0.0203063284016364,Finance & Insurance
+2025-06-01,0.02006274588793637,Finance & Insurance
+2025-07-01,0.01310568440331412,Finance & Insurance
+2025-08-01,0.01838999502092302,Finance & Insurance
+2025-09-01,0.01601933897753665,Finance & Insurance
+2025-10-01,0.01258912509928211,Finance & Insurance
+2025-11-01,0.01818179308611403,Finance & Insurance
+2025-12-01,0.01895079835853633,Finance & Insurance
+2026-01-01,0.01074301256390352,Finance & Insurance
+2026-02-01,0.01589974150874851,Finance & Insurance
+2026-03-01,0.01713568998355977,Finance & Insurance
+2026-04-01,0.01812563717538904,Finance & Insurance
+2026-05-01,0.02055115614435078,Finance & Insurance
+2026-06-01,0.02075847747695136,Finance & Insurance
+2026-07-01,0.01816170797054695,Finance & Insurance
+2026-08-01,0.06699834112618891,Finance & Insurance
+2026-09-01,0.02847825097430499,Finance & Insurance
+2026-10-01,0.04515098359933879,Finance & Insurance
+2026-11-01,0.02175295344380737,Finance & Insurance
+2023-07-01,0.01006878647687447,Healthcare
+2023-08-01,0.01685278516447124,Healthcare
+2023-09-01,0.005641172935121652,Healthcare
+2023-10-01,0.0060347364746687,Healthcare
+2023-11-01,0.005504157245679182,Healthcare
+2023-12-01,0.01197231940791984,Healthcare
+2024-01-01,0.005763801296595223,Healthcare
+2024-02-01,0.004506162060494782,Healthcare
+2024-03-01,0.005580920571069584,Healthcare
+2024-04-01,0.004470622018417622,Healthcare
+2024-05-01,0.007837990342567066,Healthcare
+2024-06-01,0.005458981629246562,Healthcare
+2024-07-01,0.006038699437279873,Healthcare
+2024-08-01,0.005993828603575935,Healthcare
+2024-09-01,0.005970950484262313,Healthcare
+2024-10-01,0.00833434786482464,Healthcare
+2024-11-01,0.009416056693173993,Healthcare
+2024-12-01,0.006101914451517898,Healthcare
+2025-01-01,0.006377221318305753,Healthcare
+2025-02-01,0.006329085508395792,Healthcare
+2025-03-01,0.006580013829783988,Healthcare
+2025-04-01,0.00497925879354543,Healthcare
+2025-05-01,0.005268180922445065,Healthcare
+2025-06-01,0.00642574260818021,Healthcare
+2025-07-01,0.0074683589753185,Healthcare
+2025-08-01,0.007467434126328843,Healthcare
+2025-09-01,0.007021948282333566,Healthcare
+2025-10-01,0.007760380973429249,Healthcare
+2025-11-01,0.007000615546139274,Healthcare
+2025-12-01,0.01004067475166283,Healthcare
+2026-01-01,0.009433753877746765,Healthcare
+2026-02-01,0.009503522601058308,Healthcare
+2026-03-01,0.00985810485574362,Healthcare
+2026-04-01,0.008334253081046265,Healthcare
+2026-05-01,0.01899043357577637,Healthcare
+2026-06-01,0.01026257552793735,Healthcare
+2026-07-01,0.01210260569323762,Healthcare
+2026-08-01,0.01055225618472404,Healthcare
+2026-09-01,0.01087637832732709,Healthcare
+2026-10-01,0.01225099863625113,Healthcare
+2026-11-01,0.01240385259913722,Healthcare
+2023-07-01,0.01500875392504068,Information
+2023-08-01,0.01790278596617173,Information
+2023-09-01,0.01689515596275344,Information
+2023-10-01,0.04362444084850885,Information
+2023-11-01,0.02222328121564567,Information
+2023-12-01,0.02549407679503526,Information
+2024-01-01,0.03247514531825886,Information
+2024-02-01,0.02163090345514058,Information
+2024-03-01,0.02609733238757965,Information
+2024-04-01,0.0412985839110708,Information
+2024-05-01,0.03703669079091843,Information
+2024-06-01,0.03389645438068985,Information
+2024-07-01,0.04715857337179152,Information
+2024-08-01,0.05957044427704008,Information
+2024-09-01,0.02891358893653427,Information
+2024-10-01,0.04537930474944082,Information
+2024-11-01,0.04540535026584945,Information
+2024-12-01,0.05130906009300458,Information
+2025-01-01,0.04668128713167588,Information
+2025-02-01,0.07249081203711771,Information
+2025-03-01,0.06267147305190109,Information
+2025-04-01,0.05533588741165597,Information
+2025-05-01,0.07049572374389715,Information
+2025-06-01,0.05615569691374279,Information
+2025-07-01,0.06863581756052531,Information
+2025-08-01,0.0832618042861931,Information
+2025-09-01,0.08708085750915148,Information
+2025-10-01,0.09126951370171742,Information
+2025-11-01,0.07317384015038002,Information
+2025-12-01,0.08302254140160072,Information
+2026-01-01,0.07037115205114677,Information
+2026-02-01,0.09697573805182137,Information
+2026-03-01,0.1098800736153191,Information
+2026-04-01,0.099519755149108,Information
+2026-05-01,0.09214496382007398,Information
+2026-06-01,0.1383647822588683,Information
+2026-07-01,0.1272179542892052,Information
+2026-08-01,0.1194289233576386,Information
+2026-09-01,0.1248190665661882,Information
+2026-10-01,0.1456451988527608,Information
+2026-11-01,0.1408748534459136,Information
+2023-07-01,0.002557593146645317,Management of Companies and Enterprises
 2023-08-01,0.003041892899624125,Management of Companies and Enterprises
 2023-09-01,0.003208905813055226,Management of Companies and Enterprises
-2023-10-01,0.003433881122262557,Management of Companies and Enterprises
-2023-11-01,0.003654531875681863,Management of Companies and Enterprises
+2023-10-01,0.003433881122262556,Management of Companies and Enterprises
+2023-11-01,0.003654531875681865,Management of Companies and Enterprises
 2023-12-01,0.00532862110994197,Management of Companies and Enterprises
-2024-01-01,0.006638620169195081,Management of Companies and Enterprises
-2024-02-01,0.006502954644838225,Management of Companies and Enterprises
-2024-03-01,0.00631819760205475,Management of Companies and Enterprises
-2024-04-01,0.01094713062607599,Management of Companies and Enterprises
-2024-05-01,0.01290155304357857,Management of Companies and Enterprises
+2024-01-01,0.006638620169195085,Management of Companies and Enterprises
+2024-02-01,0.006502954644838223,Management of Companies and Enterprises
+2024-03-01,0.006318197602054754,Management of Companies and Enterprises
+2024-04-01,0.01094713062607598,Management of Companies and Enterprises
+2024-05-01,0.01290155304357856,Management of Companies and Enterprises
 2024-06-01,0.01100920439431147,Management of Companies and Enterprises
 2024-07-01,0.008784859001504962,Management of Companies and Enterprises
 2024-08-01,0.01102410442940873,Management of Companies and Enterprises
 2024-09-01,0.01362211275370516,Management of Companies and Enterprises
 2024-10-01,0.01140177813497634,Management of Companies and Enterprises
-2024-11-01,0.009993941353533325,Management of Companies and Enterprises
-2024-12-01,0.01103278769472898,Management of Companies and Enterprises
-2025-01-01,0.00747096091289946,Management of Companies and Enterprises
-2025-02-01,0.009757028122978415,Management of Companies and Enterprises
-2025-03-01,0.005125507981509902,Management of Companies and Enterprises
-2025-04-01,0.005221178324280876,Management of Companies and Enterprises
-2025-05-01,0.005932873718137693,Management of Companies and Enterprises
-2025-06-01,0.00885552122170811,Management of Companies and Enterprises
-2025-07-01,0.006151108650621512,Management of Companies and Enterprises
-2025-08-01,0.009146744192471447,Management of Companies and Enterprises
-2025-09-01,0.007093174220756001,Management of Companies and Enterprises
-2025-10-01,0.005859984541074085,Management of Companies and Enterprises
-2025-11-01,0.007130610478203879,Management of Companies and Enterprises
-2025-12-01,0.007290330516671515,Management of Companies and Enterprises
-2026-01-01,0.01604291195265313,Management of Companies and Enterprises
-2026-02-01,0.01247254927365014,Management of Companies and Enterprises
-2026-03-01,0.01393199381164749,Management of Companies and Enterprises
-2026-04-01,0.01652271417385849,Management of Companies and Enterprises
-2026-05-01,0.01134638281958055,Management of Companies and Enterprises
-2026-06-01,0.01305549339196327,Management of Companies and Enterprises
-2026-07-01,0.01562877568653848,Management of Companies and Enterprises
-2026-08-01,0.01678504806371849,Management of Companies and Enterprises
-2026-09-01,0.01934904266700909,Management of Companies and Enterprises
-2026-10-01,0.0223937710984368,Management of Companies and Enterprises
-2023-07-01,0.003006336863275466,Manufacturing
-2023-08-01,0.003003739974894522,Manufacturing
-2023-09-01,0.003548535469095491,Manufacturing
-2023-10-01,0.003488945830076193,Manufacturing
-2023-11-01,0.005010448030766972,Manufacturing
-2023-12-01,0.003915258864591071,Manufacturing
-2024-01-01,0.003241955215473482,Manufacturing
-2024-02-01,0.002547422882406439,Manufacturing
-2024-03-01,0.005118853575553651,Manufacturing
-2024-04-01,0.002510487458970548,Manufacturing
-2024-05-01,0.003152302105821846,Manufacturing
-2024-06-01,0.004735711378370158,Manufacturing
-2024-07-01,0.004754090733044501,Manufacturing
-2024-08-01,0.002381307544764043,Manufacturing
-2024-09-01,0.00278449533266348,Manufacturing
-2024-10-01,0.003874603105313744,Manufacturing
-2024-11-01,0.00401318155882353,Manufacturing
-2024-12-01,0.003912294399653051,Manufacturing
-2025-01-01,0.003187173597887854,Manufacturing
-2025-02-01,0.003136097324826561,Manufacturing
-2025-03-01,0.003325738852557201,Manufacturing
-2025-04-01,0.00562913225299698,Manufacturing
-2025-05-01,0.005642383855082611,Manufacturing
-2025-06-01,0.003546361252386305,Manufacturing
-2025-07-01,0.004397134847746465,Manufacturing
-2025-08-01,0.005678343137294483,Manufacturing
-2025-09-01,0.007378250299317562,Manufacturing
-2025-10-01,0.008058873845110993,Manufacturing
-2025-11-01,0.01522090447012407,Manufacturing
-2025-12-01,0.01020716532389048,Manufacturing
-2026-01-01,0.008433725551809117,Manufacturing
-2026-02-01,0.005046762287787483,Manufacturing
-2026-03-01,0.01211217874137433,Manufacturing
-2026-04-01,0.009003616144816087,Manufacturing
-2026-05-01,0.0118419258356207,Manufacturing
-2026-06-01,0.01230502646622142,Manufacturing
-2026-07-01,0.01347369714502841,Manufacturing
-2026-08-01,0.01478252447431601,Manufacturing
-2026-09-01,0.01305858352599364,Manufacturing
-2026-10-01,0.01214981404032502,Manufacturing
+2024-11-01,0.009992974629077576,Management of Companies and Enterprises
+2024-12-01,0.01103010806155798,Management of Companies and Enterprises
+2025-01-01,0.007468996614024288,Management of Companies and Enterprises
+2025-02-01,0.009755422528918065,Management of Companies and Enterprises
+2025-03-01,0.005124139617439524,Management of Companies and Enterprises
+2025-04-01,0.0052202284697697,Management of Companies and Enterprises
+2025-05-01,0.005932011555589761,Management of Companies and Enterprises
+2025-06-01,0.008854712258293216,Management of Companies and Enterprises
+2025-07-01,0.006150428603279573,Management of Companies and Enterprises
+2025-08-01,0.009146093369935193,Management of Companies and Enterprises
+2025-09-01,0.007092430613232972,Management of Companies and Enterprises
+2025-10-01,0.005859371903698344,Management of Companies and Enterprises
+2025-11-01,0.007129993626449992,Management of Companies and Enterprises
+2025-12-01,0.007289838410741867,Management of Companies and Enterprises
+2026-01-01,0.01606096802954666,Management of Companies and Enterprises
+2026-02-01,0.01249302816379933,Management of Companies and Enterprises
+2026-03-01,0.01395853136891146,Management of Companies and Enterprises
+2026-04-01,0.01653268515403159,Management of Companies and Enterprises
+2026-05-01,0.01138162446999374,Management of Companies and Enterprises
+2026-06-01,0.01307549852588871,Management of Companies and Enterprises
+2026-07-01,0.01566029303179104,Management of Companies and Enterprises
+2026-08-01,0.01679419918370516,Management of Companies and Enterprises
+2026-09-01,0.01935384566037605,Management of Companies and Enterprises
+2026-10-01,0.02240009419279804,Management of Companies and Enterprises
+2026-11-01,0.04453974228167434,Management of Companies and Enterprises
+2023-07-01,0.003003461643044678,Manufacturing
+2023-08-01,0.003001459757808949,Manufacturing
+2023-09-01,0.003547542857915303,Manufacturing
+2023-10-01,0.00348760497616606,Manufacturing
+2023-11-01,0.00500960726785228,Manufacturing
+2023-12-01,0.003914158217320928,Manufacturing
+2024-01-01,0.003241197554023491,Manufacturing
+2024-02-01,0.002544338312078267,Manufacturing
+2024-03-01,0.005119253389055143,Manufacturing
+2024-04-01,0.002509468645355154,Manufacturing
+2024-05-01,0.003151546532997809,Manufacturing
+2024-06-01,0.00473544627618388,Manufacturing
+2024-07-01,0.004753403974170504,Manufacturing
+2024-08-01,0.002379988897557513,Manufacturing
+2024-09-01,0.002783167020636511,Manufacturing
+2024-10-01,0.003873492743411866,Manufacturing
+2024-11-01,0.004011822646879695,Manufacturing
+2024-12-01,0.003909518283347462,Manufacturing
+2025-01-01,0.003182138282931301,Manufacturing
+2025-02-01,0.00315156637607963,Manufacturing
+2025-03-01,0.003322164867313699,Manufacturing
+2025-04-01,0.005628283679896948,Manufacturing
+2025-05-01,0.00564444839167354,Manufacturing
+2025-06-01,0.003545090385512793,Manufacturing
+2025-07-01,0.004396022759529232,Manufacturing
+2025-08-01,0.005678196721537165,Manufacturing
+2025-09-01,0.007378813122857382,Manufacturing
+2025-10-01,0.008058412622245607,Manufacturing
+2025-11-01,0.01522258754310601,Manufacturing
+2025-12-01,0.0102080155735633,Manufacturing
+2026-01-01,0.008431742546128154,Manufacturing
+2026-02-01,0.00504056766125226,Manufacturing
+2026-03-01,0.01211040485512397,Manufacturing
+2026-04-01,0.009001546538041116,Manufacturing
+2026-05-01,0.01183912899159583,Manufacturing
+2026-06-01,0.01230194698721843,Manufacturing
+2026-07-01,0.01347112767548058,Manufacturing
+2026-08-01,0.01478004397030115,Manufacturing
+2026-09-01,0.01305602600134678,Manufacturing
+2026-10-01,0.01214714541328241,Manufacturing
+2026-11-01,0.02239524972671917,Manufacturing
 2024-01-01,0.001873180067804095,"Mining, Quarrying, and Oil and Gas Extraction"
-2024-02-01,0.0001715732603293422,"Mining, Quarrying, and Oil and Gas Extraction"
+2024-02-01,0.0001715732603293423,"Mining, Quarrying, and Oil and Gas Extraction"
 2024-03-01,0.000193884225605189,"Mining, Quarrying, and Oil and Gas Extraction"
-2024-04-01,5.510373322594141e-05,"Mining, Quarrying, and Oil and Gas Extraction"
+2024-04-01,5.510373322594142e-05,"Mining, Quarrying, and Oil and Gas Extraction"
 2024-05-01,0.0005527913063594064,"Mining, Quarrying, and Oil and Gas Extraction"
 2024-06-01,0.0001094314629919799,"Mining, Quarrying, and Oil and Gas Extraction"
 2024-07-01,0.0007431520653102791,"Mining, Quarrying, and Oil and Gas Extraction"
 2024-08-01,0.0001025658630858531,"Mining, Quarrying, and Oil and Gas Extraction"
-2024-09-01,8.562146129003167e-05,"Mining, Quarrying, and Oil and Gas Extraction"
-2024-10-01,0.0007750100055880253,"Mining, Quarrying, and Oil and Gas Extraction"
+2024-09-01,8.562146129003164e-05,"Mining, Quarrying, and Oil and Gas Extraction"
+2024-10-01,0.0007750100055880254,"Mining, Quarrying, and Oil and Gas Extraction"
 2024-11-01,0.0001835337031043287,"Mining, Quarrying, and Oil and Gas Extraction"
-2024-12-01,0.0006308108741945432,"Mining, Quarrying, and Oil and Gas Extraction"
-2025-01-01,0.0003983956313921546,"Mining, Quarrying, and Oil and Gas Extraction"
-2025-02-01,0.0003568995906150042,"Mining, Quarrying, and Oil and Gas Extraction"
+2024-12-01,0.0006308108741945433,"Mining, Quarrying, and Oil and Gas Extraction"
+2025-01-01,0.0003983956313921547,"Mining, Quarrying, and Oil and Gas Extraction"
+2025-02-01,0.0003568995906150043,"Mining, Quarrying, and Oil and Gas Extraction"
 2025-03-01,0.0004067907747932126,"Mining, Quarrying, and Oil and Gas Extraction"
-2025-04-01,0.0005327823136879155,"Mining, Quarrying, and Oil and Gas Extraction"
+2025-04-01,0.0005327823136879153,"Mining, Quarrying, and Oil and Gas Extraction"
 2025-05-01,0.000602190444477793,"Mining, Quarrying, and Oil and Gas Extraction"
-2025-06-01,0.0003380835270422667,"Mining, Quarrying, and Oil and Gas Extraction"
-2025-07-01,0.0004740778970958301,"Mining, Quarrying, and Oil and Gas Extraction"
+2025-06-01,0.0003380835270422669,"Mining, Quarrying, and Oil and Gas Extraction"
+2025-07-01,0.0004740778970958299,"Mining, Quarrying, and Oil and Gas Extraction"
 2025-08-01,0.001034175123070775,"Mining, Quarrying, and Oil and Gas Extraction"
-2025-09-01,0.0004798013441326865,"Mining, Quarrying, and Oil and Gas Extraction"
-2025-10-01,0.0003028352291875472,"Mining, Quarrying, and Oil and Gas Extraction"
-2025-11-01,0.0006735446757071707,"Mining, Quarrying, and Oil and Gas Extraction"
-2025-12-01,0.0009264311311210718,"Mining, Quarrying, and Oil and Gas Extraction"
-2026-01-01,0.0008030156284102917,"Mining, Quarrying, and Oil and Gas Extraction"
-2026-02-01,0.0007822075006852331,"Mining, Quarrying, and Oil and Gas Extraction"
-2026-03-01,0.001245705819816796,"Mining, Quarrying, and Oil and Gas Extraction"
+2025-09-01,0.0004798013441326863,"Mining, Quarrying, and Oil and Gas Extraction"
+2025-10-01,0.0003028352291875473,"Mining, Quarrying, and Oil and Gas Extraction"
+2025-11-01,0.000673544675707171,"Mining, Quarrying, and Oil and Gas Extraction"
+2025-12-01,0.0009254044139415021,"Mining, Quarrying, and Oil and Gas Extraction"
+2026-01-01,0.0008022522830569746,"Mining, Quarrying, and Oil and Gas Extraction"
+2026-02-01,0.0007813212349008191,"Mining, Quarrying, and Oil and Gas Extraction"
+2026-03-01,0.001245509905886015,"Mining, Quarrying, and Oil and Gas Extraction"
 2026-04-01,0.001759966411975779,"Mining, Quarrying, and Oil and Gas Extraction"
-2026-05-01,0.001690093665062923,"Mining, Quarrying, and Oil and Gas Extraction"
-2026-06-01,0.001478028619462667,"Mining, Quarrying, and Oil and Gas Extraction"
+2026-05-01,0.001690093665062922,"Mining, Quarrying, and Oil and Gas Extraction"
+2026-06-01,0.001477310460021429,"Mining, Quarrying, and Oil and Gas Extraction"
 2026-07-01,0.001867291539599065,"Mining, Quarrying, and Oil and Gas Extraction"
-2026-08-01,0.004081950995370287,"Mining, Quarrying, and Oil and Gas Extraction"
-2026-09-01,0.002393161210161143,"Mining, Quarrying, and Oil and Gas Extraction"
-2026-10-01,0.003157088533984848,"Mining, Quarrying, and Oil and Gas Extraction"
+2026-08-01,0.004078793028488845,"Mining, Quarrying, and Oil and Gas Extraction"
+2026-09-01,0.00240057524721108,"Mining, Quarrying, and Oil and Gas Extraction"
+2026-10-01,0.003147146688312065,"Mining, Quarrying, and Oil and Gas Extraction"
+2026-11-01,0.00547970788631537,"Mining, Quarrying, and Oil and Gas Extraction"
 2023-07-01,0.004172507699801173,Other Services (except Public Administration)
-2023-08-01,0.001388361319921143,Other Services (except Public Administration)
-2023-09-01,0.001914786080100207,Other Services (except Public Administration)
-2023-10-01,0.002683978745143138,Other Services (except Public Administration)
-2023-11-01,0.005731757133119345,Other Services (except Public Administration)
-2023-12-01,0.007115375884547021,Other Services (except Public Administration)
-2024-01-01,0.001017203959113889,Other Services (except Public Administration)
-2024-02-01,0.001028917610451184,Other Services (except Public Administration)
-2024-03-01,0.002555421159211188,Other Services (except Public Administration)
-2024-04-01,0.001553218333770963,Other Services (except Public Administration)
-2024-05-01,0.00155638302313257,Other Services (except Public Administration)
-2024-06-01,0.001301768241329879,Other Services (except Public Administration)
-2024-07-01,0.001469215419275438,Other Services (except Public Administration)
-2024-08-01,0.0008924049422115172,Other Services (except Public Administration)
-2024-09-01,0.001248431480913043,Other Services (except Public Administration)
-2024-10-01,0.001315494589289399,Other Services (except Public Administration)
-2024-11-01,0.001648827397552676,Other Services (except Public Administration)
-2024-12-01,0.003094920336121814,Other Services (except Public Administration)
-2025-01-01,0.00154398511614387,Other Services (except Public Administration)
-2025-02-01,0.001506908081845077,Other Services (except Public Administration)
-2025-03-01,0.001531811165180816,Other Services (except Public Administration)
-2025-04-01,0.001829639690260903,Other Services (except Public Administration)
-2025-05-01,0.001982037452838651,Other Services (except Public Administration)
-2025-06-01,0.001947892671445568,Other Services (except Public Administration)
-2025-07-01,0.002053566750710272,Other Services (except Public Administration)
-2025-08-01,0.00236861161840192,Other Services (except Public Administration)
-2025-09-01,0.001841176233772763,Other Services (except Public Administration)
-2025-10-01,0.002301868827717046,Other Services (except Public Administration)
-2025-11-01,0.002439336036509052,Other Services (except Public Administration)
-2025-12-01,0.002418859614760229,Other Services (except Public Administration)
-2026-01-01,0.001868729129194659,Other Services (except Public Administration)
-2026-02-01,0.00273447782776817,Other Services (except Public Administration)
-2026-03-01,0.002847272460751499,Other Services (except Public Administration)
-2026-04-01,0.0027475608223216,Other Services (except Public Administration)
-2026-05-01,0.003471332184996253,Other Services (except Public Administration)
-2026-06-01,0.002827133278945487,Other Services (except Public Administration)
-2026-07-01,0.004007661113381663,Other Services (except Public Administration)
-2026-08-01,0.003094062264839593,Other Services (except Public Administration)
-2026-09-01,0.003577743101130929,Other Services (except Public Administration)
-2026-10-01,0.003058213711217385,Other Services (except Public Administration)
-2023-07-01,0.01043394714258238,"Professional, Scientific, and Technical Services"
-2023-08-01,0.008666510955199063,"Professional, Scientific, and Technical Services"
-2023-09-01,0.00832338466875876,"Professional, Scientific, and Technical Services"
-2023-10-01,0.009778276752993108,"Professional, Scientific, and Technical Services"
-2023-11-01,0.01532679173325672,"Professional, Scientific, and Technical Services"
-2023-12-01,0.01722534175931493,"Professional, Scientific, and Technical Services"
-2024-01-01,0.02179124647066316,"Professional, Scientific, and Technical Services"
-2024-02-01,0.01544316918913844,"Professional, Scientific, and Technical Services"
-2024-03-01,0.01044256748738517,"Professional, Scientific, and Technical Services"
-2024-04-01,0.06958890633743384,"Professional, Scientific, and Technical Services"
-2024-05-01,0.03457448539757774,"Professional, Scientific, and Technical Services"
-2024-06-01,0.01510178904205218,"Professional, Scientific, and Technical Services"
-2024-07-01,0.0208056850481179,"Professional, Scientific, and Technical Services"
-2024-08-01,0.03484145461768349,"Professional, Scientific, and Technical Services"
-2024-09-01,0.02628098044090105,"Professional, Scientific, and Technical Services"
-2024-10-01,0.02289172489919539,"Professional, Scientific, and Technical Services"
-2024-11-01,0.02776825017458542,"Professional, Scientific, and Technical Services"
-2024-12-01,0.02186774625684267,"Professional, Scientific, and Technical Services"
-2025-01-01,0.02413048830130811,"Professional, Scientific, and Technical Services"
-2025-02-01,0.02473947836793789,"Professional, Scientific, and Technical Services"
-2025-03-01,0.03564570820384944,"Professional, Scientific, and Technical Services"
-2025-04-01,0.06041165710435295,"Professional, Scientific, and Technical Services"
-2025-05-01,0.0333451290820581,"Professional, Scientific, and Technical Services"
-2025-06-01,0.03800308113805375,"Professional, Scientific, and Technical Services"
-2025-07-01,0.06628801316949015,"Professional, Scientific, and Technical Services"
-2025-08-01,0.06768069935903942,"Professional, Scientific, and Technical Services"
-2025-09-01,0.03813589160295235,"Professional, Scientific, and Technical Services"
-2025-10-01,0.07120901948679484,"Professional, Scientific, and Technical Services"
-2025-11-01,0.05080619078683097,"Professional, Scientific, and Technical Services"
-2025-12-01,0.080045176248274,"Professional, Scientific, and Technical Services"
-2026-01-01,0.07623074592303723,"Professional, Scientific, and Technical Services"
-2026-02-01,0.1123877131377441,"Professional, Scientific, and Technical Services"
-2026-03-01,0.1084537133271253,"Professional, Scientific, and Technical Services"
-2026-04-01,0.09016763595283253,"Professional, Scientific, and Technical Services"
-2026-05-01,0.1080866451116763,"Professional, Scientific, and Technical Services"
-2026-06-01,0.1071165823826529,"Professional, Scientific, and Technical Services"
-2026-07-01,0.1545805162133941,"Professional, Scientific, and Technical Services"
-2026-08-01,0.1282728511914114,"Professional, Scientific, and Technical Services"
-2026-09-01,0.1345613115179576,"Professional, Scientific, and Technical Services"
-2026-10-01,0.1067517854443098,"Professional, Scientific, and Technical Services"
+2023-08-01,0.001389251664208265,Other Services (except Public Administration)
+2023-09-01,0.001915705591325494,Other Services (except Public Administration)
+2023-10-01,0.002680013484213254,Other Services (except Public Administration)
+2023-11-01,0.005735682871336925,Other Services (except Public Administration)
+2023-12-01,0.007117259108616081,Other Services (except Public Administration)
+2024-01-01,0.001017409872235565,Other Services (except Public Administration)
+2024-02-01,0.001029001121208937,Other Services (except Public Administration)
+2024-03-01,0.002555554678802255,Other Services (except Public Administration)
+2024-04-01,0.00155333901961252,Other Services (except Public Administration)
+2024-05-01,0.001556627920421042,Other Services (except Public Administration)
+2024-06-01,0.001302087288781971,Other Services (except Public Administration)
+2024-07-01,0.001469434909702913,Other Services (except Public Administration)
+2024-08-01,0.0008926034224119406,Other Services (except Public Administration)
+2024-09-01,0.001249340273701817,Other Services (except Public Administration)
+2024-10-01,0.001315595101659305,Other Services (except Public Administration)
+2024-11-01,0.001648970303834823,Other Services (except Public Administration)
+2024-12-01,0.003093056500195043,Other Services (except Public Administration)
+2025-01-01,0.001534498507164996,Other Services (except Public Administration)
+2025-02-01,0.001503390329260129,Other Services (except Public Administration)
+2025-03-01,0.001530144565553391,Other Services (except Public Administration)
+2025-04-01,0.001845703733380838,Other Services (except Public Administration)
+2025-05-01,0.002033650652350153,Other Services (except Public Administration)
+2025-06-01,0.001946258614497633,Other Services (except Public Administration)
+2025-07-01,0.002052142563792223,Other Services (except Public Administration)
+2025-08-01,0.002418655802148203,Other Services (except Public Administration)
+2025-09-01,0.001845351234268685,Other Services (except Public Administration)
+2025-10-01,0.002311571562847615,Other Services (except Public Administration)
+2025-11-01,0.002434528827199467,Other Services (except Public Administration)
+2025-12-01,0.002422107272047363,Other Services (except Public Administration)
+2026-01-01,0.001903117518235752,Other Services (except Public Administration)
+2026-02-01,0.002734421818405005,Other Services (except Public Administration)
+2026-03-01,0.002847330141823385,Other Services (except Public Administration)
+2026-04-01,0.002747519370831531,Other Services (except Public Administration)
+2026-05-01,0.003499633264097364,Other Services (except Public Administration)
+2026-06-01,0.002827263148550163,Other Services (except Public Administration)
+2026-07-01,0.004030192282944942,Other Services (except Public Administration)
+2026-08-01,0.003093926068242956,Other Services (except Public Administration)
+2026-09-01,0.003577167054350396,Other Services (except Public Administration)
+2026-10-01,0.0030633447675625,Other Services (except Public Administration)
+2026-11-01,0.004423416787703473,Other Services (except Public Administration)
+2023-07-01,0.01046016059098259,"Professional, Scientific, and Technical Services"
+2023-08-01,0.008658595641421176,"Professional, Scientific, and Technical Services"
+2023-09-01,0.008330531481137675,"Professional, Scientific, and Technical Services"
+2023-10-01,0.009752905144270727,"Professional, Scientific, and Technical Services"
+2023-11-01,0.01537499984190533,"Professional, Scientific, and Technical Services"
+2023-12-01,0.01724484246936557,"Professional, Scientific, and Technical Services"
+2024-01-01,0.02187666155520359,"Professional, Scientific, and Technical Services"
+2024-02-01,0.01552641371215066,"Professional, Scientific, and Technical Services"
+2024-03-01,0.01047349350147165,"Professional, Scientific, and Technical Services"
+2024-04-01,0.06973592673202382,"Professional, Scientific, and Technical Services"
+2024-05-01,0.03468126370860218,"Professional, Scientific, and Technical Services"
+2024-06-01,0.01514844827850014,"Professional, Scientific, and Technical Services"
+2024-07-01,0.02084674274769183,"Professional, Scientific, and Technical Services"
+2024-08-01,0.03495954918712307,"Professional, Scientific, and Technical Services"
+2024-09-01,0.02635556236172875,"Professional, Scientific, and Technical Services"
+2024-10-01,0.02292588533769518,"Professional, Scientific, and Technical Services"
+2024-11-01,0.02780181791339633,"Professional, Scientific, and Technical Services"
+2024-12-01,0.0218905409964083,"Professional, Scientific, and Technical Services"
+2025-01-01,0.02416127404437857,"Professional, Scientific, and Technical Services"
+2025-02-01,0.02480044214581137,"Professional, Scientific, and Technical Services"
+2025-03-01,0.03571442493491766,"Professional, Scientific, and Technical Services"
+2025-04-01,0.06054973759136068,"Professional, Scientific, and Technical Services"
+2025-05-01,0.03338011272159446,"Professional, Scientific, and Technical Services"
+2025-06-01,0.03808049933401396,"Professional, Scientific, and Technical Services"
+2025-07-01,0.06640736513382588,"Professional, Scientific, and Technical Services"
+2025-08-01,0.06773894851612754,"Professional, Scientific, and Technical Services"
+2025-09-01,0.03816819588634288,"Professional, Scientific, and Technical Services"
+2025-10-01,0.07125275962267665,"Professional, Scientific, and Technical Services"
+2025-11-01,0.05083739136956335,"Professional, Scientific, and Technical Services"
+2025-12-01,0.08001479522947547,"Professional, Scientific, and Technical Services"
+2026-01-01,0.07637889431718249,"Professional, Scientific, and Technical Services"
+2026-02-01,0.1125891529090002,"Professional, Scientific, and Technical Services"
+2026-03-01,0.108619736472025,"Professional, Scientific, and Technical Services"
+2026-04-01,0.09015872688104715,"Professional, Scientific, and Technical Services"
+2026-05-01,0.1080656743509703,"Professional, Scientific, and Technical Services"
+2026-06-01,0.1071493307500466,"Professional, Scientific, and Technical Services"
+2026-07-01,0.1547706850640468,"Professional, Scientific, and Technical Services"
+2026-08-01,0.1280009167063755,"Professional, Scientific, and Technical Services"
+2026-09-01,0.1349646857093122,"Professional, Scientific, and Technical Services"
+2026-10-01,0.1069690483053667,"Professional, Scientific, and Technical Services"
+2026-11-01,0.1221057139143908,"Professional, Scientific, and Technical Services"
 2024-08-01,0.0005456069214704566,Public Administration
-2024-09-01,0.0007969517340111485,Public Administration
-2024-10-01,0.003455416324363642,Public Administration
-2024-11-01,0.006801540087225163,Public Administration
-2024-12-01,0.00359006684570592,Public Administration
+2024-09-01,0.0007969517340111487,Public Administration
+2024-10-01,0.003455416324363641,Public Administration
+2024-11-01,0.006801540087225165,Public Administration
+2024-12-01,0.003590066845705918,Public Administration
 2025-01-01,0.001926381101477322,Public Administration
 2025-02-01,0.00163819791764222,Public Administration
-2025-03-01,0.001588182114376401,Public Administration
-2025-04-01,0.002995267656896433,Public Administration
-2025-05-01,0.001964744404959284,Public Administration
+2025-03-01,0.001588182114376402,Public Administration
+2025-04-01,0.002995267656896434,Public Administration
+2025-05-01,0.001964744404959282,Public Administration
 2025-06-01,0.001402676701016636,Public Administration
-2025-07-01,0.003222367567856623,Public Administration
-2025-08-01,0.002713394208478133,Public Administration
+2025-07-01,0.003222367567856621,Public Administration
+2025-08-01,0.002713394208478134,Public Administration
 2025-09-01,0.002418451230782621,Public Administration
-2025-10-01,0.002105241640808646,Public Administration
-2025-11-01,0.002773326753992693,Public Administration
-2025-12-01,0.003675268500711948,Public Administration
+2025-10-01,0.002105241640808645,Public Administration
+2025-11-01,0.002773326753992694,Public Administration
+2025-12-01,0.003675268500711947,Public Administration
 2026-01-01,0.002744880573977999,Public Administration
-2026-02-01,0.002078542435692245,Public Administration
+2026-02-01,0.002078542435692246,Public Administration
 2026-03-01,0.002317970584867778,Public Administration
-2026-04-01,0.002481984616775975,Public Administration
-2026-05-01,0.002940954373159136,Public Administration
-2026-06-01,0.00466763290946937,Public Administration
-2026-07-01,0.003034929571349614,Public Administration
+2026-04-01,0.002481984616775976,Public Administration
+2026-05-01,0.002940954373159135,Public Administration
+2026-06-01,0.004667632909469369,Public Administration
+2026-07-01,0.003034929571349617,Public Administration
 2026-08-01,0.002159045775392839,Public Administration
-2026-09-01,0.007157373683671253,Public Administration
-2026-10-01,0.003032184895141686,Public Administration
+2026-09-01,0.007157373683671256,Public Administration
+2026-10-01,0.003056169245449659,Public Administration
+2026-11-01,0.002139998529052211,Public Administration
 2023-07-01,0.002658755813472843,Real Estate and Rental and Leasing
-2023-08-01,0.002466952639717029,Real Estate and Rental and Leasing
+2023-08-01,0.002466952639717028,Real Estate and Rental and Leasing
 2023-09-01,0.001807404855514675,Real Estate and Rental and Leasing
 2023-10-01,0.001530823210669432,Real Estate and Rental and Leasing
-2023-11-01,0.00241923423864582,Real Estate and Rental and Leasing
-2023-12-01,0.00710414538123422,Real Estate and Rental and Leasing
-2024-01-01,0.004011527236119359,Real Estate and Rental and Leasing
+2023-11-01,0.002419234238645821,Real Estate and Rental and Leasing
+2023-12-01,0.007104145381234216,Real Estate and Rental and Leasing
+2024-01-01,0.004011527236119356,Real Estate and Rental and Leasing
 2024-02-01,0.00232849820361108,Real Estate and Rental and Leasing
-2024-03-01,0.002436375804803311,Real Estate and Rental and Leasing
-2024-04-01,0.003841399854758075,Real Estate and Rental and Leasing
+2024-03-01,0.00243637580480331,Real Estate and Rental and Leasing
+2024-04-01,0.003841399854758074,Real Estate and Rental and Leasing
 2024-05-01,0.00176100241288874,Real Estate and Rental and Leasing
-2024-06-01,0.006987882292451321,Real Estate and Rental and Leasing
+2024-06-01,0.006987882292451322,Real Estate and Rental and Leasing
 2024-07-01,0.004733531926582366,Real Estate and Rental and Leasing
 2024-08-01,0.001889220499731658,Real Estate and Rental and Leasing
-2024-09-01,0.002573151674961277,Real Estate and Rental and Leasing
-2024-10-01,0.00602765536329351,Real Estate and Rental and Leasing
-2024-11-01,0.003500232966624832,Real Estate and Rental and Leasing
-2024-12-01,0.004493368863042027,Real Estate and Rental and Leasing
-2025-01-01,0.004314109480222594,Real Estate and Rental and Leasing
-2025-02-01,0.002848087321040542,Real Estate and Rental and Leasing
-2025-03-01,0.003334806894033562,Real Estate and Rental and Leasing
-2025-04-01,0.003870737974483106,Real Estate and Rental and Leasing
-2025-05-01,0.002910076912090676,Real Estate and Rental and Leasing
-2025-06-01,0.002709122364365622,Real Estate and Rental and Leasing
-2025-07-01,0.005022952937732281,Real Estate and Rental and Leasing
-2025-08-01,0.003033616997582042,Real Estate and Rental and Leasing
-2025-09-01,0.004812636279125357,Real Estate and Rental and Leasing
-2025-10-01,0.007061025001297349,Real Estate and Rental and Leasing
-2025-11-01,0.03167302948005597,Real Estate and Rental and Leasing
-2025-12-01,0.02710581414961286,Real Estate and Rental and Leasing
-2026-01-01,0.02045589633348697,Real Estate and Rental and Leasing
-2026-02-01,0.03402391779738753,Real Estate and Rental and Leasing
-2026-03-01,0.02165448920775899,Real Estate and Rental and Leasing
-2026-04-01,0.009233174087339329,Real Estate and Rental and Leasing
-2026-05-01,0.03404444838759445,Real Estate and Rental and Leasing
-2026-06-01,0.01604714643847997,Real Estate and Rental and Leasing
-2026-07-01,0.02075290086227431,Real Estate and Rental and Leasing
-2026-08-01,0.0298648311827392,Real Estate and Rental and Leasing
-2026-09-01,0.02076454308193457,Real Estate and Rental and Leasing
-2026-10-01,0.01510387923345571,Real Estate and Rental and Leasing
-2023-07-01,0.004306829926005084,Retail Trade
-2023-08-01,0.001457797304232885,Retail Trade
-2023-09-01,0.001319927433742298,Retail Trade
-2023-10-01,0.001245621224906938,Retail Trade
-2023-11-01,0.001219017038582821,Retail Trade
-2023-12-01,0.0008118785882287509,Retail Trade
-2024-01-01,0.001056443828794027,Retail Trade
-2024-02-01,0.001918496565908893,Retail Trade
-2024-03-01,0.002016405247616538,Retail Trade
-2024-04-01,0.001258640423250023,Retail Trade
-2024-05-01,0.002140699642703839,Retail Trade
-2024-06-01,0.001301707647107539,Retail Trade
-2024-07-01,0.0009641325430158645,Retail Trade
-2024-08-01,0.002603142860610776,Retail Trade
-2024-09-01,0.001132095785332369,Retail Trade
-2024-10-01,0.00103951975800877,Retail Trade
-2024-11-01,0.001514698255361783,Retail Trade
-2024-12-01,0.001522487241433271,Retail Trade
-2025-01-01,0.001954538713446236,Retail Trade
-2025-02-01,0.001117789330983343,Retail Trade
-2025-03-01,0.001082278841431265,Retail Trade
-2025-04-01,0.001588092354205482,Retail Trade
-2025-05-01,0.001195222343099244,Retail Trade
-2025-06-01,0.001938561538118407,Retail Trade
-2025-07-01,0.001982502686651417,Retail Trade
-2025-08-01,0.001488403793831699,Retail Trade
-2025-09-01,0.001456211562781112,Retail Trade
-2025-10-01,0.001674474759983786,Retail Trade
-2025-11-01,0.001836160973914929,Retail Trade
-2025-12-01,0.001693351686326868,Retail Trade
-2026-01-01,0.001545850353100634,Retail Trade
-2026-02-01,0.001978730890442318,Retail Trade
-2026-03-01,0.002351616014234126,Retail Trade
-2026-04-01,0.002807686384586487,Retail Trade
-2026-05-01,0.003181954114172179,Retail Trade
-2026-06-01,0.003753129247303921,Retail Trade
-2026-07-01,0.004784852470591156,Retail Trade
-2026-08-01,0.004313028209729304,Retail Trade
-2026-09-01,0.004415902863953777,Retail Trade
-2026-10-01,0.006062050333828204,Retail Trade
-2023-07-01,0.003775912665545902,Transportation and Warehousing
-2023-08-01,0.007880742555813208,Transportation and Warehousing
-2023-09-01,0.002550981050890367,Transportation and Warehousing
-2023-10-01,0.003474466150773575,Transportation and Warehousing
-2023-11-01,0.002277803967291155,Transportation and Warehousing
-2023-12-01,0.00332132011188035,Transportation and Warehousing
-2024-01-01,0.004402928130373965,Transportation and Warehousing
-2024-02-01,0.002245834592791535,Transportation and Warehousing
-2024-03-01,0.002034050342504747,Transportation and Warehousing
-2024-04-01,0.001964927701202334,Transportation and Warehousing
-2024-05-01,0.0038506576696359,Transportation and Warehousing
-2024-06-01,0.002952200171733007,Transportation and Warehousing
-2024-07-01,0.002638828326869684,Transportation and Warehousing
-2024-08-01,0.003099679900264123,Transportation and Warehousing
-2024-09-01,0.002940593360679456,Transportation and Warehousing
-2024-10-01,0.00330737409649587,Transportation and Warehousing
-2024-11-01,0.002642958297497592,Transportation and Warehousing
-2024-12-01,0.003553810862041662,Transportation and Warehousing
-2025-01-01,0.001636419966313469,Transportation and Warehousing
-2025-02-01,0.003783419030101517,Transportation and Warehousing
-2025-03-01,0.00383528465732236,Transportation and Warehousing
-2025-04-01,0.003988200048889298,Transportation and Warehousing
-2025-05-01,0.003134516647378637,Transportation and Warehousing
-2025-06-01,0.002812334579896853,Transportation and Warehousing
-2025-07-01,0.002135581938036442,Transportation and Warehousing
-2025-08-01,0.002760655072543288,Transportation and Warehousing
-2025-09-01,0.006920840096718224,Transportation and Warehousing
-2025-10-01,0.002902906107539443,Transportation and Warehousing
-2025-11-01,0.003690354362407266,Transportation and Warehousing
-2025-12-01,0.002561273088319032,Transportation and Warehousing
-2026-01-01,0.002584980665864656,Transportation and Warehousing
-2026-02-01,0.002717677137726068,Transportation and Warehousing
-2026-03-01,0.003144540133035579,Transportation and Warehousing
-2026-04-01,0.003320041660844221,Transportation and Warehousing
-2026-05-01,0.004018438095781072,Transportation and Warehousing
-2026-06-01,0.003761089495822843,Transportation and Warehousing
-2026-07-01,0.004985652855191751,Transportation and Warehousing
-2026-08-01,0.005208721251872541,Transportation and Warehousing
-2026-09-01,0.005525614384459521,Transportation and Warehousing
-2026-10-01,0.00622483099952514,Transportation and Warehousing
-2023-07-01,0.004646685109450579,Utilities
-2023-08-01,0.00858849414616719,Utilities
+2024-09-01,0.002573151674961276,Real Estate and Rental and Leasing
+2024-10-01,0.006027655363293506,Real Estate and Rental and Leasing
+2024-11-01,0.003500232966624829,Real Estate and Rental and Leasing
+2024-12-01,0.004493368863042026,Real Estate and Rental and Leasing
+2025-01-01,0.004314019093904982,Real Estate and Rental and Leasing
+2025-02-01,0.002844436684450653,Real Estate and Rental and Leasing
+2025-03-01,0.003333991284364364,Real Estate and Rental and Leasing
+2025-04-01,0.003868861020774415,Real Estate and Rental and Leasing
+2025-05-01,0.002908976438673436,Real Estate and Rental and Leasing
+2025-06-01,0.002705852413939164,Real Estate and Rental and Leasing
+2025-07-01,0.005022606255600897,Real Estate and Rental and Leasing
+2025-08-01,0.003032751278993694,Real Estate and Rental and Leasing
+2025-09-01,0.004811097572520054,Real Estate and Rental and Leasing
+2025-10-01,0.007060071950276112,Real Estate and Rental and Leasing
+2025-11-01,0.03167197524513939,Real Estate and Rental and Leasing
+2025-12-01,0.02710485714729371,Real Estate and Rental and Leasing
+2026-01-01,0.02045481941970535,Real Estate and Rental and Leasing
+2026-02-01,0.03402369951616009,Real Estate and Rental and Leasing
+2026-03-01,0.02165423958723721,Real Estate and Rental and Leasing
+2026-04-01,0.009232809116249694,Real Estate and Rental and Leasing
+2026-05-01,0.03404416004525163,Real Estate and Rental and Leasing
+2026-06-01,0.01604656263052663,Real Estate and Rental and Leasing
+2026-07-01,0.02075217467207717,Real Estate and Rental and Leasing
+2026-08-01,0.0298641199549902,Real Estate and Rental and Leasing
+2026-09-01,0.02076367895355254,Real Estate and Rental and Leasing
+2026-10-01,0.015098918211839,Real Estate and Rental and Leasing
+2026-11-01,0.03124416972395685,Real Estate and Rental and Leasing
+2023-07-01,0.004363331569974496,Retail Trade
+2023-08-01,0.001473605217884995,Retail Trade
+2023-09-01,0.001335236845522531,Retail Trade
+2023-10-01,0.001262372872421536,Retail Trade
+2023-11-01,0.001238342863792981,Retail Trade
+2023-12-01,0.0008190516802767452,Retail Trade
+2024-01-01,0.001090384523172664,Retail Trade
+2024-02-01,0.001877616770336301,Retail Trade
+2024-03-01,0.002063354906159409,Retail Trade
+2024-04-01,0.001311788037882135,Retail Trade
+2024-05-01,0.002132529029256252,Retail Trade
+2024-06-01,0.001318526135150059,Retail Trade
+2024-07-01,0.0009710211421962306,Retail Trade
+2024-08-01,0.00259836230988233,Retail Trade
+2024-09-01,0.001160211238432573,Retail Trade
+2024-10-01,0.001059821887022413,Retail Trade
+2024-11-01,0.001503417805963767,Retail Trade
+2024-12-01,0.001546535991467495,Retail Trade
+2025-01-01,0.001957995133314397,Retail Trade
+2025-02-01,0.001106650631085614,Retail Trade
+2025-03-01,0.00109552294961896,Retail Trade
+2025-04-01,0.001604603633666457,Retail Trade
+2025-05-01,0.001182204813316374,Retail Trade
+2025-06-01,0.001960688656199697,Retail Trade
+2025-07-01,0.001996863029279694,Retail Trade
+2025-08-01,0.001474433738598831,Retail Trade
+2025-09-01,0.001466441914915778,Retail Trade
+2025-10-01,0.001689051499564908,Retail Trade
+2025-11-01,0.001839365674696595,Retail Trade
+2025-12-01,0.001643046053103578,Retail Trade
+2026-01-01,0.001547062066509083,Retail Trade
+2026-02-01,0.001985278495785547,Retail Trade
+2026-03-01,0.002381947606053501,Retail Trade
+2026-04-01,0.002715566084093672,Retail Trade
+2026-05-01,0.003185666708308299,Retail Trade
+2026-06-01,0.003767881412277792,Retail Trade
+2026-07-01,0.004814931222502749,Retail Trade
+2026-08-01,0.004322051982181875,Retail Trade
+2026-09-01,0.004280315105775385,Retail Trade
+2026-10-01,0.006086588224524454,Retail Trade
+2026-11-01,0.005603588698561715,Retail Trade
+2023-07-01,0.003778925803893079,Transportation and Warehousing
+2023-08-01,0.007885209826767088,Transportation and Warehousing
+2023-09-01,0.002552164950785147,Transportation and Warehousing
+2023-10-01,0.003370874683302146,Transportation and Warehousing
+2023-11-01,0.002280155511656621,Transportation and Warehousing
+2023-12-01,0.003323805559934415,Transportation and Warehousing
+2024-01-01,0.004410355327952585,Transportation and Warehousing
+2024-02-01,0.002248533756493732,Transportation and Warehousing
+2024-03-01,0.0020354240038228,Transportation and Warehousing
+2024-04-01,0.001966253897235468,Transportation and Warehousing
+2024-05-01,0.003853309355833388,Transportation and Warehousing
+2024-06-01,0.002954385911817414,Transportation and Warehousing
+2024-07-01,0.002640241184689217,Transportation and Warehousing
+2024-08-01,0.003100509209320168,Transportation and Warehousing
+2024-09-01,0.002942202888624146,Transportation and Warehousing
+2024-10-01,0.003308543479589465,Transportation and Warehousing
+2024-11-01,0.002643440881394811,Transportation and Warehousing
+2024-12-01,0.003554588559859212,Transportation and Warehousing
+2025-01-01,0.001636572982495222,Transportation and Warehousing
+2025-02-01,0.003795051449797407,Transportation and Warehousing
+2025-03-01,0.003836617077589823,Transportation and Warehousing
+2025-04-01,0.00398921106503409,Transportation and Warehousing
+2025-05-01,0.003135275898894297,Transportation and Warehousing
+2025-06-01,0.0028431924583094,Transportation and Warehousing
+2025-07-01,0.002136446837021773,Transportation and Warehousing
+2025-08-01,0.002761487391768131,Transportation and Warehousing
+2025-09-01,0.006923159259878155,Transportation and Warehousing
+2025-10-01,0.002903456992665455,Transportation and Warehousing
+2025-11-01,0.003691070493858654,Transportation and Warehousing
+2025-12-01,0.002561836071208205,Transportation and Warehousing
+2026-01-01,0.002585440891363854,Transportation and Warehousing
+2026-02-01,0.00271801181631856,Transportation and Warehousing
+2026-03-01,0.003144164002685378,Transportation and Warehousing
+2026-04-01,0.003321055590988642,Transportation and Warehousing
+2026-05-01,0.004019922957296925,Transportation and Warehousing
+2026-06-01,0.003761532480636509,Transportation and Warehousing
+2026-07-01,0.004986305195261503,Transportation and Warehousing
+2026-08-01,0.005209328698970804,Transportation and Warehousing
+2026-09-01,0.005525440912103853,Transportation and Warehousing
+2026-10-01,0.006223685166636534,Transportation and Warehousing
+2026-11-01,0.006289461603994281,Transportation and Warehousing
+2023-07-01,0.004646685109450578,Utilities
+2023-08-01,0.008588494146167188,Utilities
 2023-09-01,0.003541983096540116,Utilities
-2023-10-01,0.0005124284807753209,Utilities
+2023-10-01,0.0005124284807753208,Utilities
 2023-11-01,0.001020611763160737,Utilities
 2023-12-01,0.001236595215160005,Utilities
-2024-01-01,0.00841715571600819,Utilities
-2024-02-01,0.003979713992859672,Utilities
-2024-03-01,0.001524752575296018,Utilities
-2024-04-01,0.001130455609295621,Utilities
+2024-01-01,0.008417155716008186,Utilities
+2024-02-01,0.003979713992859673,Utilities
+2024-03-01,0.001524752575296017,Utilities
+2024-04-01,0.001130455609295622,Utilities
 2024-05-01,0.01155648476249646,Utilities
 2024-06-01,0.0006765543613966707,Utilities
 2024-07-01,0.001294214244173919,Utilities
-2024-08-01,0.002307489309350089,Utilities
+2024-08-01,0.00230748930935009,Utilities
 2024-09-01,0.00101368137633648,Utilities
-2024-10-01,0.002465986995967158,Utilities
-2024-11-01,0.005856171285044519,Utilities
-2024-12-01,0.003393289496899596,Utilities
-2025-01-01,0.002315290557928772,Utilities
-2025-02-01,0.001940042972128908,Utilities
-2025-03-01,0.001076600413084842,Utilities
-2025-04-01,0.001916778569365583,Utilities
-2025-05-01,0.004208949129493332,Utilities
-2025-06-01,0.001637005892497517,Utilities
-2025-07-01,0.003546579599011859,Utilities
-2025-08-01,0.002865540597404197,Utilities
-2025-09-01,0.002981388441835605,Utilities
-2025-10-01,0.001488976733267168,Utilities
-2025-11-01,0.007923977809869288,Utilities
-2025-12-01,0.003522129419772881,Utilities
-2026-01-01,0.002413088791915856,Utilities
-2026-02-01,0.005394189776758138,Utilities
-2026-03-01,0.003023263237195978,Utilities
-2026-04-01,0.003628406579252633,Utilities
-2026-05-01,0.002663912452205668,Utilities
-2026-06-01,0.002777340990929464,Utilities
-2026-07-01,0.004679678133075824,Utilities
-2026-08-01,0.004206186267781939,Utilities
-2026-09-01,0.003377166576304966,Utilities
-2026-10-01,0.003279197071909177,Utilities
-2023-07-01,0.00068362115228931,Wholesale Trade
-2023-08-01,0.001695545834510744,Wholesale Trade
-2023-09-01,0.001099849878987999,Wholesale Trade
-2023-10-01,0.0007910183761743642,Wholesale Trade
-2023-11-01,0.001002826082152905,Wholesale Trade
-2023-12-01,0.002738690075818209,Wholesale Trade
-2024-01-01,0.000731078372287695,Wholesale Trade
-2024-02-01,0.003416956134264864,Wholesale Trade
-2024-03-01,0.00131776479854197,Wholesale Trade
-2024-04-01,0.003214011301081328,Wholesale Trade
-2024-05-01,0.003446432382850517,Wholesale Trade
-2024-06-01,0.001435383673602102,Wholesale Trade
-2024-07-01,0.001608909301845595,Wholesale Trade
-2024-08-01,0.001673317249299445,Wholesale Trade
-2024-09-01,0.001037624922589714,Wholesale Trade
-2024-10-01,0.003483465585517362,Wholesale Trade
-2024-11-01,0.001438012152999352,Wholesale Trade
-2024-12-01,0.00242679675719947,Wholesale Trade
-2025-01-01,0.001134525873509324,Wholesale Trade
-2025-02-01,0.001665345759974284,Wholesale Trade
-2025-03-01,0.002695159738903107,Wholesale Trade
-2025-04-01,0.0009532515923880361,Wholesale Trade
-2025-05-01,0.001892329334246278,Wholesale Trade
-2025-06-01,0.001763003463299095,Wholesale Trade
-2025-07-01,0.001643043798056681,Wholesale Trade
-2025-08-01,0.003594392019478555,Wholesale Trade
-2025-09-01,0.00289692715467571,Wholesale Trade
-2025-10-01,0.002422860365657491,Wholesale Trade
-2025-11-01,0.001932211938026092,Wholesale Trade
-2025-12-01,0.002164467543452277,Wholesale Trade
-2026-01-01,0.001790700138546228,Wholesale Trade
-2026-02-01,0.002293478875247608,Wholesale Trade
-2026-03-01,0.002802169258658466,Wholesale Trade
-2026-04-01,0.00222665563761776,Wholesale Trade
-2026-05-01,0.002326841712355404,Wholesale Trade
-2026-06-01,0.002352213256199167,Wholesale Trade
-2026-07-01,0.003946109943482354,Wholesale Trade
-2026-08-01,0.003528789556954763,Wholesale Trade
-2026-09-01,0.003564753956191234,Wholesale Trade
-2026-10-01,0.004950202151789175,Wholesale Trade
+2024-10-01,0.002465986995967156,Utilities
+2024-11-01,0.005856171285044523,Utilities
+2024-12-01,0.003392781331378329,Utilities
+2025-01-01,0.002314298892416935,Utilities
+2025-02-01,0.001938991309551096,Utilities
+2025-03-01,0.001076226924060688,Utilities
+2025-04-01,0.001916778569365584,Utilities
+2025-05-01,0.004208949129493331,Utilities
+2025-06-01,0.001637005892497516,Utilities
+2025-07-01,0.003546333518061405,Utilities
+2025-08-01,0.002865463871059871,Utilities
+2025-09-01,0.00298131563644848,Utilities
+2025-10-01,0.001488927684497219,Utilities
+2025-11-01,0.007923923608803712,Utilities
+2025-12-01,0.003522022769007455,Utilities
+2026-01-01,0.002413041845874193,Utilities
+2026-02-01,0.005394149055404051,Utilities
+2026-03-01,0.003023125283842619,Utilities
+2026-04-01,0.003628330062452927,Utilities
+2026-05-01,0.002663640404124976,Utilities
+2026-06-01,0.002777194862853148,Utilities
+2026-07-01,0.004678851804896085,Utilities
+2026-08-01,0.0042058309926814,Utilities
+2026-09-01,0.00337986585097963,Utilities
+2026-10-01,0.003312200925692866,Utilities
+2026-11-01,0.00322050832219059,Utilities
+2023-07-01,0.000684278803825268,Wholesale Trade
+2023-08-01,0.001697112145837898,Wholesale Trade
+2023-09-01,0.001100954407479275,Wholesale Trade
+2023-10-01,0.0007916922323013611,Wholesale Trade
+2023-11-01,0.0010033589066671,Wholesale Trade
+2023-12-01,0.002740280475917171,Wholesale Trade
+2024-01-01,0.0007311180353608871,Wholesale Trade
+2024-02-01,0.003419883339964581,Wholesale Trade
+2024-03-01,0.001318250629590874,Wholesale Trade
+2024-04-01,0.003215314489518185,Wholesale Trade
+2024-05-01,0.003448616702215221,Wholesale Trade
+2024-06-01,0.001435769212778616,Wholesale Trade
+2024-07-01,0.001609600417199625,Wholesale Trade
+2024-08-01,0.001674047702368629,Wholesale Trade
+2024-09-01,0.001038035062023567,Wholesale Trade
+2024-10-01,0.003484978951168866,Wholesale Trade
+2024-11-01,0.001438099170210954,Wholesale Trade
+2024-12-01,0.002433366454230087,Wholesale Trade
+2025-01-01,0.001133606083267454,Wholesale Trade
+2025-02-01,0.001667355460355562,Wholesale Trade
+2025-03-01,0.002702429048174159,Wholesale Trade
+2025-04-01,0.0009510446245784669,Wholesale Trade
+2025-05-01,0.001900173570611864,Wholesale Trade
+2025-06-01,0.001765430517374162,Wholesale Trade
+2025-07-01,0.001648854967759458,Wholesale Trade
+2025-08-01,0.003615679052838564,Wholesale Trade
+2025-09-01,0.002904721239711504,Wholesale Trade
+2025-10-01,0.002353576637363822,Wholesale Trade
+2025-11-01,0.001936335852285594,Wholesale Trade
+2025-12-01,0.002167404044561781,Wholesale Trade
+2026-01-01,0.001791308130621101,Wholesale Trade
+2026-02-01,0.002294189840725446,Wholesale Trade
+2026-03-01,0.002803535571996653,Wholesale Trade
+2026-04-01,0.00221382413198243,Wholesale Trade
+2026-05-01,0.00232317354414684,Wholesale Trade
+2026-06-01,0.002352601957915993,Wholesale Trade
+2026-07-01,0.003951961453633038,Wholesale Trade
+2026-08-01,0.003530159371494483,Wholesale Trade
+2026-09-01,0.003559050024412366,Wholesale Trade
+2026-10-01,0.004925280766465128,Wholesale Trade
+2026-11-01,0.003907686348135746,Wholesale Trade

@@ -55418,3 +55418,681 @@ date,provider,provider_slug,model,author,tokens,route
 2026-12-08,Z.ai,z-ai,z-ai/glm-5.3-flashx-20260918,z-ai,8377539207,direct
 2026-12-08,Z.ai,z-ai,z-ai/glm-5.3-flashx-legal-20261102,z-ai,4114295888,direct
 2026-12-08,Z.ai,z-ai,z-ai/glm-5.4-20261202,z-ai,21350309388,direct
+2026-12-09,AionLabs,aion-labs,aion-labs/aion-2.0-20260223,aion-labs,84013143,indirect
+2026-12-09,AionLabs,aion-labs,aion-labs/aion-3.0-20260707,aion-labs,109714302,indirect
+2026-12-09,AionLabs,aion-labs,aion-labs/aion-3.0-mini-20260707,aion-labs,73666827,indirect
+2026-12-09,AionLabs,aion-labs,aion-labs/aion-3.5-20260923,aion-labs,331830579,indirect
+2026-12-09,AionLabs,aion-labs,aion-labs/aion-3.5-mini-20260923,aion-labs,384939802,indirect
+2026-12-09,AionLabs,aion-labs,aion-labs/aion-rp-llama-3.1-8b,aion-labs,1578608,indirect
+2026-12-09,AkashML,akashml,Others,,142877692,unknown
+2026-12-09,AkashML,akashml,amazon/ergo-1.0-20261201,amazon,5794233792,indirect
+2026-12-09,AkashML,akashml,google/gemma-4-26b-a4b-it-20260403,google,1176717696,indirect
+2026-12-09,AkashML,akashml,meta-llama/llama-3.3-70b-instruct,meta-llama,268022645,indirect
+2026-12-09,AkashML,akashml,openai/gpt-oss-120b,openai,6164336517,indirect
+2026-12-09,AkashML,akashml,openai/gpt-oss-20b,openai,1749900764,indirect
+2026-12-09,AkashML,akashml,qwen/qwen3.6-35b-a3b-20260415,qwen,6200013753,indirect
+2026-12-09,AkashML,akashml,qwen/qwen3.8-27b-20260814,qwen,288697056,indirect
+2026-12-09,AkashML,akashml,qwen/qwen4-35b-a3b-20261203,qwen,9004081629,indirect
+2026-12-09,AkashML,akashml,z-ai/glm-5.3-20260816,z-ai,814677824,indirect
+2026-12-09,Alibaba Cloud Int.,alibaba,Others,,43678707107,unknown
+2026-12-09,Alibaba Cloud Int.,alibaba,deepseek/deepseek-v4.1-flash-20260910,deepseek,29106912551,indirect
+2026-12-09,Alibaba Cloud Int.,alibaba,deepseek/deepseek-v4.1-flash-20261017,deepseek,191772052408,indirect
+2026-12-09,Alibaba Cloud Int.,alibaba,moonshotai/kimi-k3.1-pro-20261023,moonshotai,8630752246,indirect
+2026-12-09,Alibaba Cloud Int.,alibaba,qwen/qwen3.7-flash-20260727,qwen,74815981752,direct
+2026-12-09,Alibaba Cloud Int.,alibaba,qwen/qwen3.8-flash-20260826,qwen,101534903082,direct
+2026-12-09,Alibaba Cloud Int.,alibaba,qwen/qwen3.8-max-20260902,qwen,7545218683,direct
+2026-12-09,Alibaba Cloud Int.,alibaba,qwen/qwen4-35b-a3b-20261203,qwen,31305536626,direct
+2026-12-09,Alibaba Cloud Int.,alibaba,qwen/qwen4-max-20261115,qwen,72076441122,direct
+2026-12-09,Alibaba Cloud Int.,alibaba,z-ai/glm-5.4-20261202,z-ai,12041076516,indirect
+2026-12-09,Amazon Bedrock,amazon-bedrock,Others,,88917747925,unknown
+2026-12-09,Amazon Bedrock,amazon-bedrock,amazon/ergo-1.0-20261201,amazon,304177626959,indirect
+2026-12-09,Amazon Bedrock,amazon-bedrock,anthropic/claude-4.5-sonnet-20250929,anthropic,58690669714,indirect
+2026-12-09,Amazon Bedrock,amazon-bedrock,anthropic/claude-4.6-sonnet-20260217,anthropic,21959924438,indirect
+2026-12-09,Amazon Bedrock,amazon-bedrock,anthropic/claude-haiku-5.5-20261007,anthropic,78146520368,indirect
+2026-12-09,Amazon Bedrock,amazon-bedrock,anthropic/claude-opus-5.5-20260921,anthropic,553140488645,indirect
+2026-12-09,Amazon Bedrock,amazon-bedrock,anthropic/claude-sonnet-5-20260630,anthropic,16062480133,indirect
+2026-12-09,Amazon Bedrock,amazon-bedrock,anthropic/claude-sonnet-5.5-20260928,anthropic,175577711348,indirect
+2026-12-09,Amazon Bedrock,amazon-bedrock,moonshotai/kimi-k3.1-pro-20261023,moonshotai,27905438129,indirect
+2026-12-09,Amazon Bedrock,amazon-bedrock,openai/gpt-6-luna-20260922,openai,36948448016,indirect
+2026-12-09,Ambient,ambient,deepseek/deepseek-v4.1-flash-20261017,deepseek,36793217883,indirect
+2026-12-09,Ambient,ambient,qwen/qwen3.6-35b-a3b-20260415,qwen,956027496,indirect
+2026-12-09,Ambient,ambient,tbc/mischief-1-20261023,tbc,0,indirect
+2026-12-09,Ant Digital,antdigital,antdigital/lingdt-decision-fast-1.0-20261126:free,antdigital,70531831,indirect
+2026-12-09,Ant Digital,antdigital,inclusionai/ling-3.0-flash-20260723,inclusionai,15386735851,indirect
+2026-12-09,Ant Digital,antdigital,inclusionai/ling-3.1-flash-20261002,inclusionai,9088665200,indirect
+2026-12-09,Anthropic,anthropic,Others,,8758269342,unknown
+2026-12-09,Anthropic,anthropic,anthropic/claude-4.6-sonnet-20260217,anthropic,3847527732,direct
+2026-12-09,Anthropic,anthropic,anthropic/claude-fable-5.1-20260831,anthropic,9467889006,direct
+2026-12-09,Anthropic,anthropic,anthropic/claude-fable-5.2-20261109,anthropic,120019683823,direct
+2026-12-09,Anthropic,anthropic,anthropic/claude-haiku-5.5-20261007,anthropic,117796451035,direct
+2026-12-09,Anthropic,anthropic,anthropic/claude-haiku-5.5-20261007:batch,anthropic,4727151608,direct
+2026-12-09,Anthropic,anthropic,anthropic/claude-opus-5-20260723,anthropic,6596309444,direct
+2026-12-09,Anthropic,anthropic,anthropic/claude-opus-5.5-20260921,anthropic,429922354002,direct
+2026-12-09,Anthropic,anthropic,anthropic/claude-sonnet-5-20260630,anthropic,17202084704,direct
+2026-12-09,Anthropic,anthropic,anthropic/claude-sonnet-5.5-20260928,anthropic,98791609591,direct
+2026-12-09,AssemblyAI,assemblyai,assemblyai/assemblyai-tts-1-1-20261208,assemblyai,37325,indirect
+2026-12-09,AssemblyAI,assemblyai,assemblyai/assemblyai-tts-1-20261028,assemblyai,45539,indirect
+2026-12-09,AssemblyAI,assemblyai,assemblyai/universal-3-5-pro-20260914,assemblyai,0,indirect
+2026-12-09,AssemblyAI,assemblyai,assemblyai/universal-3-6-pro-20261014,assemblyai,0,indirect
+2026-12-09,Azure,azure,Others,,83024691403,unknown
+2026-12-09,Azure,azure,anthropic/claude-fable-5.2-20261109,anthropic,69417826555,indirect
+2026-12-09,Azure,azure,anthropic/claude-haiku-5.5-20261007,anthropic,36646930097,indirect
+2026-12-09,Azure,azure,anthropic/claude-opus-5.5-20260921,anthropic,24637332970,indirect
+2026-12-09,Azure,azure,microsoft/microsoft-decision-1.1-20261117,microsoft,12036653587,indirect
+2026-12-09,Azure,azure,openai/gpt-6-luna-20260922,openai,171456608511,indirect
+2026-12-09,Azure,azure,openai/gpt-6.1-sol-20260929,openai,62157226540,indirect
+2026-12-09,Azure,azure,openai/gpt-6.1-terra-20261026,openai,63057123082,indirect
+2026-12-09,Azure,azure,openai/gpt-6.2-astra-20261117,openai,37980212477,indirect
+2026-12-09,Azure,azure,openai/gpt-6.2-sol-20261117,openai,84776588150,indirect
+2026-12-09,Baidu Qianfan,baidu,Others,,793796844,unknown
+2026-12-09,Baidu Qianfan,baidu,baidu/ernie-5.5-flash-preview-20261110,baidu,2432612737,direct
+2026-12-09,Baidu Qianfan,baidu,deepseek/deepseek-v3.2-20251201,deepseek,12392634176,indirect
+2026-12-09,Baidu Qianfan,baidu,deepseek/deepseek-v4-flash-20260423,deepseek,20070877111,indirect
+2026-12-09,Baidu Qianfan,baidu,deepseek/deepseek-v4-pro-20260423,deepseek,9011549434,indirect
+2026-12-09,Baidu Qianfan,baidu,deepseek/deepseek-v4-pro-20260813,deepseek,13420390273,indirect
+2026-12-09,Baidu Qianfan,baidu,deepseek/deepseek-v4.1-flash-20260910,deepseek,91733978169,indirect
+2026-12-09,Baidu Qianfan,baidu,deepseek/deepseek-v4.1-flash-20261017,deepseek,57115786210,indirect
+2026-12-09,Baidu Qianfan,baidu,z-ai/glm-5.2-20260616,z-ai,4216837418,indirect
+2026-12-09,Baidu Qianfan,baidu,z-ai/glm-5.3-flash-20260826,z-ai,605132067,indirect
+2026-12-09,Baseten,baseten,Others,,8947489135,unknown
+2026-12-09,Baseten,baseten,deepseek/deepseek-v4-flash-20260731,deepseek,4078643404,indirect
+2026-12-09,Baseten,baseten,deepseek/deepseek-v4.1-flash-20260910,deepseek,27302120767,indirect
+2026-12-09,Baseten,baseten,deepseek/deepseek-v4.1-flash-20261017,deepseek,64891474031,indirect
+2026-12-09,Baseten,baseten,moonshotai/kimi-k3.1-pro-20261023,moonshotai,2547072509,indirect
+2026-12-09,Baseten,baseten,openai/gpt-oss-120b,openai,2218453496,indirect
+2026-12-09,Baseten,baseten,z-ai/glm-5.2-20260616,z-ai,5968341291,indirect
+2026-12-09,Baseten,baseten,z-ai/glm-5.3-20260816,z-ai,14688930767,indirect
+2026-12-09,Baseten,baseten,z-ai/glm-5.3-flash-20260826,z-ai,35108601053,indirect
+2026-12-09,Baseten,baseten,z-ai/glm-5.4-20261202,z-ai,2901193698,indirect
+2026-12-09,Black Forest Labs,black-forest-labs,Others,,0,unknown
+2026-12-09,Black Forest Labs,black-forest-labs,black-forest-labs/flux-3-1-image-20261203,black-forest-labs,235927065,direct
+2026-12-09,Black Forest Labs,black-forest-labs,black-forest-labs/flux-3-1-video-20261209,black-forest-labs,0,direct
+2026-12-09,Black Forest Labs,black-forest-labs,black-forest-labs/flux-3-image-20261001,black-forest-labs,11223528,direct
+2026-12-09,Black Forest Labs,black-forest-labs,black-forest-labs/flux-3-image-klein-20261015,black-forest-labs,188942014,direct
+2026-12-09,Black Forest Labs,black-forest-labs,black-forest-labs/flux-3-video-20260804,black-forest-labs,0,direct
+2026-12-09,Black Forest Labs,black-forest-labs,black-forest-labs/flux.2-flex,black-forest-labs,2355333,direct
+2026-12-09,Black Forest Labs,black-forest-labs,black-forest-labs/flux.2-klein-4b,black-forest-labs,41378986,direct
+2026-12-09,Black Forest Labs,black-forest-labs,black-forest-labs/flux.2-max,black-forest-labs,2351088,direct
+2026-12-09,Black Forest Labs,black-forest-labs,black-forest-labs/flux.2-pro,black-forest-labs,45717981,direct
+2026-12-09,Cerebras,cerebras,openai/gpt-oss-120b,openai,4618266141,indirect
+2026-12-09,Cerebras,cerebras,qwen/qwen3.8-27b-20260814,qwen,543888263,indirect
+2026-12-09,Chutes,chutes,Others,,671528132,unknown
+2026-12-09,Chutes,chutes,amazon/ergo-1.0-20261201,amazon,1956979351,indirect
+2026-12-09,Chutes,chutes,amazon/ergo-1.0-20261201:tee,amazon,1268529407,indirect
+2026-12-09,Chutes,chutes,google/gemma-4-26b-a4b-it-20260403,google,2723590035,indirect
+2026-12-09,Chutes,chutes,google/gemma-4-31b-it-20260402,google,2911985416,indirect
+2026-12-09,Chutes,chutes,qwen/qwen3.5-27b-20260224,qwen,262893166,indirect
+2026-12-09,Chutes,chutes,qwen/qwen3.8-27b-20260814,qwen,4160816916,indirect
+2026-12-09,Chutes,chutes,qwen/qwen4-35b-a3b-20261203,qwen,2961740381,indirect
+2026-12-09,Chutes,chutes,qwen/qwen4-35b-a3b-20261203:tee,qwen,884035866,indirect
+2026-12-09,Chutes,chutes,thinkingmachines/inkling-2-mini-20261120,thinkingmachines,1130224091,indirect
+2026-12-09,Claude Platform on AWS,claude-on-aws,Others,,1771602842,unknown
+2026-12-09,Claude Platform on AWS,claude-on-aws,anthropic/claude-4.6-opus-20260205,anthropic,5691931985,indirect
+2026-12-09,Claude Platform on AWS,claude-on-aws,anthropic/claude-4.6-sonnet-20260217,anthropic,11216261205,indirect
+2026-12-09,Claude Platform on AWS,claude-on-aws,anthropic/claude-4.7-opus-20260416,anthropic,8253129936,indirect
+2026-12-09,Claude Platform on AWS,claude-on-aws,anthropic/claude-4.8-opus-20260528,anthropic,4329474009,indirect
+2026-12-09,Claude Platform on AWS,claude-on-aws,anthropic/claude-haiku-5.5-20261007,anthropic,230994272868,indirect
+2026-12-09,Claude Platform on AWS,claude-on-aws,anthropic/claude-opus-5-20260723,anthropic,9890128798,indirect
+2026-12-09,Claude Platform on AWS,claude-on-aws,anthropic/claude-opus-5.5-20260921,anthropic,588259082553,indirect
+2026-12-09,Claude Platform on AWS,claude-on-aws,anthropic/claude-sonnet-5-20260630,anthropic,21928966379,indirect
+2026-12-09,Claude Platform on AWS,claude-on-aws,anthropic/claude-sonnet-5.5-20260928,anthropic,164878920287,indirect
+2026-12-09,Cloudflare,cloudflare,Others,,190744532,unknown
+2026-12-09,Cloudflare,cloudflare,cloudflare/clairic-20261029,cloudflare,164909956,indirect
+2026-12-09,Cloudflare,cloudflare,cloudflare/clef,cloudflare,394239991,indirect
+2026-12-09,Cloudflare,cloudflare,cloudflare/clef-flash,cloudflare,2543704058,indirect
+2026-12-09,Cloudflare,cloudflare,cloudflare/clef-omni-20261009,cloudflare,336991207,indirect
+2026-12-09,Cloudflare,cloudflare,deepseek/deepseek-v4.1-flash-20261017,deepseek,476529290105,indirect
+2026-12-09,Cloudflare,cloudflare,google/gemma-4-26b-a4b-it-20260403,google,5154673710,indirect
+2026-12-09,Cloudflare,cloudflare,thinkingmachines/inkling-2-small-20261107,thinkingmachines,40682137097,indirect
+2026-12-09,Cloudflare,cloudflare,z-ai/glm-4.7-flash-20260119,z-ai,1777036154,indirect
+2026-12-09,Cloudflare,cloudflare,z-ai/glm-5.3-20260816,z-ai,27065579662,indirect
+2026-12-09,Cohere,cohere,Others,,1312629824,unknown
+2026-12-09,Cohere,cohere,cohere/rerank-5-fast-20261028,cohere,6597333627,direct
+2026-12-09,Cohere,cohere,cohere/rerank-5-pro-20261028,cohere,2091956314,direct
+2026-12-09,Cohere,cohere,deepseek/deepseek-v4-flash-20260423,deepseek,33292953767,indirect
+2026-12-09,Cohere,cohere,deepseek/deepseek-v4-flash-20260731,deepseek,56511924665,indirect
+2026-12-09,Cohere,cohere,deepseek/deepseek-v4.1-flash-20260910,deepseek,113415276549,indirect
+2026-12-09,Cohere,cohere,deepseek/deepseek-v4.1-flash-20261017,deepseek,498145627897,indirect
+2026-12-09,Cohere,cohere,xiaomi/mimo-v2.6-flash-20260921,xiaomi,21219729108,indirect
+2026-12-09,Cohere,cohere,z-ai/glm-5.3-20260816,z-ai,26147775554,indirect
+2026-12-09,Cohere,cohere,z-ai/glm-5.3-flash-20260826,z-ai,584629010264,indirect
+2026-12-09,CoreWeave,coreweave,Others,,41536405962,unknown
+2026-12-09,CoreWeave,coreweave,deepseek/deepseek-v4-flash-20260731,deepseek,34793095242,indirect
+2026-12-09,CoreWeave,coreweave,deepseek/deepseek-v4.1-flash-20260910,deepseek,50800026367,indirect
+2026-12-09,CoreWeave,coreweave,deepseek/deepseek-v4.1-flash-20261017,deepseek,94487114654,indirect
+2026-12-09,CoreWeave,coreweave,google/gemma-4-26b-a4b-it-20260403,google,10408540205,indirect
+2026-12-09,CoreWeave,coreweave,google/gemma-4-31b-it-20260402,google,14535723389,indirect
+2026-12-09,CoreWeave,coreweave,nvidia/nemotron-3.5-super-vl-20261015,nvidia,8960171590,indirect
+2026-12-09,CoreWeave,coreweave,z-ai/glm-5.2-20260616,z-ai,23058444061,indirect
+2026-12-09,CoreWeave,coreweave,z-ai/glm-5.3-20260816,z-ai,32054751826,indirect
+2026-12-09,CoreWeave,coreweave,z-ai/glm-5.3-flash-20260826,z-ai,422336386731,indirect
+2026-12-09,Crusoe,crusoe,deepseek/deepseek-v4.1-flash-20260910,deepseek,4832749127,indirect
+2026-12-09,Crusoe,crusoe,deepseek/deepseek-v4.1-flash-20261017,deepseek,201215787432,indirect
+2026-12-09,Crusoe,crusoe,google/gemma-4-31b-it-20260402,google,650344784,indirect
+2026-12-09,Crusoe,crusoe,moonshotai/kimi-k2.6-20260420,moonshotai,791225057,indirect
+2026-12-09,Crusoe,crusoe,nvidia/nemotron-3.5-super-vl-20261015,nvidia,1467554615,indirect
+2026-12-09,Crusoe,crusoe,openai/gpt-oss-120b,openai,9739071898,indirect
+2026-12-09,Crusoe,crusoe,z-ai/glm-5.3-20260816,z-ai,629211261,indirect
+2026-12-09,Crusoe,crusoe,z-ai/glm-5.3-flash-20260826,z-ai,32305395484,indirect
+2026-12-09,Crusoe,crusoe,z-ai/glm-5.4-20261202,z-ai,37785506800,indirect
+2026-12-09,Darkbloom,darkbloom,Others,,346500943,unknown
+2026-12-09,Darkbloom,darkbloom,google/gemma-4-26b-a4b-it-20260403,google,10356943669,indirect
+2026-12-09,Darkbloom,darkbloom,openai/gpt-oss-20b,openai,3023967040,indirect
+2026-12-09,Darkbloom,darkbloom,qwen/qwen3.5-35b-a3b-20260224,qwen,732471011,indirect
+2026-12-09,Darkbloom,darkbloom,qwen/qwen3.5-9b-20260310,qwen,373467451,indirect
+2026-12-09,Darkbloom,darkbloom,qwen/qwen3.6-35b-a3b-20260415,qwen,2417880783,indirect
+2026-12-09,Darkbloom,darkbloom,qwen/qwen3.8-27b-20260814,qwen,272469681,indirect
+2026-12-09,Darkbloom,darkbloom,qwen/qwen4-35b-a3b-20261203,qwen,2638794372,indirect
+2026-12-09,Darkbloom,darkbloom,thinkingmachines/inkling-2-mini-20261120,thinkingmachines,262618335,indirect
+2026-12-09,Darkbloom,darkbloom,z-ai/glm-5.3-flash-20260826,z-ai,229777192,indirect
+2026-12-09,Decart,decart,z-ai/glm-5.3-20260816,z-ai,65346046825,indirect
+2026-12-09,Deepgram,deepgram,deepgram/aura-2-20260716,deepgram,55212,indirect
+2026-12-09,Deepgram,deepgram,deepgram/flux-tts-20260812,deepgram,178563,indirect
+2026-12-09,Deepgram,deepgram,deepgram/nova-3-20260714,deepgram,0,indirect
+2026-12-09,DeepInfra,deepinfra,Others,,222747360950,unknown
+2026-12-09,DeepInfra,deepinfra,deepseek/deepseek-v4-flash-20260423,deepseek,92459338292,indirect
+2026-12-09,DeepInfra,deepinfra,deepseek/deepseek-v4-flash-20260731,deepseek,88815899412,indirect
+2026-12-09,DeepInfra,deepinfra,deepseek/deepseek-v4.1-flash-20260910,deepseek,246069853953,indirect
+2026-12-09,DeepInfra,deepinfra,deepseek/deepseek-v4.1-flash-20261017,deepseek,2030606336214,indirect
+2026-12-09,DeepInfra,deepinfra,google/gemma-4-31b-it-20260402,google,18830609851,indirect
+2026-12-09,DeepInfra,deepinfra,mistralai/mistral-nemo,mistralai,49873165134,indirect
+2026-12-09,DeepInfra,deepinfra,thinkingmachines/inkling-2-small-20261107,thinkingmachines,18398831955,indirect
+2026-12-09,DeepInfra,deepinfra,xiaomi/mimo-v2.6-pro-20260921,xiaomi,22207885681,indirect
+2026-12-09,DeepInfra,deepinfra,z-ai/glm-5.3-flash-20260826,z-ai,53443941076,indirect
+2026-12-09,DeepSeek,deepseek,deepseek/deepseek-v4-pro-20260813,deepseek,16614575855,direct
+2026-12-09,DeepSeek,deepseek,deepseek/deepseek-v4.1-flash-20261017,deepseek,2125849988273,direct
+2026-12-09,DigitalOcean,digitalocean,Others,,2409734578,unknown
+2026-12-09,DigitalOcean,digitalocean,deepseek/deepseek-v4-flash-20260731,deepseek,27961984079,indirect
+2026-12-09,DigitalOcean,digitalocean,deepseek/deepseek-v4-pro-20260813,deepseek,7902439986,indirect
+2026-12-09,DigitalOcean,digitalocean,deepseek/deepseek-v4.1-flash-20260910,deepseek,99863308097,indirect
+2026-12-09,DigitalOcean,digitalocean,deepseek/deepseek-v4.1-flash-20261017,deepseek,248387017998,indirect
+2026-12-09,DigitalOcean,digitalocean,minimax/minimax-m3.1-flash-20261019,minimax,7115377049,indirect
+2026-12-09,DigitalOcean,digitalocean,moonshotai/kimi-k2.6-20260420,moonshotai,966751226,indirect
+2026-12-09,DigitalOcean,digitalocean,moonshotai/kimi-k3.1-pro-20261023,moonshotai,53143307122,indirect
+2026-12-09,DigitalOcean,digitalocean,z-ai/glm-5.3-20260816,z-ai,9024500011,indirect
+2026-12-09,DigitalOcean,digitalocean,z-ai/glm-5.3-flash-20260826,z-ai,51670299925,indirect
+2026-12-09,Doubleword,doubleword,amazon/ergo-1.0-20261201,amazon,11110386596,indirect
+2026-12-09,Doubleword,doubleword,deepseek/deepseek-v4-flash-20260731,deepseek,278619271,indirect
+2026-12-09,Doubleword,doubleword,deepseek/deepseek-v4.1-flash-20261017,deepseek,56928693968,indirect
+2026-12-09,Doubleword,doubleword,minimax/minimax-m3.1-flash-20261019,minimax,402468784,indirect
+2026-12-09,Doubleword,doubleword,moonshotai/kimi-k3.1-pro-20261023,moonshotai,17118242124,indirect
+2026-12-09,Doubleword,doubleword,z-ai/glm-5.3-20260816,z-ai,4125247885,indirect
+2026-12-09,Doubleword,doubleword,z-ai/glm-5.3-flash-20260826,z-ai,1447292726,indirect
+2026-12-09,ElevenLabs,elevenlabs,Others,,0,unknown
+2026-12-09,ElevenLabs,elevenlabs,elevenlabs/eleven-flash-v2-20260930,elevenlabs,827,indirect
+2026-12-09,ElevenLabs,elevenlabs,elevenlabs/eleven-flash-v2.5-20260930,elevenlabs,432628,indirect
+2026-12-09,ElevenLabs,elevenlabs,elevenlabs/eleven-multilingual-v2-20260930,elevenlabs,289431,indirect
+2026-12-09,ElevenLabs,elevenlabs,elevenlabs/eleven-turbo-v2-20260930,elevenlabs,1028,indirect
+2026-12-09,ElevenLabs,elevenlabs,elevenlabs/eleven-turbo-v2.5-20260930,elevenlabs,36949,indirect
+2026-12-09,ElevenLabs,elevenlabs,elevenlabs/eleven-v3-20260930,elevenlabs,513452,indirect
+2026-12-09,ElevenLabs,elevenlabs,elevenlabs/eleven-v3-conversational-20260930,elevenlabs,58053,indirect
+2026-12-09,ElevenLabs,elevenlabs,elevenlabs/eleven-v4-20260930,elevenlabs,2720327,indirect
+2026-12-09,ElevenLabs,elevenlabs,elevenlabs/eleven-v4-turbo-20260930,elevenlabs,4557173,indirect
+2026-12-09,Featherless,featherless,Others,,117133886,unknown
+2026-12-09,Featherless,featherless,deepseek/deepseek-chat-v3-0324,deepseek,137302874,indirect
+2026-12-09,Featherless,featherless,deepseek/deepseek-r1-0528,deepseek,245587818,indirect
+2026-12-09,Featherless,featherless,deepseek/deepseek-v3.2-20251201,deepseek,1061793722,indirect
+2026-12-09,Featherless,featherless,deepseek/deepseek-v4-flash-20260423,deepseek,279524474,indirect
+2026-12-09,Featherless,featherless,deepseek/deepseek-v4.1-flash-20261017,deepseek,74297247,indirect
+2026-12-09,Featherless,featherless,inclusionai/ling-3.2-air-20261125,inclusionai,72027042,indirect
+2026-12-09,Featherless,featherless,qwen/qwen4-35b-a3b-20261203,qwen,10301533673,indirect
+2026-12-09,Featherless,featherless,xiaomi/mimo-v2.6-flash-20260921,xiaomi,425980142,indirect
+2026-12-09,Featherless,featherless,xiaomi/mimo-v2.6-flash-mopd-20260927,xiaomi,980618699,indirect
+2026-12-09,Fireworks,fireworks,Others,,17580393703,unknown
+2026-12-09,Fireworks,fireworks,deepseek/deepseek-v4.1-flash-20260910,deepseek,177744430304,indirect
+2026-12-09,Fireworks,fireworks,deepseek/deepseek-v4.1-flash-20261017,deepseek,542636131556,indirect
+2026-12-09,Fireworks,fireworks,moonshotai/kimi-k3-20260715,moonshotai,25647298937,indirect
+2026-12-09,Fireworks,fireworks,moonshotai/kimi-k3.1-pro-20261023,moonshotai,176529462753,indirect
+2026-12-09,Fireworks,fireworks,qwen/qwen3.8-2.4t-a95b-20260812,qwen,11274052303,indirect
+2026-12-09,Fireworks,fireworks,tencent/hy4-flash-20261116,tencent,67919084514,indirect
+2026-12-09,Fireworks,fireworks,thinkingmachines/inkling-2-small-20261107,thinkingmachines,32023942010,indirect
+2026-12-09,Fireworks,fireworks,z-ai/glm-5.3-20260816,z-ai,16077155987,indirect
+2026-12-09,Fireworks,fireworks,z-ai/glm-5.3-flash-20260826,z-ai,223733881003,indirect
+2026-12-09,Fish Audio,fish-audio,fish-audio/drama-3-20261013,fish-audio,4850140,indirect
+2026-12-09,Fish Audio,fish-audio,fish-audio/s1-20260729,fish-audio,71780,indirect
+2026-12-09,Fish Audio,fish-audio,fish-audio/s2-pro-20260729,fish-audio,48941,indirect
+2026-12-09,Fish Audio,fish-audio,fish-audio/s2.1-pro-20260729,fish-audio,1252087,indirect
+2026-12-09,Fish Audio,fish-audio,fish-audio/s2.1-pro-free-20260729:free,fish-audio,1623527,indirect
+2026-12-09,Fish Audio,fish-audio,fish-audio/s3-pro-20261202:free,fish-audio,2682708,indirect
+2026-12-09,Fish Audio,fish-audio,fish-audio/transcribe-1-20260729,fish-audio,0,indirect
+2026-12-09,Fish Audio,fish-audio,fish-audio/transcribe-1-pro-20260924,fish-audio,0,indirect
+2026-12-09,Fish Audio,fish-audio,fish-audio/transcribe-2-pro-20261202:free,fish-audio,0,indirect
+2026-12-09,Friendli,friendli,google/gemma-4-31b-it-20260402,google,9858418626,indirect
+2026-12-09,Friendli,friendli,z-ai/glm-5.2-20260616,z-ai,1903234432,indirect
+2026-12-09,Friendli,friendli,z-ai/glm-5.3-20260816,z-ai,2019611485,indirect
+2026-12-09,Friendli,friendli,z-ai/glm-5.3-flash-20260826,z-ai,9345457510,indirect
+2026-12-09,Friendli,friendli,z-ai/glm-5.4-20261202,z-ai,45693320317,indirect
+2026-12-09,Google AI Studio,google-ai-studio,Others,,42782201853,unknown
+2026-12-09,Google AI Studio,google-ai-studio,google/gemini-2.5-flash-lite,google,40705868292,direct
+2026-12-09,Google AI Studio,google-ai-studio,google/gemini-3-flash-preview-20251217,google,38280097432,direct
+2026-12-09,Google AI Studio,google-ai-studio,google/gemini-3.1-flash-lite-20260507,google,26703770611,direct
+2026-12-09,Google AI Studio,google-ai-studio,google/gemini-3.8-flash-20260902,google,118061642546,direct
+2026-12-09,Google AI Studio,google-ai-studio,google/gemini-4-argon-20261013,google,26281394016,direct
+2026-12-09,Google AI Studio,google-ai-studio,google/gemini-4-carbon-20261110,google,25778131824,direct
+2026-12-09,Google AI Studio,google-ai-studio,google/gemini-4-hydrogen-20261112,google,70220457163,direct
+2026-12-09,Google AI Studio,google-ai-studio,google/gemini-4-neon-20261118,google,112166673957,direct
+2026-12-09,Google AI Studio,google-ai-studio,google/gemini-decision-1-20261111,google,66970242599,direct
+2026-12-09,Google Vertex,google-vertex,Others,,496672163466,unknown
+2026-12-09,Google Vertex,google-vertex,anthropic/claude-fable-5.2-20261109,anthropic,111816801893,indirect
+2026-12-09,Google Vertex,google-vertex,anthropic/claude-haiku-5.5-20261007,anthropic,107173422461,indirect
+2026-12-09,Google Vertex,google-vertex,anthropic/claude-opus-5.5-20260921,anthropic,379298108881,indirect
+2026-12-09,Google Vertex,google-vertex,anthropic/claude-sonnet-5.5-20260928,anthropic,93037175142,indirect
+2026-12-09,Google Vertex,google-vertex,google/gemini-3.8-flash-20260902,google,138247771655,direct
+2026-12-09,Google Vertex,google-vertex,google/gemini-4-carbon-20261110,google,170696571178,direct
+2026-12-09,Google Vertex,google-vertex,google/gemini-4-neon-20261118,google,531408202598,direct
+2026-12-09,Google Vertex,google-vertex,meta/muse-ember-1.1-20261208:free,meta,889146713027,indirect
+2026-12-09,Google Vertex,google-vertex,meta/muse-ember-20261109,meta,119128754648,indirect
+2026-12-09,Groq,groq,meta-llama/llama-3.1-8b-instruct,meta-llama,3185983648,indirect
+2026-12-09,Groq,groq,meta-llama/llama-3.3-70b-instruct,meta-llama,1776585341,indirect
+2026-12-09,Groq,groq,minimax/minimax-m2.7-20260318,minimax,512958923,indirect
+2026-12-09,Groq,groq,openai/gpt-oss-120b,openai,7523407635,indirect
+2026-12-09,Groq,groq,openai/gpt-oss-20b,openai,4209085692,indirect
+2026-12-09,Groq,groq,openai/gpt-oss-safeguard-20b,openai,1253161327,indirect
+2026-12-09,Groq,groq,openai/whisper-large-v3,openai,0,indirect
+2026-12-09,Groq,groq,openai/whisper-large-v3-turbo,openai,0,indirect
+2026-12-09,HeyGen,heygen,heygen/avatar-iv-20260625,heygen,0,indirect
+2026-12-09,HeyGen,heygen,heygen/heygen-avatar-6-20261117,heygen,0,indirect
+2026-12-09,HeyGen,heygen,heygen/heygen-avatar-6-turbo-20261117,heygen,0,indirect
+2026-12-09,HeyGen,heygen,heygen/heygen-decision-1-20261112,heygen,348406389,indirect
+2026-12-09,HeyGen,heygen,heygen/heygen-decision-1-turbo-20261112,heygen,448239843,indirect
+2026-12-09,HeyGen,heygen,heygen/heygen-video-1-20260930,heygen,0,indirect
+2026-12-09,HeyGen,heygen,heygen/heygen-voice-1-20261009,heygen,165172,indirect
+2026-12-09,HeyGen,heygen,heygen/heygen-voice-1-turbo-20261009,heygen,2511954,indirect
+2026-12-09,HeyGen,heygen,heygen/heygen-voice-1-turbo-20261009:free,heygen,2168402,indirect
+2026-12-09,Inceptron,inceptron,deepseek/deepseek-v4-flash-20260731,deepseek,3773965007,indirect
+2026-12-09,Inceptron,inceptron,deepseek/deepseek-v4.1-flash-20261017,deepseek,31378997492,indirect
+2026-12-09,Inceptron,inceptron,moonshotai/kimi-k2.6-20260420,moonshotai,885562455,indirect
+2026-12-09,Inceptron,inceptron,moonshotai/kimi-k2.7-code-20260612,moonshotai,3077919977,indirect
+2026-12-09,Inceptron,inceptron,z-ai/glm-5.3-20260816,z-ai,13901108048,indirect
+2026-12-09,Inceptron,inceptron,z-ai/glm-5.3-flash-20260826,z-ai,15463807001,indirect
+2026-12-09,Inferact vLLM,inferact-vllm,minimax/minimax-m3.1-flash-20261019,minimax,33484086525,indirect
+2026-12-09,Inferact vLLM,inferact-vllm,z-ai/glm-5.4-20261202,z-ai,128346711180,indirect
+2026-12-09,inference.net,inference-net,Others,,16521238,unknown
+2026-12-09,inference.net,inference-net,amazon/ergo-1.0-20261201,amazon,48394298164,indirect
+2026-12-09,inference.net,inference-net,deepseek/deepseek-v4.1-flash-20260910,deepseek,95000180005,indirect
+2026-12-09,inference.net,inference-net,deepseek/deepseek-v4.1-flash-20261017,deepseek,369851570470,indirect
+2026-12-09,inference.net,inference-net,inference-net/schematron-v2-small-20260902,inference-net,20202408,indirect
+2026-12-09,inference.net,inference-net,minimax/minimax-m3.1-flash-20261019,minimax,490709379,indirect
+2026-12-09,inference.net,inference-net,moonshotai/kimi-k3-20260715,moonshotai,7958700867,indirect
+2026-12-09,inference.net,inference-net,moonshotai/kimi-k3.1-pro-20261023,moonshotai,246006404130,indirect
+2026-12-09,inference.net,inference-net,z-ai/glm-5.3-20260816,z-ai,37628409157,indirect
+2026-12-09,inference.net,inference-net,z-ai/glm-5.3-flash-20260826,z-ai,61474571142,indirect
+2026-12-09,io.net,io-net,amazon/ergo-1.0-20261201,amazon,19183796296,indirect
+2026-12-09,io.net,io-net,google/gemma-4-26b-a4b-it-20260403,google,2043034195,indirect
+2026-12-09,io.net,io-net,mistralai/mistral-nemo,mistralai,1277716686,indirect
+2026-12-09,io.net,io-net,nvidia/nemotron-3.5-super-vl-20261015,nvidia,4142125,indirect
+2026-12-09,io.net,io-net,qwen/qwen4-35b-a3b-20261203,qwen,3132334294,indirect
+2026-12-09,io.net,io-net,thinkingmachines/inkling-2-mini-20261120,thinkingmachines,10947734036,indirect
+2026-12-09,Ionstream,ionstream,deepseek/deepseek-v4.1-flash-20260910,deepseek,65863146374,indirect
+2026-12-09,Ionstream,ionstream,deepseek/deepseek-v4.1-flash-20261017,deepseek,116151344307,indirect
+2026-12-09,Ionstream,ionstream,qwen/qwen3.8-27b-20260814,qwen,472820275,indirect
+2026-12-09,Krea,krea,krea/k3-edit-20260914,krea,4522081,indirect
+2026-12-09,Krea,krea,krea/krea-2-large-20260720,krea,2445219,indirect
+2026-12-09,Krea,krea,krea/krea-2-medium-20260720,krea,1742341,indirect
+2026-12-09,Krea,krea,krea/krea-2-medium-turbo-20260720,krea,4684978,indirect
+2026-12-09,KT,kt,google/gemma-4-31b-it-20260402,google,11891714080,indirect
+2026-12-09,KT,kt,kt/midm-k-3.0-pro,kt,49799185,indirect
+2026-12-09,KT,kt,moonshotai/kimi-k3-20260715,moonshotai,640585240,indirect
+2026-12-09,KT,kt,motif-technologies/motif-3,motif-technologies,146666481,indirect
+2026-12-09,KT,kt,nvidia/nemotron-3-ultra-550b-a55b-20260604,nvidia,570299503,indirect
+2026-12-09,KT,kt,upstage/solar-pro4-20260810,upstage,357461940,indirect
+2026-12-09,KT,kt,z-ai/glm-5.3-flash-20260826,z-ai,9923408982,indirect
+2026-12-09,Liquid,liquid,liquid/d1-ultra-20261015,liquid,104036650622,direct
+2026-12-09,Liquid,liquid,liquid/d1.2-20261116,liquid,11854714964,direct
+2026-12-09,Liquid,liquid,liquid/d1.2-ultra-20261116,liquid,4704816819,direct
+2026-12-09,Liquid,liquid,liquid/d1.3-ultra-20261130,liquid,5334016743,direct
+2026-12-09,Liquid,liquid,liquid/lfm-2.5-24b-a2b-20261012,liquid,42279097,direct
+2026-12-09,Liquid,liquid,liquid/lfm-3-1.7b-20261106,liquid,166088975,direct
+2026-12-09,Liquid,liquid,liquid/lfm-3-1.7b-20261106:free,liquid,8010036152,direct
+2026-12-09,Makora,makora,Others,,1426731617,unknown
+2026-12-09,Makora,makora,deepseek/deepseek-v4.1-flash-20260910,deepseek,9856672457,indirect
+2026-12-09,Makora,makora,deepseek/deepseek-v4.1-flash-20261017,deepseek,25661971082,indirect
+2026-12-09,Makora,makora,google/gemma-4-26b-a4b-it-20260403,google,12608926645,indirect
+2026-12-09,Makora,makora,google/gemma-4-31b-it-20260402,google,6088689606,indirect
+2026-12-09,Makora,makora,moonshotai/kimi-k3.1-pro-20261023,moonshotai,2354569172,indirect
+2026-12-09,Makora,makora,qwen/qwen4-35b-a3b-20261203,qwen,59681919624,indirect
+2026-12-09,Makora,makora,xiaomi/mimo-v2.6-flash-20260921,xiaomi,20471810314,indirect
+2026-12-09,Makora,makora,z-ai/glm-5.3-20260816,z-ai,3304834785,indirect
+2026-12-09,Makora,makora,z-ai/glm-5.3-flash-20260826,z-ai,61528489031,indirect
+2026-12-09,Meta,meta,Others,,0,unknown
+2026-12-09,Meta,meta,meta/muse-ember-1.1-20261208:free,meta,662528841171,direct
+2026-12-09,Meta,meta,meta/muse-ember-20261109,meta,224537535164,direct
+2026-12-09,Meta,meta,meta/muse-image-1.0-eval-20260824,meta,194513059,direct
+2026-12-09,Meta,meta,meta/muse-spark-1.1-20260709,meta,317652791,direct
+2026-12-09,Meta,meta,meta/muse-spark-1.2-20260805,meta,416676491,direct
+2026-12-09,Meta,meta,meta/muse-spark-1.2-contributor-20260805,meta,3841017227,direct
+2026-12-09,Meta,meta,meta/muse-spark-1.3-20260902,meta,3327807698,direct
+2026-12-09,Meta,meta,meta/muse-spark-1.3-contributor-20260902,meta,454239261740,direct
+2026-12-09,Meta,meta,meta/muse-wonder-20261012,meta,1968587208,direct
+2026-12-09,MiniMax,minimax,Others,,0,unknown
+2026-12-09,MiniMax,minimax,minimax/hailuo-03-20260730,minimax,0,direct
+2026-12-09,MiniMax,minimax,minimax/hailuo-2.3-20260420,minimax,0,direct
+2026-12-09,MiniMax,minimax,minimax/minimax-h3-image-20261110,minimax,53420214,direct
+2026-12-09,MiniMax,minimax,minimax/minimax-h3-image-highspeed-20261110,minimax,4406166,direct
+2026-12-09,MiniMax,minimax,minimax/minimax-m3-20260531,minimax,71040429812,direct
+2026-12-09,MiniMax,minimax,minimax/minimax-m3.1-flash-20261019,minimax,553919367345,direct
+2026-12-09,MiniMax,minimax,minimax/minimax-m4-20261203,minimax,95741367669,direct
+2026-12-09,MiniMax,minimax,minimax/speech-2.8-hd-20260716,minimax,154881,direct
+2026-12-09,MiniMax,minimax,minimax/speech-2.8-turbo-20260716,minimax,99233,direct
+2026-12-09,Mistral,mistral,Others,,1250748919,unknown
+2026-12-09,Mistral,mistral,deepseek/deepseek-v4.1-flash-20261017,deepseek,20724664215,indirect
+2026-12-09,Mistral,mistral,mistralai/ministral-3b-2512,mistralai,1082541471,direct
+2026-12-09,Mistral,mistral,mistralai/ministral-8b-2512,mistralai,713017641,direct
+2026-12-09,Mistral,mistral,mistralai/mistral-large-2512,mistralai,475492190,direct
+2026-12-09,Mistral,mistral,mistralai/mistral-large-4-0-20261006,mistralai,26763031646,direct
+2026-12-09,Mistral,mistral,mistralai/mistral-medium-3.5-20260430,mistralai,484737035,direct
+2026-12-09,Mistral,mistral,mistralai/mistral-small-2603,mistralai,3061574292,direct
+2026-12-09,Mistral,mistral,z-ai/glm-5.3-20260816,z-ai,6017399187,indirect
+2026-12-09,Mistral,mistral,z-ai/glm-5.3-flash-20260826,z-ai,23004627303,indirect
+2026-12-09,Modal,modal,Others,,1876948471,unknown
+2026-12-09,Modal,modal,deepseek/deepseek-v4.1-flash-20261017,deepseek,73722515282,indirect
+2026-12-09,Modal,modal,google/gemma-4-31b-it-20260402,google,1077519195,indirect
+2026-12-09,Modal,modal,meta/muse-spark-open-20261015,meta,2345431883,indirect
+2026-12-09,Modal,modal,moonshotai/kimi-k3-20260715,moonshotai,2332798971,indirect
+2026-12-09,Modal,modal,moonshotai/kimi-k3.1-pro-20261023,moonshotai,86696846216,indirect
+2026-12-09,Modal,modal,qwen/qwen3.8-27b-20260814,qwen,2739734526,indirect
+2026-12-09,Modal,modal,z-ai/glm-5.3-20260816,z-ai,8658142242,indirect
+2026-12-09,Modal,modal,z-ai/glm-5.3-flash-20260826,z-ai,129022744390,indirect
+2026-12-09,Modal,modal,z-ai/glm-5.4-20261202,z-ai,203950452645,indirect
+2026-12-09,ModelRun [by Modular],modelrun,deepseek/deepseek-v4.1-flash-20261017,deepseek,60559515233,indirect
+2026-12-09,ModelRun [by Modular],modelrun,google/gemma-4-31b-it-20260402,google,14384983265,indirect
+2026-12-09,ModelRun [by Modular],modelrun,meta/muse-glimmer-30b-20260810,meta,643477246,indirect
+2026-12-09,ModelRun [by Modular],modelrun,minimax/minimax-m3.1-flash-20261019,minimax,4575521036,indirect
+2026-12-09,ModelRun [by Modular],modelrun,nvidia/nemotron-3.5-lightning-20260807,nvidia,1831954350,indirect
+2026-12-09,ModelRun [by Modular],modelrun,qwen/qwen3.8-27b-20260814,qwen,9330837701,indirect
+2026-12-09,ModelRun [by Modular],modelrun,z-ai/glm-5.3-20260816,z-ai,14812217517,indirect
+2026-12-09,ModelRun [by Modular],modelrun,z-ai/glm-5.3-flash-20260826,z-ai,1410521547,indirect
+2026-12-09,Moonshot AI,moonshotai,moonshotai/kimi-k2.6-20260420,moonshotai,1237923309,direct
+2026-12-09,Moonshot AI,moonshotai,moonshotai/kimi-k2.7-code-20260612,moonshotai,579849403,direct
+2026-12-09,Moonshot AI,moonshotai,moonshotai/kimi-k3-20260715,moonshotai,3473122401,direct
+2026-12-09,Moonshot AI,moonshotai,moonshotai/kimi-k3.1-pro-20261023,moonshotai,81110924159,direct
+2026-12-09,Morph,morph,Others,,16578,unknown
+2026-12-09,Morph,morph,amazon/ergo-1.0-20261201,amazon,13759626098,indirect
+2026-12-09,Morph,morph,deepseek/deepseek-v4.1-flash-20261017,deepseek,573841137505,indirect
+2026-12-09,Morph,morph,deepseek/deepseek-v4.1-flash-20261017:batch,deepseek,10813298984,indirect
+2026-12-09,Morph,morph,moonshotai/kimi-k3.1-pro-20261023,moonshotai,15375623858,indirect
+2026-12-09,Morph,morph,moonshotai/kimi-k3.1-pro-20261023:batch,moonshotai,40651816,indirect
+2026-12-09,Morph,morph,morph/morph-v3-fast,morph,7747885,direct
+2026-12-09,Morph,morph,morph/morph-v3-large,morph,4212377,direct
+2026-12-09,Morph,morph,morph/reflex-20261103,morph,195102889,direct
+2026-12-09,Morph,morph,qwen/qwen4-35b-a3b-20261203,qwen,31054035012,indirect
+2026-12-09,NEAR AI,near-ai,deepseek/deepseek-v4.1-flash-20261017,deepseek,20445827,indirect
+2026-12-09,NEAR AI,near-ai,deepseek/deepseek-v4.1-flash-20261017:tee,deepseek,6041889721,indirect
+2026-12-09,NEAR AI,near-ai,openai/gpt-oss-120b,openai,8968006456,indirect
+2026-12-09,NEAR AI,near-ai,qwen/qwen3.8-27b-20260814,qwen,5512370229,indirect
+2026-12-09,NEAR AI,near-ai,z-ai/glm-5.3-flash-20260826,z-ai,6188689441,indirect
+2026-12-09,NEAR AI,near-ai,z-ai/glm-5.3-flash-20260826:tee,z-ai,584505971,indirect
+2026-12-09,Nebius Token Factory,nebius,Others,,5886230544,unknown
+2026-12-09,Nebius Token Factory,nebius,deepseek/deepseek-v4-pro-20260813,deepseek,2821331403,indirect
+2026-12-09,Nebius Token Factory,nebius,deepseek/deepseek-v4.1-flash-20261017,deepseek,239854211234,indirect
+2026-12-09,Nebius Token Factory,nebius,moonshotai/kimi-k3-20260715,moonshotai,2126204102,indirect
+2026-12-09,Nebius Token Factory,nebius,moonshotai/kimi-k3.1-pro-20261023,moonshotai,86487258997,indirect
+2026-12-09,Nebius Token Factory,nebius,qwen/qwen3-30b-a3b-instruct-2507,qwen,1699687636,indirect
+2026-12-09,Nebius Token Factory,nebius,qwen/qwen3-embedding-8b,qwen,8332552053,indirect
+2026-12-09,Nebius Token Factory,nebius,qwen/qwen3.8-27b-20260814,qwen,15941776121,indirect
+2026-12-09,Nebius Token Factory,nebius,reflection/beam-1.0-501b-a23b-20261016,reflection,2900930856,indirect
+2026-12-09,Nebius Token Factory,nebius,z-ai/glm-5.2-20260616,z-ai,1919974382,indirect
+2026-12-09,Nex AGI,nex-agi,moonshotai/kimi-k3.1-pro-20261023,moonshotai,1251404632,indirect
+2026-12-09,Nextbit,nextbit,google/gemma-2-27b-it,google,8197465,indirect
+2026-12-09,Nextbit,nextbit,google/gemma-3-12b-it,google,138957754,indirect
+2026-12-09,Nextbit,nextbit,google/gemma-3-27b-it,google,66277835,indirect
+2026-12-09,Nextbit,nextbit,google/gemma-4-26b-a4b-it-20260403,google,23893344430,indirect
+2026-12-09,Nextbit,nextbit,google/gemma-4-31b-it-20260402,google,7521536324,indirect
+2026-12-09,Nextbit,nextbit,mistralai/mistral-nemo,mistralai,1887413153,indirect
+2026-12-09,Nextbit,nextbit,qwen/qwen3-14b-04-28,qwen,92850308,indirect
+2026-12-09,Nextbit,nextbit,thinkingmachines/inkling-2-mini-20261120,thinkingmachines,4869506877,indirect
+2026-12-09,NVIDIA,nvidia,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428:free,nvidia,20593925670,direct
+2026-12-09,NVIDIA,nvidia,nvidia/nemotron-3-ultra-550b-a55b-20260604:free,nvidia,516997815857,direct
+2026-12-09,NVIDIA,nvidia,nvidia/nemotron-3.5-embed-1b-20261021:free,nvidia,84121336,direct
+2026-12-09,NVIDIA,nvidia,nvidia/nemotron-3.5-embed-8b-20261021:free,nvidia,65533778,direct
+2026-12-09,NVIDIA,nvidia,nvidia/nemotron-3.5-lightning-20260807:free,nvidia,53970965791,direct
+2026-12-09,NVIDIA,nvidia,nvidia/nemotron-3.5-rerank-8b-20261021:free,nvidia,349357006,direct
+2026-12-09,NVIDIA,nvidia,nvidia/nemotron-3.5-super-vl-20261015:free,nvidia,360465759037,direct
+2026-12-09,Open Inference,open-inference,google/gemma-4-31b-it-20260402,google,1027173252,indirect
+2026-12-09,OpenAI,openai,Others,,198728613584,unknown
+2026-12-09,OpenAI,openai,openai/gpt-5.6-luna-20260709,openai,133844955423,direct
+2026-12-09,OpenAI,openai,openai/gpt-6-luna-20260922,openai,1054787401931,direct
+2026-12-09,OpenAI,openai,openai/gpt-6-luna-decisions-20261006,openai,43428985201,direct
+2026-12-09,OpenAI,openai,openai/gpt-6-luna-pro-20260922,openai,71066392807,direct
+2026-12-09,OpenAI,openai,openai/gpt-6-sol-20260922,openai,27055909364,direct
+2026-12-09,OpenAI,openai,openai/gpt-6.1-sol-20260929,openai,226009325877,direct
+2026-12-09,OpenAI,openai,openai/gpt-6.1-terra-20261026,openai,117231953521,direct
+2026-12-09,OpenAI,openai,openai/gpt-6.2-astra-20261117,openai,55420367850,direct
+2026-12-09,OpenAI,openai,openai/gpt-6.2-sol-20261117,openai,452736007986,direct
+2026-12-09,Parallel,parallel,parallel/decisions-fast-20261106,parallel,47539659,indirect
+2026-12-09,Parasail,parasail,Others,,29221301540,unknown
+2026-12-09,Parasail,parasail,deepseek/deepseek-v4-flash-20260423,deepseek,6360355342,indirect
+2026-12-09,Parasail,parasail,deepseek/deepseek-v4.1-flash-20260910,deepseek,119577417549,indirect
+2026-12-09,Parasail,parasail,deepseek/deepseek-v4.1-flash-20261017,deepseek,93246119714,indirect
+2026-12-09,Parasail,parasail,minimax/minimax-m3-20260531,minimax,2923201043,indirect
+2026-12-09,Parasail,parasail,minimax/minimax-m3.1-flash-20261019,minimax,3998302120,indirect
+2026-12-09,Parasail,parasail,moonshotai/kimi-k3.1-pro-20261023,moonshotai,137666275874,indirect
+2026-12-09,Parasail,parasail,qwen/qwen3-coder-next-2025-02-03,qwen,5464362382,indirect
+2026-12-09,Parasail,parasail,z-ai/glm-5.3-20260816,z-ai,6315938433,indirect
+2026-12-09,Parasail,parasail,z-ai/glm-5.3-flash-20260826,z-ai,36389561375,indirect
+2026-12-09,Pareto Inference,pareto-inference,amazon/ergo-1.0-20261201,amazon,115883540579,indirect
+2026-12-09,Pareto Inference,pareto-inference,deepseek/deepseek-v4.1-flash-20261017,deepseek,119229095484,indirect
+2026-12-09,Pareto Inference,pareto-inference,moonshotai/kimi-k3.1-pro-20261023,moonshotai,11542659933,indirect
+2026-12-09,Pareto Inference,pareto-inference,z-ai/glm-5.3-flash-20260826,z-ai,72907561487,indirect
+2026-12-09,Particle AI,particle-ai,deepseek/deepseek-v4.1-flash-20261017,deepseek,358096800418,indirect
+2026-12-09,Particle AI,particle-ai,moonshotai/kimi-k3.1-pro-20261023,moonshotai,72940234229,indirect
+2026-12-09,Particle AI,particle-ai,particle-ai/particle-1-20261027,particle-ai,11838360990,indirect
+2026-12-09,Particle AI,particle-ai,particle-ai/particle-1-20261027:free,particle-ai,9079227532,indirect
+2026-12-09,Particle AI,particle-ai,z-ai/glm-5.3-flash-20260826,z-ai,189868146376,indirect
+2026-12-09,Pearl Research,pearl-research,deepseek/deepseek-v4-pro-20260813,deepseek,1352317278,indirect
+2026-12-09,Pearl Research,pearl-research,deepseek/deepseek-v4.1-flash-20261017,deepseek,515816250148,indirect
+2026-12-09,Pearl Research,pearl-research,qwen/qwen3.8-27b-20260814,qwen,1646575206,indirect
+2026-12-09,Pearl Research,pearl-research,tencent/hy4-flash-20261116,tencent,21569427216,indirect
+2026-12-09,Pearl Research,pearl-research,z-ai/glm-5.3-20260816,z-ai,15865479986,indirect
+2026-12-09,Perceptron,perceptron,perceptron/perceptron-mk1-20260512,perceptron,10693122,indirect
+2026-12-09,Perceptron,perceptron,perceptron/perceptron-mk1.5-20260925,perceptron,17365967,indirect
+2026-12-09,Perplexity,perplexity,Others,,189986791,unknown
+2026-12-09,Perplexity,perplexity,perplexity/pplx-decider-flash-v1.2-20261016,perplexity,2623077821,direct
+2026-12-09,Perplexity,perplexity,perplexity/pplx-decider-flash-v1.3-20261112:free,perplexity,2292000938,direct
+2026-12-09,Perplexity,perplexity,perplexity/pplx-decider-v1.2-20261016,perplexity,77558903000,direct
+2026-12-09,Perplexity,perplexity,perplexity/pplx-decider-v1.3-20261112:free,perplexity,247533736095,direct
+2026-12-09,Perplexity,perplexity,perplexity/pplx-embed-v1-0.6B,perplexity,1604270354,direct
+2026-12-09,Perplexity,perplexity,perplexity/pplx-embed-v1-4B,perplexity,495726936,direct
+2026-12-09,Perplexity,perplexity,perplexity/pplx-embed-v2-context-0.6b-20261120,perplexity,188483049,direct
+2026-12-09,Perplexity,perplexity,perplexity/pplx-embed-v2-context-9b-20261120,perplexity,124204071,direct
+2026-12-09,Perplexity,perplexity,perplexity/sonar,perplexity,387360438,direct
+2026-12-09,PrimaLabs,primalabs,amazon/ergo-1.0-20261201,amazon,22887750363,indirect
+2026-12-09,PrimaLabs,primalabs,deepseek/deepseek-v4.1-flash-20261017,deepseek,1208568611,indirect
+2026-12-09,PrimaLabs,primalabs,moonshotai/kimi-k3.1-pro-20261023,moonshotai,1583531099,indirect
+2026-12-09,PrimaLabs,primalabs,nvidia/nemotron-3.5-super-vl-20261015,nvidia,1242464651,indirect
+2026-12-09,PrimaLabs,primalabs,xiaomi/mimo-v2.6-pro-20260921,xiaomi,5859873918,indirect
+2026-12-09,Prime Intellect,primeintellect,Others,,12744749254,unknown
+2026-12-09,Prime Intellect,primeintellect,deepseek/deepseek-v4.1-flash-20261017,deepseek,29905685240,indirect
+2026-12-09,Prime Intellect,primeintellect,google/gemma-4-26b-a4b-it-20260403,google,4174213618,indirect
+2026-12-09,Prime Intellect,primeintellect,qwen/qwen3-embedding-8b,qwen,7947945568,indirect
+2026-12-09,Prime Intellect,primeintellect,qwen/qwen3.5-9b-20260310,qwen,10785522485,indirect
+2026-12-09,Prime Intellect,primeintellect,qwen/qwen3.6-35b-a3b-20260415,qwen,87318982531,indirect
+2026-12-09,Prime Intellect,primeintellect,qwen/qwen4-35b-a3b-20261203,qwen,162353468166,indirect
+2026-12-09,Prime Intellect,primeintellect,thinkingmachines/inkling-2-mini-20261120,thinkingmachines,25481977707,indirect
+2026-12-09,Prime Intellect,primeintellect,thinkingmachines/inkling-2-small-20261107,thinkingmachines,58190442239,indirect
+2026-12-09,Prime Intellect,primeintellect,z-ai/glm-5.4-20261202,z-ai,49027676271,indirect
+2026-12-09,Recraft,recraft,Others,,3205093,unknown
+2026-12-09,Recraft,recraft,recraft/recraft-v2-20261203,recraft,1112689,indirect
+2026-12-09,Recraft,recraft,recraft/recraft-v3-20260413,recraft,2448014,indirect
+2026-12-09,Recraft,recraft,recraft/recraft-v4-20260413,recraft,1217667,indirect
+2026-12-09,Recraft,recraft,recraft/recraft-v4-styles-20260826,recraft,1229639,indirect
+2026-12-09,Recraft,recraft,recraft/recraft-v4.1-20260514,recraft,118347115,indirect
+2026-12-09,Recraft,recraft,recraft/recraft-v4.1-flash-20260923,recraft,51000836,indirect
+2026-12-09,Recraft,recraft,recraft/recraft-v4.1-flash-v2-20261113,recraft,389350845,indirect
+2026-12-09,Recraft,recraft,recraft/recraft-v4.1-pro-20260514,recraft,1433014,indirect
+2026-12-09,Recraft,recraft,recraft/recraft-v4.1-vector-20260514,recraft,3320857,indirect
+2026-12-09,Recursive,recursive,recursive/flint-v1.1-20261202:free,recursive,32960830690,indirect
+2026-12-09,Reka AI,reka,Others,,2678620,unknown
+2026-12-09,Reka AI,reka,amazon/ergo-1.0-20261201,amazon,34868071138,indirect
+2026-12-09,Reka AI,reka,deepseek/deepseek-v4.1-flash-20260910,deepseek,11295516684,indirect
+2026-12-09,Reka AI,reka,deepseek/deepseek-v4.1-flash-20261017,deepseek,33268126721,indirect
+2026-12-09,Reka AI,reka,moonshotai/kimi-k3.1-pro-20261023,moonshotai,6310166553,indirect
+2026-12-09,Reka AI,reka,qwen/qwen3.6-27b-20260422,qwen,730527633,indirect
+2026-12-09,Reka AI,reka,qwen/qwen3.8-27b-20260814,qwen,10518167585,indirect
+2026-12-09,Reka AI,reka,rekaai/reka-flash-3,rekaai,9021013,direct
+2026-12-09,Reka AI,reka,z-ai/glm-5.3-20260816,z-ai,2410902712,indirect
+2026-12-09,Reka AI,reka,z-ai/glm-5.3-flash-20260826,z-ai,4877947968,indirect
+2026-12-09,Relace,relace,Others,,21469410496,unknown
+2026-12-09,Relace,relace,amazon/ergo-1.0-20261201,amazon,84355352046,indirect
+2026-12-09,Relace,relace,deepseek/deepseek-v4-flash-20260423,deepseek,58326745112,indirect
+2026-12-09,Relace,relace,deepseek/deepseek-v4-flash-20260731,deepseek,23078146403,indirect
+2026-12-09,Relace,relace,deepseek/deepseek-v4-pro-20260423,deepseek,48757245645,indirect
+2026-12-09,Relace,relace,deepseek/deepseek-v4-pro-20260813,deepseek,23760334789,indirect
+2026-12-09,Relace,relace,deepseek/deepseek-v4.1-flash-20260910,deepseek,275766492672,indirect
+2026-12-09,Relace,relace,deepseek/deepseek-v4.1-flash-20261017,deepseek,933336124402,indirect
+2026-12-09,Relace,relace,moonshotai/kimi-k3.1-pro-20261023,moonshotai,183523821518,indirect
+2026-12-09,Relace,relace,z-ai/glm-5.3-flash-20260826,z-ai,54894003188,indirect
+2026-12-09,Respan,respan,respan/span-01-20260925,respan,7799606,indirect
+2026-12-09,Respan,respan,respan/span-01-lite-20260925,respan,2819536793,indirect
+2026-12-09,Respan,respan,respan/span-01-lite-20260925:free,respan,20731864,indirect
+2026-12-09,Respan,respan,respan/span-02-20261015,respan,3463090673,indirect
+2026-12-09,River,river,deepseek/deepseek-v4.1-flash-20260910,deepseek,231543189544,indirect
+2026-12-09,River,river,deepseek/deepseek-v4.1-flash-20261017,deepseek,187735486740,indirect
+2026-12-09,River,river,moonshotai/kimi-k3-20260715,moonshotai,45361148,indirect
+2026-12-09,River,river,moonshotai/kimi-k3.1-pro-20261023,moonshotai,24309746592,indirect
+2026-12-09,River,river,nvidia/nemotron-3.5-super-vl-20261015,nvidia,480970167,indirect
+2026-12-09,River,river,qwen/qwen3.8-27b-20260814,qwen,2833589513,indirect
+2026-12-09,River,river,z-ai/glm-5.3-flash-20260826,z-ai,143237238181,indirect
+2026-12-09,Runway,runway,runway/aleph-2-20260729,runway,0,indirect
+2026-12-09,Runway,runway,runway/gen-4.5-20260729,runway,0,indirect
+2026-12-09,Sail Research,sail-research,Others,,5484,unknown
+2026-12-09,Sail Research,sail-research,deepseek/deepseek-v4-flash-20260731,deepseek,2542083091,indirect
+2026-12-09,Sail Research,sail-research,deepseek/deepseek-v4.1-flash-20260910:batch,deepseek,1570813432,indirect
+2026-12-09,Sail Research,sail-research,deepseek/deepseek-v4.1-flash-20261017,deepseek,988298502119,indirect
+2026-12-09,Sail Research,sail-research,deepseek/deepseek-v4.1-flash-20261017:batch,deepseek,602949478,indirect
+2026-12-09,Sail Research,sail-research,moonshotai/kimi-k3-20260715,moonshotai,344401690,indirect
+2026-12-09,Sail Research,sail-research,moonshotai/kimi-k3.1-pro-20261023,moonshotai,5217565760,indirect
+2026-12-09,Sail Research,sail-research,z-ai/glm-5.3-20260816,z-ai,2415101786,indirect
+2026-12-09,Sail Research,sail-research,z-ai/glm-5.3-flash-20260826,z-ai,1984347067,indirect
+2026-12-09,Sail Research,sail-research,z-ai/glm-5.3-flash-20260826:batch,z-ai,2669131351,indirect
+2026-12-09,Sakana,sakana,sakana/fugu-max-20260911,sakana,103367789,indirect
+2026-12-09,Sakana,sakana,sakana/fugu-ultra-20260615,sakana,17542408,indirect
+2026-12-09,Sakana,sakana,sakana/fugu-ultra-v2-20260911,sakana,6303934,indirect
+2026-12-09,Sakana,sakana,sakana/namazu-20260811,sakana,1911988,indirect
+2026-12-09,SambaNova,sambanova,google/gemma-4-31b-it-20260402,google,63663503,indirect
+2026-12-09,SambaNova,sambanova,minimax/minimax-m3.1-flash-20261019,minimax,214561414,indirect
+2026-12-09,SambaNova,sambanova,openai/gpt-oss-120b,openai,177905043,indirect
+2026-12-09,SambaNova,sambanova,z-ai/glm-5.3-20260816,z-ai,18217738,indirect
+2026-12-09,ScaleDown,scaledown,scaledown/classify-1-20260928,scaledown,166208283,indirect
+2026-12-09,ScaleDown,scaledown,scaledown/extract-20260928,scaledown,106318576,indirect
+2026-12-09,ScaleDown,scaledown,scaledown/summarize-20260928,scaledown,1019104278,indirect
+2026-12-09,ScaleDown,scaledown,scaledown/toolcall-20261201:free,scaledown,49174999513,indirect
+2026-12-09,Seed,seed,Others,,303226,unknown
+2026-12-09,Seed,seed,bytedance-seed/seed-2-1-turbo-20260810,bytedance-seed,117482646,direct
+2026-12-09,Seed,seed,bytedance-seed/seed-2.0-lite-20260309,bytedance-seed,456421557,direct
+2026-12-09,Seed,seed,bytedance-seed/seed-2.0-mini-20260224,bytedance-seed,519487591,direct
+2026-12-09,Seed,seed,bytedance-seed/seed-tts-3-0-20261125,bytedance-seed,1063145,direct
+2026-12-09,Seed,seed,bytedance-seed/seedream-4.5-20251203,bytedance-seed,174277763,direct
+2026-12-09,Seed,seed,bytedance-seed/seedream-5-0-flash-20261001,bytedance-seed,427298027,direct
+2026-12-09,Seed,seed,bytedance-seed/seedream-5-0-lite-20260812,bytedance-seed,103419882,direct
+2026-12-09,Seed,seed,bytedance-seed/seedream-5-0-pro-20260812,bytedance-seed,72167378,direct
+2026-12-09,Seed,seed,bytedance-seed/seedream-5-5-20261112,bytedance-seed,2022647145,direct
+2026-12-09,SiliconFlow,siliconflow,Others,,7206165408,unknown
+2026-12-09,SiliconFlow,siliconflow,deepseek/deepseek-chat-v3-0324,deepseek,2269451264,indirect
+2026-12-09,SiliconFlow,siliconflow,deepseek/deepseek-v3.2-20251201,deepseek,12464166998,indirect
+2026-12-09,SiliconFlow,siliconflow,deepseek/deepseek-v3.2-exp,deepseek,1477335650,indirect
+2026-12-09,SiliconFlow,siliconflow,deepseek/deepseek-v4-flash-20260731,deepseek,1569165694,indirect
+2026-12-09,SiliconFlow,siliconflow,deepseek/deepseek-v4-pro-20260423,deepseek,1168337620,indirect
+2026-12-09,SiliconFlow,siliconflow,deepseek/deepseek-v4.1-flash-20261017,deepseek,3549321180,indirect
+2026-12-09,SiliconFlow,siliconflow,moonshotai/kimi-k2.5-0127,moonshotai,1322349266,indirect
+2026-12-09,SiliconFlow,siliconflow,z-ai/glm-5.2-20260616,z-ai,1983243720,indirect
+2026-12-09,SiliconFlow,siliconflow,z-ai/glm-5.3-flash-20260826,z-ai,4592922489,indirect
+2026-12-09,Sourceful,sourceful,sourceful/riverflow-v2-fast-20260130,sourceful,569066,indirect
+2026-12-09,Sourceful,sourceful,sourceful/riverflow-v2-pro-20260130,sourceful,490231,indirect
+2026-12-09,Sourceful,sourceful,sourceful/riverflow-v2.5-fast-20260605,sourceful,1197011,indirect
+2026-12-09,Sourceful,sourceful,sourceful/riverflow-v2.5-pro-20260605,sourceful,5692415,indirect
+2026-12-09,Sourceful,sourceful,sourceful/riverflow-v2.6-pro-20261029,sourceful,7798558,indirect
+2026-12-09,Speechify,speechify,speechify/simba-3.5-20261111,speechify,455478,indirect
+2026-12-09,StepFun,stepfun,deepseek/deepseek-v4.1-flash-20261017,deepseek,113808889928,indirect
+2026-12-09,StepFun,stepfun,stepfun/step-3.7-flash-20260528,stepfun,622531781,direct
+2026-12-09,StepFun,stepfun,stepfun/step-5-20261130,stepfun,37260263204,direct
+2026-12-09,StreamLake,streamlake,Others,,95364307,unknown
+2026-12-09,StreamLake,streamlake,deepseek/deepseek-chat-v3,deepseek,1626979610,indirect
+2026-12-09,StreamLake,streamlake,deepseek/deepseek-r1-0528,deepseek,289027966,indirect
+2026-12-09,StreamLake,streamlake,deepseek/deepseek-v4-flash-20260423,deepseek,30899995101,indirect
+2026-12-09,StreamLake,streamlake,deepseek/deepseek-v4-flash-20260731,deepseek,13129484169,indirect
+2026-12-09,StreamLake,streamlake,deepseek/deepseek-v4.1-flash-20261017,deepseek,14452363515,indirect
+2026-12-09,StreamLake,streamlake,qwen/qwen3.5-397b-a17b-20260216,qwen,98299577,indirect
+2026-12-09,StreamLake,streamlake,z-ai/glm-5-20260211,z-ai,1273515589,indirect
+2026-12-09,StreamLake,streamlake,z-ai/glm-5.1-20260406,z-ai,256101534,indirect
+2026-12-09,StreamLake,streamlake,z-ai/glm-5.2-20260616,z-ai,21626122234,indirect
+2026-12-09,Tencent Cloud,tencent,tencent/hy-image-v3.5-preview-20260922,tencent,315366250,direct
+2026-12-09,Tencent Cloud,tencent,tencent/hy-mt2-1.8b-20260521,tencent,3381783,direct
+2026-12-09,Tencent Cloud,tencent,tencent/hy-mt2-30b-a3b-20260521,tencent,28546370,direct
+2026-12-09,Tencent Cloud,tencent,tencent/hy-mt2-7b-20260521,tencent,20215953,direct
+2026-12-09,Tencent Cloud,tencent,tencent/hy-world-2.1-panorama-20261112,tencent,10110218,direct
+2026-12-09,Tencent Cloud,tencent,tencent/hy3-20260706,tencent,2021835957,direct
+2026-12-09,Tencent Cloud,tencent,tencent/hy4-20261104,tencent,187764982013,direct
+2026-12-09,Tencent Cloud,tencent,tencent/hy4-flash-20261116,tencent,1009567488642,direct
+2026-12-09,Tenstorrent,tenstorrent,deepseek/deepseek-v4.1-flash-20261017,deepseek,45170727848,indirect
+2026-12-09,Tenstorrent,tenstorrent,qwen/qwen3-32b-04-28,qwen,81462080,indirect
+2026-12-09,Tenstorrent,tenstorrent,qwen/qwen3.8-27b-20260814,qwen,6294040760,indirect
+2026-12-09,Tenstorrent,tenstorrent,z-ai/glm-5.3-20260816,z-ai,14167017590,indirect
+2026-12-09,Together,together,Others,,20942740594,unknown
+2026-12-09,Together,together,deepseek/deepseek-v4.1-flash-20260910,deepseek,138058056648,indirect
+2026-12-09,Together,together,deepseek/deepseek-v4.1-flash-20261017,deepseek,223246817394,indirect
+2026-12-09,Together,together,minimax/minimax-m3.1-flash-20261019,minimax,7413859576,indirect
+2026-12-09,Together,together,moonshotai/kimi-k3.1-pro-20261023,moonshotai,101944568310,indirect
+2026-12-09,Together,together,tencent/hy4-20261104,tencent,84269283292,indirect
+2026-12-09,Together,together,thinkingmachines/inkling-2-small-20261107,thinkingmachines,138091762170,indirect
+2026-12-09,Together,together,z-ai/glm-5.2-20260616,z-ai,15439816884,indirect
+2026-12-09,Together,together,z-ai/glm-5.3-20260816,z-ai,16888415978,indirect
+2026-12-09,Together,together,z-ai/glm-5.3-flash-20260826,z-ai,317504947632,indirect
+2026-12-09,TypeSafe,typesafe,typesafe/jev-1.13-20260917,typesafe,465181831547,direct
+2026-12-09,TypeSafe,typesafe,typesafe/jev-1.14-20261014,typesafe,484743578506,direct
+2026-12-09,Upstage,upstage,upstage/solar-decide-20260928,upstage,163027802,indirect
+2026-12-09,Upstage,upstage,upstage/solar-decide-flash-20261008,upstage,153673872,indirect
+2026-12-09,Upstage,upstage,upstage/solar-mini-4-5-20261125,upstage,435534244662,indirect
+2026-12-09,Upstage,upstage,upstage/solar-pro-4-contributor-20261125,upstage,476922692,indirect
+2026-12-09,Upstage,upstage,upstage/solar-pro4-20260810,upstage,33509615147,indirect
+2026-12-09,Venice,venice,deepseek/deepseek-v4-flash-20260731,deepseek,8409139898,indirect
+2026-12-09,Venice,venice,deepseek/deepseek-v4.1-flash-20260910,deepseek,2321807633,indirect
+2026-12-09,Venice,venice,deepseek/deepseek-v4.1-flash-20261017,deepseek,32763358086,indirect
+2026-12-09,Venice,venice,minimax/minimax-m3.1-flash-20261019,minimax,9810651933,indirect
+2026-12-09,Venice,venice,qwen/qwen4-35b-a3b-20261203,qwen,6994364337,indirect
+2026-12-09,Venice,venice,venice/uncensored,venice,277212773,indirect
+2026-12-09,Venice,venice,xiaomi/mimo-v2.6-flash-20260921,xiaomi,6722103517,indirect
+2026-12-09,Venice,venice,z-ai/glm-5.2-20260616,z-ai,3339287054,indirect
+2026-12-09,Venice,venice,z-ai/glm-5.3-flash-20260826,z-ai,3845139907,indirect
+2026-12-09,Voyage AI by MongoDB,voyageai,voyageai/rerank-2.5-20260727,voyageai,4212388520,indirect
+2026-12-09,Voyage AI by MongoDB,voyageai,voyageai/rerank-2.5-lite-20260727,voyageai,9272792624,indirect
+2026-12-09,Voyage AI by MongoDB,voyageai,voyageai/rerank-3-20260930,voyageai,1866933609,indirect
+2026-12-09,Voyage AI by MongoDB,voyageai,voyageai/rerank-3-lite-20260930,voyageai,3017143647,indirect
+2026-12-09,Voyage AI by MongoDB,voyageai,voyageai/voyage-4-20260727,voyageai,534053842,indirect
+2026-12-09,Voyage AI by MongoDB,voyageai,voyageai/voyage-4-large-20260727,voyageai,820394019,indirect
+2026-12-09,Voyage AI by MongoDB,voyageai,voyageai/voyage-4-lite-20260727,voyageai,9166872497,indirect
+2026-12-09,Voyage AI by MongoDB,voyageai,voyageai/voyage-code-4-20260812,voyageai,99452134,indirect
+2026-12-09,Voyage AI by MongoDB,voyageai,voyageai/voyage-multimodal-3.5-20260727,voyageai,124782416,indirect
+2026-12-09,Wafer,wafer,Others,,25952727087,unknown
+2026-12-09,Wafer,wafer,deepseek/deepseek-v4-flash-20260731,deepseek,46147748437,indirect
+2026-12-09,Wafer,wafer,deepseek/deepseek-v4.1-flash-20260910,deepseek,86495553244,indirect
+2026-12-09,Wafer,wafer,deepseek/deepseek-v4.1-flash-20261017,deepseek,280690051386,indirect
+2026-12-09,Wafer,wafer,moonshotai/kimi-k3-20260715,moonshotai,25988220044,indirect
+2026-12-09,Wafer,wafer,moonshotai/kimi-k3.1-pro-20261023,moonshotai,240287691947,indirect
+2026-12-09,Wafer,wafer,qwen/qwen3.8-27b-20260814,qwen,24458859242,indirect
+2026-12-09,Wafer,wafer,z-ai/glm-5.2-20260616,z-ai,21887653094,indirect
+2026-12-09,Wafer,wafer,z-ai/glm-5.3-20260816,z-ai,52208303667,indirect
+2026-12-09,Wafer,wafer,z-ai/glm-5.3-flash-20260826,z-ai,78729311983,indirect
+2026-12-09,SpaceXAI,xai,Others,,224660,unknown
+2026-12-09,SpaceXAI,xai,x-ai/grok-4.20-20260309,x-ai,2682845285,direct
+2026-12-09,SpaceXAI,xai,x-ai/grok-4.20-multi-agent-20260309,x-ai,201933174,direct
+2026-12-09,SpaceXAI,xai,x-ai/grok-4.3-20260430,x-ai,4655728059,direct
+2026-12-09,SpaceXAI,xai,x-ai/grok-4.5-20260708,x-ai,9356161260,direct
+2026-12-09,SpaceXAI,xai,x-ai/grok-4.6-20260810,x-ai,3571008641,direct
+2026-12-09,SpaceXAI,xai,x-ai/grok-4.7-20260916,x-ai,34590971552,direct
+2026-12-09,SpaceXAI,xai,x-ai/grok-4.7-20260916:batch,x-ai,34591126,direct
+2026-12-09,SpaceXAI,xai,x-ai/grok-imagine-image-2.0-20260811,x-ai,248225221,direct
+2026-12-09,SpaceXAI,xai,x-ai/grok-voice-tts-1.0,x-ai,1525216,direct
+2026-12-09,Xiaomi,xiaomi,xiaomi/mimo-v2.6-flash-20260921,xiaomi,252566439348,direct
+2026-12-09,Xiaomi,xiaomi,xiaomi/mimo-v2.6-pro-20260921,xiaomi,87127163391,direct
+2026-12-09,Xiaomi,xiaomi,xiaomi/mimo-v2.6-pro-ultraspeed-20260921,xiaomi,1161154532,direct
+2026-12-09,Z.ai,z-ai,Others,,2124609991,unknown
+2026-12-09,Z.ai,z-ai,z-ai/glm-4.6,z-ai,1011804612,direct
+2026-12-09,Z.ai,z-ai,z-ai/glm-4.7-20251222,z-ai,3085444650,direct
+2026-12-09,Z.ai,z-ai,z-ai/glm-5-20260211,z-ai,2399862092,direct
+2026-12-09,Z.ai,z-ai,z-ai/glm-5.1-20260406,z-ai,1674969732,direct
+2026-12-09,Z.ai,z-ai,z-ai/glm-5.2-20260616,z-ai,3083282032,direct
+2026-12-09,Z.ai,z-ai,z-ai/glm-5.3-20260816,z-ai,26342698114,direct
+2026-12-09,Z.ai,z-ai,z-ai/glm-5.3-flash-20260826,z-ai,96959721129,direct
+2026-12-09,Z.ai,z-ai,z-ai/glm-5.3-flashx-20260918,z-ai,7459628553,direct
+2026-12-09,Z.ai,z-ai,z-ai/glm-5.4-20261202,z-ai,54559603898,direct

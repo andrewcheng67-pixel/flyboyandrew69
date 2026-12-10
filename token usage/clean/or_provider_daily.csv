@@ -145,8 +145,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-06,perceptron,Perceptron,6892018,6892018,0
 2026-09-06,fish-audio,Fish Audio,1608959,1608959,0
 2026-09-06,deepgram,Deepgram,877692,877692,0
-2026-09-06,heygen,HeyGen,0,0,0
 2026-09-06,runway,Runway,0,0,0
+2026-09-06,heygen,HeyGen,0,0,0
 2026-09-07,tencent,Tencent Cloud,3803546781534,0,3803546781534
 2026-09-07,openai,OpenAI,3130842298239,0,3130842298239
 2026-09-07,z-ai,Z.ai,926630634363,0,926630634363
@@ -293,8 +293,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-08,sourceful,Sourceful,7980447,7980447,0
 2026-09-08,fish-audio,Fish Audio,2002314,2002314,0
 2026-09-08,deepgram,Deepgram,654522,654522,0
-2026-09-08,runway,Runway,0,0,0
 2026-09-08,heygen,HeyGen,0,0,0
+2026-09-08,runway,Runway,0,0,0
 2026-09-09,tencent,Tencent Cloud,3810953723200,0,3810953723200
 2026-09-09,openai,OpenAI,1892046678720,0,1892046678720
 2026-09-09,xiaomi,Xiaomi,1263549667447,0,1263549667447
@@ -367,8 +367,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-09,sourceful,Sourceful,10634811,10634811,0
 2026-09-09,fish-audio,Fish Audio,1769806,1769806,0
 2026-09-09,deepgram,Deepgram,592519,592519,0
-2026-09-09,runway,Runway,0,0,0
 2026-09-09,heygen,HeyGen,0,0,0
+2026-09-09,runway,Runway,0,0,0
 2026-09-10,openai,OpenAI,3315822936213,0,3315822936213
 2026-09-10,tencent,Tencent Cloud,2864223982832,0,2864223982832
 2026-09-10,xiaomi,Xiaomi,1298177023356,0,1298177023356
@@ -515,8 +515,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-11,sourceful,Sourceful,10031412,10031412,0
 2026-09-11,fish-audio,Fish Audio,2260539,2260539,0
 2026-09-11,deepgram,Deepgram,432236,432236,0
-2026-09-11,heygen,HeyGen,0,0,0
 2026-09-11,runway,Runway,0,0,0
+2026-09-11,heygen,HeyGen,0,0,0
 2026-09-12,openai,OpenAI,4235454086582,0,4235454086582
 2026-09-12,tencent,Tencent Cloud,1960403659149,0,1960403659149
 2026-09-12,xiaomi,Xiaomi,975133818086,0,975133818086
@@ -817,8 +817,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-15,sourceful,Sourceful,8007091,8007091,0
 2026-09-15,fish-audio,Fish Audio,1600353,1600353,0
 2026-09-15,deepgram,Deepgram,597639,597639,0
-2026-09-15,runway,Runway,0,0,0
 2026-09-15,heygen,HeyGen,0,0,0
+2026-09-15,runway,Runway,0,0,0
 2026-09-16,tencent,Tencent Cloud,2329730113166,0,2329730113166
 2026-09-16,openai,OpenAI,1943858336606,0,1943858336606
 2026-09-16,xiaomi,Xiaomi,1143680861304,0,1143680861304
@@ -1049,8 +1049,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-18,krea,Krea,10302131,10302131,0
 2026-09-18,fish-audio,Fish Audio,1693543,1693543,0
 2026-09-18,deepgram,Deepgram,636401,636401,0
-2026-09-18,runway,Runway,0,0,0
 2026-09-18,heygen,HeyGen,0,0,0
+2026-09-18,runway,Runway,0,0,0
 2026-09-19,tencent,Tencent Cloud,1888471556589,0,1888471556589
 2026-09-19,deepseek,DeepSeek,1502125450375,0,1502125450375
 2026-09-19,openai,OpenAI,1463239493285,0,1463239493285
@@ -1357,9 +1357,9 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-22,sourceful,Sourceful,9795322,9795322,0
 2026-09-22,fish-audio,Fish Audio,2564689,2564689,0
 2026-09-22,deepgram,Deepgram,665018,665018,0
-2026-09-22,heygen,HeyGen,0,0,0
 2026-09-22,runway,Runway,0,0,0
 2026-09-22,assemblyai,AssemblyAI,0,0,0
+2026-09-22,heygen,HeyGen,0,0,0
 2026-09-23,openai,OpenAI,2363208424350,0,2363208424350
 2026-09-23,tencent,Tencent Cloud,2054343314228,0,2054343314228
 2026-09-23,together,Together,1450130209329,1450130209329,0
@@ -1515,9 +1515,9 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-24,sourceful,Sourceful,8747141,8747141,0
 2026-09-24,fish-audio,Fish Audio,2272374,2272374,0
 2026-09-24,deepgram,Deepgram,644320,644320,0
-2026-09-24,assemblyai,AssemblyAI,0,0,0
 2026-09-24,heygen,HeyGen,0,0,0
 2026-09-24,runway,Runway,0,0,0
+2026-09-24,assemblyai,AssemblyAI,0,0,0
 2026-09-25,stealth,Stealth,3302418984099,3302418984099,0
 2026-09-25,openai,OpenAI,2272707444612,0,2272707444612
 2026-09-25,xiaomi,Xiaomi,1719697476437,0,1719697476437
@@ -1595,8 +1595,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-25,fish-audio,Fish Audio,2768429,2768429,0
 2026-09-25,deepgram,Deepgram,668664,668664,0
 2026-09-25,heygen,HeyGen,0,0,0
-2026-09-25,runway,Runway,0,0,0
 2026-09-25,assemblyai,AssemblyAI,0,0,0
+2026-09-25,runway,Runway,0,0,0
 2026-09-26,stealth,Stealth,3620272401396,3620272401396,0
 2026-09-26,openai,OpenAI,2148154813611,0,2148154813611
 2026-09-26,xiaomi,Xiaomi,1421150535006,0,1421150535006
@@ -1674,8 +1674,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-26,fish-audio,Fish Audio,2255978,2255978,0
 2026-09-26,deepgram,Deepgram,826456,826456,0
 2026-09-26,runway,Runway,0,0,0
-2026-09-26,assemblyai,AssemblyAI,0,0,0
 2026-09-26,heygen,HeyGen,0,0,0
+2026-09-26,assemblyai,AssemblyAI,0,0,0
 2026-09-27,stealth,Stealth,3992030630843,3992030630843,0
 2026-09-27,openai,OpenAI,2043117178353,0,2043117178353
 2026-09-27,xiaomi,Xiaomi,1512748979982,0,1512748979982
@@ -1752,9 +1752,9 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-27,sourceful,Sourceful,8842134,8842134,0
 2026-09-27,fish-audio,Fish Audio,2390051,2390051,0
 2026-09-27,deepgram,Deepgram,643843,643843,0
-2026-09-27,heygen,HeyGen,0,0,0
-2026-09-27,runway,Runway,0,0,0
 2026-09-27,assemblyai,AssemblyAI,0,0,0
+2026-09-27,runway,Runway,0,0,0
+2026-09-27,heygen,HeyGen,0,0,0
 2026-09-28,stealth,Stealth,4320990064607,4320990064607,0
 2026-09-28,openai,OpenAI,2727036978430,0,2727036978430
 2026-09-28,xiaomi,Xiaomi,1703411199330,0,1703411199330
@@ -1833,9 +1833,9 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-28,fish-audio,Fish Audio,1593083,1593083,0
 2026-09-28,deepgram,Deepgram,900057,900057,0
 2026-09-28,scaledown,ScaleDown,2688,2688,0
-2026-09-28,runway,Runway,0,0,0
 2026-09-28,heygen,HeyGen,0,0,0
 2026-09-28,assemblyai,AssemblyAI,0,0,0
+2026-09-28,runway,Runway,0,0,0
 2026-09-29,stealth,Stealth,5202730029816,5202730029816,0
 2026-09-29,openai,OpenAI,2612872414775,0,2612872414775
 2026-09-29,xiaomi,Xiaomi,1712656236648,0,1712656236648
@@ -2074,9 +2074,9 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-01,fish-audio,Fish Audio,1977268,1977268,0
 2026-10-01,deepgram,Deepgram,760288,760288,0
 2026-10-01,scaledown,ScaleDown,2789,2789,0
-2026-10-01,assemblyai,AssemblyAI,0,0,0
 2026-10-01,heygen,HeyGen,0,0,0
 2026-10-01,runway,Runway,0,0,0
+2026-10-01,assemblyai,AssemblyAI,0,0,0
 2026-10-02,stealth,Stealth,5888229479936,5888229479936,0
 2026-10-02,openai,OpenAI,1958754506722,0,1958754506722
 2026-10-02,together,Together,1685291093687,1685291093687,0
@@ -2154,9 +2154,9 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-02,sourceful,Sourceful,9848917,9848917,0
 2026-10-02,fish-audio,Fish Audio,5267028,5267028,0
 2026-10-02,deepgram,Deepgram,547377,547377,0
-2026-10-02,assemblyai,AssemblyAI,0,0,0
 2026-10-02,heygen,HeyGen,0,0,0
 2026-10-02,runway,Runway,0,0,0
+2026-10-02,assemblyai,AssemblyAI,0,0,0
 2026-10-03,stealth,Stealth,6020532595343,6020532595343,0
 2026-10-03,xiaomi,Xiaomi,1509729709865,0,1509729709865
 2026-10-03,together,Together,1314855325376,1314855325376,0
@@ -2235,8 +2235,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-03,sourceful,Sourceful,10000301,10000301,0
 2026-10-03,fish-audio,Fish Audio,3970603,3970603,0
 2026-10-03,deepgram,Deepgram,216393,216393,0
-2026-10-03,runway,Runway,0,0,0
 2026-10-03,heygen,HeyGen,0,0,0
+2026-10-03,runway,Runway,0,0,0
 2026-10-03,assemblyai,AssemblyAI,0,0,0
 2026-10-04,stealth,Stealth,6726450923233,6726450923233,0
 2026-10-04,xiaomi,Xiaomi,1511721474048,0,1511721474048
@@ -2316,8 +2316,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-04,sourceful,Sourceful,13447834,13447834,0
 2026-10-04,fish-audio,Fish Audio,2240464,2240464,0
 2026-10-04,deepgram,Deepgram,134346,134346,0
-2026-10-04,assemblyai,AssemblyAI,0,0,0
 2026-10-04,heygen,HeyGen,0,0,0
+2026-10-04,assemblyai,AssemblyAI,0,0,0
 2026-10-04,runway,Runway,0,0,0
 2026-10-05,stealth,Stealth,4196744834641,4196744834641,0
 2026-10-05,relace,Relace,2296531679732,2296531679732,0
@@ -2477,8 +2477,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-06,krea,Krea,14867773,14867773,0
 2026-10-06,fish-audio,Fish Audio,2791908,2791908,0
 2026-10-06,deepgram,Deepgram,234154,234154,0
-2026-10-06,heygen,HeyGen,0,0,0
 2026-10-06,runway,Runway,0,0,0
+2026-10-06,heygen,HeyGen,0,0,0
 2026-10-06,assemblyai,AssemblyAI,0,0,0
 2026-10-07,together,Together,2380633156139,2380633156139,0
 2026-10-07,openai,OpenAI,2159907329889,0,2159907329889
@@ -2558,8 +2558,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-07,fish-audio,Fish Audio,2699281,2699281,0
 2026-10-07,elevenlabs,ElevenLabs,982376,982376,0
 2026-10-07,deepgram,Deepgram,303639,303639,0
-2026-10-07,heygen,HeyGen,0,0,0
 2026-10-07,assemblyai,AssemblyAI,0,0,0
+2026-10-07,heygen,HeyGen,0,0,0
 2026-10-07,runway,Runway,0,0,0
 2026-10-08,openai,OpenAI,2125950443603,0,2125950443603
 2026-10-08,xiaomi,Xiaomi,1804327395563,0,1804327395563
@@ -2639,8 +2639,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-08,elevenlabs,ElevenLabs,2551008,2551008,0
 2026-10-08,fish-audio,Fish Audio,2486728,2486728,0
 2026-10-08,deepgram,Deepgram,147659,147659,0
-2026-10-08,runway,Runway,0,0,0
 2026-10-08,assemblyai,AssemblyAI,0,0,0
+2026-10-08,runway,Runway,0,0,0
 2026-10-08,heygen,HeyGen,0,0,0
 2026-10-09,stepfun,StepFun,2588504984267,0,2588504984267
 2026-10-09,openai,OpenAI,2295708973875,0,2295708973875
@@ -2722,9 +2722,9 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-09,fish-audio,Fish Audio,2638592,2638592,0
 2026-10-09,deepgram,Deepgram,162439,162439,0
 2026-10-09,scaledown,ScaleDown,3855,3855,0
-2026-10-09,assemblyai,AssemblyAI,0,0,0
 2026-10-09,heygen,HeyGen,0,0,0
 2026-10-09,runway,Runway,0,0,0
+2026-10-09,assemblyai,AssemblyAI,0,0,0
 2026-10-10,stepfun,StepFun,3150532414497,0,3150532414497
 2026-10-10,xiaomi,Xiaomi,1745025536599,0,1745025536599
 2026-10-10,tencent,Tencent Cloud,1618174089207,0,1618174089207
@@ -2804,9 +2804,9 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-10,elevenlabs,ElevenLabs,2881853,2881853,0
 2026-10-10,deepgram,Deepgram,154194,154194,0
 2026-10-10,scaledown,ScaleDown,2310,2310,0
-2026-10-10,assemblyai,AssemblyAI,0,0,0
 2026-10-10,heygen,HeyGen,0,0,0
 2026-10-10,runway,Runway,0,0,0
+2026-10-10,assemblyai,AssemblyAI,0,0,0
 2026-10-11,stepfun,StepFun,2468087812271,0,2468087812271
 2026-10-11,xiaomi,Xiaomi,1532956803338,0,1532956803338
 2026-10-11,nvidia,NVIDIA,1393585537983,0,1393585537983
@@ -2885,8 +2885,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-11,elevenlabs,ElevenLabs,3327572,3327572,0
 2026-10-11,fish-audio,Fish Audio,3088902,3088902,0
 2026-10-11,deepgram,Deepgram,80004,80004,0
-2026-10-11,runway,Runway,0,0,0
 2026-10-11,assemblyai,AssemblyAI,0,0,0
+2026-10-11,runway,Runway,0,0,0
 2026-10-11,heygen,HeyGen,0,0,0
 2026-10-12,stepfun,StepFun,3249815092790,0,3249815092790
 2026-10-12,deepseek,DeepSeek,1845851746270,0,1845851746270
@@ -2967,8 +2967,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-12,fish-audio,Fish Audio,3462296,3462296,0
 2026-10-12,scaledown,ScaleDown,1601468,1601468,0
 2026-10-12,deepgram,Deepgram,118494,118494,0
-2026-10-12,runway,Runway,0,0,0
 2026-10-12,assemblyai,AssemblyAI,0,0,0
+2026-10-12,runway,Runway,0,0,0
 2026-10-12,heygen,HeyGen,0,0,0
 2026-10-13,stepfun,StepFun,2967532650458,0,2967532650458
 2026-10-13,xiaomi,Xiaomi,1925499276873,0,1925499276873
@@ -3050,8 +3050,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-13,fish-audio,Fish Audio,4462028,4462028,0
 2026-10-13,deepgram,Deepgram,112764,112764,0
 2026-10-13,heygen,HeyGen,5998,5998,0
-2026-10-13,runway,Runway,0,0,0
 2026-10-13,assemblyai,AssemblyAI,0,0,0
+2026-10-13,runway,Runway,0,0,0
 2026-10-14,stepfun,StepFun,3740489549684,0,3740489549684
 2026-10-14,openai,OpenAI,2022213676424,0,2022213676424
 2026-10-14,xiaomi,Xiaomi,1735561085277,0,1735561085277
@@ -3132,8 +3132,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-14,fish-audio,Fish Audio,11321604,11321604,0
 2026-10-14,deepgram,Deepgram,308412,308412,0
 2026-10-14,heygen,HeyGen,86146,86146,0
-2026-10-14,assemblyai,AssemblyAI,0,0,0
 2026-10-14,runway,Runway,0,0,0
+2026-10-14,assemblyai,AssemblyAI,0,0,0
 2026-10-15,tencent,Tencent Cloud,1828628940872,0,1828628940872
 2026-10-15,openai,OpenAI,1786574367438,0,1786574367438
 2026-10-15,xiaomi,Xiaomi,1706643760611,0,1706643760611
@@ -3214,8 +3214,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-15,elevenlabs,ElevenLabs,8076542,8076542,0
 2026-10-15,deepgram,Deepgram,147339,147339,0
 2026-10-15,heygen,HeyGen,71132,71132,0
-2026-10-15,runway,Runway,0,0,0
 2026-10-15,assemblyai,AssemblyAI,0,0,0
+2026-10-15,runway,Runway,0,0,0
 2026-10-16,openai,OpenAI,1744502494597,0,1744502494597
 2026-10-16,deepseek,DeepSeek,1728668089718,0,1728668089718
 2026-10-16,tencent,Tencent Cloud,1687394998187,0,1687394998187
@@ -3297,8 +3297,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-16,fish-audio,Fish Audio,6015813,6015813,0
 2026-10-16,deepgram,Deepgram,87065,87065,0
 2026-10-16,heygen,HeyGen,54913,54913,0
-2026-10-16,runway,Runway,0,0,0
 2026-10-16,assemblyai,AssemblyAI,0,0,0
+2026-10-16,runway,Runway,0,0,0
 2026-10-17,deepseek,DeepSeek,1489759002716,0,1489759002716
 2026-10-17,xiaomi,Xiaomi,1338541251806,0,1338541251806
 2026-10-17,openai,OpenAI,1325170981643,0,1325170981643
@@ -3380,8 +3380,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-17,fish-audio,Fish Audio,4414825,4414825,0
 2026-10-17,heygen,HeyGen,165821,165821,0
 2026-10-17,deepgram,Deepgram,114265,114265,0
-2026-10-17,assemblyai,AssemblyAI,0,0,0
 2026-10-17,runway,Runway,0,0,0
+2026-10-17,assemblyai,AssemblyAI,0,0,0
 2026-10-18,deepseek,DeepSeek,1426135523623,0,1426135523623
 2026-10-18,openai,OpenAI,1201869337005,0,1201869337005
 2026-10-18,xiaomi,Xiaomi,1196099840668,0,1196099840668
@@ -3463,8 +3463,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-18,fish-audio,Fish Audio,4896222,4896222,0
 2026-10-18,heygen,HeyGen,138510,138510,0
 2026-10-18,deepgram,Deepgram,65357,65357,0
-2026-10-18,runway,Runway,0,0,0
 2026-10-18,assemblyai,AssemblyAI,0,0,0
+2026-10-18,runway,Runway,0,0,0
 2026-10-19,tencent,Tencent Cloud,1824192287749,0,1824192287749
 2026-10-19,openai,OpenAI,1633234311238,0,1633234311238
 2026-10-19,deepseek,DeepSeek,1476464082270,0,1476464082270
@@ -3630,8 +3630,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-20,heygen,HeyGen,598336,598336,0
 2026-10-20,deepgram,Deepgram,185179,185179,0
 2026-10-20,ambient,Ambient,49349,49349,0
-2026-10-20,runway,Runway,0,0,0
 2026-10-20,assemblyai,AssemblyAI,0,0,0
+2026-10-20,runway,Runway,0,0,0
 2026-10-21,minimax,MiniMax,5523146102494,0,5523146102494
 2026-10-21,deepseek,DeepSeek,1961293631625,0,1961293631625
 2026-10-21,tencent,Tencent Cloud,1811354256493,0,1811354256493
@@ -3800,8 +3800,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-22,fish-audio,Fish Audio,5460152,5460152,0
 2026-10-22,heygen,HeyGen,1042133,1042133,0
 2026-10-22,deepgram,Deepgram,218920,218920,0
-2026-10-22,runway,Runway,0,0,0
 2026-10-22,assemblyai,AssemblyAI,0,0,0
+2026-10-22,runway,Runway,0,0,0
 2026-10-23,openai,OpenAI,2596015813044,0,2596015813044
 2026-10-23,tencent,Tencent Cloud,1718296834979,0,1718296834979
 2026-10-23,deepseek,DeepSeek,1431571281185,0,1431571281185
@@ -3970,8 +3970,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-24,elevenlabs,ElevenLabs,4537133,4537133,0
 2026-10-24,heygen,HeyGen,263785,263785,0
 2026-10-24,deepgram,Deepgram,89973,89973,0
-2026-10-24,assemblyai,AssemblyAI,0,0,0
 2026-10-24,runway,Runway,0,0,0
+2026-10-24,assemblyai,AssemblyAI,0,0,0
 2026-10-25,openai,OpenAI,2095897763401,0,2095897763401
 2026-10-25,together,Together,2087270782038,2087270782038,0
 2026-10-25,inference-net,inference.net,1367894732665,1367894732665,0
@@ -4655,8 +4655,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-11-01,heygen,HeyGen,2992738,2992738,0
 2026-11-01,deepgram,Deepgram,105439,105439,0
 2026-11-01,assemblyai,AssemblyAI,59796,59796,0
-2026-11-01,runway,Runway,0,0,0
 2026-11-01,recursive,Recursive,0,0,0
+2026-11-01,runway,Runway,0,0,0
 2026-11-02,openai,OpenAI,3152867458003,0,3152867458003
 2026-11-02,tencent,Tencent Cloud,1994630637947,0,1994630637947
 2026-11-02,deepinfra,DeepInfra,1897512335985,1897512335985,0
@@ -4828,8 +4828,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-11-03,heygen,HeyGen,6211540,6211540,0
 2026-11-03,deepgram,Deepgram,197173,197173,0
 2026-11-03,assemblyai,AssemblyAI,19831,19831,0
-2026-11-03,recursive,Recursive,0,0,0
 2026-11-03,runway,Runway,0,0,0
+2026-11-03,recursive,Recursive,0,0,0
 2026-11-04,deepseek,DeepSeek,3291936227888,0,3291936227888
 2026-11-04,together,Together,2121461496626,2121461496626,0
 2026-11-04,openai,OpenAI,2111788338734,0,2111788338734
@@ -8114,3 +8114,98 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-12-08,assemblyai,AssemblyAI,116782,116782,0
 2026-12-08,deepgram,Deepgram,45888,45888,0
 2026-12-08,runway,Runway,0,0,0
+2026-12-09,google-vertex,Google Vertex,3036625684949,2031947409428,1004678275521
+2026-12-09,deepinfra,DeepInfra,2843453222518,2843453222518,0
+2026-12-09,openai,OpenAI,2380309913544,0,2380309913544
+2026-12-09,deepseek,DeepSeek,2142464564128,0,2142464564128
+2026-12-09,relace,Relace,1707267676271,1707267676271,0
+2026-12-09,amazon-bedrock,Amazon Bedrock,1361527055675,1361527055675,0
+2026-12-09,meta,Meta,1351371892549,0,1351371892549
+2026-12-09,cohere,Cohere,1343364217569,1334666428833,8697788736
+2026-12-09,fireworks,Fireworks,1291165833070,1291165833070,0
+2026-12-09,tencent,Tencent Cloud,1199731927186,0,1199731927186
+2026-12-09,together,Together,1063800268478,1063800268478,0
+2026-12-09,claude-on-aws,Claude Platform on AWS,1047213770862,1047213770862,0
+2026-12-09,sail-research,Sail Research,1005644901258,1005644901258,0
+2026-12-09,nvidia,NVIDIA,952527478475,0,952527478475
+2026-12-09,typesafe,TypeSafe,949925410053,0,949925410053
+2026-12-09,wafer,Wafer,882846120131,882846120131,0
+2026-12-09,inference-net,inference.net,866841566960,866841566960,0
+2026-12-09,anthropic,Anthropic,817129330287,0,817129330287
+2026-12-09,coreweave,CoreWeave,732970660027,732970660027,0
+2026-12-09,minimax,MiniMax,720759245320,0,720759245320
+2026-12-09,azure,Azure,645191193372,645191193372,0
+2026-12-09,morph,Morph,645091453002,644884389846,207063156
+2026-12-09,particle-ai,Particle AI,641822769545,641822769545,0
+2026-12-09,river,River,590185581885,590185581885,0
+2026-12-09,alibaba,Alibaba Cloud Int.,572507582093,261501720891,311005861202
+2026-12-09,google-ai-studio,Google AI Studio,567950480293,0,567950480293
+2026-12-09,pearl-research,Pearl Research,556250049834,556250049834,0
+2026-12-09,cloudflare,Cloudflare,554839306472,554839306472,0
+2026-12-09,modal,Modal,512423133821,512423133821,0
+2026-12-09,digitalocean,DigitalOcean,508444720071,508444720071,0
+2026-12-09,upstage,Upstage,469837484175,469837484175,0
+2026-12-09,primeintellect,Prime Intellect,447930663079,447930663079,0
+2026-12-09,parasail,Parasail,441162835372,441162835372,0
+2026-12-09,nebius,Nebius Token Factory,367970157328,367970157328,0
+2026-12-09,xiaomi,Xiaomi,340854757271,0,340854757271
+2026-12-09,perplexity,Perplexity,332997749493,0,332997749493
+2026-12-09,pareto-inference,Pareto Inference,319562857483,319562857483,0
+2026-12-09,crusoe,Crusoe,289416846458,289416846458,0
+2026-12-09,baidu,Baidu Qianfan,211793594439,209351830033,2441764406
+2026-12-09,makora,Makora,202984614333,202984614333,0
+2026-12-09,z-ai,Z.ai,198701624803,0,198701624803
+2026-12-09,ionstream,Ionstream,182487310956,182487310956,0
+2026-12-09,baseten,Baseten,168652320151,168652320151,0
+2026-12-09,inferact-vllm,Inferact vLLM,161830797705,161830797705,0
+2026-12-09,stepfun,StepFun,151691684913,113808889928,37882794985
+2026-12-09,liquid,Liquid,134148603372,0,134148603372
+2026-12-09,modelrun,ModelRun [by Modular],107549027895,107549027895,0
+2026-12-09,reka,Reka AI,104291126627,104282105382,9021245
+2026-12-09,doubleword,Doubleword,91410951354,91410951354,0
+2026-12-09,moonshotai,Moonshot AI,86401819272,0,86401819272
+2026-12-09,streamlake,StreamLake,83747253602,83747253602,0
+2026-12-09,mistral,Mistral,83577833899,50502464089,33075369810
+2026-12-09,venice,Venice,74483065138,74483065138,0
+2026-12-09,friendli,Friendli,68820042370,68820042370,0
+2026-12-09,inceptron,Inceptron,68481359980,68481359980,0
+2026-12-09,tenstorrent,Tenstorrent,65713248278,65713248278,0
+2026-12-09,decart,Decart,65346046825,65346046825,0
+2026-12-09,xai,SpaceXAI,55343214194,0,55343214194
+2026-12-09,scaledown,ScaleDown,50466630650,50466630650,0
+2026-12-09,nextbit,Nextbit,38478084146,38478084146,0
+2026-12-09,ambient,Ambient,37749245379,37749245379,0
+2026-12-09,siliconflow,SiliconFlow,37602459289,37602459289,0
+2026-12-09,io-net,io.net,36588757632,36588757632,0
+2026-12-09,recursive,Recursive,32960830690,32960830690,0
+2026-12-09,primalabs,PrimaLabs,32782188642,32782188642,0
+2026-12-09,akashml,AkashML,31603559368,31603559368,0
+2026-12-09,voyageai,Voyage AI by MongoDB,29114813308,29114813308,0
+2026-12-09,near-ai,NEAR AI,27315907645,27315907645,0
+2026-12-09,antdigital,Ant Digital,24545932882,24545932882,0
+2026-12-09,kt,KT,23579935411,23579935411,0
+2026-12-09,darkbloom,Darkbloom,20654890477,20654890477,0
+2026-12-09,chutes,Chutes,18932322761,18932322761,0
+2026-12-09,groq,Groq,18461182566,18461182566,0
+2026-12-09,featherless,Featherless,13695799577,13695799577,0
+2026-12-09,respan,Respan,6311158936,6311158936,0
+2026-12-09,cerebras,Cerebras,5162154404,5162154404,0
+2026-12-09,seed,Seed,3894568360,0,3894568360
+2026-12-09,nex-agi,Nex AGI,1251404632,1251404632,0
+2026-12-09,open-inference,Open Inference,1027173252,1027173252,0
+2026-12-09,aion-labs,AionLabs,985743261,985743261,0
+2026-12-09,heygen,HeyGen,801491760,801491760,0
+2026-12-09,recraft,Recraft,572665769,572665769,0
+2026-12-09,black-forest-labs,Black Forest Labs,527895995,0,527895995
+2026-12-09,sambanova,SambaNova,474347698,474347698,0
+2026-12-09,sakana,Sakana,129126119,129126119,0
+2026-12-09,parallel,Parallel,47539659,47539659,0
+2026-12-09,perceptron,Perceptron,28059089,28059089,0
+2026-12-09,sourceful,Sourceful,15747281,15747281,0
+2026-12-09,krea,Krea,13394619,13394619,0
+2026-12-09,fish-audio,Fish Audio,10529183,10529183,0
+2026-12-09,elevenlabs,ElevenLabs,8609868,8609868,0
+2026-12-09,speechify,Speechify,455478,455478,0
+2026-12-09,deepgram,Deepgram,233775,233775,0
+2026-12-09,assemblyai,AssemblyAI,82864,82864,0
+2026-12-09,runway,Runway,0,0,0
