@@ -38,6 +38,35 @@ Each hypothesis in the draft note, scored against the data. ✅ supported · �
 | OC6 | Third-party hosting only 2–3% | ❌ | Hosts other than the model's lab serve 40–49% of OpenRouter tokens | Exhibits 29/30 |
 | — | Incremental growth is plateauing | ❌ | +30–35% MoM through Nov | Exhibit 1 |
 
+### Presentation guide: note points → dashboard exhibits (added 10-Dec)
+The dashboard numbers every chart and table card in page order ("Exhibit 1: Monthly OpenRouter tokens" … "Exhibit 55"). **"Dash Ex." below means those numbers.** Elsewhere in this file, "Exhibit N" still means the draft note's own exhibit numbers.
+
+| Note point | Verdict | Dash Ex. | Not on the dashboard (workbook tab) |
+|---|---|---|---|
+| Growth plateauing (headline) | 🟡 not through Nov; Dec MTD −5% (+10% ex-Tencent) | 1, 2 | — |
+| Price drives share more than token uplift | ✅ developers / ❌ enterprise | 12, 13, 14, 25, 36, 37 | — |
+| Consumer plateau; web → apps | 🟡 | 38, 39, 41, 42, 44, 45 | — |
+| Corporate buyers inching up; industries deeper | ✅ US | 34 | Data_Ramp_Adoption (by industry) |
+| US highest, Europe lags / China and US deepest | 🟡 / ✅ | 3 (company disclosures) | Data_TokensPerDay (country series) |
+| Median vs top 10% vs top 1% | ✅ | 35 | — |
+| Quarterly budget step-up; April tokenmaxxing | ❌ | — | Tokenomics, Data_Ramp_TokenTypes |
+| Waves with major advances | 🟡 | 1, 2 | — |
+| Thinking intensity drives tokens | ❌ (it's context) | 15, 28, 29, 30, 31 | — |
+| Capabilities spur adoption | ✅ (Anthropic) | 41, 47 | Data_Ramp_Adoption (vendor) |
+| Input vs output stable; tool calls rising | ✅ | 10, 28, 29, 30 | — |
+| Closed-weight competition stable | ✅ split / ❌ within closed | 26, 5 | — |
+| Open weight less efficient | ✅ | 28 | — |
+| Closed/open cost gap <4x in August | 🟡 wrong month | 27 | — |
+| Open weight wins volume, not dollars | ✅ | 12, 27 | — |
+| Share by lab: two markets | ✅ | 25 vs 36 | — |
+| Third-party hosting only 2–3% | ❌ (40–49%) | 32, 16, 18 | — |
+| Coding agents | ✅ Claude Code leads | 47, 48, 49, 13 | — |
+| Context length | ✅ long context dominant | 31 | — |
+| Use cases (taxonomy break) | — | 33 | — |
+| Datadog link | — | 5, 6, 7, 20–24, 50 | — |
+
+Suggested short deck: Dash Ex. 1 (growth), 45 (users × usage), 10 (agents), 8/14 (spend vs tokens, price), 25 vs 36 (two markets).
+
 ### Key takeaways
 1. **Machines, not people, now generate most tokens.** Agentic API keys sent 79% of OpenRouter tokens in Nov-26 (19% in Dec-25); agentic requests average ~86K tokens vs ~3.5K for human ones.
 2. **Usage per user is the growth engine.** Reach is saturating at the leader (ChatGPT +17%) while tokens per user are up 2–3x at every lab.
