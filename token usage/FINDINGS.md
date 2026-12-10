@@ -41,11 +41,11 @@ Each hypothesis in the draft note, scored against the data. ✅ supported · �
 | — | Incremental growth is plateauing | 🟡 | Not through Nov (+57% Sep, +32% Oct, +39% Nov MoM). December to the 9th: 33.6T/day, −5% vs Nov; +10% excluding Tencent's Nov spike (29.2T → 32.2T/day); Dec 5–6 weekend ~25T/day, Dec 9 39.4T. Decelerating; 2–3 more weeks to tell holidays from a real slowdown | Exhibit 1 (Dash Ex. 1, 2) |
 
 ### Presentation guide: note points → dashboard exhibits (updated 10-Dec)
-The dashboard numbers every chart and table card in page order ("Exhibit 1: Monthly OpenRouter tokens" … "Exhibit 66"). **"Dash Ex." below means those numbers.** Elsewhere in this file, "Exhibit N" still means the draft note's own exhibit numbers. Country and Ramp industry / weekly-spend charts were added 10-Dec (Dash Ex. 5–6, 40–42).
+The dashboard numbers every chart and table card in page order ("Exhibit 1: Monthly OpenRouter tokens" … "Exhibit 71"). **"Dash Ex." below means those numbers.** Elsewhere in this file, "Exhibit N" still means the draft note's own exhibit numbers. Country and Ramp industry / weekly-spend charts were added 10-Dec (Dash Ex. 5–6, 40–42).
 
 | Note point | Verdict | Dash Ex. |
 |---|---|---|
-| Growth plateauing (headline) | 🟡 not through Nov; Dec MTD −5% (+10% ex-Tencent) | 1, 2 |
+| Growth plateauing (headline) | 🟡 headline no; core (ex-DeepSeek/Tencent) +1% in Nov, Western labs +27% in early Dec | 1, 2, 61, 62, 63 |
 | Price drives share more than token uplift | ✅ developers / ❌ enterprise | 14, 15, 16, 27, 38, 39 |
 | Consumer plateau; web → apps | 🟡 | 43, 44, 46, 47, 49, 50 |
 | Corporate buyers inching up; industries deeper | ✅ US | 36, 40 |
@@ -65,14 +65,24 @@ The dashboard numbers every chart and table card in page order ("Exhibit 1: Mont
 | Coding agents | ✅ Claude Code leads | 52, 53, 54, 15 |
 | Context length | ✅ long context dominant | 33 |
 | Use cases (taxonomy break) | — | 35 |
-| Datadog link | — | 7, 8, 9, 22–26, 61 |
+| Datadog link | — | 7, 8, 9, 22–26, 66 |
+| What drives incremental tokens | DeepSeek 53% of Aug–Nov growth; core flat in Nov, up in Dec | 61, 62, 63 |
+| More work or more re-reading | fresh tokens/request ~1.3x vs total 5.3x | 64 |
+| Agent PRs vs coding tokens | PRs ~6x since Mar; tokens/PR now falling | 65 |
 | Non-coding vs coding growth | ❌ lately (personal agents first, coding since Aug) | 57 |
 | Consumer side (OpenAI vs API) | ChatGPT re-accelerating, API flat | 59 |
 | Why price fell / budgets absorb cuts | mix, not list prices / volume not spend | 55, 56 |
 | Human rhythm (delegation limit) | weekend 79–87% of weekday in every month of 2026 | 58 |
 | Model turnover | 85% of tokens on models <3 months old | 60 |
 
-Suggested short deck: Dash Ex. 1 (growth), 50 (users × usage), 57 (two agent waves), 59 (OpenAI consumer vs API), 55–56 (why price fell; budgets absorb cuts), 58 (human rhythm), 27 vs 38 (two markets).
+Suggested short deck: Dash Ex. 61–63 (what drives growth; core vs headline; December), 64 (fresh vs re-read tokens), 65 (agent PRs), 59 (OpenAI consumer vs API), 55–56 (why price fell; budgets absorb cuts), 58 (human rhythm). The presentation version is BRIEFING_for_Peter.md.
+
+### What drives incremental tokens (added 10-Dec; Dash Ex. 61–65)
+- **One lab, one model.** DeepSeek contributed 53% of the increase in weekly tokens from early Aug to late Nov (79T → 236T/week; Z.ai 9%, Tencent 8%, Anthropic 7%, OpenAI 5%) (Dash Ex. 61). DeepSeek V4.1 Flash alone reached ~20T/day, about half of OpenRouter, by 30-Nov (Dash Ex. 63).
+- **The core market slowed before December.** Without DeepSeek and Tencent, monthly growth was +53% (Sep), +16% (Oct), +1% (Nov); Western labs +29%, +22%, +9% (Dash Ex. 62).
+- **December's headline drop is DeepSeek and Tencent.** Vs late Nov: DeepSeek −4.3T/day, Tencent −2.9T/day; Western labs +27% (6.2 → 7.9T/day), Anthropic +39%, OpenAI +13% (Dash Ex. 63; nine days incl. one weekend).
+- **Re-reading, not new work.** Since Dec-2025 requests grew ~8.8x and tokens per request 5.3x (4.3K → 22.6K), but fresh tokens per request (non-cached input + output) only 1.3x (2.9K → 3.8K) (Dash Ex. 64). Fresh tokens (~11x) track spend (8.4x in 2026, State of AI III.11) far better than total tokens (~46x).
+- **Agent PRs vs coding tokens.** Agent-marked PRs ~6x since early March (377K → 2.3M/week) vs coding tokens ~13x; coding tokens per PR ~11M (Mar) → ~36M (late Aug) → ~25M now, as PRs (2.5x since late Aug) outgrew tokens (1.7x) (Dash Ex. 65). Claude Code opens 82% of agent PRs (Dash Ex. 52); several of the largest token users on OpenRouter open almost none (Dash Ex. 53).
 
 ### Deeper findings (added 10-Dec; Dash Ex. 55–60)
 **Is growth coming from non-coding use cases?** On the API side, not lately: non-coding agents came first and coding took over from August.

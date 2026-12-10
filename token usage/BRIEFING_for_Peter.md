@@ -1,20 +1,126 @@
-# Token usage note: what we thought, what the data says, and what it means for Datadog
+# Token usage note: the questions, what the data says, and what it means for Datadog
 Prepared 10-Dec-2026, data through 9-Dec-2026. "Ex. N" = exhibit N on the token-usage dashboard (`dashboard/index.html`). Figures not on the dashboard name their source.
 
-**Bottom line.** Token growth is real but is now driven by agents and heavier use per person, not by more people or by "thinking" (Ex. 12, 32, 50). Price per token keeps falling through usage mix, and business budgets absorb the cuts as volume, so spend grows at roughly a quarter to a third of token growth (Ex. 10, 55, 56). For Datadog that argues for keeping the token-to-revenue conversion at ~0.3, using consumer usage rather than API tokens for OpenAI (Ex. 59), and leaning on Anthropic and the other AI-native companies for upside (Ex. 8, 9). December is the first sign of slowing (Ex. 1, 2).
+## Top findings for Peter
+1. **The OpenRouter headline is a DeepSeek story; the market Datadog cares about slowed in November and is re-accelerating in December.**
+   - DeepSeek alone made 53% of OpenRouter's weekly-token growth from early August to late November (Ex. 61).
+   - One model, DeepSeek V4.1 Flash, reached ~20T tokens/day, about half of OpenRouter, by Nov 30 (Ex. 63).
+   - Without DeepSeek and Tencent, tokens were flat in November (+1% MoM) and the Western labs grew only 9% (Ex. 62).
+   - December's headline drop is all DeepSeek (−4.3T/day vs late Nov) and Tencent (−2.9T/day). The Western labs rose 27% (6.2 → 7.9T/day), Anthropic +39% (Ex. 63).
+2. **Most token growth is re-reading, not new work, and the new work grows in line with spend.**
+   - Since Dec-2025, requests grew ~8.8x and tokens per request 5.3x (4.3K → 22.6K), but fresh tokens per request (non-cached input + output) only 1.3x (2.9K → 3.8K) (Ex. 64).
+   - So fresh tokens grew ~11x while total tokens grew ~46x. Spend grew 8.4x in 2026 against tokens 52x (OpenRouter State of AI III.11; Ex. 10).
+   - Fresh tokens are the better revenue proxy; total tokens overstate it about 4–5x. This mechanically supports the 0.3 conversion in our Datadog scenario.
+3. **Agents are shipping more software, and getting more efficient at it.**
+   - Agent-marked pull requests reached 2.2–2.3M a week, about 6x since early March (Ex. 65).
+   - Coding tokens per PR tripled from ~11M (Mar) to ~36M (late Aug), then fell to ~25M as PRs (2.5x since late Aug) outgrew coding tokens (1.7x) (Ex. 65).
+   - Output is concentrated: Claude Code opens 82% of agent PRs (Ex. 52), while big token users on OpenRouter (Kilo Code 7.7T/week, pi 6.2T, Hermes) open almost none (Ex. 53).
+4. **OpenAI's growth has moved to consumers; Anthropic is growing on both sides.**
+   - ChatGPT app daily users grew +9%, +10%, +13% QoQ and in-app revenue +13%, +15%, +20%, while OpenAI's API tokens on OpenRouter have been flat since September (Ex. 59).
+   - Claude: app daily users +48% QoQ (Ex. 47), API tokens +152% QoQ (Ex. 8).
+5. **Agents are still human-paced, and the non-coding wave has stalled.**
+   - Weekend tokens are 79–87% of weekday levels in every month of 2026, even as agents rose from 19% to 79% of tokens (Ex. 58).
+   - Personal assistant agents led the first wave through July, then stalled while coding agents grew 2.5x (Ex. 57).
 
 ---
 
+## Part A. The questions we asked, and what the analysis answers
+
+### Q1. What is actually driving incremental token volume?
+- **Hypothesis:** broad-based growth across labs and use cases.
+- **Analysis:** contribution of each lab to the change in weekly tokens (early Aug → late Nov, Tencent's launch week excluded); OpenRouter with and without DeepSeek and Tencent.
+- **Answer: mostly one lab, and one model.**
+  - Weekly tokens rose from 79T to 236T, and DeepSeek contributed 53% of the increase (Ex. 61).
+  - The other contributors: Z.ai 9%, Tencent 8%, Anthropic 7%, OpenAI 5% (Ex. 61).
+  - Without DeepSeek and Tencent, monthly growth was +53% (Sep), +16% (Oct), +1% (Nov). Western labs: +29%, +22%, +9% (Ex. 62).
+- **So what:**
+  - The OpenRouter headline mostly measures cheap Chinese open-weight traffic.
+  - The market that maps to Datadog's AI-native customers (Western labs and AI startups) decelerated through October–November.
+  - Our Datadog segments already exclude Chinese labs (Ex. 8, 9). Keep reading the core series, not the headline. Note that 42–53% of Chinese-lab tokens are served by non-Chinese hosts, which are plausible Datadog customers (FINDINGS, hosting mix).
+
+### Q2. Is the December slowdown real?
+- **Hypothesis:** demand is plateauing.
+- **Analysis:** daily tokens by group, Nov 3 – Dec 9 (Ex. 63).
+- **Answer: no for the core market.**
+  - DeepSeek V4.1 Flash fell from 20.4T/day (Nov 30) to 8.4T/day (Dec 6), then recovered to 14.0T (Dec 9). Tencent faded after its launch (Ex. 63).
+  - The Western labs went from 6.2T/day (Nov 17–30) to 7.9T/day (Dec 1–9), +27%. Anthropic rose from 2.08T to 2.90T (+39%), OpenAI from 2.41T to 2.73T (+13%) (Ex. 63).
+  - Caveat: nine days, including one weekend.
+- **So what:** the December headline weakness is not a Datadog negative. If the Western re-acceleration holds, Q4 exit rates (the Q1-27 inputs under the one-quarter lag) are stronger than November suggested.
+
+### Q3. Is token growth more work, or more re-reading of the same context?
+- **Hypothesis:** model "thinking" drives token intensity (the note).
+- **Analysis:** split weekly tokens into requests × tokens per request, and separate fresh tokens (non-cached input + output) from cached re-reads (Ex. 64).
+- **Answer: mostly re-reading.**
+  - Since Dec-2025, requests grew ~8.8x and tokens per request 5.3x, but fresh tokens per request only 1.3x (2.9K → 3.8K) (Ex. 64).
+  - Reasoning is ~1% of tokens (Ex. 32).
+  - Agent loops re-send tool definitions and history every step: cached share of input 62% → 87% (Ex. 17, 31), and requests with 100K–1M tokens of context are now 65% of tokens (Ex. 33).
+- **So what:**
+  - Fresh tokens (~11x) track spend (8.4x in 2026; Ex. 10, State of AI III.11) far better than total tokens (~46x).
+  - Caching explains 41% of the 81% fall in price per token (Ex. 55).
+  - For Datadog: track requests and fresh tokens, not total tokens. Total tokens overstate the economic signal about 4–5x, which is why a ~0.3 conversion fits.
+
+### Q4. Do more coding tokens mean more software shipped?
+- **Hypothesis:** coding tokens are a proxy for development output.
+- **Analysis:** agent-marked PRs per week (Amplifying, all agents) vs coding-app tokens on OpenRouter, aligned by week (Ex. 65).
+- **Answer: yes in direction, no in ratio.**
+  - Since early March, PRs grew ~6x (377K → 2.3M a week) while coding tokens grew ~13x (4.3T → 56T a week) (Ex. 65).
+  - Tokens per PR tripled into late August (~11M → ~36M), as agents got heavier and context ballooned, then fell back to ~25M as PR output caught up (Ex. 65).
+  - Output is concentrated in Claude Code (82% of PRs; Codex 12.5%, Cursor 4.7%) (Ex. 52). Several of the largest token users on OpenRouter open almost no tracked PRs (Ex. 53).
+- **So what:**
+  - Software creation by agents is growing ~6x in nine months. More code shipped means more services, deployments and infrastructure to monitor: a leading indicator for observability demand across both AI-native and traditional customers.
+  - Anthropic's dominance of output (not tokens) supports reading Anthropic as the strongest Datadog AI-native driver.
+
+### Q5. Is growth coming from non-coding use cases?
+- **Hypothesis (team):** yes.
+- **Analysis:** personal-assistant agents vs coding agents (Ex. 57); coding apps' share of total tokens (Ex. 53 vs Ex. 1); use-case shares (Ex. 35); each lab's task mix (State of AI I.7).
+- **Answer: true in the first half of 2026, not since August.**
+  - Personal agents (Hermes, OpenClaw) were over half of agent-app tokens through July, then stalled at 13–17T/week while coding agents grew from 17.5T to 43T/week (Ex. 57).
+  - Coding apps have held ~23–27% of OpenRouter tokens since mid-2026 (Ex. 53 vs Ex. 1), and Software is 51% of tokens (Ex. 35).
+  - Non-coding use is concentrated at OpenAI (Software 36% of its tokens) and Google (17%), the two labs flat or losing share on OpenRouter (State of AI I.7, not on dashboard).
+  - The largest non-coding agent use is bulk data processing: classification/tagging is ~16% of classified tokens (State of AI III.9, not on dashboard).
+  - Non-coding growth now shows up on the consumer side instead (Q6).
+- **So what:** near-term AI-native growth is a coding and developer story. A second non-coding wave (data pipelines, business automation, consumer agents) has not arrived; watch Ex. 35 as daily snapshots build.
+
+### Q6. What does the consumer side say that tokens do not?
+- **Hypothesis:** consumer usage has plateaued (the note).
+- **Analysis:** quarterly growth of web visits (Similarweb), app daily users and in-app revenue (Sensor Tower) vs API tokens (Ex. 59; levels in Ex. 43, 47, 49).
+- **Answer: consumer use is re-accelerating at OpenAI, the opposite of its API.**
+  - ChatGPT app daily users grew +9%, +10%, +13% QoQ (Q2, Q3, Q4 to date); web visits −2%, +3%, +5%; in-app revenue +13%, +15%, +20% (Ex. 59).
+  - OpenAI's API tokens on OpenRouter have been flat since September (Ex. 59, 8).
+  - Claude is accelerating on both: app daily users +48% (Ex. 47), tokens +152% (Ex. 8).
+  - Gemini's web traffic is falling while its app grows (Ex. 43, 47).
+- **So what:** for Datadog's OpenAI line, ChatGPT usage (+10–13% QoQ) is the steadier signal than API tokens (planned for the Q4-close model refresh). Q4 guidance already assumes only OpenAI's contractual minimum.
+
+### Q7. Why don't tokens turn into revenue one-for-one?
+- **Hypothesis:** price cuts drive share (the note).
+- **Analysis:** OpenRouter's price decomposition (Ex. 55); Ramp business volume vs spend (Ex. 56); enterprise accounts (State of AI V.9).
+- **Answer: price falls through usage mix, and budgets absorb the cuts as volume.**
+  - Of the 81% fall in price per token, caching explains 41%, the shift to open-weight 35%, input-heavy agent traffic 20%; same-model list prices rose slightly (Ex. 55).
+  - On Ramp, Aug → Nov token volume doubled while spend rose 8%; year over year volume 11.6x, spend 4.5x (Ex. 56).
+  - Of OpenRouter enterprise accounts using more tokens in November than June, 31% spent the same or less (State of AI V.9, not on dashboard).
+- **So what:** budgets, not price, are the binding constraint, and revenue per token will keep falling as long as agents and caching grow. Datadog's AI-native revenue should follow customers' spend and fresh work (Q3), not total tokens.
+
+### Q8. Are agents running on their own yet?
+- **Hypothesis (team):** AI is limited by what humans can prompt it to do.
+- **Analysis:** weekend-to-weekday token ratio vs agent share of tokens (Ex. 58).
+- **Answer: not yet.**
+  - Weekend tokens are 79–87% of weekday levels in every month of 2026, even as agents rose from 19% to 79% of tokens (Ex. 58). If agents ran autonomously, the ratio would move toward 100%.
+  - The median employee spends $16 a month on AI vs $9,656 for the top 1% (Ex. 37).
+- **So what:** the constraint is which tasks people can delegate and verify, not how much they type. Two indicators would signal the next leg for AI-native and enterprise workloads:
+  - the weekend ratio rising (Ex. 58)
+  - the Ramp median rising (Ex. 37)
+
+---
+
+## Part B. Point by point against the draft note
+
 ## 1. Overall growth: "Incremental growth in token usage volume is plateauing"
-- **Our view: disagree through November; December is the first real test.**
+- **Our view: the headline is not plateauing, but the core market slowed in October–November and is re-accelerating in December.**
 - **Evidence:**
-  - OpenRouter daily tokens averaged 19.2T in Sep (+57% MoM), 25.4T in Oct (+32%) and 35.4T in Nov (+39%) (Ex. 1).
-  - December to the 9th averages 33.6T/day, −5% vs Nov, but +10% excluding Tencent's one-off launch spike in November (Ex. 1, 2; spike in Ex. 27).
-  - The Dec 5–6 weekend fell to ~25T/day (Ex. 2, 58), and Dec 9 was back at 39.4T (Ex. 2).
-- **Significance:**
-  - Through November nothing points to saturation.
-  - If December stays flat, Q4 exit rates (the inputs to Q1-27 under the one-quarter lag) come in lower than the QTD averages suggest.
-  - Watch 2–3 more weeks before changing the Datadog Q1-27 view.
+  - Headline OpenRouter daily tokens: 19.2T (Sep, +57% MoM), 25.4T (Oct, +32%), 35.4T (Nov, +39%) (Ex. 1).
+  - That growth was mostly DeepSeek: 53% of the Aug → Nov increase (Ex. 61). Without DeepSeek and Tencent, November was +1% and the Western labs +9% (Ex. 62).
+  - In December the headline is −5% month to date, but that is DeepSeek and Tencent. The Western labs are up 27% vs late November (Ex. 63).
+- **Significance:** for the industry, OpenRouter's headline overstates broad demand. For Datadog, the relevant core series slowed into November but is turning up again in December; watch 2–3 more weeks before changing the Q1-27 view.
 
 ## 2. Adoption: "Consumer adoption on a per-user basis is plateauing; consumers rotate from web to apps"
 - **Our view: half right.** The rotation to apps is real; the plateau is only on the web; per-user usage is rising, not flat.
@@ -172,8 +278,11 @@ Prepared 10-Dec-2026, data through 9-Dec-2026. "Ex. N" = exhibit N on the token-
 ---
 
 ## What this means for Datadog revenue
-1. **Keep the conversion near 0.3.** Spend grows at ~0.25–0.33x token growth on both OpenRouter and Ramp (Ex. 10, 11, 56), and price per token keeps falling through mix (Ex. 55).
-2. **Upside comes from Anthropic and the other AI-native companies, not OpenAI.** Q4-to-date: Anthropic +152%, rest ex-China +96%, OpenAI +51% with a flat exit (Ex. 8, 9). Our scenario puts AI-native revenue ahead of the model ($215M / $268M / $279M vs $197M / $237M / $266M; scenario model).
-3. **Use consumer usage for OpenAI.** ChatGPT is re-accelerating (+13% app daily users QoQ) while its API tokens are flat (Ex. 59). Q4 guidance already assumes only OpenAI's contractual minimum.
-4. **Enterprise AI mostly runs outside OpenRouter** (Bedrock, Vertex, Azure; OpenRouter is ~2% of global tokens; Ex. 4, 18, 20). The token signal tracks the AI-native cohort; enterprise AI shows up in traditional-customer revenue.
-5. **Risk to watch:** December's slowdown (Ex. 1, 2). If it persists, Q1-27 AI-native inputs soften. The scenario model will be refreshed when Q4 closes (first week of January).
+1. **Read the core, not the headline.** OpenRouter's headline is dominated by DeepSeek (53% of the Aug → Nov growth; Ex. 61). The Western labs slowed to +9% in November (Ex. 62) and are re-accelerating in December (+27% vs late Nov; Ex. 63). Our Datadog segments already exclude Chinese labs (Ex. 8, 9).
+2. **Keep the conversion near 0.3, and track fresh tokens.** Fresh tokens (~11x since Dec-2025) move with spend (8.4x in 2026), while total tokens (~46x) are inflated by cached re-reads (Ex. 64, 10, 55, 56).
+3. **Upside comes from Anthropic and the other AI-native companies.**
+   - Q4 to date: Anthropic +152%, rest ex-China +96%, OpenAI +51% with a flat exit (Ex. 8, 9). Anthropic is +39% in December so far (Ex. 63).
+   - Our scenario puts AI-native revenue ahead of the model: $215M / $268M / $279M vs $197M / $237M / $266M (scenario model).
+4. **Use consumer usage for OpenAI.** ChatGPT is re-accelerating (+13% app daily users QoQ) while its API tokens are flat (Ex. 59). Q4 guidance already assumes only OpenAI's contractual minimum.
+5. **Agent-built software is a demand driver beyond AI-native customers.** Agent PRs are ~6x since March at ~2.3M a week (Ex. 65). More shipped code means more services to monitor. Enterprise AI itself mostly runs on Bedrock, Vertex and Azure, outside OpenRouter (~2% of global tokens; Ex. 4, 18, 20), and shows up in traditional-customer revenue.
+6. **Next refresh:** the scenario model is refreshed when Q4 closes (first week of January), adding the consumer input for OpenAI and reading the core series.
