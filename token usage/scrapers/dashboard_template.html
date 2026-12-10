@@ -46,6 +46,7 @@ section>p.take{margin:0 0 10px;color:var(--muted);font-size:13px;max-width:980px
 .grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-width:0}
 .card h3{font-size:13px;margin:0 0 2px;font-weight:600}
+.card h3 .exno{color:var(--accent,#2563eb);font-weight:700}
 .card .u{font-size:11px;color:var(--muted);margin-bottom:6px}
 .cv{position:relative;height:250px}
 details{margin-top:8px;font-size:12px;color:var(--muted)}
@@ -96,8 +97,8 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
 <section id="growth"><h2>Overall token consumption</h2>
 <p class="take">OpenRouter tokens processed, from the official daily dataset. It moves in waves around model launches; month-over-month growth is the key read.</p>
 <div class="grid">
-  <div class="card"><h3>Monthly tokens</h3><div class="u">Trillions (bars) · MoM growth % (line)</div><div class="cv"><canvas id="cMonthly"></canvas></div></div>
-  <div class="card"><h3>Weekly tokens</h3><div class="u">Trillions, complete weeks (Mon start)</div><div class="cv"><canvas id="cWeekly"></canvas></div></div>
+  <div class="card"><h3>Monthly OpenRouter tokens</h3><div class="u">Trillions (bars) · MoM growth % (line)</div><div class="cv"><canvas id="cMonthly"></canvas></div></div>
+  <div class="card"><h3>Weekly OpenRouter tokens</h3><div class="u">Trillions, complete weeks (Mon start)</div><div class="cv"><canvas id="cWeekly"></canvas></div></div>
 </div>
 <details><summary>Notes</summary>Source: OpenRouter rankings-daily dataset (prompt + completion tokens; citation: OpenRouter, openrouter.ai/rankings). The dataset starts 1-Jan-2025 and has no data for 15-Jun and 15-Jul-2025, so those two months are scaled up from 29 and 30 days. Tick "log scale" to see the 2025 growth rates. OpenRouter's growth also reflects its gaining share of the routing market; the model's Model serving share tab adjusts for Ramp adoption.</details>
 </section>
@@ -609,6 +610,15 @@ if (D.segs) {
   [['cMonthly', 'y'], ['cWeekly', 'y'], ['cDdog', 'y'], ['cOC', 'y'], ['cApps', 'y']].forEach(([id, ax]) => logToggle(id, ax));
   table('tStatus', ['Source', 'Latest'], D.status);
   table('tQA', ['Checks', 'Result'], [['Passed', D.qa.pass], ['Failed', D.qa.fail]].concat(D.qa.fails.map(f => ['Failed check', f])));
+  // Exhibit numbers: every chart/table card in page order (Data status and Definitions excluded), so references like
+  // "Exhibit 12" stay correct as cards are added. Runs last, after dynamic titles (e.g. the AWS quarter charts) are set.
+  let exN = 0;
+  document.querySelectorAll('section:not(#status):not(#glossary) .card > h3').forEach(h => {
+    exN += 1;
+    const tag = document.createElement('span'); tag.className = 'exno'; tag.textContent = `Exhibit ${exN}: `;
+    h.insertBefore(tag, h.firstChild);
+    const card = h.closest('.card'); if (card && !card.id) card.id = `ex${exN}`;
+  });
 })();
 </script>
 </body>
