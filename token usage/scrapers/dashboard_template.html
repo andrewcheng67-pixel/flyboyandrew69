@@ -267,7 +267,7 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
 </section>
 
 <section id="deep"><h2>Deeper trends behind the note</h2>
-<p class="take">Six findings that sharpen the note's hypotheses: price falls through usage mix, not price cuts; corporate budgets absorb price cuts as volume; AI agents came in two waves (personal, then coding); people still set the work-week rhythm; OpenAI's growth has moved to consumers; and model share turns over within months.</p>
+<p class="take">Findings that sharpen the note's hypotheses: price falls through usage mix, not price cuts; corporate budgets absorb price cuts as volume; AI agents came in two waves (personal, then coding); people still set the work-week rhythm; OpenAI's growth has moved to consumers; and model share turns over within months.</p>
 <div class="grid">
   <div class="card"><h3>Why price per token fell (OpenRouter, Jan–Nov 2026)</h3><div class="u" id="wfU">Percentage points of the January price explained by each driver</div><div class="cv"><canvas id="cWf"></canvas></div></div>
   <div class="card"><h3>Ramp: business token volume vs spend vs price</h3><div class="u">Index, Nov-2025 = 100 (log scale); price = spend ÷ volume</div><div class="cv"><canvas id="cElastic"></canvas></div></div>
@@ -275,6 +275,11 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
   <div class="card"><h3>People still set the rhythm: weekend vs weekday tokens</h3><div class="u" id="wkndU">Weekend daily tokens as % of weekday (left) · agentic share of tokens (right)</div><div class="cv"><canvas id="cWeekend"></canvas></div></div>
   <div class="card"><h3>OpenAI: API tokens vs consumer usage</h3><div class="u">QoQ growth, %; API = OpenAI tokens on OpenRouter; consumer = ChatGPT app daily users, web visits, in-app revenue (Q4 to date)</div><div class="cv"><canvas id="cOaiSplit"></canvas></div></div>
   <div class="card"><h3>Tokens flow to new models: share by model age</h3><div class="u">% of OpenRouter tokens each month, by how long the model had been out</div><div class="cv"><canvas id="cModelAge"></canvas></div></div>
+  <div class="card"><h3>Where the growth came from: contribution by lab</h3><div class="u" id="contribU">Change in weekly tokens, early Aug → late Nov 2026 (trillions / week)</div><div class="cv"><canvas id="cContrib"></canvas></div></div>
+  <div class="card"><h3>Headline vs core: OpenRouter without DeepSeek and Tencent</h3><div class="u">Average weekly tokens by month, trillions</div><div class="cv"><canvas id="cCore"></canvas></div></div>
+  <div class="card" style="grid-column:1/-1"><h3>December: daily tokens by group</h3><div class="u">Trillions / day; DeepSeek V4.1 Flash shown separately</div><div class="cv"><canvas id="cDec"></canvas></div></div>
+  <div class="card"><h3>More requests or bigger requests? Fresh vs re-read tokens</h3><div class="u" id="reqU">Index, first week = 100 (log scale); fresh = non-cached input + output per request</div><div class="cv"><canvas id="cReq"></canvas></div></div>
+  <div class="card"><h3>Agent pull requests vs coding tokens</h3><div class="u">Agent-marked PRs per week (Amplifying, all agents, millions) · coding-app tokens on OpenRouter (T/week) · tokens per PR (millions)</div><div class="cv"><canvas id="cPrs"></canvas></div></div>
 </div>
 <details><summary>Notes</summary>Price decomposition and model age: OpenRouter State of AI 2026 (charts III.2 and II.8; Shapley decomposition of the change in blended price per 1M paid tokens, Jan 5 → Nov 9). Ramp: AI Token Spend Management weekly index (sum of model makers), monthly averages; a month with fewer than three weeks is dropped. Agents: OpenRouter coding-app ranking, which includes the personal agents Hermes Agent (and its variants) and OpenClaw. Weekend ratio: OpenRouter official daily totals; the current month is partial. OpenAI split: API from the Datadog-segment quarterly series; consumer from Sensor Tower (app daily users, in-app revenue) and Similarweb (chatgpt.com worldwide visits).</details>
 </section>
@@ -616,6 +621,24 @@ if (D.deep) {
   if (X.model_age) mk('cModelAge', { data: { labels: X.model_age.labels, datasets: X.model_age.series.map((s, i) => bar(s.name, s.data, i)) },
     options: { scales: { x: { stacked: true, grid: { display: false } }, y: { stacked: true, max: 100, ticks: { callback: v => v + '%' } } }, plugins: { legend: { position: 'bottom' } } } });
 }
+if (D.deep && D.deep.contrib) {
+  const C = D.deep.contrib;
+  document.getElementById('contribU').textContent = `Change in weekly tokens, early Aug → late Nov 2026 (${C.from}T → ${C.to}T a week; w/c 16-Nov Tencent spike excluded)`;
+  mk('cContrib', { data: { labels: C.labels, datasets: [ bar('Change in T/week', C.tw, 0) ] },
+    options: { indexAxis: 'y', scales: { x: { ticks: { callback: v => v + 'T' } }, y: { grid: { display: false } } }, plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => `${c.raw > 0 ? '+' : ''}${c.raw}T/week (${C.pct[c.dataIndex]}% of the increase)` } } } } });
+}
+if (D.deep && D.deep.core) mk('cCore', { data: { labels: D.deep.core.labels, datasets: [ line('Total', D.deep.core.total, 0, { borderWidth: 3 }), line('Excl. DeepSeek and Tencent', D.deep.core.core, 2, { borderWidth: 3 }), line('Western labs', D.deep.core.west, 3) ] },
+  options: { scales: { x: { grid: { display: false } }, y: { min: 0, ticks: { callback: v => v + 'T' } } }, plugins: { legend: { position: 'bottom' } } } });
+if (D.deep && D.deep.dec) mk('cDec', { data: { labels: D.deep.dec.labels, datasets: [ line('DeepSeek V4.1 Flash', D.deep.dec.flash, 0, { borderWidth: 3 }), line('Other DeepSeek', D.deep.dec.ds_other, 1), line('Tencent', D.deep.dec.tc, 4), line('Western labs', D.deep.dec.west, 2, { borderWidth: 3 }), line('All other labs', D.deep.dec.other, 6) ] },
+  options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, ticks: { callback: v => v + 'T' } } }, plugins: { legend: { position: 'bottom' } } } });
+if (D.deep && D.deep.reqsplit) {
+  const R = D.deep.reqsplit;
+  document.getElementById('reqU').textContent = `Index, week of ${R.base} = 100 (log scale). Tokens per request ${R.per_req_k[0]}K → ${R.per_req_k[1]}K; fresh (non-cached input + output) per request ${R.fresh_k[0]}K → ${R.fresh_k[1]}K`;
+  mk('cReq', { data: { labels: R.labels, datasets: [ line('Requests', R.requests, 0, { borderWidth: 3 }), line('Tokens per request', R.per_req, 2), line('Fresh tokens per request', R.fresh, 3, { borderWidth: 3 }) ] },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { type: 'logarithmic', ticks: { callback: v => [50, 100, 200, 500, 1000, 2000].includes(v) ? v : '' } } }, plugins: { legend: { position: 'bottom' } } } });
+}
+if (D.deep && D.deep.prs) mk('cPrs', { data: { labels: D.deep.prs.labels, datasets: [ line('Agent PRs (M/week)', D.deep.prs.prs, 0, { borderWidth: 3, yAxisID: 'y' }), line('Coding tokens (T/week)', D.deep.prs.tokens, 2, { yAxisID: 'y1' }), line('Tokens per PR (M)', D.deep.prs.per_pr, 3, { yAxisID: 'y1', borderDash: [4, 3] }) ] },
+  options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, title: { display: true, text: 'PRs, millions' } }, y1: { min: 0, position: 'right', grid: { display: false }, title: { display: true, text: 'T tokens · M tokens/PR' } } }, plugins: { legend: { position: 'bottom' } } } });
   // Tables
   const table = (el, head, rows) => {
     const t = document.createElement('table');

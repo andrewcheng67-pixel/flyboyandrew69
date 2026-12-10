@@ -480,6 +480,69 @@ oq = %w[Q1-26 Q2-26 Q3-26 Q4-26]
 qg = ->(f) { oq.each_cons(2).map { |a, b| x = qa[a][f]; y = qa[b][f]; x.empty? || y.empty? ? nil : r1(((y.sum / y.size) / (x.sum / x.size) - 1) * 100, 0) } }
 D[:deep][:oai_split] = { labels: oq[1..], api: oq[1..].map { |q| seg[q] && r1(seg[q], 0) }, dau: qg.(:dau), web: qg.(:web), rev: qg.(:rev) }
 
+# ---------- Deeper trends, part 2: what drives incremental tokens (added 10-Dec-2026) ----------
+lwk = csv('lab_weekly_spliced')
+unless lwk.empty?
+  lw2 = Hash.new { |h, k| h[k] = Hash.new(0.0) }
+  lwk.each { |r| lw2[r['week_start']][r['author']] += r['tokens'].to_f }
+  west = %w[anthropic openai google x-ai meta-llama mistralai amazon nvidia]
+  # contribution by lab to the weekly increase, 3 weeks of early Aug vs 3 complete weeks of late Nov (w/c 16-Nov Tencent spike excluded)
+  aug = %w[2026-08-03 2026-08-10 2026-08-17]; nov = %w[2026-11-09 2026-11-23 2026-11-30]
+  if (aug + nov).all? { |w| lw2.key?(w) }
+    av2 = ->(a, ws) { ws.sum { |w| lw2[w][a] } / ws.size }
+    dt = av2.('TOTAL', nov) - av2.('TOTAL', aug)
+    labs = (lw2.values.flat_map(&:keys).uniq - ['TOTAL'])
+    con = labs.map { |a| [NICE[a] || a, av2.(a, nov) - av2.(a, aug)] }.sort_by { |_, v| -v }
+    top = con.first(8); rest = con.drop(8).sum { |_, v| v }
+    D[:deep][:contrib] = { labels: top.map(&:first) + ['All others'], tw: (top.map(&:last) + [rest]).map { |v| r1(v / 1e12, 1) },
+                           pct: (top.map(&:last) + [rest]).map { |v| r1(v / dt * 100, 0) }, from: r1(av2.('TOTAL', aug) / 1e12, 0), to: r1(av2.('TOTAL', nov) / 1e12, 0) }
+  end
+  # headline vs core, monthly average weekly tokens from Mar-2026
+  mo2 = Hash.new { |h, k| h[k] = { tot: [], core: [], west: [] } }
+  lw2.keys.sort.each do |w|
+    next if w < '2026-01-01'
+    v = lw2[w]; mo2[w[0, 7]][:tot] << v['TOTAL']; mo2[w[0, 7]][:core] << v['TOTAL'] - v['deepseek'] - v['tencent']; mo2[w[0, 7]][:west] << west.sum { |a| v[a] }
+  end
+  mk2 = mo2.keys.sort
+  D[:deep][:core] = { labels: mk2, total: mk2.map { |m| r1(mo2[m][:tot].sum / mo2[m][:tot].size / 1e12, 1) },
+                      core: mk2.map { |m| r1(mo2[m][:core].sum / mo2[m][:core].size / 1e12, 1) }, west: mk2.map { |m| r1(mo2[m][:west].sum / mo2[m][:west].size / 1e12, 1) } }
+end
+# December: daily tokens for DeepSeek V4.1 Flash, the rest of DeepSeek, Tencent, Western labs, everyone else (from 3-Nov)
+old = csv('or_lab_daily')
+omd = csv('or_model_daily')
+unless old.empty?
+  westd = %w[anthropic openai google x-ai meta-llama mistralai amazon nvidia]
+  dd2 = old.map { |r| r['date'] }.uniq.sort
+  by = Hash.new { |h, k| h[k] = Hash.new(0.0) }
+  old.each { |r| g = r['author'] == 'deepseek' ? 'ds' : (r['author'] == 'tencent' ? 'tc' : (westd.include?(r['author']) ? 'west' : 'other')); by[g][r['date']] += r['total_tokens'].to_f }
+  flash = Hash.new(0.0); omd.each { |r| flash[r['date']] += r['total_tokens'].to_f if r['model_clean'].to_s.include?('deepseek-v4.1-flash') }
+  D[:deep][:dec] = { labels: dd2, flash: dd2.map { |d| r1(flash[d] / 1e12, 2) }, ds_other: dd2.map { |d| r1((by['ds'][d] - flash[d]) / 1e12, 2) },
+                     tc: dd2.map { |d| r1(by['tc'][d] / 1e12, 2) }, west: dd2.map { |d| r1(by['west'][d] / 1e12, 2) }, other: dd2.map { |d| r1(by['other'][d] / 1e12, 2) } }
+end
+# Requests vs size of request vs fresh (non-cached) tokens per request, State of AI weekly
+sw2 = csv('or_soai_weekly').select { |r| r['tokens'].to_s != '' && r['requests'].to_s != '' && r['cached_share_agentic'].to_s != '' }
+unless sw2.empty?
+  rows2 = sw2.map do |r|
+    t = r['tokens'].to_f; q = r['requests'].to_f
+    parts = [%w[agentic_tokens cached_share_agentic], %w[mixed_tokens cached_share_mixed], %w[human_tokens cached_share_human]].map { |a, c| [r[a].to_f, r[c].to_f] }
+    tt = parts.sum(&:first); cs = tt > 0 ? parts.sum { |x, c| x * c } / tt : nil
+    [r['week_start'], q, t / q, cs && t / q * (1 - cs * 0.98)]
+  end
+  b0 = rows2.first
+  D[:deep][:reqsplit] = { labels: rows2.map(&:first), requests: rows2.map { |x| r1(x[1] / b0[1] * 100, 0) }, per_req: rows2.map { |x| r1(x[2] / b0[2] * 100, 0) },
+                          fresh: rows2.map { |x| x[3] && b0[3] ? r1(x[3] / b0[3] * 100, 0) : nil }, base: b0[0],
+                          per_req_k: [r1(b0[2] / 1e3, 1), r1(rows2.last[2] / 1e3, 1)], fresh_k: [b0[3] && r1(b0[3] / 1e3, 1), rows2.last[3] && r1(rows2.last[3] / 1e3, 1)] }
+end
+# Agent-marked PRs (Amplifying, all agents) vs coding-app tokens on OpenRouter; tokens per PR
+apr = csv('amplifying_agent_prs_weekly'); ocw2 = csv('or_coding_apps_weekly')
+unless apr.empty? || ocw2.empty?
+  prw = Hash.new(0.0); apr.each { |r| prw[r['week_ending']] += r['prs'].to_f }
+  ctw = Hash.new(0.0); ocw2.each { |r| ctw[r['week_start']] += r['total_tokens'].to_f }
+  wke = prw.keys.sort.select { |we| we >= '2026-01-04' && ctw[(Date.parse(we) - 6).iso8601] > 0 && prw[we] > 0 }
+  D[:deep][:prs] = { labels: wke, prs: wke.map { |we| r1(prw[we] / 1e6, 2) }, tokens: wke.map { |we| r1(ctw[(Date.parse(we) - 6).iso8601] / 1e12, 1) },
+                     per_pr: wke.map { |we| r1(ctw[(Date.parse(we) - 6).iso8601] / prw[we] / 1e6, 1) } }
+end
+
 # ---------- Industry context (Gartner / IDC, licensed - internal use) ----------
 D[:industry] = nil
 gv = csv('gartner_vendor_share')
