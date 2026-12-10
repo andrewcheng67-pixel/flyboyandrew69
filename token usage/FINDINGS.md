@@ -16,6 +16,8 @@ Draft for Andrew and Peter to edit. Each section follows the draft note's order.
 ---
 
 ## Hypothesis scorecard (added 10-Dec)
+*For the presentation version (what the note said → our view → evidence with dashboard exhibits → significance for the industry and Datadog), see `BRIEFING_for_Peter.md`.*
+
 Each hypothesis in the draft note, scored against the data. ✅ supported · 🟡 partly / needs rewording · ❌ not supported. Detail and caveats are in the sections below.
 
 | # | Draft hypothesis | Verdict | Key evidence | Charts / tabs |
