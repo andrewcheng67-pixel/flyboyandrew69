@@ -36,36 +36,36 @@ Each hypothesis in the draft note, scored against the data. ✅ supported · �
 | OC4 | Closed-to-open cost <4x in August | 🟡 wrong date | 7.4x Aug, 3.8x Oct, 4–6x Nov | Exhibits 15/17 |
 | OC5 | Open weight wins volume, not dollars | ✅ | Vercel: 66% of tokens, 27% of requests, 25% of spend | Exhibits 15/17 |
 | OC6 | Third-party hosting only 2–3% | ❌ | Hosts other than the model's lab serve 40–49% of OpenRouter tokens | Exhibits 29/30 |
-| — | Incremental growth is plateauing | ❌ | +30–35% MoM through Nov | Exhibit 1 |
+| — | Incremental growth is plateauing | 🟡 | Not through Nov (+57% Sep, +32% Oct, +39% Nov MoM). December to the 9th: 33.6T/day, −5% vs Nov; +10% excluding Tencent's Nov spike (29.2T → 32.2T/day); Dec 5–6 weekend ~25T/day, Dec 9 39.4T. Decelerating; 2–3 more weeks to tell holidays from a real slowdown | Exhibit 1 (Dash Ex. 1, 2) |
 
-### Presentation guide: note points → dashboard exhibits (added 10-Dec)
-The dashboard numbers every chart and table card in page order ("Exhibit 1: Monthly OpenRouter tokens" … "Exhibit 55"). **"Dash Ex." below means those numbers.** Elsewhere in this file, "Exhibit N" still means the draft note's own exhibit numbers.
+### Presentation guide: note points → dashboard exhibits (updated 10-Dec)
+The dashboard numbers every chart and table card in page order ("Exhibit 1: Monthly OpenRouter tokens" … "Exhibit 60"). **"Dash Ex." below means those numbers.** Elsewhere in this file, "Exhibit N" still means the draft note's own exhibit numbers. Country and Ramp industry / weekly-spend charts were added 10-Dec (Dash Ex. 5–6, 40–42).
 
-| Note point | Verdict | Dash Ex. | Not on the dashboard (workbook tab) |
-|---|---|---|---|
-| Growth plateauing (headline) | 🟡 not through Nov; Dec MTD −5% (+10% ex-Tencent) | 1, 2 | — |
-| Price drives share more than token uplift | ✅ developers / ❌ enterprise | 12, 13, 14, 25, 36, 37 | — |
-| Consumer plateau; web → apps | 🟡 | 38, 39, 41, 42, 44, 45 | — |
-| Corporate buyers inching up; industries deeper | ✅ US | 34 | Data_Ramp_Adoption (by industry) |
-| US highest, Europe lags / China and US deepest | 🟡 / ✅ | 3 (company disclosures) | Data_TokensPerDay (country series) |
-| Median vs top 10% vs top 1% | ✅ | 35 | — |
-| Quarterly budget step-up; April tokenmaxxing | ❌ | — | Tokenomics, Data_Ramp_TokenTypes |
-| Waves with major advances | 🟡 | 1, 2 | — |
-| Thinking intensity drives tokens | ❌ (it's context) | 15, 28, 29, 30, 31 | — |
-| Capabilities spur adoption | ✅ (Anthropic) | 41, 47 | Data_Ramp_Adoption (vendor) |
-| Input vs output stable; tool calls rising | ✅ | 10, 28, 29, 30 | — |
-| Closed-weight competition stable | ✅ split / ❌ within closed | 26, 5 | — |
-| Open weight less efficient | ✅ | 28 | — |
-| Closed/open cost gap <4x in August | 🟡 wrong month | 27 | — |
-| Open weight wins volume, not dollars | ✅ | 12, 27 | — |
-| Share by lab: two markets | ✅ | 25 vs 36 | — |
-| Third-party hosting only 2–3% | ❌ (40–49%) | 32, 16, 18 | — |
-| Coding agents | ✅ Claude Code leads | 47, 48, 49, 13 | — |
-| Context length | ✅ long context dominant | 31 | — |
-| Use cases (taxonomy break) | — | 33 | — |
-| Datadog link | — | 5, 6, 7, 20–24, 50 | — |
+| Note point | Verdict | Dash Ex. |
+|---|---|---|
+| Growth plateauing (headline) | 🟡 not through Nov; Dec MTD −5% (+10% ex-Tencent) | 1, 2 |
+| Price drives share more than token uplift | ✅ developers / ❌ enterprise | 14, 15, 16, 27, 38, 39 |
+| Consumer plateau; web → apps | 🟡 | 43, 44, 46, 47, 49, 50 |
+| Corporate buyers inching up; industries deeper | ✅ US | 36, 40 |
+| US highest, Europe lags / China and US deepest | 🟡 / ✅ | 5, 6 (3 for company disclosures) |
+| Median vs top 10% vs top 1% | ✅ | 37 |
+| Quarterly budget step-up; April tokenmaxxing | ❌ | 41, 42 |
+| Waves with major advances | 🟡 | 1, 2 |
+| Thinking intensity drives tokens | ❌ (it's context) | 17, 30, 31, 32, 33 |
+| Capabilities spur adoption | ✅ (Anthropic) | 36 (vendor lines), 46, 52 |
+| Input vs output stable; tool calls rising | ✅ | 12, 30, 31, 32 |
+| Closed-weight competition stable | ✅ split / ❌ within closed | 28, 7 |
+| Open weight less efficient | ✅ | 30 |
+| Closed/open cost gap <4x in August | 🟡 wrong month | 29 |
+| Open weight wins volume, not dollars | ✅ | 14, 29 |
+| Share by lab: two markets | ✅ | 27 vs 38 |
+| Third-party hosting only 2–3% | ❌ (40–49%) | 34, 18, 20 |
+| Coding agents | ✅ Claude Code leads | 52, 53, 54, 15 |
+| Context length | ✅ long context dominant | 33 |
+| Use cases (taxonomy break) | — | 35 |
+| Datadog link | — | 7, 8, 9, 22–26, 55 |
 
-Suggested short deck: Dash Ex. 1 (growth), 45 (users × usage), 10 (agents), 8/14 (spend vs tokens, price), 25 vs 36 (two markets).
+Suggested short deck: Dash Ex. 1 (growth), 50 (users × usage), 12 (agents), 10/16 (spend vs tokens, price), 27 vs 38 (two markets), 42 (no quarterly budget step).
 
 ### Key takeaways
 1. **Machines, not people, now generate most tokens.** Agentic API keys sent 79% of OpenRouter tokens in Nov-26 (19% in Dec-25); agentic requests average ~86K tokens vs ~3.5K for human ones.
