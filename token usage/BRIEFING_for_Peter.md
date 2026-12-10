@@ -24,6 +24,89 @@ Prepared 10-Dec-2026, data through 9-Dec-2026. "Ex. N" = exhibit N on the token-
 
 ---
 
+## The six topics: hypothesis, evidence, verdict, outlook, Datadog
+Each topic gives our starting hypothesis, the evidence (with exhibits), the verdict, where we think it goes next, and what it means for Datadog.
+
+### Topic 1. Overall token consumption: where growth comes from, input vs output, tokens per request
+- **Hypothesis:** growth is broad-based and compounding, driven by more people using AI.
+- **Evidence:**
+  - *Narrow, not broad.* DeepSeek contributed 53% of the Aug → Nov increase in weekly tokens (79T → 236T) (Ex. 61). Without DeepSeek and Tencent, monthly growth fell from +53% (Sep) to +16% (Oct) and +1% (Nov). The Western labs were +29%, +22% and +9% (Ex. 62), then +27% in early December vs late November (Ex. 63).
+  - *Agents, not people.* Agents sent 79% of tokens in November (Ex. 12). 61–68% of token growth since May came from more requests; the rest came from bigger requests (Ex. 64).
+  - *Input, not output.* Input is ~98% of tokens; visible output is ~0.9% and reasoning ~1% (Ex. 32). Agentic keys send ~94 input tokens per output token (State of AI III.6).
+  - *Bigger requests are re-reads.* Tokens per request rose from 4.3K to 22.6K since Dec-2025, but fresh tokens per request (non-cached input + output) only from 2.9K to 3.8K (Ex. 64). Cached share of input rose from 62% to 87% (Ex. 17, 31), and 65% of tokens now come from requests with 100K–1M tokens of context (Ex. 33).
+- **Verdict:** growth is real but concentrated: one lab, agent loops, and cached context.
+- **Outlook:**
+  - *Total tokens should converge down toward request growth.* Requests grew ~32%/month (Aug–Nov) but ~22%/month (Oct–Nov) (Ex. 64). Context windows are already near their limits (65% of tokens in the 100K–1M bucket; Ex. 33), so growth in request size has less room left.
+  - *Core market scenarios (Western labs, OpenRouter):* Q4 is tracking ~+80–90% QoQ. For Q1-27: about +19% if December's run-rate just holds, about +45% if it grows 10% a month (our calculation from Ex. 62, 63).
+- **Datadog:** read the core series, not the headline. Q1-27 AI-native inputs (one-quarter lag) look like +20% to +45% for the Western labs, below Q4's pace.
+
+### Topic 2. Relative share between labs: what drives share gains
+- **Hypothesis:** price drives share.
+- **Evidence:**
+  - *Developer market: yes.* The cheapest lab took the growth:
+    - DeepSeek's blended price fell ~90% in 2026 to ~$0.03 per 1M tokens (State of AI III.7).
+    - Its share rose from 22% to 37% (Ex. 27), and it took 53% of the growth (Ex. 61).
+  - *But share is rented.*
+    - 85% of November tokens went to models less than three months old (52% a year earlier) (Ex. 60).
+    - Launch spikes fade: Tencent's Hy4-Flash, and DeepSeek V4.1 Flash falling from 20T to 8T/day in a week (Ex. 63).
+  - *Enterprise and output: capability wins.*
+    - Anthropic is the priciest lab (~$0.82 per 1M vs OpenAI ~$0.31; State of AI III.7), yet it has 61% of Ramp business token spend (Ex. 38) and 46% business adoption, passing OpenAI (Ex. 36).
+    - It opens 82% of agent pull requests (Ex. 52).
+    - Claude Sonnet 5.5 had 1.0% of OpenRouter tokens but 4.9% of spend in November (State of AI II.6).
+- **Verdict:** two different share games. Price wins token share among developers, but that share is volatile. Capability wins spend and output share among businesses, and that share is sticky.
+- **Outlook:** the developer leader can change within a month of a cheap launch. Anthropic's enterprise lead is the more durable trend. Watch Ex. 36 and Ex. 38 rather than Ex. 27.
+- **Datadog:** weight labs by spend, not tokens. Anthropic is the strongest AI-native driver, and DeepSeek's swings are noise for Datadog.
+
+### Topic 3. Correlation to the labs' revenue (OpenAI and Anthropic)
+- **Hypothesis:** lab revenue tracks token growth.
+- **Evidence:**
+  - *Anthropic: roughly one-for-one, but noisy by quarter.* Q2-26 revenue was +144% QoQ vs OpenRouter tokens +147% (Ex. 66). In Q3, revenue was +47% vs tokens +15% (Ex. 66), when OpenRouter undercounted Anthropic's growth.
+  - *Anthropic's company-level revenue per token is roughly stable.* GAAP revenue (S-1) against its estimated tokens per day (Ex. 3) works out to about $5–6 per 1M tokens in both Q1 and Q2, so revenue scales with its total tokens.
+  - *OpenAI: revenue grows at ~0.2x its API tokens.* Q2: revenue +13% vs OpenRouter tokens +82%. Q3: +77% vs +335% (Ex. 66; OpenAI figures unverified, as it is private).
+  - *OpenAI's Q2 revenue matched its consumer side.* ChatGPT in-app revenue was also +13% (Ex. 59), consistent with subscriptions, not API, driving OpenAI's revenue.
+- **Verdict:** tokens predict Anthropic's revenue direction and rough size, but not OpenAI's. For OpenAI, consumer usage is the better predictor.
+- **Outlook:** Anthropic's Q4 tokens (+152% QoQ to date; Ex. 8) and its October run-rate ($81B gross vs $71B in September; Ex. 67) point to another strong quarter. ChatGPT's re-acceleration (+13% app daily users, +20% in-app revenue; Ex. 59) supports OpenAI's Q4 target.
+- **Datadog:** use tokens for the Anthropic line and consumer usage for the OpenAI line (planned for the Q4-close refresh).
+
+### Topic 4. Open-weight share changes
+- **Hypothesis:** open-weight share keeps rising, but competition with closed models is stable.
+- **Evidence:**
+  - Open-weight share of OpenRouter tokens rose from 34% (January) to ~75% (November) (State of AI, in Ex. 55's notes) and ~78–82% on our weekly data (Ex. 28).
+  - It took 83% of the Aug → Nov growth (Ex. 28), but only 28–31% of spend (Ex. 14). On Vercel: 66% of tokens, 27% of requests, 25% of spend (Ex. 29).
+  - Open-weight requests are 3.4x heavier (36.6K vs 10.9K tokens; Ex. 30).
+  - Third-party hosts serve 40–49% of OpenRouter tokens (Ex. 34).
+- **Verdict:** open-weight dominates volume but not dollars. The split is stable at the spend level.
+- **Outlook:** open-weight token share is near its ceiling (~75–80%) and moves with DeepSeek's swings. In early December the closed share rose as DeepSeek fell (Ex. 63).
+- **Datadog:** open-weight traffic runs on third-party inference hosts (DeepInfra, Together, Fireworks, Bedrock), which are potential monitoring customers. It's a lot of volume but little spend per token.
+
+### Topic 5. Usage on the latest model vs prior models
+- **Hypothesis:** users move quickly to the newest models.
+- **Evidence:**
+  - 85% of November tokens went to models less than three months old, vs 52% a year earlier (Ex. 60). Models less than one month old peaked at 44% of tokens in September (Ex. 60).
+  - gpt-5.6 luna was 59% of OpenAI's Q3 tokens within about two months of its July launch, and gpt-oss fell from 30% to 2% of OpenAI's tokens (FINDINGS, Datadog segments).
+  - Gemini 2.5 Flash fell from 5.7% of tokens (January) to ~1% by mid-year (State of AI II.7).
+  - Launch-week users stick best: Claude Opus 5.5's launch cohort kept ~25% of users after seven weeks vs ~16–20% for later cohorts (State of AI II.10).
+  - Labs keep customers far longer than models keep share: ~38–40% of Anthropic's and OpenAI's Dec-2025 accounts were still active ten months later (State of AI II.9).
+- **Verdict:** yes, and faster each year. Model half-lives are now months.
+- **Outlook:** constant launches keep resetting share; customer loyalty sits with the lab, not the model.
+- **Datadog:** model churn doesn't hurt Datadog as long as the AI-native customer stays. Each launch also brings a burst of new inference traffic to monitor.
+
+### Topic 6. Spend on tokens: Jevons paradox and how pricing is trending
+- **Hypothesis:** cheaper tokens raise total spend (Jevons paradox).
+- **Evidence:**
+  - *Over a year, strongly yes.*
+    - OpenRouter 2026: price per token down ~84%, tokens 52x, spend 8.4x (State of AI III.11; Ex. 10, 16). Volume rose ~2.2% for every 1% price cut.
+    - Ramp year over year: price −61%, volume 11.6x, spend 4.5x (Ex. 56), ~2.6% per 1%.
+  - *Over a quarter, barely.* Ramp Aug → Nov: price −46%, volume 2.0x, spend +8% (Ex. 56), ~1.1% per 1%. Budgets adjust with a lag.
+  - *How price falls.*
+    - Of the 81% decline, caching explains 41%, the shift to open-weight 35%, input-heavy agent traffic 20%; same-model list prices rose slightly (Ex. 55).
+    - By lab, 2026: DeepSeek −90%, Anthropic −70%, OpenAI −57%, Google −27% (State of AI III.7).
+- **Verdict:** Jevons holds over a year, but not quarter to quarter: budgets absorb price cuts as volume first and expand later.
+- **Outlook:** the two biggest drivers of the price decline are nearing their ceilings. Caching is already at 87% of input (Ex. 17) and open-weight at ~75–80% of tokens (Ex. 28). Our hypothesis is that price-per-token declines slow in 2027, so spend growth moves closer to token growth.
+- **Datadog:** the 0.3 conversion fits today, but it could drift up in 2027 if price declines slow. That is an upside case to monitor via Ex. 16 and Ex. 55.
+
+---
+
 ## Part A. The questions we asked, and what the analysis answers
 
 ### Q1. What is actually driving incremental token volume?
