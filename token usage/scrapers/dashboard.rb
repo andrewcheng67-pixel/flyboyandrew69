@@ -123,6 +123,48 @@ tp = csv('ramp_token_prices_daily').select { |r| r['token_type'] == 'all_tokens'
 pdays = tp['blend'].map { |r| r['usage_date'] }.sort.select { |d| d >= HIST_FROM }
 D[:ramp_price] = { labels: pdays, series: %w[blend openai anthropic].map { |k| m = (tp[k] || []).map { |r| [r['usage_date'], r['price_per_million'].to_f] }.to_h; { name: { 'blend' => 'All makers (blend)', 'openai' => 'OpenAI', 'anthropic' => 'Anthropic' }[k], data: pdays.map { |d| r1(m[d], 2) } } } }
 
+# Ramp adoption by industry (latest month vs a year earlier) - tests "some industries much deeper"
+ai = csv('ramp_adoption_industry')
+unless ai.empty?
+  lm_i = ai.map { |r| r['date_month'] }.max; ly_i = (Date.parse(lm_i) << 12).strftime('%Y-%m-%d')
+  cur_i = ai.select { |r| r['date_month'] == lm_i }.map { |r| [r['naics_sector'], r['adoption_rate_pct'].to_f] }.sort_by { |_, v| -v }
+  prev_i = ai.select { |r| r['date_month'] == ly_i }.map { |r| [r['naics_sector'], r['adoption_rate_pct'].to_f] }.to_h
+  D[:ramp_ind] = { month: Date.parse(lm_i).strftime('%b %Y'), year_ago: Date.parse(ly_i).strftime('%b %Y'),
+                   labels: cur_i.map(&:first), cur: cur_i.map { |_, v| r1(v) }, prev: cur_i.map { |n, _| prev_i[n] && r1(prev_i[n]) } }
+end
+
+# Ramp weekly business token spend and volume (sum of makers, Ramp's index units) + within-quarter profile
+# Tests "spend steps up when budgets are released at the start of each quarter"
+rw = csv('ramp_token_volume_spend_weekly').select { |r| r['dimension_type'] == 'maker' }
+unless rw.empty?
+  agg = Hash.new(0.0)
+  rw.each { |r| agg[[r['metric_key'], r['period_start']]] += r['metric_value'].to_f }
+  wks = agg.keys.map(&:last).uniq.sort
+  D[:ramp_weekly] = { labels: wks, spend: wks.map { |w| r1(agg[['token_spend', w]], 1) }, volume: wks.map { |w| r1(agg[['token_volume', w]], 1) } }
+  # week-of-quarter profile: each week as % of its quarter's average spend (quarter = month of the week's end date), complete quarters only
+  qtr = wks.group_by { |w| d = Date.parse(w) + 6; "#{d.year}Q#{(d.month - 1) / 3 + 1}" }.select { |_, ws| ws.size >= 12 }
+  prof = Hash.new { |h, k| h[k] = [] }
+  qtr.each_value { |ws| avg = ws.sum { |w| agg[['token_spend', w]] } / ws.size; ws.each_with_index { |w, i| prof[i + 1] << agg[['token_spend', w]] / avg * 100 if i < 13 } }
+  D[:ramp_qprof] = { labels: (1..13).map { |i| "Wk #{i}" }, avg: (1..13).map { |i| prof[i].empty? ? nil : r1(prof[i].sum / prof[i].size, 0) }, quarters: qtr.size }
+  qs = wks.each_cons(2).map { |a, b| [b, agg[['token_spend', b]] / agg[['token_spend', a]] - 1] }
+  qst = qs.select { |b, _| d = Date.parse(b) + 6; [1, 4, 7, 10].include?(d.month) && d.day <= 7 }.map(&:last).sort
+  oth = (qs.map(&:last) - qst).sort
+  RAMPQ = { qstart_med: qst.empty? ? nil : r1(qst[qst.size / 2] * 100, 1), other_med: r1(oth[oth.size / 2] * 100, 1) }
+end
+
+# Token use by country/region (tokensperday.com; US/Europe/Asia/RoW are the site's estimates, China is measured)
+cty = csv('tokensperday_series').select { |r| r['group'] == 'country' }
+unless cty.empty?
+  POP_B = { 'United States (est.)' => 0.34, 'China (measured)' => 1.41, 'Europe (est.)' => 0.745, 'Asia ex-China (est.)' => 3.4 }.freeze
+  cnames = ['United States (est.)', 'China (measured)', 'Europe (est.)', 'Asia ex-China (est.)', 'Rest of world (est.)']
+  cdates = cty.select { |r| r['date'] <= '2026-07-16' }.map { |r| r['date'][0, 7] }.uniq.sort
+  cm = cty.map { |r| [[r['series'], r['date'][0, 7]], r['tokens_per_day_trillions'].to_f] }.to_h
+  latest = POP_B.keys.map { |n| d = cty.select { |r| r['series'] == n && r['date'] <= '2026-07-16' }.max_by { |r| r['date'] }; [n, d] }.select { |_, d| d }
+  D[:countries] = { labels: cdates, series: cnames.map { |n| { name: n, data: cdates.map { |m| cm[[n, m]] } } },
+                    pc_labels: latest.map { |n, d| "#{n.sub(/ \((est\.|measured)\)/, '')} (#{Date.parse(d['date']).strftime('%b-%y')})" },
+                    pc: latest.map { |n, d| (d['tokens_per_day_trillions'].to_f * 1e12 / (POP_B[n] * 1e9) / 1000).round } }
+end
+
 # ---------- Coding agents ----------
 ap = csv('amplifying_agent_prs_weekly')
 apw = ap.map { |r| r['week_ending'] }.uniq.sort.select { |w| w >= HIST_FROM }

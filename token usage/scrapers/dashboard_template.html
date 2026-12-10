@@ -86,7 +86,7 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
 <nav>
   <a href="#growth">Growth</a><a href="#ddog">DDOG signal</a><a href="#aws">AWS SSO</a><a href="#labs">Lab share</a><a href="#oc">Open vs closed</a>
   <a href="#cache">Input &amp; caching</a><a href="#ctx">Context</a><a href="#route">Hosting</a><a href="#use">Use cases</a>
-  <a href="#corp">Corporate (Ramp)</a><a href="#web">Consumer web</a><a href="#apps">Consumer apps</a><a href="#code">Coding agents</a><a href="#rev">Revenue vs tokens</a><a href="#industry">Industry (Gartner/IDC)</a><a href="#status">Data status</a><a href="#glossary">Definitions</a>
+  <a href="#geo">By country</a><a href="#corp">Corporate (Ramp)</a><a href="#web">Consumer web</a><a href="#apps">Consumer apps</a><a href="#code">Coding agents</a><a href="#rev">Revenue vs tokens</a><a href="#industry">Industry (Gartner/IDC)</a><a href="#status">Data status</a><a href="#glossary">Definitions</a>
 </nav>
 
 <div class="kpis" id="kpis"></div>
@@ -112,6 +112,14 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
 <details><summary>Notes</summary>tokensperday.com compiles public disclosures (earnings calls, blog posts) and estimates the rest; "(est.)" series are its estimates. Its last observation is <span id="tpdLast"></span>, so recent months show OpenRouter only. The global total is a modelled estimate, so the share line is indicative.</details>
 </section>
 
+<section id="geo"><h2>Where token use is deepest: by country and region</h2>
+<p class="take">Estimated tokens per day by region (tokensperday.com). China is the largest in absolute terms; the US is the deepest per person; Europe lags both.</p>
+<div class="grid">
+  <div class="card"><h3>Tokens per day by region</h3><div class="u">Trillions / day; China measured, other regions the site's estimates; to Jul-2026 (later values are extrapolated)</div><div class="cv"><canvas id="cGeo"></canvas></div></div>
+  <div class="card"><h3>Tokens per person per day</h3><div class="u">Thousands of tokens per person per day, latest point for each region</div><div class="cv"><canvas id="cGeoPc"></canvas></div></div>
+</div>
+<details><summary>Notes</summary>tokensperday.com: China is a measured series (company and government disclosures); the US, Europe, Asia ex-China and rest-of-world lines are the site's own estimates, so read levels as rough. Per-person figures use population of 340M (US), 1.41B (China), 745M (Europe, whole continent; with EU+UK only the European figure would be ~40% higher) and 3.4B (Asia ex-China). Not a measure of corporate penetration: the note's "Europe lags" survey source (Eurostat / Census BTOS) is still open.</details>
+</section>
 <section id="ddog"><h2>Largest labs vs. the same week last quarter (DDOG "Born in AI" signal)</h2>
 <p class="take">OpenAI + Anthropic weekly tokens on OpenRouter, and growth against the same week 13 weeks earlier, as used in the Oct-26 Datadog note.</p>
 <div class="grid"><div class="card" style="grid-column:1/-1"><h3>OpenAI + Anthropic weekly tokens</h3><div class="u">Trillions (bars) · % vs same week –1Q (line)</div><div class="cv"><canvas id="cDdog"></canvas></div></div></div>
@@ -214,6 +222,9 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
   <div class="card"><h3>AI spend per employee per month</h3><div class="u">US$, log scale</div><div class="cv"><canvas id="cSpend"></canvas></div></div>
   <div class="card"><h3>Share of business token spend by model maker</h3><div class="u">% of weekly token spend</div><div class="cv"><canvas id="cRampShare"></canvas></div></div>
   <div class="card"><h3>Realized price per million tokens</h3><div class="u">US$, all token types</div><div class="cv"><canvas id="cPrice"></canvas></div></div>
+  <div class="card"><h3>Share of businesses paying for AI, by industry</h3><div class="u" id="indU">% of businesses on Ramp, latest month vs a year earlier</div><div class="cv" style="height:420px"><canvas id="cInd"></canvas></div></div>
+  <div class="card"><h3>Weekly business token spend and volume</h3><div class="u">Ramp index (sum of model makers); spend and volume on separate axes</div><div class="cv"><canvas id="cRampWk"></canvas></div></div>
+  <div class="card"><h3>Token spend through the quarter</h3><div class="u" id="qprofU">Each week's spend as % of its quarter's average, averaged across quarters</div><div class="cv"><canvas id="cQProf"></canvas></div></div>
 </div>
 <details><summary>Notes</summary>Ramp AI Index (card and bill-pay data from 85K+ US businesses) and Ramp AI Token Spend Management. The token panels cover businesses using Ramp's token tooling, a different population from OpenRouter.</details>
 </section>
@@ -512,12 +523,30 @@ mk('cVercel'
   mk('cUse', { type: 'bar', data: { labels: D.usecase.labels, datasets: [ bar('Share of tokens', D.usecase.tokens, 0), bar('Share of spend', D.usecase.spend, 1) ] },
     options: { indexAxis: 'y', scales: { x: { grace: '10%', ticks: { callback: pct } }, y: { grid: { display: false } } }, plugins: { legend: { position: 'bottom' } } } });
 
+if (D.countries) {
+  mk('cGeo', { data: { labels: D.countries.labels, datasets: D.countries.series.map((c, i) => line(c.name, c.data, i)) },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, ticks: { callback: v => v + 'T' } } }, plugins: { legend: { position: 'bottom' } } } });
+  mk('cGeoPc', { data: { labels: D.countries.pc_labels, datasets: [ bar('K tokens per person per day', D.countries.pc, 0) ] },
+    options: { indexAxis: 'y', scales: { x: { min: 0, ticks: { callback: v => v + 'K' } }, y: { grid: { display: false } } }, plugins: { legend: { display: false } } } });
+}
   // Ramp
   mk('cAdopt', { data: { labels: D.ramp_adopt.labels, datasets: [ line('All businesses', D.ramp_adopt.overall, 0, { borderWidth: 3 }) ].concat(D.ramp_adopt.vendors.map((v, i) => line(v.name, v.data, i + 1))) },
     options: { scales: { x: { grid: { display: false } }, y: { min: 0, ticks: { callback: pct } } }, plugins: { legend: { position: 'bottom' } } } });
   mk('cSpend', { data: { labels: D.ramp_spend.labels, datasets: [ line('Median', D.ramp_spend.median, 0), line('Top-10% median', D.ramp_spend.top10, 1), line('Top-1% median', D.ramp_spend.top1, 3) ] },
     options: { scales: { x: { grid: { display: false } }, y: { type: 'logarithmic', ticks: { callback: v => [1,10,100,1000,10000].includes(v) ? '$' + v.toLocaleString() : '' } } }, plugins: { legend: { position: 'bottom' } } } });
   { const c = stackArea(D.ramp_share.series, true); c.data.labels = D.ramp_share.labels; mk('cRampShare', c); }
+if (D.ramp_ind) {
+  document.getElementById('indU').textContent = `% of businesses on Ramp, ${D.ramp_ind.month} vs ${D.ramp_ind.year_ago}`;
+  mk('cInd', { data: { labels: D.ramp_ind.labels, datasets: [ bar(D.ramp_ind.month, D.ramp_ind.cur, 0), bar(D.ramp_ind.year_ago, D.ramp_ind.prev, 6) ] },
+    options: { indexAxis: 'y', scales: { x: { min: 0, ticks: { callback: pct } }, y: { grid: { display: false }, ticks: { font: { size: 10 } } } }, plugins: { legend: { position: 'bottom' } } } });
+}
+if (D.ramp_weekly) {
+  mk('cRampWk', { data: { labels: D.ramp_weekly.labels, datasets: [ line('Token spend', D.ramp_weekly.spend, 0, { yAxisID: 'y' }), line('Token volume', D.ramp_weekly.volume, 2, { yAxisID: 'y1' }) ] },
+    options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, title: { display: true, text: 'spend' } }, y1: { min: 0, position: 'right', grid: { display: false }, title: { display: true, text: 'volume' } } }, plugins: { legend: { position: 'bottom' } } } });
+  document.getElementById('qprofU').textContent = `Each week's spend as % of its quarter's average, averaged over ${D.ramp_qprof.quarters} quarters (100 = quarter average)`;
+  mk('cQProf', { data: { labels: D.ramp_qprof.labels, datasets: [ bar('Average across quarters', D.ramp_qprof.avg, 0) ] },
+    options: { scales: { x: { grid: { display: false } }, y: { min: 0, ticks: { callback: v => v + '%' } } }, plugins: { legend: { display: false } } } });
+}
   mk('cPrice', { data: { labels: D.ramp_price.labels, datasets: D.ramp_price.series.map((s, i) => line(s.name, s.data, i)) },
     options: { scales: { x: { ticks: xTicks, grid: { display: false } }, y: { min: 0, ticks: { callback: v => '$' + v } } }, plugins: { legend: { position: 'bottom' } } } });
 
