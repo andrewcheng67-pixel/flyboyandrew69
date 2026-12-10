@@ -69,7 +69,7 @@ The dashboard numbers every chart and table card in page order ("Exhibit 1: Mont
 | Non-coding vs coding growth | ❌ lately (personal agents first, coding since Aug) | 57 |
 | Consumer side (OpenAI vs API) | ChatGPT re-accelerating, API flat | 59 |
 | Why price fell / budgets absorb cuts | mix, not list prices / volume not spend | 55, 56 |
-| Human rhythm (delegation limit) | weekend ≈ 80–86% of weekday | 58 |
+| Human rhythm (delegation limit) | weekend 79–87% of weekday in every month of 2026 | 58 |
 | Model turnover | 85% of tokens on models <3 months old | 60 |
 
 Suggested short deck: Dash Ex. 1 (growth), 50 (users × usage), 57 (two agent waves), 59 (OpenAI consumer vs API), 55–56 (why price fell; budgets absorb cuts), 58 (human rhythm), 27 vs 38 (two markets).
@@ -100,9 +100,9 @@ Suggested short deck: Dash Ex. 1 (growth), 50 (users × usage), 57 (two agent wa
 - *Claude monetizes ~4x more per daily user* (~$3.08 vs $0.71 per DAU per month in-app) and its DAU/MAU is rising (21% → 27%); ChatGPT's habit is the strongest (DAU/MAU steady at 44%); Gemini is buying reach (web falling, app growing, ~no in-app revenue because it is bundled).
 
 **Four more findings**
-1. **Price per token fell through usage mix, not price cuts (Dash Ex. 55).** OpenRouter's blended price fell $0.88 → $0.17 per 1M paid tokens (Jan → Nov). State of AI's decomposition: caching −$0.33, shift to open-weight −$0.28, input-heavy agent mix −$0.16, newer models −$0.03, same-model list prices **+$0.01**. Reframe "price drives share" as "cheap usage patterns drive price": revenue per token keeps falling as long as agents and caching grow.
+1. **Price per token fell through usage mix, not price cuts (Dash Ex. 55).** OpenRouter's blended price fell $0.88 → $0.17 per 1M paid tokens (5-Jan → 9-Nov, −81%). State of AI's decomposition, in percentage points of the January price: caching −33 pts, shift to open-weight −28, input-heavy agent mix −16, newer models −3, same-model list prices **+1**. As shares of the decline: caching 41%, open-weight 35%, input mix 20%, newer models 4%. Reframe "price drives share" as "cheap usage patterns drive price": revenue per token keeps falling as long as agents and caching grow.
 2. **Corporate budgets absorb price cuts as volume (Dash Ex. 56).** Ramp business tokens Aug → Nov: volume 2.0x, spend +8%, implied price −46%; Nov-25 → Nov-26: volume 11.6x, spend 4.5x. OpenRouter enterprise accounts agree: of those using more tokens in Nov than Jun, 31% spent the same or less (State of AI V.9). Budgets, not price, are the binding constraint; Datadog revenue follows spend, not tokens (supports k = 0.3).
-3. **People still set the rhythm (Dash Ex. 58).** Weekend tokens have been 80–86% of weekday levels in every month since early 2025, even as agentic share rose from 19% to 79%: agents still run when people work. A measurable proxy for "limited by what people can delegate": a ratio moving toward 100% would mean agents running autonomously. Early Dec dipped to 69%.
+3. **People still set the rhythm (Dash Ex. 58).** Weekend tokens have been 79–87% of weekday levels in every month of 2026 (79–94% since Jan-2025), even as agentic share rose from 19% to 79%: agents still run when people work. A measurable proxy for "limited by what people can delegate": a ratio moving toward 100% would mean agents running autonomously. December to the 9th dipped to 69%.
 4. **Model share is rented, not owned (Dash Ex. 60).** 85% of November tokens went to models less than three months old (52% a year earlier). Developer-market leadership flips within a month, so OpenRouter lab share is a weak predictor of next quarter, and the "waves" are getting shorter.
 
 ### Key takeaways

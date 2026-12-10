@@ -111,7 +111,7 @@ Prepared 10-Dec-2026, data through 9-Dec-2026. "Ex. N" = exhibit N on the token-
 ## 11. Waves: "Price seems to drive more share shift than actual token uplift"
 - **Our view: agree for developers, disagree for enterprise.** Also, price falls through usage mix rather than list-price cuts.
 - **Evidence:**
-  - On OpenRouter, the blended price fell $0.88 → $0.17 per 1M paid tokens (Jan → Nov). The drivers were caching (−$0.33), the shift to open-weight (−$0.28) and input-heavy agent traffic (−$0.16). Same-model list prices rose slightly (+$0.01) (Ex. 55, 16).
+  - On OpenRouter, the blended price fell $0.88 → $0.17 per 1M paid tokens (Jan → Nov, −81%) (Ex. 55, 16). In percentage points of the January price, the drivers were caching (−33 pts), the shift to open-weight (−28 pts) and input-heavy agent traffic (−16 pts); as shares of the decline: 41%, 35% and 20% (Ex. 55). Same-model list prices rose slightly (+1 pt) (Ex. 55).
   - Developers chase price: DeepSeek 22% → 37% of tokens, OpenAI 13% → 7% (Ex. 27). Open-weight is 73–78% of tokens but 28–31% of spend (Ex. 14).
   - Enterprises pay for capability: Anthropic has 61% of Ramp business token spend (Ex. 38).
   - Budgets absorb price cuts as volume: Ramp Aug → Nov volume 2.0x, spend +8%; YoY volume 11.6x, spend 4.5x (Ex. 56). On OpenRouter, spend grew +40% vs tokens +163% QoQ in Q4 to date (Ex. 10, 11).
@@ -160,7 +160,7 @@ Prepared 10-Dec-2026, data through 9-Dec-2026. "Ex. N" = exhibit N on the token-
 - **Evidence:**
   - Agent traffic passed human traffic in February and is 79% of tokens (Ex. 12).
   - Each request carries ~27K cached tokens against ~300 visible output tokens (Ex. 30, 32), and tool calls per request rose from 0.15 to 0.28 (Ex. 31). So volume is machine-generated.
-  - But weekend tokens are still only 80–86% of weekday levels every month since early 2025 (Ex. 58): agents still run on a human work week.
+  - But weekend tokens are still only 79–87% of weekday levels in every month of 2026, as agent share rose from 19% to 79% (Ex. 58): agents still run on a human work week.
   - The median employee spends $16/month (Ex. 37), and agent use is concentrated in coding (Ex. 52, 57).
 - **Significance:**
   - The next leg of growth needs agents beyond coding and beyond the top 1% of users.
