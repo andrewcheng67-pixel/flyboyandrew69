@@ -15,6 +15,44 @@ Draft for Andrew and Peter to edit. Each section follows the draft note's order.
 
 ---
 
+## Hypothesis scorecard (added 10-Dec)
+Each hypothesis in the draft note, scored against the data. ✅ supported · 🟡 partly / needs rewording · ❌ not supported. Detail and caveats are in the sections below.
+
+| # | Draft hypothesis | Verdict | Key evidence | Charts / tabs |
+|---|---|---|---|---|
+| 1.1 | Consumer adoption is plateauing; consumers rotate from web to apps | 🟡 | Web +2% May→Nov (10.2B→10.4B visits); apps +27% May→Nov and +74% YoY (2.68B MAU); ChatGPT app DAU 706M vs 454M; Claude app 9M→145M MAU; in-app revenue $660M/month (2x). Rotation to apps: yes. Saturation: only web, and ChatGPT's total reach (+17%). Per-user plateau: no, tokens per user up 2–3x | Dashboard "Consumer web", "Consumer apps"; Data_Similarweb, Data_SensorTower_*, Data_Users_Intensity |
+| 1.2 | Corporate buyers inching up; some industries much deeper (US, China) | ✅ US / no China data | Ramp 57.8% of US businesses pay for AI (Nov-26), +14pt YoY but ~1pt/month now. Information 81%, Finance 75%, Professional services 71% vs Healthcare 44%, Public admin 37%, Accommodation & food 36%; laggards grew fastest (+11–13pt) | Dashboard "Corporate (Ramp)"; Data_Ramp_Adoption |
+| 1.3 | US penetration highest, Europe lags | 🟡 | tokensperday Jun-26 estimates: US ~75T/day (~225K tokens/person) vs Europe ~29T (~40–55K/person), a 4–5x gap. Estimates, and token use rather than corporate penetration; Eurostat / Census BTOS would fill the [???] | Exhibit 5 (Data_TokensPerDay; end it at Jul-26) |
+| 2.1 | Consumption deepest in China and the US | ✅ | China largest in absolute terms (~140T/day measured Mar-26; Doubao alone 180T/day in Jun-26); US highest per person (~225K vs ~100K tokens/day) | Exhibit 5 |
+| 2.2 | Large gaps between median, top 10% and top 1% (US) | ✅ | Ramp AI spend per employee/month: median $16, top-10% $792, top-1% $10,130 (~600x the median); all ~3x YoY | Data_Ramp_SpendPerEmployee |
+| 2.3 | Spend steps up each quarter as budget is released; April "tokenmaxxing" | ❌ | Ramp weekly spend: quarter-start weeks median −3% WoW vs +3% in other weeks; spend ramps through each quarter (first 3 weeks 54–94% of the quarter average, last 3 weeks 104–147%), which is steady growth, not a budget step. April: spend dipped Mar→early Apr then rose +44% to early May, while tokens per $ rose ~30% (Mar→Apr): a price effect. Bedrock's OpenRouter share peaked at 12% (w/c 13-Apr) | Tokenomics; Data_Ramp_TokenTypes |
+| 3.0 | Token consumption moves in waves with major advances | 🟡 | Underlying trend is steady compounding (+30–32% MoM Sep–Nov) with launch spikes on top (Aug +60%: gpt-5.6 luna + price cuts). Spikes fade: Tencent Hy4-Flash took ~45% of tokens for 4 days | Exhibit 1 (Weekly Total Token); dashboard daily totals |
+| 3.1 | Model thinking intensity has an outsized effect on tokens | ❌ as written | Reasoning is ~1% of tokens (~330 of ~31.6K per request). The growth is cached context: 87% of input cached; 100K–1M-context requests 16%→65% of tokens. Agents re-send tools and history each step. Suggest: "agent/context intensity" | Exhibits 9, 11, 12–14; dashboard tokens per request |
+| 3.2 | Model capabilities spur adoption | ✅ (mostly Anthropic) | Claude Code share of agent PRs 58%→82%; Anthropic Ramp adoption 17%→46%, passing OpenAI; Claude app 15x | Exhibits 31–35; Ramp vendor adoption; dashboard "Consumer apps" |
+| 3.3 | Price drives share more than token uplift | ✅ developers / ❌ enterprise | OpenRouter: open-weight 73–78% of tokens but 28–31% of spend; DeepSeek 22%→37%; Hy4-Flash at ~1/10 the price spiked then faded. Ramp: Anthropic, the priciest lab, has 61% of spend and the highest adoption | Exhibits 15/17, 24–26; State of AI spend vs tokens; Ramp spend vs volume by lab |
+| OC1 | Closed-weight competition fairly stable | ✅ | Closed 27T→56T/week, but open-weight took 83% of the growth since Aug | Open vs Closed tabs |
+| OC2 | Open weight less efficient | ✅ | 36.6K vs 10.9K tokens per request (3.4x) | Exhibit 19 |
+| OC3 | Open weight = personal projects | 🟡 weak | Weekend open-weight share only +1.7pt | Daily open/closed series |
+| OC4 | Closed-to-open cost <4x in August | 🟡 wrong date | 7.4x Aug, 3.8x Oct, 4–6x Nov | Exhibits 15/17 |
+| OC5 | Open weight wins volume, not dollars | ✅ | Vercel: 66% of tokens, 27% of requests, 25% of spend | Exhibits 15/17 |
+| OC6 | Third-party hosting only 2–3% | ❌ | Hosts other than the model's lab serve 40–49% of OpenRouter tokens | Exhibits 29/30 |
+| — | Incremental growth is plateauing | ❌ | +30–35% MoM through Nov | Exhibit 1 |
+
+### Key takeaways
+1. **Machines, not people, now generate most tokens.** Agentic API keys sent 79% of OpenRouter tokens in Nov-26 (19% in Dec-25); agentic requests average ~86K tokens vs ~3.5K for human ones.
+2. **Usage per user is the growth engine.** Reach is saturating at the leader (ChatGPT +17%) while tokens per user are up 2–3x at every lab.
+3. **Usage is extremely concentrated.** The top 1% of corporate users spend ~600x the median; software is ~51% of OpenRouter tokens.
+4. **Tokens get cheaper faster than spend grows.** OpenRouter spend grows ~0.25–0.3x as fast as tokens; Ramp's blended price fell 41% Aug→Nov. Revenue lags volume.
+5. **Two markets.** Developers (OpenRouter) chase price; enterprises (Ramp) pay for capability.
+
+### Is AI limited by what humans can prompt it to do?
+**Mostly no for volume, yes for breadth.** The constraint has moved from how much people can type to which tasks people can delegate and verify.
+- *Not the limit on volume:* agentic tokens passed human tokens in Feb-26. Each request carries ~27K tokens of re-sent cached context against ~300 visible output tokens, so the volume is machine-generated. Tool calls per request rose 0.15→0.28. Tokens per user tripled while chat (web visits) stayed flat.
+- *Still the limit on breadth:* the median employee spends $16/month and Ramp adoption rises ~1pt/month. Agent use concentrates where tasks are easy to specify and check (software ~51% of tokens; Claude Code ~1.9M PRs/week). Cheap bulk traffic (Hy4-Flash) fades within days, so cheap tokens alone don't create lasting demand.
+- **Suggested reframe for the note:** "AI is limited by which tasks people can delegate, not by how much they can prompt." The next leg of growth depends on agents spreading beyond coding and beyond the top 1% of users. Watch the non-coding use-case shares on OpenRouter, Ramp's median and top-10% spend tiers, and adoption in lagging industries (healthcare, public administration, hospitality).
+
+---
+
 ## How much growth is left on an adoption basis?
 - **Corporate adoption is still rising, but more slowly.** Ramp: 56.8% of US businesses paid for AI in Oct-26, vs. 54.7% in Jul-26 and 43.5% in Oct-25 (+13pt YoY, but only about 0.7pt/month recently). [Data_Ramp_Adoption]
 - **Anthropic leads OpenAI in business adoption on Ramp:** 44.7% vs. 40.5% of businesses (Oct-26); xAI 6.3%, DeepSeek 0.2%. [Ramp vendor adoption]
