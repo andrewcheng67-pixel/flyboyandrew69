@@ -269,7 +269,7 @@ footer{color:var(--muted);font-size:12px;margin-top:28px}
 <section id="deep"><h2>Deeper trends behind the note</h2>
 <p class="take">Six findings that sharpen the note's hypotheses: price falls through usage mix, not price cuts; corporate budgets absorb price cuts as volume; AI agents came in two waves (personal, then coding); people still set the work-week rhythm; OpenAI's growth has moved to consumers; and model share turns over within months.</p>
 <div class="grid">
-  <div class="card"><h3>Why price per token fell (OpenRouter, Jan–Nov 2026)</h3><div class="u" id="wfU">US$ per 1M paid tokens: contribution of each driver</div><div class="cv"><canvas id="cWf"></canvas></div></div>
+  <div class="card"><h3>Why price per token fell (OpenRouter, Jan–Nov 2026)</h3><div class="u" id="wfU">Percentage points of the January price explained by each driver</div><div class="cv"><canvas id="cWf"></canvas></div></div>
   <div class="card"><h3>Ramp: business token volume vs spend vs price</h3><div class="u">Index, Nov-2025 = 100 (log scale); price = spend ÷ volume</div><div class="cv"><canvas id="cElastic"></canvas></div></div>
   <div class="card"><h3>Two waves of AI agents: personal assistants, then coding</h3><div class="u">Trillions of tokens / week on OpenRouter; personal = Hermes Agent family + OpenClaw</div><div class="cv"><canvas id="cAgents2"></canvas></div></div>
   <div class="card"><h3>People still set the rhythm: weekend vs weekday tokens</h3><div class="u" id="wkndU">Weekend daily tokens as % of weekday (left) · agentic share of tokens (right)</div><div class="cv"><canvas id="cWeekend"></canvas></div></div>
@@ -598,9 +598,9 @@ mk('cAppDau', { data: { labels: A.dau_labels, datasets: A.dau.map((s, i) => line
 if (D.deep) {
   const X = D.deep;
   if (X.price_wf) {
-    document.getElementById('wfU').textContent = `US$ per 1M paid tokens: ${X.price_wf.start[0]} $${X.price_wf.start[1]} → ${X.price_wf.end[0]} $${X.price_wf.end[1]}; contribution of each driver`;
-    mk('cWf', { data: { labels: X.price_wf.steps.map(s => s[0]), datasets: [ bar('Change in $ per 1M tokens', X.price_wf.steps.map(s => s[1]), 3) ] },
-      options: { indexAxis: 'y', scales: { x: { ticks: { callback: v => '$' + v } }, y: { grid: { display: false } } }, plugins: { legend: { display: false }, tooltip: { callbacks: { afterLabel: c => X.price_wf.steps[c.dataIndex][2] } } } } });
+    { const tot = Math.round((1 - X.price_wf.end[1] / X.price_wf.start[1]) * 100); document.getElementById('wfU').textContent = `Price per 1M paid tokens ${X.price_wf.start[0]} $${X.price_wf.start[1]} → ${X.price_wf.end[0]} $${X.price_wf.end[1]} (−${tot}%); percentage points of the January price explained by each driver`; }
+    mk('cWf', { data: { labels: X.price_wf.steps.map(s => s[0]), datasets: [ bar('Percentage points of the January price', X.price_wf.steps.map(s => Math.round(s[1] * 1000) / 10), 3) ] },
+      options: { indexAxis: 'y', scales: { x: { ticks: { callback: v => v + ' pts' } }, y: { grid: { display: false } } }, plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => `${c.raw > 0 ? '+' : ''}${c.raw} pts`, afterLabel: c => X.price_wf.steps[c.dataIndex][2] } } } } });
   }
   if (X.ramp_elastic) mk('cElastic', { data: { labels: X.ramp_elastic.labels, datasets: [ line('Token volume', X.ramp_elastic.volume, 0, { borderWidth: 3 }), line('Token spend', X.ramp_elastic.spend, 2, { borderWidth: 3 }), line('Implied price', X.ramp_elastic.price, 3) ] },
     options: { scales: { x: { grid: { display: false } }, y: { type: 'logarithmic', ticks: { callback: v => [10, 30, 100, 300, 1000].includes(v) ? v : '' } } }, plugins: { legend: { position: 'bottom' } } } });
