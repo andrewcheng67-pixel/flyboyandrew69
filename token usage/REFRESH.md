@@ -169,3 +169,13 @@ Both are parsed by `similarweb.rb` into `clean/similarweb_daily.csv` (overlappin
   - `clean/or_byok_weekly.csv`: bring-your-own-key share of prompt tokens by lab
 - It feeds the dashboard section "Hyperscalers on OpenRouter" and the workbook tab Data_OR_Hyperscalers.
 - Limitation: OpenRouter does not say which cloud a BYOK key belongs to, so Bedrock-keyed traffic can't be isolated. The Bedrock figures are tokens Bedrock served for OpenRouter requests.
+
+## Note exhibits (token note "Token Usage Tracker - Q4 Update"): added 11-Dec
+- **Build the data.** `ruby -rcsv scrapers/note_exhibits.rb` writes `clean/note_exhibits.json`: 12 exhibits, each with its caption, chart type, data rows and source.
+  - Inputs are clean/ files already refreshed daily, plus `inputs/openrouter_state_of_ai_2026.json` (Ex 6, 8).
+  - Ex 5 and Ex 9 (Opus requests and tokens per request; cost per request, indexed) come from `clean/note_cost_per_request.json`, a one-off list-price analysis dated 10-Dec. Refresh that file before reusing those two exhibits.
+- **Load the workbook.** `ruby scrapers/load_note_exhibits.rb`, with `Token-Tracker_Dec-2026.xlsx` open in Excel.
+  - It rebuilds the **Note Exhibits** tab: each exhibit's caption, source and data block sits in column A, 24 rows apart, with its Bernstein-format chart beside it in column I.
+  - It exports each chart to `exports/note_exhibits/exhibit_NN.png` for BlueMatrix.
+  - Back up the workbook first.
+- **Not part of the daily refresh.** Re-run both scripts only to update the note's charts. The images in BlueMatrix are copies, so a re-run doesn't change them; re-insert them if the numbers move.
