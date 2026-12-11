@@ -1,0 +1,901 @@
+[
+  {
+    "n": 1,
+    "type": "column",
+    "y2": [
+      2
+    ],
+    "header": [
+      "Month",
+      "Tokens per day (T)",
+      "MoM growth (%)"
+    ],
+    "rows": [
+      [
+        "Jan-26",
+        1.0,
+        null
+      ],
+      [
+        "Feb-26",
+        1.8,
+        74
+      ],
+      [
+        "Mar-26",
+        2.7,
+        52
+      ],
+      [
+        "Apr-26",
+        3.2,
+        20
+      ],
+      [
+        "May-26",
+        4.0,
+        22
+      ],
+      [
+        "Jun-26",
+        6.3,
+        58
+      ],
+      [
+        "Jul-26",
+        8.0,
+        28
+      ],
+      [
+        "Aug-26",
+        12.2,
+        53
+      ],
+      [
+        "Sep-26",
+        19.2,
+        57
+      ],
+      [
+        "Oct-26",
+        25.4,
+        32
+      ],
+      [
+        "Nov-26",
+        35.4,
+        39
+      ],
+      [
+        "Dec-26 (MTD)",
+        33.6,
+        -5
+      ]
+    ],
+    "title": "OpenRouter tokens per day (monthly average, trillions)",
+    "caption": "Token usage on OpenRouter grew +57%, +32% and +39% MoM in Sep–Nov to ~35T tokens/day, though December to date is down 5%",
+    "source": "OpenRouter, Bernstein analysis"
+  },
+  {
+    "n": 2,
+    "type": "bar",
+    "header": [
+      "Lab",
+      "Change in weekly tokens (T)",
+      "Share of increase (%)"
+    ],
+    "rows": [
+      [
+        "DeepSeek",
+        83.0,
+        53
+      ],
+      [
+        "Z.ai",
+        13.4,
+        9
+      ],
+      [
+        "Tencent",
+        13.0,
+        8
+      ],
+      [
+        "Anthropic",
+        10.5,
+        7
+      ],
+      [
+        "OpenAI",
+        8.3,
+        5
+      ],
+      [
+        "NVIDIA",
+        3.9,
+        2
+      ],
+      [
+        "Moonshot",
+        3.8,
+        2
+      ],
+      [
+        "Google",
+        3.0,
+        2
+      ],
+      [
+        "All others",
+        -4.2,
+        -3
+      ]
+    ],
+    "plot_cols": [
+      1
+    ],
+    "title": "Change in weekly OpenRouter tokens, early Aug to late Nov 2026 (T/week; 79T to 236T)",
+    "caption": "DeepSeek drove 53% of the increase in weekly tokens from August to November; Anthropic 7%, OpenAI 5%",
+    "source": "OpenRouter, Bernstein analysis"
+  },
+  {
+    "n": 3,
+    "type": "line",
+    "header": [
+      "Month",
+      "Total",
+      "Excl. DeepSeek and Tencent",
+      "Western labs"
+    ],
+    "rows": [
+      [
+        "Jan-26",
+        7.5,
+        6.8,
+        5.2
+      ],
+      [
+        "Feb-26",
+        12.6,
+        11.6,
+        6.4
+      ],
+      [
+        "Mar-26",
+        20.3,
+        19.0,
+        8.1
+      ],
+      [
+        "Apr-26",
+        21.8,
+        19.3,
+        10.1
+      ],
+      [
+        "May-26",
+        28.3,
+        20.6,
+        11.4
+      ],
+      [
+        "Jun-26",
+        44.2,
+        32.9,
+        14.5
+      ],
+      [
+        "Jul-26",
+        57.6,
+        40.4,
+        18.0
+      ],
+      [
+        "Aug-26",
+        93.2,
+        62.2,
+        29.4
+      ],
+      [
+        "Sep-26",
+        141.8,
+        95.3,
+        37.8
+      ],
+      [
+        "Oct-26",
+        179.3,
+        110.5,
+        46.1
+      ],
+      [
+        "Nov-26",
+        246.6,
+        111.6,
+        50.4
+      ],
+      [
+        "Dec-26 (MTD)",
+        222.1,
+        115.0,
+        55.1
+      ]
+    ],
+    "title": "OpenRouter weekly tokens, monthly average (trillions)",
+    "caption": "Excluding DeepSeek and Tencent, growth slowed to +1% in November, but the Western labs re-accelerated in December (+27% vs late November)",
+    "source": "OpenRouter, Bernstein analysis"
+  },
+  {
+    "n": 4,
+    "type": "line",
+    "y2": [
+      2
+    ],
+    "header": [
+      "Week ending",
+      "Coding-app tokens (T/week)",
+      "Agent-marked PRs (M/week)"
+    ],
+    "rows": [
+      [
+        "3/1/2026",
+        4.3,
+        0.38
+      ],
+      [
+        "3/8/2026",
+        4.4,
+        0.39
+      ],
+      [
+        "3/15/2026",
+        5.6,
+        0.41
+      ],
+      [
+        "3/22/2026",
+        7.6,
+        0.41
+      ],
+      [
+        "3/29/2026",
+        8.8,
+        0.41
+      ],
+      [
+        "4/5/2026",
+        10.1,
+        0.41
+      ],
+      [
+        "4/12/2026",
+        7.0,
+        0.41
+      ],
+      [
+        "4/19/2026",
+        6.9,
+        0.43
+      ],
+      [
+        "4/26/2026",
+        6.3,
+        0.48
+      ],
+      [
+        "5/3/2026",
+        6.1,
+        0.5
+      ],
+      [
+        "5/10/2026",
+        6.1,
+        0.54
+      ],
+      [
+        "5/17/2026",
+        6.4,
+        0.59
+      ],
+      [
+        "5/24/2026",
+        6.6,
+        0.6
+      ],
+      [
+        "5/31/2026",
+        7.7,
+        0.61
+      ],
+      [
+        "6/7/2026",
+        9.7,
+        0.63
+      ],
+      [
+        "6/14/2026",
+        11.5,
+        0.69
+      ],
+      [
+        "6/21/2026",
+        11.6,
+        0.76
+      ],
+      [
+        "6/28/2026",
+        12.9,
+        0.76
+      ],
+      [
+        "7/5/2026",
+        12.0,
+        0.87
+      ],
+      [
+        "7/12/2026",
+        13.4,
+        0.88
+      ],
+      [
+        "7/19/2026",
+        16.1,
+        0.89
+      ],
+      [
+        "7/26/2026",
+        13.8,
+        0.84
+      ],
+      [
+        "8/2/2026",
+        15.2,
+        0.82
+      ],
+      [
+        "8/9/2026",
+        19.5,
+        0.78
+      ],
+      [
+        "8/16/2026",
+        20.3,
+        0.83
+      ],
+      [
+        "8/23/2026",
+        26.7,
+        0.82
+      ],
+      [
+        "8/30/2026",
+        32.4,
+        0.9
+      ],
+      [
+        "9/6/2026",
+        28.3,
+        1.15
+      ],
+      [
+        "9/13/2026",
+        29.6,
+        1.23
+      ],
+      [
+        "9/20/2026",
+        33.9,
+        1.24
+      ],
+      [
+        "9/27/2026",
+        42.4,
+        1.67
+      ],
+      [
+        "10/4/2026",
+        57.4,
+        2.06
+      ],
+      [
+        "10/11/2026",
+        46.4,
+        2.29
+      ],
+      [
+        "10/18/2026",
+        44.3,
+        2.35
+      ],
+      [
+        "10/25/2026",
+        51.4,
+        2.07
+      ],
+      [
+        "11/1/2026",
+        52.0,
+        2.07
+      ],
+      [
+        "11/8/2026",
+        52.4,
+        2.12
+      ],
+      [
+        "11/15/2026",
+        51.3,
+        2.34
+      ],
+      [
+        "11/22/2026",
+        58.3,
+        2.28
+      ],
+      [
+        "11/29/2026",
+        54.5,
+        2.29
+      ],
+      [
+        "12/6/2026",
+        56.4,
+        2.24
+      ]
+    ],
+    "title": "Coding-app tokens on OpenRouter vs agent-marked pull requests",
+    "caption": "Coding tokens and agent pull requests have plateaued since mid-October after a ~6x run since March",
+    "source": "OpenRouter, Amplifying, Bernstein analysis"
+  },
+  {
+    "n": 5,
+    "type": "column",
+    "y2": [
+      2
+    ],
+    "header": [
+      "Month",
+      "Opus requests (M)",
+      "Tokens per request (K)"
+    ],
+    "rows": [
+      [
+        "May-26",
+        130.0,
+        45.4
+      ],
+      [
+        "Jun-26",
+        264.4,
+        66.9
+      ],
+      [
+        "Jul-26",
+        250.0,
+        67.5
+      ],
+      [
+        "Aug-26",
+        183.1,
+        64.2
+      ],
+      [
+        "Sep-26",
+        154.5,
+        59.4
+      ],
+      [
+        "Oct-26",
+        34.6,
+        88.3
+      ],
+      [
+        "Nov-26",
+        288.3,
+        101.5
+      ],
+      [
+        "Dec-26",
+        128.3,
+        110.4
+      ]
+    ],
+    "title": "Claude Opus on OpenRouter: monthly requests and tokens per request",
+    "caption": "Claude Opus requests surged after Opus 4.8, fell after Opus 5 and rebounded after Opus 5.5, while tokens per request more than doubled",
+    "source": "OpenRouter, Bernstein analysis",
+    "note": "October request counts are partial (Internet Archive captures)"
+  },
+  {
+    "n": 6,
+    "type": "bar",
+    "header": [
+      "Driver",
+      "Change (pts of Jan price)"
+    ],
+    "rows": [
+      [
+        "Caching",
+        -33.3
+      ],
+      [
+        "Shift to open-weight",
+        -28.3
+      ],
+      [
+        "Input-heavy mix",
+        -16.1
+      ],
+      [
+        "Newer models",
+        -3.4
+      ],
+      [
+        "List price cuts",
+        1.0
+      ],
+      [
+        "Billed vs list price",
+        -0.5
+      ]
+    ],
+    "title": "Change in blended price per 1M paid tokens, Jan 5 ($0.88) to Nov 9 ($0.17), percentage points of January price",
+    "caption": "Of the 81% fall in price per token, 41% was caching, 35% the shift to open-weight and 20% input-heavy agent traffic; same-model list prices didn't fall",
+    "source": "OpenRouter State of AI 2026, Bernstein analysis"
+  },
+  {
+    "n": 7,
+    "type": "clustered",
+    "header": [
+      "Release",
+      "Lab's tokens",
+      "Whole market"
+    ],
+    "rows": [
+      [
+        "Claude Opus 5.5",
+        241,
+        47
+      ],
+      [
+        "DeepSeek V4.1 Flash",
+        145,
+        50
+      ],
+      [
+        "GPT-5.6",
+        133,
+        48
+      ],
+      [
+        "GPT-6",
+        -16,
+        47
+      ],
+      [
+        "Claude Sonnet 5",
+        -30,
+        22
+      ]
+    ],
+    "title": "Change in weekly tokens 4 weeks after launch vs 2 weeks before (%)",
+    "caption": "Major releases, not price cuts, drive step-ups: Opus 5.5 +241% four weeks after launch vs +47% for the market, while GPT-6 and Sonnet 5 lost ground",
+    "source": "OpenRouter, Bernstein analysis"
+  },
+  {
+    "n": 8,
+    "type": "stacked",
+    "header": [
+      "Month",
+      "< 1 month",
+      "1–3 months",
+      "3–6 months",
+      "6–12 months",
+      "> 1 year"
+    ],
+    "rows": [
+      [
+        "Nov-25",
+        23.1,
+        29.2,
+        28.3,
+        14.5,
+        4.9
+      ],
+      [
+        "Dec-25",
+        25.7,
+        21.1,
+        28.0,
+        19.2,
+        6.0
+      ],
+      [
+        "Jan-26",
+        12.4,
+        31.0,
+        28.3,
+        22.8,
+        5.4
+      ],
+      [
+        "Feb-26",
+        34.1,
+        24.3,
+        14.4,
+        22.3,
+        4.9
+      ],
+      [
+        "Mar-26",
+        36.4,
+        25.2,
+        18.4,
+        15.7,
+        4.3
+      ],
+      [
+        "Apr-26",
+        26.7,
+        33.8,
+        17.0,
+        17.1,
+        5.3
+      ],
+      [
+        "May-26",
+        29.9,
+        30.2,
+        21.0,
+        14.0,
+        4.9
+      ],
+      [
+        "Jun-26",
+        18.0,
+        51.3,
+        13.6,
+        12.9,
+        4.3
+      ],
+      [
+        "Jul-26",
+        24.3,
+        36.0,
+        26.4,
+        8.7,
+        4.6
+      ],
+      [
+        "Aug-26",
+        32.9,
+        33.1,
+        25.2,
+        4.4,
+        4.4
+      ],
+      [
+        "Sep-26",
+        44.4,
+        32.8,
+        15.5,
+        3.7,
+        3.5
+      ],
+      [
+        "Oct-26",
+        43.2,
+        38.4,
+        12.4,
+        3.8,
+        2.1
+      ],
+      [
+        "Nov-26",
+        30.0,
+        54.5,
+        10.6,
+        3.5,
+        1.4
+      ]
+    ],
+    "title": "Share of OpenRouter tokens by model age (%)",
+    "caption": "85% of November tokens went to models less than three months old, vs 52% a year earlier",
+    "source": "OpenRouter State of AI 2026"
+  },
+  {
+    "n": 9,
+    "type": "line",
+    "header": [
+      "Month",
+      "Price per 1M tokens",
+      "Cost per request",
+      "Cost per 1K output tokens"
+    ],
+    "rows": [
+      [
+        "May-26",
+        100,
+        100,
+        100
+      ],
+      [
+        "Jun-26",
+        84,
+        107,
+        104
+      ],
+      [
+        "Jul-26",
+        78,
+        116,
+        110
+      ],
+      [
+        "Aug-26",
+        41,
+        78,
+        131
+      ],
+      [
+        "Sep-26",
+        31,
+        69,
+        115
+      ],
+      [
+        "Oct-26",
+        28,
+        60,
+        102
+      ],
+      [
+        "Nov-26",
+        17,
+        58,
+        92
+      ],
+      [
+        "Dec-26",
+        20,
+        58,
+        100
+      ]
+    ],
+    "title": "OpenRouter list-price cost, indexed (May-26 = 100)",
+    "caption": "Price per token fell 80% since May, but the cost per 1,000 output tokens is flat and frontier cost per request rose through September",
+    "source": "OpenRouter, Bernstein analysis"
+  },
+  {
+    "n": 10,
+    "type": "clustered",
+    "header": [
+      "Quarter",
+      "Revenue QoQ",
+      "OpenRouter tokens QoQ",
+      "claude.ai visits QoQ"
+    ],
+    "rows": [
+      [
+        "Q2'25",
+        109,
+        24,
+        23
+      ],
+      [
+        "Q3'25",
+        76,
+        45,
+        40
+      ],
+      [
+        "Q4'25",
+        48,
+        16,
+        28
+      ],
+      [
+        "Q1'26",
+        132,
+        141,
+        101
+      ],
+      [
+        "Q2'26",
+        144,
+        150,
+        146
+      ],
+      [
+        "Q3'26",
+        47,
+        12,
+        8
+      ],
+      [
+        "Q4'26 QTD",
+        null,
+        163,
+        36
+      ]
+    ],
+    "title": "Anthropic: quarterly growth in revenue, OpenRouter tokens and web visits (%)",
+    "caption": "Anthropic quarterly revenue growth tracks OpenRouter tokens (0.87 correlation) and claude.ai visits (0.84)",
+    "source": "Anthropic S-1/A, OpenRouter, Similarweb, Bernstein analysis"
+  },
+  {
+    "n": 11,
+    "type": "clustered",
+    "header": [
+      "Quarter",
+      "API tokens (OpenRouter)",
+      "ChatGPT app daily users",
+      "ChatGPT web visits",
+      "ChatGPT in-app revenue"
+    ],
+    "rows": [
+      [
+        "Q2'26",
+        82,
+        9,
+        -2,
+        13
+      ],
+      [
+        "Q3'26",
+        335,
+        10,
+        3,
+        15
+      ],
+      [
+        "Q4'26 QTD",
+        51,
+        13,
+        5,
+        20
+      ]
+    ],
+    "title": "OpenAI: QoQ growth in API tokens vs consumer usage (%)",
+    "caption": "OpenAI's growth has moved to consumers: ChatGPT app daily users +13% QoQ and in-app revenue +20%, while API tokens have been flat since September",
+    "source": "Sensor Tower, Similarweb, OpenRouter, Bernstein analysis"
+  },
+  {
+    "n": 12,
+    "type": "clustered",
+    "header": [
+      "Quarter",
+      "OpenAI",
+      "Anthropic",
+      "Rest ex-China"
+    ],
+    "rows": [
+      [
+        "Q1'26",
+        124,
+        130,
+        31
+      ],
+      [
+        "Q2'26",
+        82,
+        147,
+        70
+      ],
+      [
+        "Q3'26",
+        335,
+        15,
+        103
+      ],
+      [
+        "Q4'26 QTD",
+        51,
+        152,
+        96
+      ]
+    ],
+    "title": "Datadog AI-native segments: QoQ growth in OpenRouter tokens per day (%)",
+    "caption": "Datadog AI-native segments: Q4-to-date token growth of +51% (OpenAI), +152% (Anthropic) and +96% (rest ex-China)",
+    "source": "OpenRouter, Bernstein analysis"
+  }
+]
