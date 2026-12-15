@@ -43,6 +43,7 @@ scrapers/                     all code (Ruby stdlib + AppleScript for Excel)
   note_exhibits.rb            data for the 12 note exhibits -> clean/note_exhibits.json
   load_note_exhibits.rb       writes "Note Exhibits" tab + Bernstein-format charts + exports/note_exhibits/*.png (Mac only)
   load_weekly_lab_chart.rb    "Weekly OpenAI vs Anthropic" tab + chart (Peter, 15-Dec; Mac only, re-run to update)
+  load_weekly_coding_chart.rb "Weekly Coding vs Agent PRs" tab + chart (Peter, 15-Dec; Mac only, re-run to update)
   note_cost_per_request.rb    one-off cost-per-request analysis (Ex 5 and 9 inputs) -> clean/note_cost_per_request.json
   analysis.rb                 computes clean/_findings_numbers.json used by docs
   xlsx_reader.rb              stdlib xlsx reader (needs the `unzip` command)
@@ -244,6 +245,7 @@ The skill is at `claude/skills/bluematrix-skill/SKILL.md` in the repo; install i
 7. **Rolling endpoints** (task-spend, context length, Vercel) only build history if the scraper runs regularly. Missed days are lost.
 8. **Dashboard exhibit numbers** shift whenever cards are added. Re-check the "Ex. N" references in FINDINGS/BRIEFING after any dashboard change.
 9. **BlueMatrix document is open in the Mac editor.** Click Exit so Peter doesn't hit component locks.
+10. **Note Exhibit 4 caption may be stale.** It says coding tokens have plateaued since mid-Oct, but the week of 7-Dec hit a record 66.4T coding-app tokens (vs 56.4T the week before) while agent PRs stayed flat at ~2.23M. Re-check before publishing.
 
 ## 9. Next steps
 
