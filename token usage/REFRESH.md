@@ -179,3 +179,9 @@ Both are parsed by `similarweb.rb` into `clean/similarweb_daily.csv` (overlappin
   - It exports each chart to `exports/note_exhibits/exhibit_NN.png` for BlueMatrix.
   - Back up the workbook first.
 - **Not part of the daily refresh.** Re-run both scripts only to update the note's charts. The images in BlueMatrix are copies, so a re-run doesn't change them; re-insert them if the numbers move.
+
+## Weekly OpenAI vs Anthropic chart (for Peter): added 15-Dec
+- `ruby scrapers/load_weekly_lab_chart.rb` (Mac; open or closed workbook; back up first) rebuilds the tab **Weekly OpenAI vs Anthropic** in `Token-Tracker_Dec-2026.xlsx`.
+  - The tab holds weekly OpenRouter tokens for OpenAI and Anthropic in billions, complete Mon–Sun weeks from 5-Jan-2026, from `clean/lab_weekly_spliced.csv` (the same numbers as Data_OR_Lab_Weekly_Long columns F–G).
+  - Next to the data is a stacked-area chart titled "OR: Tokens processed per week (B)", the weekly version of Peter's monthly chart. The chart is also exported to `exports/weekly_openai_anthropic.png`.
+- The values are static, so re-run the script after a refresh to extend it. It isn't part of `--build`.

@@ -42,6 +42,7 @@ scrapers/                     all code (Ruby stdlib + AppleScript for Excel)
   dashboard.rb + dashboard_template.html + vendor/chart.umd.min.js   dashboard generator
   note_exhibits.rb            data for the 12 note exhibits -> clean/note_exhibits.json
   load_note_exhibits.rb       writes "Note Exhibits" tab + Bernstein-format charts + exports/note_exhibits/*.png (Mac only)
+  load_weekly_lab_chart.rb    "Weekly OpenAI vs Anthropic" tab + chart (Peter, 15-Dec; Mac only, re-run to update)
   note_cost_per_request.rb    one-off cost-per-request analysis (Ex 5 and 9 inputs) -> clean/note_cost_per_request.json
   analysis.rb                 computes clean/_findings_numbers.json used by docs
   xlsx_reader.rb              stdlib xlsx reader (needs the `unzip` command)
