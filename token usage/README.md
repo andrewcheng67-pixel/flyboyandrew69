@@ -1,5 +1,7 @@
 # Token usage tracker
 
+New Claude session or new machine? Start with `CLAUDE.md` (setup incl. Windows, decisions, status, what is not in this repo).
+
 Everything behind the team's AI token-usage research (U.S. SMID-Cap Software): scrapers and loaders, the token-usage Excel model, the dashboard, findings, and the source data as of 8-Dec-2026.
 
 - `Token-Tracker_Dec-2026.xlsx`: the live model (`Token-Tracker_Nov-2026 - cleaned.xlsx` is the cleaned November baseline it was built from)
