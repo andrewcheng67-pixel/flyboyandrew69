@@ -172,6 +172,7 @@ bytedance/ui-tars-1.5-7b,bytedance/ui-tars-1.5-7b,bytedance,ByteDance: UI-TARS 7
 canopylabs/orpheus-3b-0.1-ft,canopylabs/orpheus-3b-0.1-ft,canopylabs,Canopy Labs: Orpheus 3B,false,,false,false,2026-04-23T22:26:08.238Z,canopylabs/orpheus-3b-0.1-ft
 cloudflare/clairic-20261029,cloudflare/clairic,cloudflare,Cloudflare: Clairic,true,Cloudflare/clairic,false,false,2026-11-03T20:17:47.386Z,cloudflare/clairic
 cloudflare/clef,cloudflare/clef,cloudflare,Cloudflare: Clef,true,Cloudflare/clef,false,false,2026-10-01T16:09:32.860Z,cloudflare/clef
+cloudflare/clef-2-20261211,cloudflare/clef-2,cloudflare,Cloudflare: Clef 2,true,cloudflare/clef-2,false,false,2026-12-11T20:40:59.761Z,cloudflare/clef-2
 cloudflare/clef-flash,cloudflare/clef-flash,cloudflare,Cloudflare: Clef Flash,true,Cloudflare/clef-flash,false,false,2026-10-01T16:09:33.822Z,cloudflare/clef-flash
 cloudflare/clef-omni-20261009,cloudflare/clef-omni,cloudflare,Cloudflare: Clef Omni,true,Cloudflare/clef-omni,false,false,2026-10-09T20:17:58.477Z,cloudflare/clef-omni
 cognitivecomputations/dolphin-llama-3-70b,cognitivecomputations/dolphin-llama-3-70b,cognitivecomputations,Dolphin Llama 3 70B 🐬,true,cognitivecomputations/dolphin-2.9.1-llama-3-70b,true,false,2024-07-19T00:00:00.000Z,cognitivecomputations/dolphin-llama-3-70b
@@ -239,6 +240,7 @@ deepseek/deepseek-v4-pro-20260423,deepseek/deepseek-v4-pro,deepseek,DeepSeek: De
 deepseek/deepseek-v4-pro-20260813,deepseek/deepseek-v4-pro-0813,deepseek,DeepSeek: DeepSeek V4 Pro 0813,true,deepseek-ai/DeepSeek-V4-Pro-0813,true,true,2026-08-12T15:42:44.768Z,deepseek/deepseek-v4-pro
 deepseek/deepseek-v4.1-flash-20260910,deepseek/deepseek-v4.1-flash,deepseek,DeepSeek: DeepSeek V4.1 Flash (batch),true,deepseek-ai/DeepSeek-V4.1-Flash,true,true,2026-09-10T06:21:25.180Z,deepseek/deepseek-v4.1-flash
 deepseek/deepseek-v4.1-flash-20261017,deepseek/deepseek-v4.1-flash-1017,deepseek,DeepSeek: DeepSeek V4.1 Flash 1017 (TEE),true,deepseek-ai/DeepSeek-V4.1-Flash-1017,true,true,2026-10-17T08:27:04.046Z,deepseek/deepseek-v4.1-flash
+deepseek/deepseek-v4.1-flash-20261214,deepseek/deepseek-v4.1-flash-1214,deepseek,DeepSeek: DeepSeek V4.1 Flash 1214 (batch),true,deepseek-ai/DeepSeek-V4.1-Flash-1214,true,true,2026-12-14T12:23:00.242Z,deepseek/deepseek-v4.1-flash
 dots-studio/dots-3-note-preview-20260813,dots-studio/dots-3-note-preview,dots-studio,Dots Studio: Dots3-Note Preview,true,dots-studio/dots3-note-prev,true,true,2026-08-14T04:06:01.117Z,dots-studio/dots-3-note-preview
 elevenlabs/eleven-flash-v2-20260930,elevenlabs/eleven-flash-v2,elevenlabs,ElevenLabs: Eleven Flash v2,false,,false,false,2026-10-07T15:16:47.239Z,elevenlabs/eleven-flash-v2
 elevenlabs/eleven-flash-v2.5-20260930,elevenlabs/eleven-flash-v2.5,elevenlabs,ElevenLabs: Eleven Flash v2.5,false,,false,false,2026-10-07T15:17:30.432Z,elevenlabs/eleven-flash-v2.5
@@ -249,8 +251,11 @@ elevenlabs/eleven-v3-20260930,elevenlabs/eleven-v3,elevenlabs,ElevenLabs: Eleven
 elevenlabs/eleven-v3-conversational-20260930,elevenlabs/eleven-v3-conversational,elevenlabs,ElevenLabs: Eleven v3 Conversational,false,,false,false,2026-10-07T15:17:46.311Z,elevenlabs/eleven-v3-conversational
 elevenlabs/eleven-v4-20260930,elevenlabs/eleven-v4,elevenlabs,ElevenLabs: Eleven v4,false,,false,false,2026-10-07T15:18:05.639Z,elevenlabs/eleven-v4
 elevenlabs/eleven-v4-turbo-20260930,elevenlabs/eleven-v4-turbo,elevenlabs,ElevenLabs: Eleven v4 Turbo,false,,false,false,2026-10-07T15:18:00.111Z,elevenlabs/eleven-v4-turbo
+elevenlabs/realtime-v1-mini,elevenlabs/realtime-v1-mini,elevenlabs,ElevenLabs: Realtime v1 Mini,false,,true,false,2026-11-25T20:26:22.771Z,elevenlabs/realtime-v1-mini
 elevenlabs/scribe-v2-20260929,elevenlabs/scribe-v2,elevenlabs,ElevenLabs: Scribe v2,false,,false,false,2026-10-07T15:16:30.405Z,elevenlabs/scribe-v2
 elevenlabs/scribe-v2-medical-20260929,elevenlabs/scribe-v2-medical,elevenlabs,ElevenLabs: Scribe v2 Medical,false,,false,false,2026-10-07T15:06:59.051Z,elevenlabs/scribe-v2-medical
+elevenlabs/scribe-v2-realtime,elevenlabs/scribe-v2-realtime,elevenlabs,ElevenLabs: Scribe v2 Realtime,false,,true,false,2026-12-07T21:34:48.691Z,elevenlabs/scribe-v2-realtime
+elevenlabs/scribe-v3-live,elevenlabs/scribe-v3-live,elevenlabs,ElevenLabs: Scribe v3 Live,false,,true,false,2026-12-07T21:34:50.531Z,elevenlabs/scribe-v3-live
 elorian/glimpse-20261016,elorian/glimpse,elorian,Elorian: Glimpse,false,,true,true,2026-10-17T03:10:29.995Z,elorian/glimpse
 essentialai/rnj-1-instruct,essentialai/rnj-1-instruct,essentialai,EssentialAI: Rnj 1 Instruct,true,EssentialAI/rnj-1-instruct,true,true,2025-12-07T08:07:27.970Z,essentialai/rnj-1-instruct
 eva-unit-01/eva-llama-3.33-70b,eva-unit-01/eva-llama-3.33-70b,eva-unit-01,EVA Llama 3.33 70B,true,EVA-UNIT-01/EVA-LLaMA-3.33-70B-v0.1,true,false,2024-12-16T19:28:23.771Z,eva-unit-01/eva-llama-3.33-70b
@@ -261,6 +266,7 @@ featherless/qwerky-72b,featherless/qwerky-72b,featherless,Qrwkv 72B,true,feather
 fireworks/ember-1-20260923,fireworks/ember-1,fireworks,Fireworks: Ember-1,false,,true,true,2026-09-24T00:07:41.698Z,fireworks/ember-1
 fireworks/firellava-13b,fireworks/firellava-13b,fireworks,Fireworks: FireLLaVA 13B,true,fireworks-ai/FireLLaVA-13b,true,false,2024-04-26T00:00:00.000Z,fireworks/firellava-13b
 fish-audio/drama-3-20261013,fish-audio/drama-3,fish-audio,Fish Audio: Drama 3,false,,false,false,2026-10-13T16:49:36.202Z,fish-audio/drama-3
+fish-audio/realtime-1-mini-20261214,fish-audio/realtime-1-mini,fish-audio,Fish Audio: Realtime-1 Mini,false,,true,false,2026-12-14T20:55:10.101Z,fish-audio/realtime-1-mini
 fish-audio/s1-20260729,fish-audio/s1,fish-audio,Fish Audio: S1,false,,false,false,2026-07-29T19:35:34.927Z,fish-audio/s1
 fish-audio/s2-pro-20260729,fish-audio/s2-pro,fish-audio,Fish Audio: S2 Pro,false,,false,false,2026-07-29T19:35:34.317Z,fish-audio/s2-pro
 fish-audio/s2.1-pro-20260729,fish-audio/s2.1-pro,fish-audio,Fish Audio: S2.1 Pro,false,,false,false,2026-07-29T19:35:32.368Z,fish-audio/s2.1-pro
@@ -305,6 +311,7 @@ google/gemini-3.7-flash-20260813,google/gemini-3.7-flash,google,Google: Gemini 3
 google/gemini-3.8-flash-20260902,google/gemini-3.8-flash,google,Google: Gemini 3.8 Flash (batch),false,,true,true,2026-09-02T15:14:16.246Z,google/gemini-3.8-flash
 google/gemini-3.8-flash-lite-tts-20260922,google/gemini-3.8-flash-lite-tts,google,Google: Gemini 3.8 Flash Lite TTS,false,,false,false,2026-09-23T21:51:16.819Z,google/gemini-3.8-flash-lite-tts
 google/gemini-3.8-flash-tts-20260922,google/gemini-3.8-flash-tts,google,Google: Gemini 3.8 Flash TTS,false,,false,false,2026-09-23T21:51:06.674Z,google/gemini-3.8-flash-tts
+google/gemini-3.8-live,google/gemini-3.8-live,google,Google: Gemini 3.8 Live,false,,true,false,2026-09-18T05:35:03.916Z,google/gemini-3.8-live
 google/gemini-4-argon-20261013,google/gemini-4-argon,google,Google: Gemini 4 Argon,false,,true,true,2026-10-13T16:04:37.284Z,google/gemini-4-argon
 google/gemini-4-carbon-20261110,google/gemini-4-carbon,google,Google: Gemini 4 Carbon,false,,true,true,2026-11-10T16:07:51.800Z,google/gemini-4-carbon
 google/gemini-4-hydrogen-20261112,google/gemini-4-hydrogen,google,Google: Gemini 4 Hydrogen,false,,true,true,2026-11-12T18:01:00.240Z,google/gemini-4-hydrogen
@@ -463,7 +470,7 @@ meta-llama/llama-guard-3-8b,meta-llama/llama-guard-3-8b,meta-llama,Llama Guard 3
 meta-llama/llama-guard-4-12b,meta-llama/llama-guard-4-12b,meta-llama,Meta: Llama Guard 4 12B,true,meta-llama/Llama-Guard-4-12B,true,false,2025-04-30T01:06:33.531Z,meta-llama/llama-guard-4-12b
 meta/muse-ember-1.1-20261208,meta/muse-ember-1.1,meta,Meta: Muse Ember 1.1 (free),false,,true,true,2026-12-08T14:53:55.779Z,meta/muse-ember-1.1
 meta/muse-ember-20261109,meta/muse-ember,meta,Meta: Muse Ember,false,,true,true,2026-11-09T18:07:28.739Z,meta/muse-ember
-meta/muse-glimmer-30b-20260810,meta/muse-glimmer-30b,meta,Meta: Muse Glimmer 30B,true,meta-models/Muse-Glimmer-30B,true,true,2026-08-09T19:06:34.984Z,meta/muse-glimmer-30b
+meta/muse-glimmer-30b-20260810,meta/muse-glimmer-30b,meta,Meta: Muse Glimmer 30B (batch),true,meta-models/Muse-Glimmer-30B,true,true,2026-08-09T19:06:34.984Z,meta/muse-glimmer-30b
 meta/muse-image-1.0-eval-20260824,meta/muse-image,meta,Meta: Muse Image,false,,false,false,2026-08-26T17:15:32.372Z,meta/muse-image-1.0-eval
 meta/muse-spark-1.1-20260709,meta/muse-spark-1.1,meta,Meta: Muse Spark 1.1,false,,true,true,2026-07-16T15:29:01.377Z,meta/muse-spark-1.1
 meta/muse-spark-1.2-20260805,meta/muse-spark-1.2,meta,Meta: Muse Spark 1.2,false,,true,true,2026-08-05T19:48:07.643Z,meta/muse-spark-1.2
@@ -474,6 +481,7 @@ meta/muse-spark-open-20261015,meta/muse-spark-open,meta,Meta: Muse Spark Open,tr
 meta/muse-voice-transcribe-1.0-20260903,meta/muse-voice-transcribe-1.0,meta,Meta: Muse Voice Transcribe 1.0,false,,false,false,2026-09-11T17:15:31.090Z,meta/muse-voice-transcribe-1.0
 meta/muse-wonder-20261012,meta/muse-wonder,meta,Meta: Muse Wonder,false,,true,true,2026-10-12T12:25:45.242Z,meta/muse-wonder
 microsoft/azure-llm-speech-20261202,microsoft/azure-llm-speech,microsoft,Microsoft: Azure LLM Speech,false,,false,false,2026-12-02T00:55:54.480Z,microsoft/azure-llm-speech
+microsoft/azure-realtime-20261211,microsoft/azure-realtime,microsoft,Microsoft: Azure Realtime,false,,true,false,2026-12-11T18:26:14.026Z,microsoft/azure-realtime
 microsoft/mai-ds-r1,microsoft/mai-ds-r1,microsoft,Microsoft AI: MAI DS R1,true,microsoft/MAI-DS-R1,true,true,2025-04-21T00:08:20.257Z,microsoft/mai-ds-r1
 microsoft/mai-image-2.5,microsoft/mai-image-2.5,microsoft,Microsoft AI: MAI-Image-2.5,false,,false,false,2026-06-02T18:28:16.412Z,microsoft/mai-image-2.5
 microsoft/mai-image-2.5-pro-20260723,microsoft/mai-image-2.5-pro,microsoft,Microsoft AI: MAI-Image-2.5 Pro,false,,false,false,2026-07-23T17:28:21.536Z,microsoft/mai-image-2.5-pro
@@ -499,6 +507,7 @@ microsoft/phi-4-mini-instruct,microsoft/phi-4-mini-instruct,microsoft,Microsoft:
 microsoft/phi-4-multimodal-instruct,microsoft/phi-4-multimodal-instruct,microsoft,Microsoft: Phi 4 Multimodal Instruct,true,microsoft/Phi-4-multimodal-instruct,true,false,2025-03-08T01:11:24.652Z,microsoft/phi-4-multimodal-instruct
 microsoft/phi-4-reasoning-04-30,microsoft/phi-4-reasoning,microsoft,Microsoft: Phi 4 Reasoning,true,microsoft/Phi-4-reasoning,true,true,2025-05-01T17:41:15.957Z,microsoft/phi-4-reasoning
 microsoft/phi-4-reasoning-plus-04-30,microsoft/phi-4-reasoning-plus,microsoft,Microsoft: Phi 4 Reasoning Plus,true,microsoft/Phi-4-reasoning-plus,true,true,2025-05-01T20:22:41.235Z,microsoft/phi-4-reasoning-plus
+microsoft/realtime-flash-1-20261211,microsoft/realtime-flash-1,microsoft,Microsoft: Realtime Flash 1 (preview),false,,true,false,2026-12-11T18:26:11.666Z,microsoft/realtime-flash-1
 microsoft/wizardlm-2-7b,microsoft/wizardlm-2-7b,microsoft,WizardLM-2 7B,true,microsoft/WizardLM-2-7B,true,false,2024-04-16T00:00:00.000Z,microsoft/wizardlm-2-7b
 microsoft/wizardlm-2-8x22b,microsoft/wizardlm-2-8x22b,microsoft,WizardLM-2 8x22B,true,microsoft/WizardLM-2-8x22B,true,false,2024-04-16T00:00:00.000Z,microsoft/wizardlm-2-8x22b
 migtissera/synthia-70b,migtissera/synthia-70b,migtissera,Synthia 70B,true,migtissera/Synthia-70B-v1.2b,true,false,2023-09-22T00:00:00.000Z,migtissera/synthia-70b
@@ -588,10 +597,12 @@ moonshotai/moonlight-16b-a3b-instruct,moonshotai/moonlight-16b-a3b-instruct,moon
 morph/morph-v2,morph/morph-v2,morph,Morph: Fast Apply,false,"",true,false,2025-06-26T13:55:08.000Z,morph/morph-v2
 morph/morph-v3-fast,morph/morph-v3-fast,morph,Morph: Morph V3 Fast,false,"",true,false,2025-07-07T17:40:02.233Z,morph/morph-v3-fast
 morph/morph-v3-large,morph/morph-v3-large,morph,Morph: Morph V3 Large,false,"",true,false,2025-07-07T17:54:18.685Z,morph/morph-v3-large
+morph/prism-20261205,morph/prism,morph,Morph: Prism,false,,false,false,2026-12-08T23:25:51.039Z,morph/prism
 morph/reflex-20261103,morph/reflex,morph,Morph: Reflex,false,,false,false,2026-11-03T21:30:46.628Z,morph/reflex
 motif-technologies/motif-3,motif-technologies/motif-3,motif-technologies,Motif Technologies: Motif 3,true,Motif-Technologies/Motif-3,true,true,2026-11-02T21:35:34.510Z,motif-technologies/motif-3
 nace-ai/drex-max-20261016,nace-ai/drex-max,nace-ai,Nace.AI: Drex Max,false,,false,false,2026-10-21T18:30:12.878Z,nace-ai/drex-max
 nace-ai/drex-max-finance-20261110,nace-ai/drex-max-finance,nace-ai,Nace.AI: Drex Max Finance,false,,false,false,2026-11-10T01:57:00.757Z,nace-ai/drex-max-finance
+nace-ai/drex-max-v2-20261214,nace-ai/drex-max-v2,nace-ai,Nace.AI: Drex Max v2,false,,false,false,2026-12-14T20:31:27.431Z,nace-ai/drex-max-v2
 nace-ai/drex-v1.5-20261009,nace-ai/drex-v1.5,nace-ai,Nace.AI: Drex v1.5,true,nace-ai/drex-v1.5,false,false,2026-10-09T22:06:16.440Z,nace-ai/drex-v1.5
 nace-ai/drex-v2.0-20261009,nace-ai/drex-v2.0,nace-ai,Nace.AI: Drex v2.0,false,,false,false,2026-10-12T17:44:26.175Z,nace-ai/drex-v2.0
 neversleep/llama-3-lumimaid-70b,neversleep/llama-3-lumimaid-70b,neversleep,NeverSleep: Llama 3 Lumimaid 70B,true,NeverSleep/Llama-3-Lumimaid-70B-v0.1,true,false,2024-05-16T00:00:00.000Z,neversleep/llama-3-lumimaid-70b
@@ -638,10 +649,10 @@ nvidia/nemotron-3-super-120b-a12b-20230311,nvidia/nemotron-3-super-120b-a12b,nvi
 nvidia/nemotron-3-ultra-550b-a55b-20260604,nvidia/nemotron-3-ultra-550b-a55b,nvidia,NVIDIA: Nemotron 3 Ultra,true,nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,true,true,2026-06-04T05:33:28.534Z,nvidia/nemotron-3-ultra-550b-a55b
 nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b-20260813,nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b,nvidia,NVIDIA: Nemotron 3.5 ASR Streaming Multilingual 0.6B,true,nvidia/Nemotron-3.5-ASR-Streaming-Multilingual-0.6b,false,false,2026-08-13T20:52:51.443Z,nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b
 nvidia/nemotron-3.5-content-safety-20260604,nvidia/nemotron-3.5-content-safety,nvidia,NVIDIA: Nemotron 3.5 Content Safety,true,nvidia/Nemotron-3.5-Content-Safety,true,true,2026-06-04T14:04:24.276Z,nvidia/nemotron-3.5-content-safety
-nvidia/nemotron-3.5-embed-1b-20261021,nvidia/nemotron-3.5-embed-1b,nvidia,NVIDIA: Nemotron 3.5 Embed 1B (free),false,,false,false,2026-10-21T14:07:50.278Z,nvidia/nemotron-3.5-embed-1b
+nvidia/nemotron-3.5-embed-1b-20261021,nvidia/nemotron-3.5-embed-1b,nvidia,NVIDIA: Nemotron 3.5 Embed 1B,false,,false,false,2026-10-21T14:07:50.278Z,nvidia/nemotron-3.5-embed-1b
 nvidia/nemotron-3.5-embed-8b-20261021,nvidia/nemotron-3.5-embed-8b,nvidia,NVIDIA: Nemotron 3.5 Embed 8B (free),false,,false,false,2026-10-21T14:07:46.807Z,nvidia/nemotron-3.5-embed-8b
 nvidia/nemotron-3.5-lightning-20260807,nvidia/nemotron-3.5-lightning,nvidia,NVIDIA: Nemotron 3.5 Lightning,true,nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,true,true,2026-08-11T12:52:31.833Z,nvidia/nemotron-3.5-lightning
-nvidia/nemotron-3.5-rerank-8b-20261021,nvidia/nemotron-3.5-rerank-8b,nvidia,NVIDIA: Nemotron 3.5 Rerank 8B (free),false,,false,false,2026-10-21T14:07:37.634Z,nvidia/nemotron-3.5-rerank-8b
+nvidia/nemotron-3.5-rerank-8b-20261021,nvidia/nemotron-3.5-rerank-8b,nvidia,NVIDIA: Nemotron 3.5 Rerank 8B,false,,false,false,2026-10-21T14:07:37.634Z,nvidia/nemotron-3.5-rerank-8b
 nvidia/nemotron-3.5-super-vl-20261015,nvidia/nemotron-3.5-super-vl,nvidia,NVIDIA: Nemotron 3.5 Super VL,true,nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16,true,true,2026-10-15T15:04:22.291Z,nvidia/nemotron-3.5-super-vl
 nvidia/nemotron-3.5-transcribe-20261028,nvidia/nemotron-3.5-transcribe,nvidia,NVIDIA: Nemotron 3.5 Transcribe,true,nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B,false,false,2026-10-29T00:51:51.447Z,nvidia/nemotron-3.5-transcribe
 nvidia/nemotron-4-340b-instruct,nvidia/nemotron-4-340b-instruct,nvidia,NVIDIA: Nemotron-4 340B Instruct,true,nvidia/Nemotron-4-340B-Instruct,true,false,2024-06-23T00:00:00.000Z,nvidia/nemotron-4-340b-instruct
@@ -687,8 +698,8 @@ openai/gpt-5-chat-2025-08-07,openai/gpt-5-chat,openai,OpenAI: GPT-5 Chat,false,"
 openai/gpt-5-codex,openai/gpt-5-codex,openai,OpenAI: GPT-5 Codex,false,"",true,true,2025-09-23T16:03:23.098Z,openai/gpt-5-codex
 openai/gpt-5-image,openai/gpt-5-image,openai,OpenAI: GPT-5 Image,false,"",true,true,2025-10-14T13:19:46.029Z,openai/gpt-5-image
 openai/gpt-5-image-mini,openai/gpt-5-image-mini,openai,OpenAI: GPT-5 Image Mini,false,"",true,true,2025-10-16T14:23:03.143Z,openai/gpt-5-image-mini
-openai/gpt-5-mini-2025-08-07,openai/gpt-5-mini,openai,OpenAI: GPT-5 Mini (batch),false,"",true,true,2025-08-07T17:23:27.000Z,openai/gpt-5-mini-2025
-openai/gpt-5-nano-2025-08-07,openai/gpt-5-nano,openai,OpenAI: GPT-5 Nano (batch),false,"",true,true,2025-08-07T17:23:22.000Z,openai/gpt-5-nano-2025
+openai/gpt-5-mini-2025-08-07,openai/gpt-5-mini,openai,OpenAI: GPT-5 Mini,false,"",true,true,2025-08-07T17:23:27.000Z,openai/gpt-5-mini-2025
+openai/gpt-5-nano-2025-08-07,openai/gpt-5-nano,openai,OpenAI: GPT-5 Nano,false,"",true,true,2025-08-07T17:23:22.000Z,openai/gpt-5-nano-2025
 openai/gpt-5-pro-2025-10-06,openai/gpt-5-pro,openai,OpenAI: GPT-5 Pro,false,"",true,true,2025-10-06T18:51:03.215Z,openai/gpt-5-pro-2025
 openai/gpt-5.1-20251113,openai/gpt-5.1,openai,OpenAI: GPT-5.1 (batch),false,"",true,true,2025-11-13T18:58:25.000Z,openai/gpt-5.1
 openai/gpt-5.1-chat-20251113,openai/gpt-5.1-chat,openai,OpenAI: GPT-5.1 Chat,false,"",true,false,2025-11-13T18:58:22.000Z,openai/gpt-5.1-chat
@@ -707,6 +718,7 @@ openai/gpt-5.4-mini-20260317,openai/gpt-5.4-mini,openai,OpenAI: GPT-5.4 Mini (ba
 openai/gpt-5.4-nano-20260317,openai/gpt-5.4-nano,openai,OpenAI: GPT-5.4 Nano (batch),false,"",true,true,2026-03-17T11:49:47.000Z,openai/gpt-5.4-nano
 openai/gpt-5.4-pro-20260305,openai/gpt-5.4-pro,openai,OpenAI: GPT-5.4 Pro,false,"",true,true,2026-03-05T18:12:46.000Z,openai/gpt-5.4-pro
 openai/gpt-5.5-20260423,openai/gpt-5.5,openai,OpenAI: GPT-5.5 (batch),false,"",true,true,2026-04-24T17:31:33.253Z,openai/gpt-5.5
+openai/gpt-5.5-cyber-20261214,openai/gpt-5.5-cyber,openai,OpenAI: GPT-5.5 Cyber,false,,true,false,2026-12-14T20:45:24.548Z,openai/gpt-5.5-cyber
 openai/gpt-5.5-pro-20260423,openai/gpt-5.5-pro,openai,OpenAI: GPT-5.5 Pro,false,"",true,true,2026-04-24T17:31:36.719Z,openai/gpt-5.5-pro
 openai/gpt-5.6-cyber-20260807,openai/gpt-5.6-cyber,openai,OpenAI: GPT-5.6 Cyber,false,,true,true,2026-10-29T15:20:56.599Z,openai/gpt-5.6-cyber
 openai/gpt-5.6-luna-20260709,openai/gpt-5.6-luna,openai,OpenAI: GPT-5.6 Luna (batch),false,,true,true,2026-07-09T09:54:24.706Z,openai/gpt-5.6-luna
@@ -730,6 +742,7 @@ openai/gpt-6.2-astra-20261117,openai/gpt-6.2-astra,openai,OpenAI: GPT-6.2 Astra,
 openai/gpt-6.2-astra-pro-20261117,openai/gpt-6.2-astra-pro,openai,OpenAI: GPT-6.2 Astra Pro,false,,true,true,2026-11-17T18:00:32.400Z,openai/gpt-6.2-astra-pro
 openai/gpt-6.2-sol-20261117,openai/gpt-6.2-sol,openai,OpenAI: GPT-6.2 Sol,false,,true,true,2026-11-17T17:59:31.212Z,openai/gpt-6.2-sol
 openai/gpt-6.2-sol-pro-20261117,openai/gpt-6.2-sol-pro,openai,OpenAI: GPT-6.2 Sol Pro,false,,true,true,2026-11-17T18:00:09.558Z,openai/gpt-6.2-sol-pro
+openai/gpt-6.3-astra-20261211,openai/gpt-6.3-astra,openai,OpenAI: GPT-6.3 Astra,false,,true,true,2026-12-11T13:42:30.391Z,openai/gpt-6.3-astra
 openai/gpt-audio,openai/gpt-audio,openai,OpenAI: GPT Audio,false,"",true,false,2026-01-19T22:42:49.327Z,openai/gpt-audio
 openai/gpt-audio-mini,openai/gpt-audio-mini,openai,OpenAI: GPT Audio Mini,false,"",true,false,2026-01-19T21:50:19.564Z,openai/gpt-audio-mini
 openai/gpt-chat-latest-20260505,openai/gpt-chat-latest,openai,OpenAI: GPT Chat Latest,false,,true,false,2026-05-05T16:56:52.607Z,openai/gpt-chat-latest
@@ -740,9 +753,11 @@ openai/gpt-image-2.5-flare-20260908,openai/gpt-image-2.5-flare,openai,OpenAI: GP
 openai/gpt-image-2.5-sunburst-20260908,openai/gpt-image-2.5-sunburst,openai,OpenAI: GPT Image 2.5 Sunburst,false,,false,false,2026-09-09T01:12:48.321Z,openai/gpt-image-2.5-sunburst
 openai/gpt-image-2.6-flare-20261104,openai/gpt-image-2.6-flare,openai,OpenAI: GPT Image 2.6 Flare,false,,false,false,2026-11-04T23:35:51.050Z,openai/gpt-image-2.6-flare
 openai/gpt-image-2.6-sunburst-20261104,openai/gpt-image-2.6-sunburst,openai,OpenAI: GPT Image 2.6 Sunburst,false,,false,false,2026-11-04T23:35:57.325Z,openai/gpt-image-2.6-sunburst
+openai/gpt-live-1,openai/gpt-live-1,openai,OpenAI: GPT-Live 1,false,,true,false,2026-11-25T20:26:17.960Z,openai/gpt-live-1
 openai/gpt-oss-120b,openai/gpt-oss-120b,openai,OpenAI: gpt-oss-120b,true,openai/gpt-oss-120b,true,true,2025-08-05T17:17:11.000Z,openai/gpt-oss-120b
 openai/gpt-oss-20b,openai/gpt-oss-20b,openai,OpenAI: gpt-oss-20b (batch),true,openai/gpt-oss-20b,true,true,2025-08-05T17:17:09.000Z,openai/gpt-oss-20b
 openai/gpt-oss-safeguard-20b,openai/gpt-oss-safeguard-20b,openai,OpenAI: gpt-oss-safeguard-20b,true,openai/gpt-oss-safeguard-20b,true,true,2025-10-29T15:47:16.557Z,openai/gpt-oss-safeguard-20b
+openai/gpt-realtime-2.1,openai/gpt-realtime-2.1,openai,OpenAI: GPT Realtime 2.1,false,"",true,true,2026-09-04T23:38:34.993Z,openai/gpt-realtime-2.1
 openai/gpt-transcribe-20260805,openai/gpt-transcribe,openai,OpenAI: GPT Transcribe,false,,false,false,2026-08-05T23:51:37.271Z,openai/gpt-transcribe
 openai/o1-2024-12-17,openai/o1,openai,OpenAI: o1,false,"",true,true,2024-12-17T18:26:39.576Z,openai/o1-2024
 openai/o1-mini,openai/o1-mini,openai,OpenAI: o1-mini,false,,true,true,2024-09-12T00:00:00.000Z,openai/o1-mini
@@ -848,6 +863,8 @@ qwen/qwen-audio-3.0-tts-flash-20260723,qwen/qwen-audio-3.0-tts-flash,qwen,Qwen: 
 qwen/qwen-audio-3.0-tts-plus-20260723,qwen/qwen-audio-3.0-tts-plus,qwen,Qwen: Qwen-Audio-3.0-TTS Plus,false,,false,false,2026-07-23T14:33:27.185Z,qwen/qwen-audio-3.0-tts-plus
 qwen/qwen-audio-3.1-asr-flash-20261207,qwen/qwen-audio-3.1-asr-flash,qwen,Qwen: Qwen-Audio-3.1-ASR Flash,false,,false,false,2026-12-07T19:41:46.622Z,qwen/qwen-audio-3.1-asr-flash
 qwen/qwen-audio-3.1-asr-flash-filetrans-20261207,qwen/qwen-audio-3.1-asr-flash-filetrans,qwen,Qwen: Qwen-Audio-3.1-ASR Flash Filetrans,false,,false,false,2026-12-07T19:41:48.710Z,qwen/qwen-audio-3.1-asr-flash-filetrans
+qwen/qwen-audio-3.1-realtime-flash,qwen/qwen-audio-3.1-realtime-flash,qwen,Qwen: Qwen Audio 3.1 Realtime Flash,false,,true,false,2026-12-07T20:25:02.294Z,qwen/qwen-audio-3.1-realtime-flash
+qwen/qwen-audio-3.1-realtime-plus,qwen/qwen-audio-3.1-realtime-plus,qwen,Qwen: Qwen Audio 3.1 Realtime Plus,false,,true,false,2026-12-07T20:24:59.541Z,qwen/qwen-audio-3.1-realtime-plus
 qwen/qwen-audio-3.1-tts-flash-20261202,qwen/qwen-audio-3.1-tts-flash,qwen,Qwen: Qwen-Audio-3.1-TTS Flash,false,,false,false,2026-12-02T16:19:38.221Z,qwen/qwen-audio-3.1-tts-flash
 qwen/qwen-audio-3.1-tts-next-20261207,qwen/qwen-audio-3.1-tts-next,qwen,Qwen: Qwen-Audio-3.1-TTS Next,false,,false,false,2026-12-07T19:41:44.951Z,qwen/qwen-audio-3.1-tts-next
 qwen/qwen-audio-3.1-tts-plus-20261202,qwen/qwen-audio-3.1-tts-plus,qwen,Qwen: Qwen-Audio-3.1-TTS Plus,false,,false,false,2026-12-02T16:19:42.962Z,qwen/qwen-audio-3.1-tts-plus
@@ -920,7 +937,7 @@ qwen/qwen3.6-plus-04-02,qwen/qwen3.6-plus,qwen,Qwen: Qwen3.6 Plus,false,"",true,
 qwen/qwen3.6-plus-preview,qwen/qwen3.6-plus-preview,qwen,Qwen: Qwen3.6 Plus Preview,false,"",true,true,2026-03-30T17:26:09.185Z,qwen/qwen3.6-plus-preview
 qwen/qwen3.7-flash-20260727,qwen/qwen3.7-flash,qwen,Qwen: Qwen3.7 Flash,false,,true,true,2026-07-27T22:16:01.027Z,qwen/qwen3.7-flash
 qwen/qwen3.7-max-20260520,qwen/qwen3.7-max,qwen,Qwen: Qwen3.7 Max,false,,true,true,2026-05-21T15:21:01.891Z,qwen/qwen3.7-max
-qwen/qwen3.7-plus-20260602,qwen/qwen3.7-plus,qwen,Qwen: Qwen3.7 Plus (batch),false,,true,true,2026-06-03T13:03:03.046Z,qwen/qwen3.7-plus
+qwen/qwen3.7-plus-20260602,qwen/qwen3.7-plus,qwen,Qwen: Qwen3.7 Plus,false,,true,true,2026-06-03T13:03:03.046Z,qwen/qwen3.7-plus
 qwen/qwen3.8-2.4t-a95b-20260812,qwen/qwen3.8-2.4t-a95b,qwen,Qwen: Qwen3.8 2.4T A95B,true,Qwen/Qwen3.8-2.4T-A95B,true,true,2026-08-12T16:21:42.451Z,qwen/qwen3.8-2.4t-a95b
 qwen/qwen3.8-27b-20260814,qwen/qwen3.8-27b,qwen,Qwen: Qwen3.8 27B (batch),true,Qwen/Qwen3.8-27B,true,true,2026-08-14T15:55:10.434Z,qwen/qwen3.8-27b
 qwen/qwen3.8-flash-20260826,qwen/qwen3.8-flash,qwen,Qwen: Qwen3.8 Flash,true,Qwen/Qwen3.8-Flash-Next,true,true,2026-08-26T19:37:40.864Z,qwen/qwen3.8-flash
@@ -952,6 +969,7 @@ recraft/recraft-v4.1-pro-vector-20260514,recraft/recraft-v4.1-pro-vector,recraft
 recraft/recraft-v4.1-utility-20260514,recraft/recraft-v4.1-utility,recraft,Recraft: Recraft V4.1 Utility,false,,false,false,2026-05-13T21:23:07.088Z,recraft/recraft-v4.1-utility
 recraft/recraft-v4.1-utility-pro-20260514,recraft/recraft-v4.1-utility-pro,recraft,Recraft: Recraft V4.1 Utility Pro,false,,false,false,2026-05-13T21:23:09.653Z,recraft/recraft-v4.1-utility-pro
 recraft/recraft-v4.1-vector-20260514,recraft/recraft-v4.1-vector,recraft,Recraft: Recraft V4.1 Vector,false,,false,false,2026-05-13T21:23:12.939Z,recraft/recraft-v4.1-vector
+recraft/remove-background-20261203,recraft/remove-background,recraft,Recraft: Remove Background,false,,false,false,2026-12-04T08:18:00.411Z,recraft/remove-background
 recursal/eagle-7b,recursal/eagle-7b,recursal,RWKV v5: Eagle 7B,true,RWKV/v5-Eagle,true,false,2024-01-29T00:00:00.000Z,recursal/eagle-7b
 recursal/rwkv-5-3b-ai-town,recursal/rwkv-5-3b-ai-town,recursal,RWKV v5 3B AI Town,true,recursal/rwkv-5-3b-ai-town,true,false,2023-12-10T00:00:00.000Z,recursal/rwkv-5-3b-ai-town
 recursive/flint-v1.0-20261021,recursive/flint-v1.0,recursive,Recursive: Flint,true,RecursiveSI/flint,true,true,2026-10-21T22:46:05.724Z,recursive/flint-v1.0
@@ -1015,6 +1033,8 @@ stepfun/step-3.5-flash,stepfun/step-3.5-flash,stepfun,StepFun: Step 3.5 Flash,tr
 stepfun/step-3.7-flash-20260528,stepfun/step-3.7-flash,stepfun,StepFun: Step 3.7 Flash,true,stepfun-ai/Step-3.7-Flash,true,true,2026-05-28T16:17:49.000Z,stepfun/step-3.7-flash
 stepfun/step-5-20261130,stepfun/step-5,stepfun,StepFun: Step 5,true,stepfun-ai/Step-5,true,true,2026-11-30T06:15:25.130Z,stepfun/step-5
 stepfun/step-5-preview-20261008,stepfun/step-5-preview,stepfun,StepFun: Step 5 Preview,true,stepfun-ai/Step-5-Preview,true,true,2026-10-08T12:34:09.784Z,stepfun/step-5-preview
+stepfun/stepaudio-3-asr-max-20261208,stepfun/stepaudio-3-asr-max,stepfun,StepFun: StepAudio 3 ASR Max,false,,false,false,2026-12-15T03:09:19.477Z,stepfun/stepaudio-3-asr-max
+stepfun/stepaudio-3-tts-20261208,stepfun/stepaudio-3-tts,stepfun,StepFun: StepAudio 3 TTS,false,,false,false,2026-12-15T03:09:16.791Z,stepfun/stepaudio-3-tts
 switchpoint/router,switchpoint/router,switchpoint,Switchpoint Router,false,"",true,true,2025-07-11T22:28:19.000Z,switchpoint/router
 tbc/mischief-1-20261023,tbc/mischief-1,tbc,TBC: mischief 1,false,,false,false,2026-10-30T00:16:18.457Z,tbc/mischief-1
 teknium/openhermes-2-mistral-7b,teknium/openhermes-2-mistral-7b,teknium,OpenHermes 2 Mistral 7B,true,teknium/OpenHermes-2-Mistral-7B,true,false,2023-11-01T00:00:00.000Z,teknium/openhermes-2-mistral-7b
@@ -1110,6 +1130,7 @@ x-ai/grok-imagine-video-20260512,x-ai/grok-imagine-video,x-ai,SpaceXSI: Grok Ima
 x-ai/grok-stt-2.0-20260918,x-ai/grok-stt-2.0,x-ai,SpaceXSI: Grok STT 2.0,false,,false,false,2026-11-10T16:46:07.434Z,x-ai/grok-stt-2.0
 x-ai/grok-stt-20260723,x-ai/grok-stt-1.0,x-ai,SpaceXSI: Grok STT 1.0,false,,false,false,2026-07-23T14:30:14.710Z,x-ai/grok-stt
 x-ai/grok-vision-beta,x-ai/grok-vision-beta,x-ai,xAI: Grok Vision Beta,false,"",true,false,2024-11-19T00:37:04.585Z,x-ai/grok-vision-beta
+x-ai/grok-voice,x-ai/grok-voice,x-ai,xAI: Grok Voice,false,,true,false,2026-11-25T20:26:21.191Z,x-ai/grok-voice
 x-ai/grok-voice-tts-1.0,x-ai/grok-voice-tts-1.0,x-ai,SpaceXSI: Grok Voice TTS 1.0,false,,false,false,2026-05-15T00:37:36.932Z,x-ai/grok-voice-tts-1.0
 xiaomi/mimo-v2-flash-20251210,xiaomi/mimo-v2-flash,xiaomi,Xiaomi: MiMo-V2-Flash,true,XiaomiMiMo/MiMo-V2-Flash,true,true,2025-12-14T16:55:08.000Z,xiaomi/mimo-v2-flash
 xiaomi/mimo-v2-omni-20260318,xiaomi/mimo-v2-omni,xiaomi,Xiaomi: MiMo-V2-Omni,false,"",true,true,2026-03-18T19:55:03.185Z,xiaomi/mimo-v2-omni
@@ -1132,7 +1153,7 @@ z-ai/glm-4.7-20251222,z-ai/glm-4.7,z-ai,Z.ai: GLM 4.7,true,zai-org/GLM-4.7,true,
 z-ai/glm-4.7-flash-20260119,z-ai/glm-4.7-flash,z-ai,Z.ai: GLM 4.7 Flash,true,zai-org/GLM-4.7-Flash,true,true,2026-01-19T14:45:13.352Z,z-ai/glm-4.7-flash
 z-ai/glm-5-20260211,z-ai/glm-5,z-ai,Z.ai: GLM 5,true,zai-org/GLM-5,true,true,2026-02-11T16:59:42.000Z,z-ai/glm-5
 z-ai/glm-5-turbo-20260315,z-ai/glm-5-turbo,z-ai,Z.ai: GLM 5 Turbo,false,"",true,true,2026-03-15T14:06:13.880Z,z-ai/glm-5-turbo
-z-ai/glm-5.1-20260406,z-ai/glm-5.1,z-ai,Z.ai: GLM 5.1 (TEE),true,zai-org/GLM-5.1,true,true,2026-04-07T16:07:05.031Z,z-ai/glm-5.1
+z-ai/glm-5.1-20260406,z-ai/glm-5.1,z-ai,Z.ai: GLM 5.1,true,zai-org/GLM-5.1,true,true,2026-04-07T16:07:05.031Z,z-ai/glm-5.1
 z-ai/glm-5.2-20260616,z-ai/glm-5.2,z-ai,Z.ai: GLM 5.2,true,zai-org/GLM-5.2,true,true,2026-06-16T17:45:30.803Z,z-ai/glm-5.2
 z-ai/glm-5.3-20260816,z-ai/glm-5.3,z-ai,Z.ai: GLM 5.3 (batch),true,zai-org/GLM-5.3,true,true,2026-08-18T20:57:35.738Z,z-ai/glm-5.3
 z-ai/glm-5.3-flash-20260826,z-ai/glm-5.3-flash,z-ai,Z.ai: GLM 5.3 Flash (TEE),true,zai-org/GLM-5.3-Flash,true,true,2026-08-26T13:59:01.772Z,z-ai/glm-5.3-flash
@@ -1171,4 +1192,4 @@ zyphra/zonos-v0.1-transformer,zyphra/zonos-v0.1-transformer,zyphra,Zyphra: Zonos
 ~unbiased/pareto-latest,~unbiased/pareto-latest,unbiased,Pareto Latest,false,,true,false,2026-10-13T23:10:50.934Z,~unbiased/pareto-latest
 ~x-ai/grok-latest,~x-ai/grok-latest,x-ai,xAI: Grok Latest,false,,true,true,2026-07-08T14:02:40.865Z,~x-ai/grok-latest
 ~z-ai/glm-flash-latest,~z-ai/glm-flash-latest,z-ai,Z.ai: GLM Flash Latest (TEE),false,,true,true,2026-08-27T08:00:33.504Z,~z-ai/glm-flash-latest
-~z-ai/glm-latest,~z-ai/glm-latest,z-ai,Z.ai: GLM Latest,false,,true,true,2026-08-19T14:50:53.713Z,~z-ai/glm-latest
+~z-ai/glm-latest,~z-ai/glm-latest,z-ai,Z.ai: GLM Latest (free),false,,true,true,2026-08-19T14:50:53.713Z,~z-ai/glm-latest
