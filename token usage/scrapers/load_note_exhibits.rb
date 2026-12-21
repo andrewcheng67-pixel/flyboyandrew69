@@ -46,9 +46,14 @@ osa(<<~AS)
   end tell
 AS
 
+# Blocks are stacked so no data range runs into the next block: at least 24 rows each (room for the chart),
+# more when an exhibit has many rows (Ex 4 has ~43 weeks). A fixed 24-row step made Ex 4's chart pick up Ex 5's
+# block (found 21-Dec when the BlueMatrix plug-in published it).
+next_r = 3
 blocks.each do |b|
-  n = b['n']; r0 = 3 + (n - 1) * 24
+  n = b['n']; r0 = next_r
   hdr = b['header']; rows = b['rows']; w = hdr.size
+  next_r = r0 + [24, rows.size + 8].max
   last_col = col(w - 1)
   data = ([hdr] + rows.map { |r| r + [nil] * (w - r.size) })
   # category labels are text: prefix with an apostrophe so Excel doesn't turn "Jan-26" into a date
