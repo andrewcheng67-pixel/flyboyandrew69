@@ -20,7 +20,7 @@ rows = mo.each_with_index.map { |k, i| avg = m[k].sum / m[k].size; prev = i > 0 
   [Date.parse(k + '-01').strftime('%b-%y') + (k == TU::TODAY.strftime('%Y-%m') ? ' (MTD)' : ''), r1.(avg / 1e12, 1), prev ? r1.((avg / prev - 1) * 100, 0) : nil] }
 blocks << { n: 1, type: 'column', y2: [2], header: ['Month', 'Tokens per day (T)', 'MoM growth (%)'], rows: rows,
             title: 'OpenRouter tokens per day (monthly average, trillions)',
-            caption: 'Token usage on OpenRouter grew +57%, +32% and +39% MoM in Sep–Nov to ~35T tokens/day, though December to date is down 5%',
+            caption: 'Token usage on OpenRouter grew +57%, +32% and +39% MoM in Sep–Nov to ~35T tokens/day, and December to date is up a further 8% (~38T/day)',
             source: 'OpenRouter, Bernstein analysis' }
 
 # ---- Exhibits 2 and 3: lab contribution and headline vs core (weekly lab tokens) ----
@@ -52,17 +52,19 @@ end
 blocks << { n: 3, type: 'line', header: ['Month', 'Total', 'Excl. DeepSeek and Tencent', 'Western labs'],
                         rows: ex3_rows,
             title: 'OpenRouter weekly tokens, monthly average (trillions)',
-            caption: 'Excluding DeepSeek and Tencent, growth slowed to +1% in November, but the Western labs re-accelerated in December (+27% vs late November)',
+            caption: 'Excluding DeepSeek and Tencent, growth slowed to +1% in November, but the core re-accelerated in December (+16% vs late November; Western labs +23%) as DeepSeek and Tencent fell 26%',
             source: 'OpenRouter, Bernstein analysis' }
 
 # ---- Exhibit 4: coding-app tokens vs agent-marked PRs, weekly ----
 prw = Hash.new(0.0); csv.('amplifying_agent_prs_weekly').each { |r| prw[r['week_ending']] += r['prs'].to_f }
 ctw = Hash.new(0.0); csv.('or_coding_apps_weekly').each { |r| ctw[r['week_start']] += r['total_tokens'].to_f }
-wk = prw.keys.sort.select { |we| we >= '2026-03-01' && ctw[(Date.parse(we) - 6).iso8601] > 0 && prw[we] > 0 }
+# weeks with coding tokens; the PR point stays blank until Amplifying publishes that week
+last_full = TU::TODAY - TU::TODAY.cwday - 6
+wk = ctw.keys.sort.map { |ws| (Date.parse(ws) + 6).iso8601 }.select { |we| we >= '2026-03-01' && Date.parse(we) - 6 <= last_full && (prw[we] > 0 || we > prw.keys.max.to_s) }
 blocks << { n: 4, type: 'line', y2: [2], header: ['Week ending', 'Coding-app tokens (T/week)', 'Agent-marked PRs (M/week)'],
-            rows: wk.map { |we| [Date.parse(we).strftime('%-m/%-d/%Y'), r1.(ctw[(Date.parse(we) - 6).iso8601] / 1e12, 1), r1.(prw[we] / 1e6, 2)] },
+            rows: wk.map { |we| [Date.parse(we).strftime('%-m/%-d/%Y'), r1.(ctw[(Date.parse(we) - 6).iso8601] / 1e12, 1), prw[we] > 0 ? r1.(prw[we] / 1e6, 2) : nil] },
             title: 'Coding-app tokens on OpenRouter vs agent-marked pull requests',
-            caption: 'Coding tokens and agent pull requests have plateaued since mid-October after a ~6x run since March',
+            caption: 'Agent pull requests have held at ~2.2–2.3M a week since mid-October, while coding tokens hit new highs in December',
             source: 'OpenRouter, Amplifying, Bernstein analysis' }
 
 # ---- Exhibits 5 and 9: per-model-family requests, mix and cost per request (list prices) ----
@@ -80,7 +82,7 @@ if File.exist?(fam_file)
   blocks << { n: 9, type: 'line', header: ['Month', 'Price per 1M tokens', 'Cost per request', 'Cost per 1K output tokens'],
               rows: al.map { |r| [Date.parse(r['month'] + '-01').strftime('%b-%y'), r1.(r['cost_per_mtok'] / b['cost_per_mtok'] * 100, 0), r1.(r['cost_per_req_cents'] / b['cost_per_req_cents'] * 100, 0), r1.(r['cost_per_1k_output_tokens'] / b['cost_per_1k_output_tokens'] * 100, 0)] },
               title: 'OpenRouter list-price cost, indexed (May-26 = 100)',
-              caption: 'Price per token fell 80% since May, but the cost per 1,000 output tokens is flat and frontier cost per request rose through September',
+              caption: 'Price per token fell 83% since May, but the cost per 1,000 output tokens is down only ~10% and frontier cost per request rose through September',
               source: 'OpenRouter, Bernstein analysis' }
 end
 
@@ -146,7 +148,7 @@ blocks << { n: 11, type: 'clustered', header: ['Quarter', 'API tokens (OpenRoute
 blocks << { n: 12, type: 'clustered', header: ['Quarter', 'OpenAI', 'Anthropic', 'Rest ex-China'],
             rows: %w[Q1-26 Q2-26 Q3-26 Q4-26].map { |q| [q.sub('-', "'") + (q == 'Q4-26' ? ' QTD' : ''), sq.(q, 'OpenAI'), sq.(q, 'Anthropic'), sq.(q, 'Rest ex-China')] },
             title: 'Datadog AI-native segments: QoQ growth in OpenRouter tokens per day (%)',
-            caption: 'Datadog AI-native segments: Q4-to-date token growth of +51% (OpenAI), +152% (Anthropic) and +96% (rest ex-China)',
+            caption: 'Datadog AI-native segments: Q4-to-date token growth of +54% (OpenAI), +164% (Anthropic) and +122% (rest ex-China)',
             source: 'OpenRouter, Bernstein analysis' }
 
 blocks.sort_by! { |b| b[:n] }
