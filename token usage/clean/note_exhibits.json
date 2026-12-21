@@ -68,12 +68,12 @@
       ],
       [
         "Dec-26 (MTD)",
-        33.6,
-        -5
+        38.0,
+        8
       ]
     ],
     "title": "OpenRouter tokens per day (monthly average, trillions)",
-    "caption": "Token usage on OpenRouter grew +57%, +32% and +39% MoM in Sep–Nov to ~35T tokens/day, though December to date is down 5%",
+    "caption": "Token usage on OpenRouter grew +57%, +32% and +39% MoM in Sep–Nov to ~35T tokens/day, and December to date is up a further 8% (~38T/day)",
     "source": "OpenRouter, Bernstein analysis"
   },
   {
@@ -216,13 +216,13 @@
       ],
       [
         "Dec-26 (MTD)",
-        222.1,
-        115.0,
-        55.1
+        247.2,
+        111.7,
+        53.5
       ]
     ],
     "title": "OpenRouter weekly tokens, monthly average (trillions)",
-    "caption": "Excluding DeepSeek and Tencent, growth slowed to +1% in November, but the Western labs re-accelerated in December (+27% vs late November)",
+    "caption": "Excluding DeepSeek and Tencent, growth slowed to +1% in November, but the core re-accelerated in December (+16% vs late November; Western labs +23%) as DeepSeek and Tencent fell 26%",
     "source": "OpenRouter, Bernstein analysis"
   },
   {
@@ -439,12 +439,22 @@
       ],
       [
         "12/6/2026",
-        56.4,
+        59.8,
         2.24
+      ],
+      [
+        "12/13/2026",
+        70.1,
+        2.23
+      ],
+      [
+        "12/20/2026",
+        77.8,
+        null
       ]
     ],
     "title": "Coding-app tokens on OpenRouter vs agent-marked pull requests",
-    "caption": "Coding tokens and agent pull requests have plateaued since mid-October after a ~6x run since March",
+    "caption": "Agent pull requests have held at ~2.2–2.3M a week since mid-October, while coding tokens hit new highs in December",
     "source": "OpenRouter, Amplifying, Bernstein analysis"
   },
   {
@@ -496,8 +506,8 @@
       ],
       [
         "Dec-26",
-        128.3,
-        110.4
+        273.8,
+        107.5
       ]
     ],
     "title": "Claude Opus on OpenRouter: monthly requests and tokens per request",
@@ -756,13 +766,13 @@
       ],
       [
         "Dec-26",
-        20,
-        58,
-        100
+        17,
+        56,
+        90
       ]
     ],
     "title": "OpenRouter list-price cost, indexed (May-26 = 100)",
-    "caption": "Price per token fell 80% since May, but the cost per 1,000 output tokens is flat and frontier cost per request rose through September",
+    "caption": "Price per token fell 83% since May, but the cost per 1,000 output tokens is down only ~10% and frontier cost per request rose through September",
     "source": "OpenRouter, Bernstein analysis"
   },
   {
@@ -814,7 +824,7 @@
       [
         "Q4'26 QTD",
         null,
-        163,
+        180,
         36
       ]
     ],
@@ -849,7 +859,7 @@
       ],
       [
         "Q4'26 QTD",
-        51,
+        54,
         13,
         5,
         20
@@ -889,13 +899,13 @@
       ],
       [
         "Q4'26 QTD",
-        51,
-        152,
-        96
+        54,
+        164,
+        122
       ]
     ],
     "title": "Datadog AI-native segments: QoQ growth in OpenRouter tokens per day (%)",
-    "caption": "Datadog AI-native segments: Q4-to-date token growth of +51% (OpenAI), +152% (Anthropic) and +96% (rest ex-China)",
+    "caption": "Datadog AI-native segments: Q4-to-date token growth of +54% (OpenAI), +164% (Anthropic) and +122% (rest ex-China)",
     "source": "OpenRouter, Bernstein analysis"
   }
 ]
