@@ -71,6 +71,7 @@ Workflow for turning notes and analysis into a Bernstein research note (US SMID-
   - "Historically, AWS web metrics have dipped around Thanksgiving before flattening…"
 - **Source (EDIT panel Source field):** `<data providers>, Bernstein analysis` (or "Bernstein research"), e.g. "OpenRouter, Bernstein analysis" or "Similarweb, Bernstein analysis" (BlueMatrix adds "Source:").
 - Number the exhibits in the order the text references them, and make sure each in-text "(Exhibit N)" matches.
+- **Publish charts through the BlueMatrix Excel plug-in, not as screenshots (Peter, 21-Dec).** The plug-in only runs on Andrew's work laptop. Build or refresh the charts in the right workbook, upload the workbook to GitHub, and tell Andrew. He publishes the charts with the plug-in and tells you when they're done. Then drag the *published* charts from the image library into the note and set Caption/Source/Image Type in each image's EDIT panel. The PNG upload steps below are a fallback only if Andrew asks for them.
 - **How charts go in (learned Dec-2026, Creator editor):**
   - **Export.** `copy picture` each chart object in Excel, then write the clipboard `«class PNGf»` to `exports/<note>/exhibit_NN.png`. Excel's `save as picture` fails with a parameter error.
   - **Upload.** Open the left-side Images panel and send the PNGs with file_upload to its hidden file input. Only about 10 files go per upload, so send the rest in a second batch and check the list by filename.
