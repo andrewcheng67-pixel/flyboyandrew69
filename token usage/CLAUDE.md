@@ -179,9 +179,9 @@ There are no databases and no `.env` files. Configuration is only the environmen
   - Authors: Firoz Valliji, Peter Weed, Mark L. Moerdler, Mark Shmulik, Robin Zhu, Luwei Yang, Shelly Tang. The **primary analyst shows as Moerdler, not Weed**; confirm with Andrew whether that's intended.
   - Front page and Investment Implications are not written yet.
 - **Note exhibits:** in the workbook's "Note Exhibits" tab (exhibit N at A(3+(N−1)·24), chart at column I). PNGs are in `exports/note_exhibits/`.
-  - Built from `note_exhibits.rb` with data through 10/11-Dec.
-  - The BlueMatrix images are copies; re-insert them if the numbers are refreshed.
-
+  - Rebuilt 21-Dec with data through 20-Dec (weekly through the week of 14-Dec). Exhibits 1, 3, 4, 5, 9, 10, 11 and 12 changed; 2, 6, 7 and 8 are fixed-period and unchanged.
+  - **Charts get into BlueMatrix via the BlueMatrix Excel plug-in, which only runs on Andrew's work laptop** (Peter's instruction, 21-Dec: no screenshots). Andrew downloads the workbook from GitHub, publishes the charts, then tells Claude, who drags the published charts into the note and sets captions/sources in each image's EDIT panel.
+  - **Approved 21-Dec, pending in BlueMatrix:** the Details and Investment Implications text updates (December +8% MoM; coding framed as *output* topping out, option B, consistent with Peter's first page; Opus ~108K; 83% price fall; weekend 74% in Dec; Anthropic Q4-to-date +180%; Datadog cohort +54/+164/+122%). Apply them together with the published charts.
 ## 7. BlueMatrix workflow (the BlueMatrix Skill) and how captions are done
 
 The skill is at `claude/skills/bluematrix-skill/SKILL.md` in the repo; install it as in §4. The gated workflow Andrew set:
@@ -245,7 +245,7 @@ The skill is at `claude/skills/bluematrix-skill/SKILL.md` in the repo; install i
 7. **Rolling endpoints** (task-spend, context length, Vercel) only build history if the scraper runs regularly. Missed days are lost.
 8. **Dashboard exhibit numbers** shift whenever cards are added. Re-check the "Ex. N" references in FINDINGS/BRIEFING after any dashboard change.
 9. **BlueMatrix document is open in the Mac editor.** Click Exit so Peter doesn't hit component locks.
-10. **Note Exhibit 4 caption may be stale.** It says coding tokens have plateaued since mid-Oct, but coding-app tokens hit records of 70.1T (week of 7-Dec) and 77.8T (week of 14-Dec), vs 59.8T on 30-Nov. Recent weeks get revised up as OpenRouter adds late data (7-Dec was first 66.4T). Agent PRs stayed flat at ~2.2–2.3M. Re-check before publishing.
+10. **Coding vs Peter's "topping out" beat.** Coding-app tokens hit records of 70.1T and 77.8T in the weeks of 7 and 14 Dec while agent PRs stayed flat (~2.2–2.3M). Resolved 21-Dec by framing it as coding *output* topping out (Exhibit 4 caption updated in the workbook; note text pending in BlueMatrix). Recent weeks get revised up as OpenRouter adds late data.
 
 ## 9. Next steps
 
