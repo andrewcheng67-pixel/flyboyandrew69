@@ -20,7 +20,7 @@ Read this first. It hands the project over to a new Claude session, written 15-D
 5. **The research note in BlueMatrix.** "Token Usage Tracker - Q4 Update" (document 750325, IND), Details section only so far. See section 7.
 6. **The DDOG token-signal scenario model,** `analysis/Datadog - Post Q3 2026 - token signal scenario.xlsx`. It isn't on GitHub (it uses Bernstein estimates).
 
-GitHub repo: https://github.com/andrewcheng67-pixel/flyboyandrew69. Project files are in the folder **`token usage/`**. The repo was public until mid-Dec (accepted by Andrew) and has been **private** since about 21-Dec. Anonymous API checks now return 404: verify uploads in Andrew's signed-in browser (commit history), or with an authenticated `git`/`gh` on Windows. Anyone else (for example, Peter) needs to be added as a collaborator to open links.
+GitHub repo: https://github.com/andrewcheng67-pixel/flyboyandrew69. Project files are in the folder **`token usage/`**. The repo is **public**; Andrew knows and accepted that (it was briefly private around 21-Dec). Only re-flag if genuinely new sensitive data (for example, Bernstein model estimates) would be uploaded.
 
 ## 2. Layout
 
