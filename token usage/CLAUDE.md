@@ -148,7 +148,7 @@ There are no databases and no `.env` files. Configuration is only the environmen
 
 ## 6. Current status (15-Dec-2026)
 
-- **Daily refresh:** last run 21-Dec at 17:49 (no script failures, 83 of 84 checks); dashboard data through 20-Dec. No runs 17–20 Dec (Mac off), so rolling endpoints missed those days. GitHub updated 21-Dec (6 commits). Peter's two weekly tabs are static through the week of 7-Dec; re-run their scripts to extend.
+- **Daily refresh:** last run 21-Dec at 17:49 (no script failures, 83 of 84 checks); dashboard data through 20-Dec. No runs 17–20 Dec (Mac off), so rolling endpoints missed those days. GitHub updated 21-Dec (6 commits). Peter's two weekly tabs were extended on 21-Dec through the week of 14-Dec (the agent-PR point for that week is blank until Amplifying publishes it); re-run their scripts to extend.
 - **Key analysis results** (details and exhibit numbers in FINDINGS.md and BRIEFING_for_Peter.md):
   - **Growth:** OpenRouter ~35T tokens/day in Nov; +57/+32/+39% MoM Sep–Nov; Dec MTD −5%.
     - DeepSeek drove 53% of Aug→Nov growth.
@@ -245,7 +245,7 @@ The skill is at `claude/skills/bluematrix-skill/SKILL.md` in the repo; install i
 7. **Rolling endpoints** (task-spend, context length, Vercel) only build history if the scraper runs regularly. Missed days are lost.
 8. **Dashboard exhibit numbers** shift whenever cards are added. Re-check the "Ex. N" references in FINDINGS/BRIEFING after any dashboard change.
 9. **BlueMatrix document is open in the Mac editor.** Click Exit so Peter doesn't hit component locks.
-10. **Note Exhibit 4 caption may be stale.** It says coding tokens have plateaued since mid-Oct, but the week of 7-Dec hit a record 66.4T coding-app tokens (vs 56.4T the week before) while agent PRs stayed flat at ~2.23M. Re-check before publishing.
+10. **Note Exhibit 4 caption may be stale.** It says coding tokens have plateaued since mid-Oct, but coding-app tokens hit records of 70.1T (week of 7-Dec) and 77.8T (week of 14-Dec), vs 59.8T on 30-Nov. Recent weeks get revised up as OpenRouter adds late data (7-Dec was first 66.4T). Agent PRs stayed flat at ~2.2–2.3M. Re-check before publishing.
 
 ## 9. Next steps
 
