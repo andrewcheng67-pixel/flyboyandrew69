@@ -28,9 +28,9 @@ def q(s) '"' + s.to_s.gsub('\\', '\\\\\\\\').gsub('"', '\\"') + '"' end
 tok = Hash.new(0.0); TU.read_csv('or_coding_apps_weekly').each { |r| tok[r['week_start']] += r['total_tokens'].to_f }
 pr = Hash.new(0.0); TU.read_csv('amplifying_agent_prs_weekly').each { |r| pr[r['week_ending']] += r['prs'].to_f }
 last_complete = TU::TODAY - TU::TODAY.cwday - 6
-weeks = tok.keys.sort.select { |k| k >= START && Date.parse(k) <= last_complete && pr[(Date.parse(k) + 6).iso8601] > 0 }
-rows = weeks.map { |k| ["'" + Date.parse(k).strftime('%-m/%-d/%Y'), (tok[k] / 1e9).round(0), (pr[(Date.parse(k) + 6).iso8601] / 1e3).round(0)] }
-list = '{' + ([['Week starting', 'OpenRouter Token (B) - left', 'Agent PR (K) - right']] + rows).map { |r| '{' + r.map { |v| v.is_a?(Numeric) ? v.to_s : q(v) }.join(', ') + '}' }.join(', ') + '}'
+weeks = tok.keys.sort.select { |k| k >= START && Date.parse(k) <= last_complete }
+rows = weeks.map { |k| ["'" + Date.parse(k).strftime('%-m/%-d/%Y'), (tok[k] / 1e9).round(0), (p = pr[(Date.parse(k) + 6).iso8601]) > 0 ? (p / 1e3).round(0) : nil] } # PRs blank until Amplifying publishes that week
+list = '{' + ([['Week starting', 'OpenRouter Token (B) - left', 'Agent PR (K) - right']] + rows).map { |r| '{' + r.map { |v| v.nil? ? q("") : (v.is_a?(Numeric) ? v.to_s : q(v)) }.join(', ') + '}' }.join(', ') + '}'
 last = rows.size + 4
 
 wb_path = File.join(TU::ROOT, WB)
@@ -94,4 +94,4 @@ osa(<<~AS)
   write d to f
   close access f
 AS
-puts "#{SHEET}: #{rows.size} weeks #{weeks.first}..#{weeks.last}; last week #{rows.last[1]}B tokens, #{rows.last[2]}K PRs -> #{File.basename(PNG)}"
+puts "#{SHEET}: #{rows.size} weeks #{weeks.first}..#{weeks.last}; last week #{rows.last[1]}B tokens, #{rows.last[2] || "n/a"}K PRs -> #{File.basename(PNG)}"
