@@ -1287,3 +1287,5 @@ run_date,source,check,result,detail
 2026-12-21,revenue-checks,OpenAI newer figures in headlines,PASS,none above our latest $68.0B in the last 45 days
 2026-12-21,revenue-checks,Anthropic possible newer figure,FAIL,$100.0B - saastr.com 2026-11-17: Anthropic Will Get to $100B in Revenue with ~7% of the Headcount Google and Meta Needed - saastr.com
 2026-12-21,dashboard,dashboard built,PASS,data through 2026-12-20
+2026-12-21,note_exhibits,exhibit blocks,PASS,12 exhibits: 1(12) 2(9) 3(12) 4(42) 5(8) 6(6) 7(5) 8(13) 9(8) 10(7) 11(3) 12(4)
+2026-12-21,note_exhibits,exhibit blocks,PASS,12 exhibits: 1(12) 2(9) 3(12) 4(43) 5(8) 6(6) 7(5) 8(13) 9(8) 10(7) 11(3) 12(4)
