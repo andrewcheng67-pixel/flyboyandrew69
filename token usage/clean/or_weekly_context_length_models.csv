@@ -99,7 +99,7 @@ week_start,series,metric,value,complete_week
 2026-08-10,google/gemma-4-31b-it-20260402,requests,57409805,true
 2026-08-10,openai/gpt-5.6-luna-20260709,requests,116790341,true
 2026-08-10,openai/gpt-oss-120b,requests,69729545,true
-2026-08-17,Others,requests,1006582860,true
+2026-08-17,Others,requests,1006148212,true
 2026-08-17,deepseek/deepseek-v4-flash-20260423,requests,378956298,true
 2026-08-17,deepseek/deepseek-v4-flash-20260731,requests,199915428,true
 2026-08-17,google/gemini-2.5-flash,requests,67970407,true
@@ -109,7 +109,7 @@ week_start,series,metric,value,complete_week
 2026-08-17,mistralai/mistral-nemo,requests,57252625,true
 2026-08-17,openai/gpt-5.6-luna-20260709,requests,122238406,true
 2026-08-17,openai/gpt-oss-120b,requests,99582376,true
-2026-08-24,Others,requests,1109948684,true
+2026-08-24,Others,requests,1106578686,true
 2026-08-24,deepseek/deepseek-v4-flash-20260423,requests,353210835,true
 2026-08-24,deepseek/deepseek-v4-flash-20260731,requests,182263735,true
 2026-08-24,google/gemini-2.5-flash,requests,69638771,true
@@ -119,7 +119,7 @@ week_start,series,metric,value,complete_week
 2026-08-24,openai/gpt-oss-120b,requests,90298396,true
 2026-08-24,openai/gpt-oss-20b,requests,77559126,true
 2026-08-24,z-ai/glm-5.3-flash-20260826,requests,73967626,true
-2026-08-31,Others,requests,1139142833,true
+2026-08-31,Others,requests,1133139881,true
 2026-08-31,deepseek/deepseek-v4-flash-20260423,requests,374574723,true
 2026-08-31,deepseek/deepseek-v4-flash-20260731,requests,245886465,true
 2026-08-31,google/gemini-2.5-flash,requests,80452941,true
@@ -129,7 +129,7 @@ week_start,series,metric,value,complete_week
 2026-08-31,openai/gpt-oss-120b,requests,69013856,true
 2026-08-31,openai/gpt-oss-20b,requests,82853091,true
 2026-08-31,z-ai/glm-5.3-flash-20260826,requests,180909879,true
-2026-09-07,Others,requests,1168745072,true
+2026-09-07,Others,requests,1161057024,true
 2026-09-07,deepseek/deepseek-v4-flash-20260423,requests,343042891,true
 2026-09-07,deepseek/deepseek-v4-flash-20260731,requests,272384207,true
 2026-09-07,google/gemini-2.5-flash,requests,74029058,true
@@ -139,7 +139,7 @@ week_start,series,metric,value,complete_week
 2026-09-07,openai/gpt-5.6-luna-20260709,requests,300620921,true
 2026-09-07,openai/gpt-oss-120b,requests,107545720,true
 2026-09-07,z-ai/glm-5.3-flash-20260826,requests,96820094,true
-2026-09-14,Others,requests,1297941938,true
+2026-09-14,Others,requests,1280801064,true
 2026-09-14,deepseek/deepseek-v4-flash-20260423,requests,249864602,true
 2026-09-14,deepseek/deepseek-v4-flash-20260731,requests,300773112,true
 2026-09-14,deepseek/deepseek-v4.1-flash-20260910,requests,82022638,true
@@ -149,7 +149,7 @@ week_start,series,metric,value,complete_week
 2026-09-14,qwen/qwen3.7-flash-20260727,requests,75645656,true
 2026-09-14,typesafe/jev-1.13-20260917,requests,85746787,true
 2026-09-14,z-ai/glm-5.3-flash-20260826,requests,125350015,true
-2026-09-21,Others,requests,1388643656,true
+2026-09-21,Others,requests,1371161975,true
 2026-09-21,deepseek/deepseek-v4-flash-20260423,requests,218945931,true
 2026-09-21,deepseek/deepseek-v4-flash-20260731,requests,274748400,true
 2026-09-21,deepseek/deepseek-v4.1-flash-20260910,requests,107204829,true
@@ -159,7 +159,7 @@ week_start,series,metric,value,complete_week
 2026-09-21,qwen/qwen3.7-flash-20260727,requests,80117976,true
 2026-09-21,typesafe/jev-1.13-20260917,requests,520679831,true
 2026-09-21,z-ai/glm-5.3-flash-20260826,requests,100455729,true
-2026-09-28,Others,requests,1456178522,true
+2026-09-28,Others,requests,1441456417,true
 2026-09-28,deepseek/deepseek-v4-flash-20260423,requests,210538970,true
 2026-09-28,deepseek/deepseek-v4-flash-20260731,requests,222907883,true
 2026-09-28,deepseek/deepseek-v4.1-flash-20260910,requests,138512676,true
@@ -169,7 +169,7 @@ week_start,series,metric,value,complete_week
 2026-09-28,stealth/space-bunny-alpha,requests,316454965,true
 2026-09-28,typesafe/jev-1.13-20260917,requests,592745505,true
 2026-09-28,z-ai/glm-5.3-flash-20260826,requests,105648951,true
-2026-10-05,Others,requests,1518296573,true
+2026-10-05,Others,requests,1500083685,true
 2026-10-05,deepseek/deepseek-v4-flash-20260423,requests,221183351,true
 2026-10-05,deepseek/deepseek-v4-flash-20260731,requests,204222009,true
 2026-10-05,deepseek/deepseek-v4.1-flash-20260910,requests,203793043,true
@@ -179,7 +179,7 @@ week_start,series,metric,value,complete_week
 2026-10-05,openai/gpt-oss-120b,requests,78718360,true
 2026-10-05,typesafe/jev-1.13-20260917,requests,657101500,true
 2026-10-05,z-ai/glm-5.3-flash-20260826,requests,482057007,true
-2026-10-12,Others,requests,1659794385,true
+2026-10-12,Others,requests,1643726117,true
 2026-10-12,deepseek/deepseek-v4-flash-20260423,requests,218375167,true
 2026-10-12,deepseek/deepseek-v4-flash-20260731,requests,191489376,true
 2026-10-12,deepseek/deepseek-v4.1-flash-20260910,requests,289946778,true
@@ -189,7 +189,7 @@ week_start,series,metric,value,complete_week
 2026-10-12,typesafe/jev-1.13-20260917,requests,609867734,true
 2026-10-12,typesafe/jev-1.14-20261014,requests,88836223,true
 2026-10-12,z-ai/glm-5.3-flash-20260826,requests,380214440,true
-2026-10-19,Others,requests,1753213510,true
+2026-10-19,Others,requests,1738420997,true
 2026-10-19,deepseek/deepseek-v4-flash-20260423,requests,225245623,true
 2026-10-19,deepseek/deepseek-v4-flash-20260731,requests,191396261,true
 2026-10-19,deepseek/deepseek-v4.1-flash-20260910,requests,200776269,true
@@ -199,7 +199,7 @@ week_start,series,metric,value,complete_week
 2026-10-19,typesafe/jev-1.13-20260917,requests,603314223,true
 2026-10-19,typesafe/jev-1.14-20261014,requests,258594051,true
 2026-10-19,z-ai/glm-5.3-flash-20260826,requests,406318583,true
-2026-10-26,Others,requests,1775315859,true
+2026-10-26,Others,requests,1766702277,true
 2026-10-26,anthropic/claude-haiku-5.5-20261007,requests,98537164,true
 2026-10-26,deepseek/deepseek-v4-flash-20260423,requests,237001153,true
 2026-10-26,deepseek/deepseek-v4-flash-20260731,requests,196903830,true
@@ -209,7 +209,7 @@ week_start,series,metric,value,complete_week
 2026-10-26,typesafe/jev-1.13-20260917,requests,639421670,true
 2026-10-26,typesafe/jev-1.14-20261014,requests,317710963,true
 2026-10-26,z-ai/glm-5.3-flash-20260826,requests,478352198,true
-2026-11-02,Others,requests,1863589570,true
+2026-11-02,Others,requests,1855410506,true
 2026-11-02,anthropic/claude-haiku-5.5-20261007,requests,106919099,true
 2026-11-02,deepseek/deepseek-v4-flash-20260423,requests,209809914,true
 2026-11-02,deepseek/deepseek-v4-flash-20260731,requests,199073741,true
@@ -219,7 +219,7 @@ week_start,series,metric,value,complete_week
 2026-11-02,typesafe/jev-1.13-20260917,requests,636291002,true
 2026-11-02,typesafe/jev-1.14-20261014,requests,342280342,true
 2026-11-02,z-ai/glm-5.3-flash-20260826,requests,175727932,true
-2026-11-09,Others,requests,2002892398,true
+2026-11-09,Others,requests,1997009862,true
 2026-11-09,anthropic/claude-haiku-5.5-20261007,requests,125852890,true
 2026-11-09,deepseek/deepseek-v4-flash-20260423,requests,188020337,true
 2026-11-09,deepseek/deepseek-v4-flash-20260731,requests,179043702,true
@@ -229,7 +229,7 @@ week_start,series,metric,value,complete_week
 2026-11-09,typesafe/jev-1.13-20260917,requests,619551657,true
 2026-11-09,typesafe/jev-1.14-20261014,requests,411665344,true
 2026-11-09,z-ai/glm-5.3-flash-20260826,requests,135539338,true
-2026-11-16,Others,requests,2127524167,true
+2026-11-16,Others,requests,2118523482,true
 2026-11-16,anthropic/claude-haiku-5.5-20261007,requests,142472521,true
 2026-11-16,deepseek/deepseek-v4-flash-20260423,requests,143697887,true
 2026-11-16,deepseek/deepseek-v4-flash-20260731,requests,148962336,true
@@ -239,7 +239,7 @@ week_start,series,metric,value,complete_week
 2026-11-16,typesafe/jev-1.13-20260917,requests,597266669,true
 2026-11-16,typesafe/jev-1.14-20261014,requests,439402678,true
 2026-11-16,z-ai/glm-5.3-flash-20260826,requests,213313047,true
-2026-11-23,Others,requests,2463945532,true
+2026-11-23,Others,requests,2455889211,true
 2026-11-23,deepseek/deepseek-v4-flash-20260731,requests,158935569,true
 2026-11-23,deepseek/deepseek-v4.1-flash-20260910,requests,198450755,true
 2026-11-23,deepseek/deepseek-v4.1-flash-20261017,requests,298634352,true
@@ -249,7 +249,7 @@ week_start,series,metric,value,complete_week
 2026-11-23,typesafe/jev-1.13-20260917,requests,578214593,true
 2026-11-23,typesafe/jev-1.14-20261014,requests,483675433,true
 2026-11-23,z-ai/glm-5.3-flash-20260826,requests,191930746,true
-2026-11-30,Others,requests,2090614385,true
+2026-11-30,Others,requests,2083274567,true
 2026-11-30,anthropic/claude-haiku-5.5-20261007,requests,160748562,true
 2026-11-30,deepseek/deepseek-v4-flash-20260731,requests,145211368,true
 2026-11-30,deepseek/deepseek-v4.1-flash-20260910,requests,223798393,true
@@ -259,7 +259,7 @@ week_start,series,metric,value,complete_week
 2026-11-30,typesafe/jev-1.13-20260917,requests,584976896,true
 2026-11-30,typesafe/jev-1.14-20261014,requests,494589383,true
 2026-11-30,z-ai/glm-5.3-flash-20260826,requests,169861743,true
-2026-12-07,Others,requests,2277150676,true
+2026-12-07,Others,requests,2270587623,true
 2026-12-07,anthropic/claude-haiku-5.5-20261007,requests,187862171,true
 2026-12-07,deepseek/deepseek-v4-flash-20260731,requests,134445440,true
 2026-12-07,deepseek/deepseek-v4.1-flash-20260910,requests,213510913,true
@@ -269,13 +269,23 @@ week_start,series,metric,value,complete_week
 2026-12-07,typesafe/jev-1.13-20260917,requests,591025805,true
 2026-12-07,typesafe/jev-1.14-20261014,requests,536003439,true
 2026-12-07,z-ai/glm-5.3-flash-20260826,requests,192459511,true
-2026-12-14,Others,requests,495440205,false
-2026-12-14,anthropic/claude-haiku-5.5-20261007,requests,39136936,false
-2026-12-14,deepseek/deepseek-v4-flash-20260731,requests,28374182,false
-2026-12-14,deepseek/deepseek-v4.1-flash-20260910,requests,44965810,false
-2026-12-14,deepseek/deepseek-v4.1-flash-20261017,requests,91314051,false
-2026-12-14,meta/muse-ember-1.1-20261208:free,requests,63491478,false
-2026-12-14,openai/gpt-6-luna-20260922,requests,87099366,false
-2026-12-14,typesafe/jev-1.13-20260917,requests,132940976,false
-2026-12-14,typesafe/jev-1.14-20261014,requests,125010705,false
-2026-12-14,z-ai/glm-5.3-flash-20260826,requests,29369500,false
+2026-12-14,Others,requests,2476836566,true
+2026-12-14,anthropic/claude-haiku-5.5-20261007,requests,190927554,true
+2026-12-14,deepseek/deepseek-v4-flash-20260731,requests,124493610,true
+2026-12-14,deepseek/deepseek-v4.1-flash-20260910,requests,206706994,true
+2026-12-14,deepseek/deepseek-v4.1-flash-20261017,requests,385196230,true
+2026-12-14,deepseek/deepseek-v4.1-flash-20261214,requests,213662160,true
+2026-12-14,openai/gpt-6-luna-20260922,requests,417691000,true
+2026-12-14,typesafe/jev-1.13-20260917,requests,762555711,true
+2026-12-14,typesafe/jev-1.14-20261014,requests,485699803,true
+2026-12-14,z-ai/glm-5.3-flash-20260826,requests,132675137,true
+2026-12-21,Others,requests,307371482,false
+2026-12-21,anthropic/claude-haiku-5.5-20261007,requests,24757651,false
+2026-12-21,deepseek/deepseek-v4.1-flash-20260910,requests,25482792,false
+2026-12-21,deepseek/deepseek-v4.1-flash-20261017,requests,59496516,false
+2026-12-21,deepseek/deepseek-v4.1-flash-20261214,requests,95190904,false
+2026-12-21,openai/gpt-6-luna-20260922,requests,55262008,false
+2026-12-21,perplexity/pplx-decider-v1.3-20261112:free,requests,17655710,false
+2026-12-21,typesafe/jev-1.13-20260917,requests,74634493,false
+2026-12-21,typesafe/jev-1.14-20261014,requests,45486020,false
+2026-12-21,typesafe/jev-1.16-20261216,requests,33873844,false
