@@ -178,10 +178,10 @@ There are no databases and no `.env` files. Configuration is only the environmen
   - All changes saved. **Not sent to approval.**
   - Authors: Firoz Valliji, Peter Weed, Mark L. Moerdler, Mark Shmulik, Robin Zhu, Luwei Yang, Shelly Tang. The **primary analyst shows as Moerdler, not Weed**; confirm with Andrew whether that's intended.
   - Front page and Investment Implications are not written yet.
-- **Note exhibits:** in the workbook's "Note Exhibits" tab (exhibit N at A(3+(N−1)·24), chart at column I). PNGs are in `exports/note_exhibits/`.
+- **Note exhibits:** in the workbook's "Note Exhibits" tab (blocks stacked top to bottom, at least 24 rows each and longer for long series; each chart in column I next to its block). PNGs are in `exports/note_exhibits/`.
   - Rebuilt 21-Dec with data through 20-Dec (weekly through the week of 14-Dec). Exhibits 1, 3, 4, 5, 9, 10, 11 and 12 changed; 2, 6, 7 and 8 are fixed-period and unchanged.
   - **Charts get into BlueMatrix via the BlueMatrix Excel plug-in, which only runs on Andrew's work laptop** (Peter's instruction, 21-Dec: no screenshots). Andrew downloads the workbook from GitHub, publishes the charts, then tells Claude, who drags the published charts into the note and sets captions/sources in each image's EDIT panel.
-  - **Approved 21-Dec, pending in BlueMatrix:** the Details and Investment Implications text updates (December +8% MoM; coding framed as *output* topping out, option B, consistent with Peter's first page; Opus ~108K; 83% price fall; weekend 74% in Dec; Anthropic Q4-to-date +180%; Datadog cohort +54/+164/+122%). Apply them together with the published charts.
+  - **21-Dec:** all 12 published charts are in the note with captions/sources set, and the approved text updates are applied (Details + Investment Implications). Exhibit 4 was published with a broken range (the old 24-row layout let it overlap Exhibit 5); fixed in the workbook, waiting for Andrew to republish it. Earlier pending list, now done: the Details and Investment Implications text updates (December +8% MoM; coding framed as *output* topping out, option B, consistent with Peter's first page; Opus ~108K; 83% price fall; weekend 74% in Dec; Anthropic Q4-to-date +180%; Datadog cohort +54/+164/+122%). Apply them together with the published charts.
 ## 7. BlueMatrix workflow (the BlueMatrix Skill) and how captions are done
 
 The skill is at `claude/skills/bluematrix-skill/SKILL.md` in the repo; install it as in §4. The gated workflow Andrew set:
