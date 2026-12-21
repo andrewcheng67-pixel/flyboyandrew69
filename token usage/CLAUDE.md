@@ -20,7 +20,7 @@ Read this first. It hands the project over to a new Claude session, written 15-D
 5. **The research note in BlueMatrix.** "Token Usage Tracker - Q4 Update" (document 750325, IND), Details section only so far. See section 7.
 6. **The DDOG token-signal scenario model,** `analysis/Datadog - Post Q3 2026 - token signal scenario.xlsx`. It isn't on GitHub (it uses Bernstein estimates).
 
-GitHub repo: https://github.com/andrewcheng67-pixel/flyboyandrew69. Project files are in the folder **`token usage/`**. The repo is **public**; Andrew knows and accepted that. Only re-flag if genuinely new sensitive data (for example, Bernstein model estimates) would be uploaded.
+GitHub repo: https://github.com/andrewcheng67-pixel/flyboyandrew69. Project files are in the folder **`token usage/`**. The repo was public until mid-Dec (accepted by Andrew) and has been **private** since about 21-Dec. Anonymous API checks now return 404: verify uploads in Andrew's signed-in browser (commit history), or with an authenticated `git`/`gh` on Windows. Anyone else (for example, Peter) needs to be added as a collaborator to open links.
 
 ## 2. Layout
 
@@ -148,7 +148,7 @@ There are no databases and no `.env` files. Configuration is only the environmen
 
 ## 6. Current status (15-Dec-2026)
 
-- **Daily refresh:** it ran 15-Dec at 10:47 with no script failures and 83 of 84 checks passing; the dashboard has data through 14-Dec. GitHub was brought fully up to date on 15-Dec, with 178/178 files matching.
+- **Daily refresh:** last run 21-Dec at 17:49 (no script failures, 83 of 84 checks); dashboard data through 20-Dec. No runs 17–20 Dec (Mac off), so rolling endpoints missed those days. GitHub updated 21-Dec (6 commits). Peter's two weekly tabs are static through the week of 7-Dec; re-run their scripts to extend.
 - **Key analysis results** (details and exhibit numbers in FINDINGS.md and BRIEFING_for_Peter.md):
   - **Growth:** OpenRouter ~35T tokens/day in Nov; +57/+32/+39% MoM Sep–Nov; Dec MTD −5%.
     - DeepSeek drove 53% of Aug→Nov growth.
