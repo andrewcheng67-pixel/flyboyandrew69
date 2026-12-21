@@ -10879,3 +10879,99 @@ date,agent,package,downloads
 2026-12-14,Cline,cline,12147
 2026-12-14,Codebuff,codebuff,2241
 2026-12-14,opencode,opencode-ai,456650
+2026-12-15,Amp,@ampcode/cli,29852
+2026-12-15,Claude Code,@anthropic-ai/claude-code,2463674
+2026-12-15,Crush,@charmland/crush,949
+2026-12-15,DeepSeek dsh,@deepseek-ai/dsh,138356
+2026-12-15,Pi,@earendil-works/pi-coding-agent,1616999
+2026-12-15,GitHub Copilot,@github/copilot,393854
+2026-12-15,Gemini CLI / Antigravity CLI,@google/gemini-cli,95722
+2026-12-15,Kilo Code,@kilocode/cli,8510
+2026-12-15,Pi,@mariozechner/pi-coding-agent,82868
+2026-12-15,OpenAI Codex,@openai/codex,5187536
+2026-12-15,opencode,@opencode/cli,149380
+2026-12-15,Qwen Code,@qwen-code/qwen-code,50186
+2026-12-15,Amp,@sourcegraph/amp,26765
+2026-12-15,Cline,cline,11743
+2026-12-15,Codebuff,codebuff,699
+2026-12-15,opencode,opencode-ai,734388
+2026-12-16,Amp,@ampcode/cli,22052
+2026-12-16,Claude Code,@anthropic-ai/claude-code,3088025
+2026-12-16,Crush,@charmland/crush,664
+2026-12-16,DeepSeek dsh,@deepseek-ai/dsh,132716
+2026-12-16,Pi,@earendil-works/pi-coding-agent,1494088
+2026-12-16,GitHub Copilot,@github/copilot,446559
+2026-12-16,Gemini CLI / Antigravity CLI,@google/gemini-cli,105093
+2026-12-16,Kilo Code,@kilocode/cli,12798
+2026-12-16,Pi,@mariozechner/pi-coding-agent,95119
+2026-12-16,OpenAI Codex,@openai/codex,5316970
+2026-12-16,opencode,@opencode/cli,143834
+2026-12-16,Qwen Code,@qwen-code/qwen-code,50331
+2026-12-16,Amp,@sourcegraph/amp,2917
+2026-12-16,Cline,cline,12766
+2026-12-16,Codebuff,codebuff,285
+2026-12-16,opencode,opencode-ai,635990
+2026-12-17,Amp,@ampcode/cli,16309
+2026-12-17,Claude Code,@anthropic-ai/claude-code,2485173
+2026-12-17,Crush,@charmland/crush,798
+2026-12-17,DeepSeek dsh,@deepseek-ai/dsh,127443
+2026-12-17,Pi,@earendil-works/pi-coding-agent,1517150
+2026-12-17,GitHub Copilot,@github/copilot,361936
+2026-12-17,Gemini CLI / Antigravity CLI,@google/gemini-cli,93530
+2026-12-17,Kilo Code,@kilocode/cli,8386
+2026-12-17,Pi,@mariozechner/pi-coding-agent,89248
+2026-12-17,OpenAI Codex,@openai/codex,4816333
+2026-12-17,opencode,@opencode/cli,189281
+2026-12-17,Qwen Code,@qwen-code/qwen-code,50384
+2026-12-17,Amp,@sourcegraph/amp,2560
+2026-12-17,Cline,cline,16483
+2026-12-17,Codebuff,codebuff,206
+2026-12-17,opencode,opencode-ai,762026
+2026-12-18,Amp,@ampcode/cli,15437
+2026-12-18,Claude Code,@anthropic-ai/claude-code,2299844
+2026-12-18,Crush,@charmland/crush,777
+2026-12-18,DeepSeek dsh,@deepseek-ai/dsh,127135
+2026-12-18,Pi,@earendil-works/pi-coding-agent,1704232
+2026-12-18,GitHub Copilot,@github/copilot,328274
+2026-12-18,Gemini CLI / Antigravity CLI,@google/gemini-cli,103465
+2026-12-18,Kilo Code,@kilocode/cli,9307
+2026-12-18,Pi,@mariozechner/pi-coding-agent,74015
+2026-12-18,OpenAI Codex,@openai/codex,4699779
+2026-12-18,opencode,@opencode/cli,191400
+2026-12-18,Qwen Code,@qwen-code/qwen-code,52082
+2026-12-18,Amp,@sourcegraph/amp,3126
+2026-12-18,Cline,cline,12115
+2026-12-18,Codebuff,codebuff,388
+2026-12-18,opencode,opencode-ai,590075
+2026-12-19,Amp,@ampcode/cli,9938
+2026-12-19,Claude Code,@anthropic-ai/claude-code,1291697
+2026-12-19,Crush,@charmland/crush,371
+2026-12-19,DeepSeek dsh,@deepseek-ai/dsh,93482
+2026-12-19,Pi,@earendil-works/pi-coding-agent,1152703
+2026-12-19,GitHub Copilot,@github/copilot,394266
+2026-12-19,Gemini CLI / Antigravity CLI,@google/gemini-cli,66579
+2026-12-19,Kilo Code,@kilocode/cli,5010
+2026-12-19,Pi,@mariozechner/pi-coding-agent,36563
+2026-12-19,OpenAI Codex,@openai/codex,3070210
+2026-12-19,opencode,@opencode/cli,110020
+2026-12-19,Qwen Code,@qwen-code/qwen-code,38247
+2026-12-19,Amp,@sourcegraph/amp,2344
+2026-12-19,Cline,cline,10492
+2026-12-19,Codebuff,codebuff,83
+2026-12-19,opencode,opencode-ai,416485
+2026-12-20,Amp,@ampcode/cli,11613
+2026-12-20,Claude Code,@anthropic-ai/claude-code,1124893
+2026-12-20,Crush,@charmland/crush,560
+2026-12-20,DeepSeek dsh,@deepseek-ai/dsh,74594
+2026-12-20,Pi,@earendil-works/pi-coding-agent,1066040
+2026-12-20,GitHub Copilot,@github/copilot,235611
+2026-12-20,Gemini CLI / Antigravity CLI,@google/gemini-cli,67592
+2026-12-20,Kilo Code,@kilocode/cli,4718
+2026-12-20,Pi,@mariozechner/pi-coding-agent,38517
+2026-12-20,OpenAI Codex,@openai/codex,2883435
+2026-12-20,opencode,@opencode/cli,121223
+2026-12-20,Qwen Code,@qwen-code/qwen-code,41430
+2026-12-20,Amp,@sourcegraph/amp,2181
+2026-12-20,Cline,cline,8771
+2026-12-20,Codebuff,codebuff,43
+2026-12-20,opencode,opencode-ai,389451

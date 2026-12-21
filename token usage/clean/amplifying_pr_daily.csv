@@ -1283,3 +1283,45 @@ date,agent,prs,value_status
 2026-12-13,Cursor agents,13959,reported
 2026-12-13,Devin,1747,reported
 2026-12-13,Jules,1,reported
+2026-12-14,Claude Code,256991,reported
+2026-12-14,Codex,51505,reported
+2026-12-14,Copilot agent,26,reported
+2026-12-14,Cursor agents,16688,reported
+2026-12-14,Devin,1711,reported
+2026-12-14,Jules,,source_null
+2026-12-15,Claude Code,256047,reported
+2026-12-15,Codex,53509,reported
+2026-12-15,Copilot agent,11,reported
+2026-12-15,Cursor agents,15912,reported
+2026-12-15,Devin,1579,reported
+2026-12-15,Jules,,source_null
+2026-12-16,Claude Code,259127,reported
+2026-12-16,Codex,52980,reported
+2026-12-16,Copilot agent,15,reported
+2026-12-16,Cursor agents,15119,reported
+2026-12-16,Devin,1730,reported
+2026-12-16,Jules,1,reported
+2026-12-17,Claude Code,,source_null
+2026-12-17,Codex,48736,reported
+2026-12-17,Copilot agent,17,reported
+2026-12-17,Cursor agents,14838,reported
+2026-12-17,Devin,1363,reported
+2026-12-17,Jules,1,reported
+2026-12-18,Claude Code,236284,reported
+2026-12-18,Codex,44885,reported
+2026-12-18,Copilot agent,18,reported
+2026-12-18,Cursor agents,14131,reported
+2026-12-18,Devin,1368,reported
+2026-12-18,Jules,,source_null
+2026-12-19,Claude Code,210939,reported
+2026-12-19,Codex,44242,reported
+2026-12-19,Copilot agent,10,reported
+2026-12-19,Cursor agents,14272,reported
+2026-12-19,Devin,1308,reported
+2026-12-19,Jules,,source_null
+2026-12-20,Claude Code,212181,reported
+2026-12-20,Codex,52086,reported
+2026-12-20,Copilot agent,13,reported
+2026-12-20,Cursor agents,14713,reported
+2026-12-20,Devin,1837,reported
+2026-12-20,Jules,,source_null
