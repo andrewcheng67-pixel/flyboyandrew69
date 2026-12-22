@@ -17,7 +17,7 @@ Read this first. It hands the project over to a new Claude session, written 15-D
 4. **Findings and briefings:**
    - `FINDINGS.md`: findings for each note section and the hypothesis scorecard.
    - `BRIEFING_for_Peter.md`: Part A Q&A, Part B and the Datadog implications.
-5. **The research note in BlueMatrix.** "Token Usage Tracker - Q4 Update" (document 750325, IND), Details section only so far. See section 7.
+5. **The research note in BlueMatrix.** "Token Usage Tracker - Q4 Update" (document 750325, IND). See section 7.
 6. **The DDOG token-signal scenario model,** `analysis/Datadog - Post Q3 2026 - token signal scenario.xlsx`. It isn't on GitHub (it uses Bernstein estimates).
 
 GitHub repo: https://github.com/andrewcheng67-pixel/flyboyandrew69. Project files are in the folder **`token usage/`**. The repo is **public**; Andrew knows and accepted that (it was briefly private around 21-Dec). Only re-flag if genuinely new sensitive data (for example, Bernstein model estimates) would be uploaded.
@@ -177,7 +177,16 @@ There are no databases and no `.env` files. Configuration is only the environmen
   - Details section entered and approved; 12 exhibits inserted with captions in the image settings.
   - All changes saved. **Not sent to approval.**
   - Authors: Firoz Valliji, Peter Weed, Mark L. Moerdler, Mark Shmulik, Robin Zhu, Luwei Yang, Shelly Tang. The **primary analyst shows as Moerdler, not Weed**; confirm with Andrew whether that's intended.
-  - Front page and Investment Implications are not written yet.
+- **Front page:** written by Peter; his 12 X%/Y%/XXX placeholders were filled 21-Dec with his OK. All compare the Jun–Aug 2026 average with Nov-2026 unless noted:
+  - open-weight share ~77% from ~71%
+  - closed-weight growth ~16% MoM in Nov vs ~30%/month average earlier in the year
+  - OpenRouter 2%+ of all tokens (tokensperday.com estimate, Jul-26)
+  - input/output tokens ~+135%, cache re-reads ~+390%, requests ~+165% (total ~+315%)
+  - implied spend ~+66% (State of AI paid-spend index)
+  - DeepSeek (Andrew's pick for "XXX") ~39% share from ~20%
+  - Sources: `open_closed_weekly_spliced`, `lab_weekly_spliced`, `or_soai_weekly`, `or_model_daily` + the Codex file.
+  - **Raise with Peter:** December to date reverses the first two (open share back to ~71%; closed volume +46% vs Nov), coding tokens are at record highs, and requests have not "flat lined".
+- **Investment Implications:** holds Peter's copy of our lab/AWS/Datadog read-through, with 21-Dec numbers.
 - **Note exhibits:** in the workbook's "Note Exhibits" tab (blocks stacked top to bottom, at least 24 rows each and longer for long series; each chart in column I next to its block). PNGs are in `exports/note_exhibits/`.
   - Rebuilt 21-Dec with data through 20-Dec (weekly through the week of 14-Dec). Exhibits 1, 3, 4, 5, 9, 10, 11 and 12 changed; 2, 6, 7 and 8 are fixed-period and unchanged.
   - **Charts get into BlueMatrix via the BlueMatrix Excel plug-in, which only runs on Andrew's work laptop** (Peter's instruction, 21-Dec: no screenshots). Andrew downloads the workbook from GitHub, publishes the charts, then tells Claude, who drags the published charts into the note and sets captions/sources in each image's EDIT panel.
@@ -245,7 +254,7 @@ The skill is at `claude/skills/bluematrix-skill/SKILL.md` in the repo; install i
 7. **Rolling endpoints** (task-spend, context length, Vercel) only build history if the scraper runs regularly. Missed days are lost.
 8. **Dashboard exhibit numbers** shift whenever cards are added. Re-check the "Ex. N" references in FINDINGS/BRIEFING after any dashboard change.
 9. **BlueMatrix document is open in the Mac editor.** Click Exit so Peter doesn't hit component locks.
-10. **Coding vs Peter's "topping out" beat.** Coding-app tokens hit records of 70.1T and 77.8T in the weeks of 7 and 14 Dec while agent PRs stayed flat (~2.2–2.3M). Resolved 21-Dec by framing it as coding *output* topping out (Exhibit 4 caption updated in the workbook; note text pending in BlueMatrix). Recent weeks get revised up as OpenRouter adds late data.
+10. **Coding vs Peter's "topping out" beat.** Coding-app tokens hit records of 70.1T and 77.8T in the weeks of 7 and 14 Dec while agent PRs stayed flat (~2.2–2.3M). Resolved 21-Dec by framing it as coding *output* topping out (Exhibit 4 caption updated in the workbook; note text updated 21-Dec). Recent weeks get revised up as OpenRouter adds late data.
 
 ## 9. Next steps
 
@@ -259,7 +268,7 @@ The skill is at `claude/skills/bluematrix-skill/SKILL.md` in the repo; install i
 3. **Token note:**
    - Peter and Luwei review the Details section.
    - Confirm the primary analyst (Moerdler vs Weed).
-   - Draft the front page and Investment Implications in chat, using the BlueMatrix Skill gates.
+   - Settle the front-page points flagged for Peter (§6) before the note goes to approval.
    - Re-check the "Our data vs Peter's beats" verdicts on fresh data.
 4. **DDOG token-signal scenario refresh** after Q4-26 closes (~first week Jan-2027):
    - take Q4 inputs from `clean/ddog_segments_quarterly.csv`
