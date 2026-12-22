@@ -111,6 +111,7 @@ Four tabs, 29 charts, all formulas. Charts sit on top, weekly data below, small 
 
 - **Scripts:** `weekly_drivers.rb` (runs with the scrapers) writes `clean/or_weekly_drivers.csv`; `load_weekly_tabs.rb` (runs in `--build`) loads it to Data_OR_Weekly_Drivers and adds new weeks. `load_weekly_tabs.rb --rebuild` recreates the four tabs and charts from `weekly_tabs_charts.rb`; **anything drawn on them is lost**, so back up first.
 - **Five chart panels added 22-Dec** for cuts that had data but no chart: tokens per request by lab and the smaller labs (Weekly Summary); weekly requests closed vs open, and what is inside one closed / open request by week (Open vs Closed Drivers). The two inside-a-request charts share a fixed 0-60K axis so they compare: raise `max` in `weekly_tabs_charts.rb` and in Excel if a week passes 60K (open was 39K in w/c 14-Dec).
+- **Legend check (22-Dec):** every legend in both workbooks was compared with the column it plots. Fixed: Claude Code and Codex charts now say "% share of all coding-agent tokens" (not total tokens); Z.AI line restored in Weekly Requests_Lab; Vercel closed-weight chart dates realigned; Math added to the spend bars in Share by use case.
 - **Peak and dip captions** are typed in `EVENTS` (`weekly_tabs_charts.rb`). New weeks are added automatically; new captions are not.
 - **Caveats:**
   - *TypeSafe* (classifier models, many tiny requests) distorts closed-weight request counts from mid-September. "Excl. TypeSafe" columns are blank 14-Sep to 2-Nov, when the per-model feed was incomplete.
