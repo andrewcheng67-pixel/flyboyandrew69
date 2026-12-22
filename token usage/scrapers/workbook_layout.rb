@@ -10,6 +10,10 @@ ARCHIVE_XLSX = 'archive/Token-Tracker_Dec-2026_full-76-tabs_2026-12-22.xlsx'
 # [tab, what it shows, source, note exhibits, how it is updated]
 FRONT = [
   ['Note Exhibits', 'The 12 charts in the Q4 update note, with their data', 'All sources', '1-12', 'Linked; month-to-date cut-off date in F2'],
+  ['Weekly Summary', 'Weekly tokens with what drove each peak; top 3 closed and top 3 open labs, the rest, requests, tokens per request, price', 'OpenRouter, State of AI 2026', '', 'Daily refresh'],
+  ['Open vs Closed Drivers', 'Why open and closed diverge: requests vs. tokens per request, caching, tool calls, what is inside one request', 'OpenRouter', '', 'Daily refresh'],
+  ['Coding Split', 'Claude Code and Codex separately; what else grew at OpenAI and Anthropic; other coding tools', 'OpenRouter, State of AI 2026', '', 'Daily refresh'],
+  ['Price and Spend', 'Price, tokens and spend (Jevons test); dollars per 1,000 requests, open vs. closed', 'OpenRouter State of AI 2026', '', 'To 23-Nov-2026 (annual report)'],
   ['Weekly Total Token', 'Total weekly tokens, MoM growth, OpenAI + Anthropic share', 'OpenRouter', '', 'Daily refresh'],
   ['Weekly OpenAI vs Anthropic', 'Weekly tokens, OpenAI vs Anthropic', 'OpenRouter', '', 'Linked; weeks added on request'],
   ['Weekly Requests_Lab', 'Weekly requests by lab, with quarterly growth (AO3)', 'OpenRouter', '', 'Daily refresh'],
@@ -34,6 +38,7 @@ DATA = [
   ['Data_OR_Lab_Weekly_Long', 'Weekly tokens by lab since Jan-2025', 'OpenRouter', '2, 3, 7, 10', 'Daily refresh'],
   ['Data_OR_OpenClosed_Long', 'Weekly open- vs closed-weight tokens since Jan-2025', 'OpenRouter', '', 'Daily refresh'],
   ['Data_OR_CodingApps_Weekly', 'Weekly tokens and requests by coding app', 'OpenRouter', '4', 'Daily refresh'],
+  ['Data_OR_Weekly_Drivers', 'Weekly tokens by OpenAI and Claude model family, open models of closed labs, TypeSafe requests', 'OpenRouter', '', 'Daily refresh'],
   ['Data_OR_UseCase_v2', 'Use-case shares, new categories (since Dec-2026)', 'OpenRouter (0.25% sample)', '', 'Daily refresh'],
   ['Data_SoAI_Weekly', 'Spend, price per token, requests, agentic tokens', 'OpenRouter State of AI 2026', '', 'Annual report'],
   ['Data_SoAI_Monthly', 'Agentic share of tokens, spend and requests', 'OpenRouter State of AI 2026', '', 'Annual report'],

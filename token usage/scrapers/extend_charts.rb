@@ -24,6 +24,12 @@ Dir.mktmpdir do |dir|
         "#{Regexp.last_match(1)}#{new_last}#{Regexp.last_match(2)}"
       end
     end
+    # caption positions on the peaks-and-dips chart (Excel's scripting cannot set them): peaks above the line, dips below, last one left
+    if xml.include?('with the models behind each peak and dip')
+      { 6 => 't', 12 => 't', 16 => 'r', 22 => 't', 33 => 't', 42 => 'b', 45 => 't', 49 => 'l' }.each do |i, pos|
+        xml = xml.sub(%r{<c:dLbl><c:idx val="#{i}"/>.*?</c:dLbl>}m) { |d| d =~ /<c:dLblPos/ ? d.sub(/<c:dLblPos val="\w+"\/>/, "<c:dLblPos val=\"#{pos}\"/>") : d.sub('<c:showLegendKey', "<c:dLblPos val=\"#{pos}\"/><c:showLegendKey") }
+      end
+    end
     File.write(path, xml) if xml != orig
   end
   if File.basename(xlsx) == MAIN_XLSX # tab colours: dark blue = in use, light blue = supporting, grey = data

@@ -28,7 +28,9 @@ end
 require 'shellwords'
 
 # Commands that name a tab kept in the raw-data workbook (workbook_layout.rb) go to that workbook; everything else to the main one.
+# Excel silently ignores 'set formula' when the text is over 255 characters (the cell keeps its old content); 'set value' has no such limit.
 def tell(body)
+  body = body.gsub(/^set formula of (.+?) to ("=(?:[^"\\]|\\.){240,}")$/) { "set value of #{$1} to #{$2}" }
   raw = body.scan(/worksheet "([^"]+)"/).flatten.any? { |t| RAW_TABS.include?(t) }
   body += "\ntry\nsave workbook #{q(RAW_XLSX)}\nend try" if !raw && body =~ /^save wb$/
   open_raw = "try\nset wb to workbook #{q(RAW_XLSX)}\non error\nopen (POSIX file #{q(File.join(TU::ROOT, RAW_XLSX))})\nset wb to workbook #{q(RAW_XLSX)}\nend try"

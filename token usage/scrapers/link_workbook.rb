@@ -20,7 +20,11 @@ osa(<<~AS, 'open_link')
   end tell
 AS
 
-def fcol(sheet, col, r0, r1, f) osa(tell("set formula of range #{q("#{col}#{r0}:#{col}#{r1}")} of worksheet #{q(sheet)} of wb to #{q(f)}"), "lk_#{sheet}_#{col}#{r0}") end
+LINKED = [] # every range that must hold formulas (checked at the end)
+def fcol(sheet, col, r0, r1, f)
+  LINKED << [sheet, col, r0, r1]
+  osa(tell("set formula of range #{q("#{col}#{r0}:#{col}#{r1}")} of worksheet #{q(sheet)} of wb to #{q(f)}"), "lk_#{sheet}_#{col}#{r0}")
+end
 def col_by(sheet, name, last = 400) "INDEX('#{sheet}'!$B$4:$DZ$#{last},0,MATCH(#{name},'#{sheet}'!$B$3:$DZ$3,0))" end
 LW = 'Data_OR_Lab_Weekly_Long'
 CA = 'Data_OR_CodingApps_Weekly'
@@ -181,6 +185,15 @@ osa(tell("set s to worksheet #{q(NE)} of wb\n" + blocks.flat_map { |b|
 }.join("\n")), 'ne_nf')
 
 osa(tell("set calculation to calculation automatic\ncalculate full\nsave wb"), 'lk_save')
+
+# ---------- check: no typed number left in a range that should be linked ----------
+typed = LINKED.map do |sheet, c, r0, r1|
+  fs = osa(tell("set v to formula of range \"#{c}#{r0}:#{c}#{r1}\" of worksheet #{q(sheet)} of wb\nif class of v is not list then return v as string\nset r to \"\"\nrepeat with x in v\nset r to r & (character 1 of ((item 1 of x as string) & \" \")) & \"|\"\nend repeat\nreturn r"), 'lk_typed')
+  k = r0 == r1 ? (fs.start_with?('=') ? 0 : 1) : fs.split('|').count { |x| x !~ /\A=/ }
+  k.zero? ? nil : "#{sheet} #{c}#{r0}:#{c}#{r1} (#{k})"
+end.compact
+puts "linked ranges: #{LINKED.size}, with typed cells left: #{typed.size}"; typed.first(10).each { |x| puts "  #{x}" }
+TU.qa('link_workbook', 'no typed numbers left in linked ranges', typed.empty?, "#{LINKED.size} ranges#{typed.empty? ? '' : '; ' + typed.first(3).join(', ')}")
 
 # ---------- check: every linked exhibit cell against the values note_exhibits.rb computed (quarter-to-date rows move daily, so not checked) ----------
 bad = []; n = 0

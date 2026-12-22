@@ -5,7 +5,7 @@ require_relative 'common'
 
 # vercel.rb: cleared by compliance (2026-12-07). Set DISABLE_VERCEL=1 to skip.
 SCRIPTS = (%w[or_rankings.rb or_model_activity.rb or_providers.rb or_keyed.rb] + (ENV['DISABLE_VERCEL'] == '1' ? [] : %w[vercel.rb]) +
-           %w[ramp.rb coding_agents.rb web_misc.rb similarweb.rb sensortower.rb aws_sso.rb ddog_segments.rb or_hyperscalers.rb users_intensity.rb revenue_checks.rb]).freeze
+           %w[ramp.rb coding_agents.rb web_misc.rb similarweb.rb sensortower.rb aws_sso.rb ddog_segments.rb or_hyperscalers.rb users_intensity.rb weekly_drivers.rb revenue_checks.rb]).freeze
 failed = []
 run = lambda do |s|
   puts "\n=== #{s}"
@@ -22,6 +22,7 @@ if ARGV.include?('--build')
   run.('load_similarweb.rb')                                         # OpenAI/Anthropic web-traffic tabs + Data_Similarweb (from inputs/similarweb exports)
   run.('load_history_tabs.rb')                                       # Datadog segment tables + long lab/open-closed history (Data_DDOG_*, Data_OR_*_Long)
   run.('format_workbook.rb')                                         # readable headers, number formats, frozen panes on supporting tabs
+  run.('load_weekly_tabs.rb')                                        # Weekly Summary, Open vs Closed Drivers, Coding Split, Price and Spend: adds new weeks
   run.('link_workbook.rb')                                           # typed numbers -> formulas pointing at the data tabs; checks the note exhibits
   run.('organize_workbook.rb')                                       # Contents tab, tab order and colours (workbook_layout.rb)
   %w[Token-Tracker_Dec-2026.xlsx Token-Tracker_Raw-Data_Dec-2026.xlsx].each { |x| system('osascript', '-e', "tell application \"Microsoft Excel\" to close (every workbook whose name is \"#{x}\") saving yes") }

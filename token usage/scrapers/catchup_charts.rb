@@ -25,7 +25,7 @@ Dir.mktmpdir do |dir|
     h[sh] = File.read(File.join(dir, 'xl', sheets[sh])).scan(/<c r="([A-Z]+\d+)"([^>]*?)(?:\/>|>(.*?)<\/c>)/m).map do |r, a, b|
       v = b && b[%r{<v>([^<]*)</v>}, 1]
       v = ss[v.to_i] if v && a.include?('t="s"')
-      v = nil if v.to_s.strip == '' || a.include?('t="e"')
+      v = nil if ['', 'n/a'].include?(v.to_s.strip) || a.include?('t="e"')
       [r, v]
     end.to_h
   end
