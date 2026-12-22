@@ -369,3 +369,14 @@ Average OpenRouter tokens per day, QoQ (official daily dataset; "rest" excludes 
   - Where the clouds run the inference, Datadog's revenue comes from monitoring the enterprise's own applications, i.e. traditional-customer revenue, not AI-native.
   - As enterprise adoption ramps, OpenRouter tokens should keep tracking the AI-native cohort but will under-read enterprise AI. Pair them with the hyperscaler share and the AWS SSO metric.
 - **Update 9-Dec: Bedrock share history extended to mid-Dec-2025** (senior associate's Codex scrape of the provider pages, matching ours exactly where they overlap). Bedrock's share of OpenRouter's official tokens was ~3.5% in Dec-25, peaked at ~12% (week of 13-Apr-26), fell to ~0.9% (week of 21-Sep) as cheap open-weight models flooded OpenRouter, and has recovered to ~2.5% (week of 30-Nov). Bedrock's own volume rose ~29x over the same period (0.21T → 6.0T a week). **Read the share alongside the volume**: the share moves with what other models do.
+
+## Weekly tabs for Peter (22-Dec-2026)
+Numbers from the workbook tabs named in brackets. Summer = Jun-Aug 2026 weekly average; November = weeks of 2 to 23-Nov.
+
+- **Open vs closed gap [Open vs Closed Drivers].** Open-weight tokens rose from 42T to 193T a week and closed-weight from 17T to 54T. DeepSeek (+80T) and Tencent (+41T) are 80% of the open increase.
+- **Why open grew faster.** Requests rose 133% for open and 107% for closed excluding TypeSafe (205% including it). Tokens per request rose 110% for open and 16% for closed excluding TypeSafe. The extra open tokens are re-read context: cached input per open request went from 12.7K to 32.5K, while fresh input stayed flat (3.8K to 3.5K).
+- **Requests [Weekly Summary].** Weekly text requests rose from 3.6B to 7.5B. DeepSeek is 36% of the increase and OpenAI 19%.
+- **What offset the coding share gain at OpenAI and Anthropic [Coding Split].** Growth came from small, cheap models and Opus: OpenAI Luna +7.9T a week, Claude Opus +3.4T, OpenAI Sol +3.1T, Claude Haiku +2.6T. Claude Code itself rose 9.2T and Codex 2.9T, but part of that runs on other labs' models.
+- **Other coding tools [Coding Split].** Hermes +5.3T, Kilo Code +5.3T and pi +4.4T a week from summer to November. pi added another 4.2T in the last four weeks.
+- **Jevons [Price and Spend].** Token growth beat the price cut in every quarter, by less each time: spend rose 104% in Q2, 59% in Q3 and 40% in Q4 to 23-Nov. (Price is spend divided by tokens, so Q3 and Q4 price changes differ slightly from earlier quotes.)
+- **Dollars per 1,000 requests [Price and Spend, estimate].** $7.48 at the July peak, $3.23 in the week of 23-Nov. Closed-weight costs 8.8x open per token but about 3.4x per request (excluding TypeSafe), because open requests carry more tokens.

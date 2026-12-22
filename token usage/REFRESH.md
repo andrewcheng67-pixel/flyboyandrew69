@@ -82,7 +82,7 @@ Peter asked for fewer tabs, the important ones first, and no typed-in numbers wh
 
 | File | What's in it | Refreshed? |
 |---|---|---|
-| `Token-Tracker_Dec-2026.xlsx` (35 tabs) | Contents, Note Exhibits and the analysis tabs in use (dark blue); supporting analysis (light blue); the data they use (grey); Data Status and Change Log | Daily |
+| `Token-Tracker_Dec-2026.xlsx` (40 tabs) | Contents, Note Exhibits and the analysis tabs in use (dark blue); supporting analysis (light blue); the data they use (grey); Data Status and Change Log | Daily |
 | `Token-Tracker_Raw-Data_Dec-2026.xlsx` (20 tabs) | Live sources that no main tab uses: Vercel by lab, npm, Ramp, hyperscalers, AWS SSO, Gartner/IDC and others | Daily |
 | `archive/Token-Tracker_Dec-2026_full-76-tabs_2026-12-22.xlsx` | The workbook before the clean-up. Tabs that had stopped updating or weren't used are only here (AI Index, Model serving share, Latest Model, Lab share in open/closed, External Link Register and others) | No |
 
@@ -97,6 +97,26 @@ Peter asked for fewer tabs, the important ones first, and no typed-in numbers wh
 - **Still typed in, on purpose.** Source data pasted straight into an analysis tab has no earlier tab to link to (for example Open Closed A-P, Weekly Requests_Lab A-T, PR by Agent). Daily Total Token_Lab CA before 4-Nov-2026 is the original pull: its lab columns were pulled at the same time, so linking the total alone would distort the shares. In late August the official total is up to 50% higher.
 - **`organize_workbook.rb`** rebuilds Contents and restores the tab order; `extend_charts.rb` sets the tab colours.
 - **Before sending the file outside the firm,** remove the licensed data tabs (Data_Similarweb, Data_SensorTower_*, OpenAI, Anthropic) or get permission, and paste Exhibits 10 and 11 as values.
+- **Excel's 255-character limit.** Excel silently ignores AppleScript's `set formula` above 255 characters and keeps the old value. `tell()` now sends long formulas with `set value`, and `link_workbook.rb` fails its QA check if any linked range still holds typed numbers. (The 22-Dec morning clean-up left some cells typed for this reason; fixed the same day.)
+
+### Weekly tabs for Peter (built 22-Dec-2026)
+Four tabs, 24 charts, all formulas. Charts sit on top, weekly data below, small summary tables to the right of the data.
+
+| Tab | Shows | Weeks |
+|---|---|---|
+| Weekly Summary | Total tokens and MoM growth with the models behind each peak; top 3 closed labs (OpenAI, Anthropic, Google), top 3 open (DeepSeek, Tencent, Z.ai) and the rest; requests by lab; tokens per request; price | From 5-Jan-2026 |
+| Open vs Closed Drivers | Open share of tokens vs requests, tokens per request, what is inside one request, caching, tool calls, change by lab | From 18-May-2026 |
+| Coding Split | Claude Code and Codex separately; OpenAI and Anthropic by model family; coding vs other (estimate); other coding tools | From 5-Jan-2026 |
+| Price and Spend | Price, tokens and spend; Jevons test by quarter and month; dollars per 1,000 requests, open vs closed | 5-Jan to 23-Nov-2026 (State of AI ends there) |
+
+- **Scripts:** `weekly_drivers.rb` (runs with the scrapers) writes `clean/or_weekly_drivers.csv`; `load_weekly_tabs.rb` (runs in `--build`) loads it to Data_OR_Weekly_Drivers and adds new weeks. `load_weekly_tabs.rb --rebuild` recreates the four tabs and charts from `weekly_tabs_charts.rb`; **anything drawn on them is lost**, so back up first.
+- **Peak and dip captions** are typed in `EVENTS` (`weekly_tabs_charts.rb`). New weeks are added automatically; new captions are not.
+- **Caveats:**
+  - *TypeSafe* (classifier models, many tiny requests) distorts closed-weight request counts from mid-September. "Excl. TypeSafe" columns are blank 14-Sep to 2-Nov, when the per-model feed was incomplete.
+  - *Stealth models* count as closed in the per-model feed and are shown separately in Weekly Summary.
+  - *Claude Code tokens / Anthropic tokens* is a ratio, not a share. It passed 100% in September because people run other labs' models in Claude Code.
+  - *Coding vs other* and *dollars per request* are estimates (State of AI shares and average paid prices).
+  - *Weekly Requests_Lab* keeps the values first loaded; OpenRouter has since restated past weeks by under 0.8%.
 
 ## Workbook refresh notes (Dec-2026)
 - `run_all.rb --build` appends new rows, extends formula ranges and chart ranges, updates the Data Status and Change Log tabs, then rebuilds the dashboard. A backup copy before each big refresh is worth keeping in `raw/`.

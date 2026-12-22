@@ -12,7 +12,7 @@ Read this first. It hands the project over to a new Claude session, written 15-D
 
 **What it does.** It tracks AI token usage from public web data to support research notes on the AI labs, Datadog's born-in-AI revenue and AWS AI revenue. It produces:
 1. **Data.** Ruby scrapers pull OpenRouter, Vercel AI Gateway, Ramp AI Index, Amplifying (agent PRs), npm, Hugging Face, Linear, tokensperday, SEC EDGAR and Google News, plus manual Similarweb, Sensor Tower, Gartner and IDC exports. Output: tidy CSVs in `clean/`.
-2. **The Excel model, `Token-Tracker_Dec-2026.xlsx`.** 35 tabs since the 22-Dec clean-up: Contents, **"Note Exhibits"** (the 12 charts for the note) and the analysis tabs in use first, then the data they link to. Other live data is in `Token-Tracker_Raw-Data_Dec-2026.xlsx`; the full 76-tab version is in `archive/`. Both live files are rebuilt daily. Structure: REFRESH.md, "Workbook structure".
+2. **The Excel model, `Token-Tracker_Dec-2026.xlsx`.** 40 tabs: Contents, **"Note Exhibits"** (the 12 charts for the note), four weekly tabs built for Peter on 22-Dec (Weekly Summary, Open vs Closed Drivers, Coding Split, Price and Spend) and the analysis tabs in use first, then the data they link to. Other live data is in `Token-Tracker_Raw-Data_Dec-2026.xlsx`; the full 76-tab version is in `archive/`. Both live files are rebuilt daily. Structure: REFRESH.md, "Workbook structure".
 3. **The dashboard, `dashboard/index.html`.** Self-contained Chart.js. It has about 71 exhibits, numbered automatically in page order. "Ex. N" in our docs means dashboard exhibit N.
 4. **Findings and briefings:**
    - `FINDINGS.md`: findings for each note section and the hypothesis scorecard.
@@ -42,6 +42,9 @@ scrapers/                     all code (Ruby stdlib + AppleScript for Excel)
   ddog_segments.rb, or_hyperscalers.rb, users_intensity.rb, revenue_checks.rb   scrapers/derivations
   build_workbook.rb, load_*.rb, format_workbook.rb, extend_charts.rb, catchup_charts.rb   Excel loaders (Mac only)
   workbook_layout.rb          which tab lives in which workbook, in what order (single source of truth)
+  weekly_drivers.rb           weekly model-family, TypeSafe and open-model series -> clean/or_weekly_drivers.csv
+  load_weekly_tabs.rb         Weekly Summary, Open vs Closed Drivers, Coding Split, Price and Spend (runs in --build; --rebuild recreates)
+  weekly_tabs_charts.rb       layout, side tables, captions and charts of those four tabs
   link_workbook.rb            typed numbers -> formulas to the data tabs; checks the note exhibits (runs in --build)
   organize_workbook.rb        Contents tab and tab order (runs in --build)
   dashboard.rb + dashboard_template.html + vendor/chart.umd.min.js   dashboard generator
@@ -202,6 +205,7 @@ There are no databases and no `.env` files. Configuration is only the environmen
   - Rebuilt 21-Dec with data through 20-Dec (weekly through the week of 14-Dec). Exhibits 1, 3, 4, 5, 9, 10, 11 and 12 changed; 2, 6, 7 and 8 are fixed-period and unchanged.
   - **Charts get into BlueMatrix via the BlueMatrix Excel plug-in, which only runs on Andrew's work laptop** (Peter's instruction, 21-Dec: no screenshots). Andrew downloads the workbook from GitHub, publishes the charts, then tells Claude, who drags the published charts into the note and sets captions/sources in each image's EDIT panel.
   - **21-Dec:** all 12 published charts are in the note with captions/sources set, and the approved text updates are applied (Details + Investment Implications). Exhibit 4 was first published with a broken range (the old 24-row layout let it overlap Exhibit 5); the layout was fixed and Andrew republished it the same day. Plug-in images in the note update in place when republished under the same name. Earlier pending list, now done: the Details and Investment Implications text updates (December +8% MoM; coding framed as *output* topping out, option B, consistent with Peter's first page; Opus ~108K; 83% price fall; weekend 74% in Dec; Anthropic Q4-to-date +180%; Datadog cohort +54/+164/+122%). Apply them together with the published charts.
+- **Peter's build list (22-Dec):** done as four weekly tabs, 24 charts (REFRESH.md, "Weekly tabs for Peter"). Findings are in FINDINGS.md. Not built: use-case shares (existing tab, frozen since 5-Oct) and the token primer (separate note, later).
 - **Workbook clean-up (22-Dec):** 76 tabs down to 35, typed numbers linked, Peter's two cell notes and his annotations on four charts carried over from his edited copy.
   - *Weekly Total Token* now uses official totals from 31-Aug on (week of 16-Nov: 315T, was 213T).
   - **Exhibit 2 in the BlueMatrix note still shows "All others" at -4.2T; the correct figure is +18.0T (11%).** Andrew needs to republish that chart from his work laptop. The caption is right.
@@ -270,6 +274,8 @@ The skill is at `claude/skills/bluematrix-skill/SKILL.md` in the repo; install i
 8. **Dashboard exhibit numbers** shift whenever cards are added. Re-check the "Ex. N" references in FINDINGS/BRIEFING after any dashboard change.
 9. **BlueMatrix document is open in the Mac editor.** Click Exit so Peter doesn't hit component locks.
 10. **Coding vs Peter's "topping out" beat.** Coding-app tokens hit records of 70.1T and 77.8T in the weeks of 7 and 14 Dec while agent PRs stayed flat (~2.2–2.3M). Resolved 21-Dec by framing it as coding *output* topping out (Exhibit 4 caption updated in the workbook; note text updated 21-Dec). Recent weeks get revised up as OpenRouter adds late data.
+
+11. **Excel drops formulas over 255 characters** when set through AppleScript's `set formula`, with no error. Always go through `tell()` in `build_workbook.rb`, which works around it.
 
 ## 9. Next steps
 
