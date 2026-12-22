@@ -188,7 +188,7 @@ There are no databases and no `.env` files. Configuration is only the environmen
     - **Checked against the data 21-Dec (three typos also fixed on the page):**
       - *Open share up, closed growth moderating:* holds. December looks like a reversal only because of Meta's free Muse Ember 1.1 (launched 8-Dec, ~13–15T/week). Without Meta, closed volume is ~+15% vs Nov and open share ~75%. The per-model feed (`or_model_daily`) under-records that model; use the rankings feeds.
       - *Coding slowed:* true for Oct–Nov (+19%, +14% MoM vs +61–74% in Aug–Sep), not December (+34%, records).
-      - *Lab requests "flat lined" / data not granular enough:* contradicted. OpenAI + Anthropic requests ~+124% Nov vs summer (OpenAI +112%, Anthropic +181%), and Anthropic tokens per request did not rise. Wording is Peter's call.
+      - *Lab requests "flat lined" / data not granular enough:* contradicted. OpenAI + Anthropic requests ~+139% Nov vs summer (OpenAI +124%, Anthropic +202%) in the complete weekly series (`or_weekly_text_requests_author`, workbook tab "Weekly Requests_Lab", back to Dec-2025); their tokens per request went only 16.0K to 17.5K vs DeepSeek 15.4K to 41.8K. Wording is Peter's call.
 - **Investment Implications:** holds Peter's copy of our lab/AWS/Datadog read-through, with 21-Dec numbers.
 - **Note exhibits:** in the workbook's "Note Exhibits" tab (blocks stacked top to bottom, at least 24 rows each and longer for long series; each chart in column I next to its block). PNGs are in `exports/note_exhibits/`.
   - Rebuilt 21-Dec with data through 20-Dec (weekly through the week of 14-Dec). Exhibits 1, 3, 4, 5, 9, 10, 11 and 12 changed; 2, 6, 7 and 8 are fixed-period and unchanged.
