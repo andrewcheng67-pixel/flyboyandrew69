@@ -1381,3 +1381,5 @@ run_date,source,check,result,detail
 2026-12-22,link_workbook,note exhibit links match computed values,PASS,"318 cells, 0 differ"
 2026-12-22,link_workbook,no typed numbers left in linked ranges,PASS,55 ranges
 2026-12-22,link_workbook,note exhibit links match computed values,PASS,"318 cells, 0 differ"
+2026-12-22,link_workbook,no typed numbers left in linked ranges,PASS,55 ranges
+2026-12-22,link_workbook,note exhibit links match computed values,PASS,"318 cells, 0 differ"
