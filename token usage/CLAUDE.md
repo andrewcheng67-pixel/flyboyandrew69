@@ -12,7 +12,7 @@ Read this first. It hands the project over to a new Claude session, written 15-D
 
 **What it does.** It tracks AI token usage from public web data to support research notes on the AI labs, Datadog's born-in-AI revenue and AWS AI revenue. It produces:
 1. **Data.** Ruby scrapers pull OpenRouter, Vercel AI Gateway, Ramp AI Index, Amplifying (agent PRs), npm, Hugging Face, Linear, tokensperday, SEC EDGAR and Google News, plus manual Similarweb, Sensor Tower, Gartner and IDC exports. Output: tidy CSVs in `clean/`.
-2. **The Excel model, `Token-Tracker_Dec-2026.xlsx`.** About 40 analysis tabs plus `Data_*` tabs, a "Data Status" tab, a "Change Log" tab and a **"Note Exhibits"** tab (the 12 charts for the note). It's rebuilt daily.
+2. **The Excel model, `Token-Tracker_Dec-2026.xlsx`.** 35 tabs since the 22-Dec clean-up: Contents, **"Note Exhibits"** (the 12 charts for the note) and the analysis tabs in use first, then the data they link to. Other live data is in `Token-Tracker_Raw-Data_Dec-2026.xlsx`; the full 76-tab version is in `archive/`. Both live files are rebuilt daily. Structure: REFRESH.md, "Workbook structure".
 3. **The dashboard, `dashboard/index.html`.** Self-contained Chart.js. It has about 71 exhibits, numbered automatically in page order. "Ex. N" in our docs means dashboard exhibit N.
 4. **Findings and briefings:**
    - `FINDINGS.md`: findings for each note section and the hypothesis scorecard.
@@ -31,6 +31,8 @@ REFRESH.md                    how to refresh, every source, caveats, manual expo
 FINDINGS.md                   findings, hypothesis scorecard, presentation guide (Dash Ex numbers)
 BRIEFING_for_Peter.md         Q&A for Peter (4-part format, see §5)
 Token-Tracker_Dec-2026.xlsx   live model (rebuilt daily with --build)
+Token-Tracker_Raw-Data_Dec-2026.xlsx   live source data no main tab uses (rebuilt daily with --build)
+archive/                      full 76-tab workbook from before the 22-Dec clean-up
 Token-Tracker_Nov-2026 - cleaned.xlsx   the cleaned November baseline (senior associate's original)
 scrapers/                     all code (Ruby stdlib + AppleScript for Excel)
   common.rb                   shared helpers (TU module: HTTP retry, CSV/JSON, QA log, TODAY, alias map)
@@ -39,6 +41,9 @@ scrapers/                     all code (Ruby stdlib + AppleScript for Excel)
   or_*.rb, vercel.rb, ramp.rb, coding_agents.rb, web_misc.rb, similarweb.rb, sensortower.rb, aws_sso.rb,
   ddog_segments.rb, or_hyperscalers.rb, users_intensity.rb, revenue_checks.rb   scrapers/derivations
   build_workbook.rb, load_*.rb, format_workbook.rb, extend_charts.rb, catchup_charts.rb   Excel loaders (Mac only)
+  workbook_layout.rb          which tab lives in which workbook, in what order (single source of truth)
+  link_workbook.rb            typed numbers -> formulas to the data tabs; checks the note exhibits (runs in --build)
+  organize_workbook.rb        Contents tab and tab order (runs in --build)
   dashboard.rb + dashboard_template.html + vendor/chart.umd.min.js   dashboard generator
   note_exhibits.rb            data for the 12 note exhibits -> clean/note_exhibits.json
   load_note_exhibits.rb       writes "Note Exhibits" tab + Bernstein-format charts + exports/note_exhibits/*.png (Mac only)
@@ -144,7 +149,10 @@ There are no databases and no `.env` files. Configuration is only the environmen
   - complete days and weeks only
   - OpenRouter use-case data is a 0.25% sample, so label it as an estimate
   - cite OpenRouter (CC BY 4.0)
-- **The workbook is versioned by month** (`Token-Tracker_Dec-2026.xlsx`); the Nov cleaned file is the baseline. R:-drive external links were hard-coded, and a register is kept in "External Link Register".
+- **Workbook hygiene (Peter, 22-Dec):**
+  - Key tabs and exhibits at the front, data at the back, no tab sprawl. Add new tabs to `workbook_layout.rb`.
+  - Always reference another tab's data where possible; never type a number that exists elsewhere in the workbook.
+- **The workbook is versioned by month** (`Token-Tracker_Dec-2026.xlsx`); the Nov cleaned file is the baseline. R:-drive external links were hard-coded, and a register is kept in "External Link Register" (archive workbook).
 
 ## 6. Current status (15-Dec-2026)
 
@@ -194,6 +202,10 @@ There are no databases and no `.env` files. Configuration is only the environmen
   - Rebuilt 21-Dec with data through 20-Dec (weekly through the week of 14-Dec). Exhibits 1, 3, 4, 5, 9, 10, 11 and 12 changed; 2, 6, 7 and 8 are fixed-period and unchanged.
   - **Charts get into BlueMatrix via the BlueMatrix Excel plug-in, which only runs on Andrew's work laptop** (Peter's instruction, 21-Dec: no screenshots). Andrew downloads the workbook from GitHub, publishes the charts, then tells Claude, who drags the published charts into the note and sets captions/sources in each image's EDIT panel.
   - **21-Dec:** all 12 published charts are in the note with captions/sources set, and the approved text updates are applied (Details + Investment Implications). Exhibit 4 was first published with a broken range (the old 24-row layout let it overlap Exhibit 5); the layout was fixed and Andrew republished it the same day. Plug-in images in the note update in place when republished under the same name. Earlier pending list, now done: the Details and Investment Implications text updates (December +8% MoM; coding framed as *output* topping out, option B, consistent with Peter's first page; Opus ~108K; 83% price fall; weekend 74% in Dec; Anthropic Q4-to-date +180%; Datadog cohort +54/+164/+122%). Apply them together with the published charts.
+- **Workbook clean-up (22-Dec):** 76 tabs down to 35, typed numbers linked, Peter's two cell notes and his annotations on four charts carried over from his edited copy.
+  - *Weekly Total Token* now uses official totals from 31-Aug on (week of 16-Nov: 315T, was 213T).
+  - **Exhibit 2 in the BlueMatrix note still shows "All others" at -4.2T; the correct figure is +18.0T (11%).** Andrew needs to republish that chart from his work laptop. The caption is right.
+
 ## 7. BlueMatrix workflow (the BlueMatrix Skill) and how captions are done
 
 The skill is at `claude/skills/bluematrix-skill/SKILL.md` in the repo; install it as in §4. The gated workflow Andrew set:

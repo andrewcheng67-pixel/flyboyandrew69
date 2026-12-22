@@ -4,7 +4,9 @@ New Claude session or new machine? Start with `CLAUDE.md` (setup incl. Windows, 
 
 Everything behind the team's AI token-usage research (U.S. SMID-Cap Software): scrapers and loaders, the token-usage Excel model, the dashboard, findings, and the source data as of 8-Dec-2026.
 
-- `Token-Tracker_Dec-2026.xlsx`: the live model (`Token-Tracker_Nov-2026 - cleaned.xlsx` is the cleaned November baseline it was built from)
+- `Token-Tracker_Dec-2026.xlsx`: the live model. Start with its Contents tab (`Token-Tracker_Nov-2026 - cleaned.xlsx` is the cleaned November baseline it was built from)
+- `Token-Tracker_Raw-Data_Dec-2026.xlsx`: other live source data, kept out of the main model
+- `archive/`: the full 76-tab model as it was before the 22-Dec-2026 clean-up
 - `FINDINGS.md`: findings for each section of the draft note, the Datadog AI-native segment read-through (OpenAI / Anthropic / rest ex-China), and answers to the 8-Dec review comments
 - `REFRESH.md`: how to run a refresh, sources, caveats, the daily/monthly automation, Similarweb / Gartner / IDC / AWS SSO steps, one-off backfills
 - `dashboard/index.html`: the dashboard (self-contained; open in a browser). Charts run from Jan-2025 where the data allows

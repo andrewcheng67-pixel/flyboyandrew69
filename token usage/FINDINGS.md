@@ -175,7 +175,7 @@ Suggested short deck: Dash Ex. 61–63 (what drives growth; core vs headline; De
   | 177T | 230T | 369T | 486T | 635T | 834T |
 
   MoM growth: Jul +30%, Aug +60%, Sep +32%, Oct +30%, Nov +31%. Quarterly: 3Q26 1,178T (+180% QoQ); 4Q26 quarter-to-date (Oct+Nov) is on pace for about +87% QoQ.
-- **Model launches still drive spikes.** Tencent HY4-Flash launched 16-Nov at about 24T/day for its first 4 days, taking Tencent's weekly tokens from 20T to 116T in one week before falling back to 32T. *OpenRouter's top-models chart excludes most of that launch traffic (18T vs. 116T in the author chart). Weekly Total Token uses the top-models chart, so its week of 16-Nov is understated relative to the lab data.*
+- **Model launches still drive spikes.** Tencent HY4-Flash launched 16-Nov at about 24T/day for its first 4 days, taking Tencent's weekly tokens from 20T to 116T in one week before falling back to 32T. *OpenRouter's top-models chart excludes most of that launch traffic (18T vs. 116T in the author chart). Since 22-Dec, Weekly Total Token uses the official totals instead (week of 16-Nov: 315T, previously 213T).*
 - **Ramp corporate token spend** "fell 10.6% vs. the same week last month" (Ramp commentary, week ending 27-Nov). That's consistent with falling unit prices rather than lower volume.
 
 ## AWS SSO web metric (DDOG traditional-customer signal; Exhibits 1–3 of the Oct/Nov DDOG notes)
