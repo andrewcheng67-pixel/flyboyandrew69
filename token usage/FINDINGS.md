@@ -375,6 +375,9 @@ Numbers from the workbook tabs named in brackets. Summer = Jun-Aug 2026 weekly a
 
 - **Open vs closed gap [Open vs Closed Drivers].** Open-weight tokens rose from 42T to 193T a week and closed-weight from 17T to 54T. DeepSeek (+80T) and Tencent (+41T) are 80% of the open increase.
 - **Why open grew faster.** Requests rose 133% for open and 107% for closed excluding TypeSafe (205% including it). Tokens per request rose 110% for open and 16% for closed excluding TypeSafe. The extra open tokens are re-read context: cached input per open request went from 12.7K to 32.5K, while fresh input stayed flat (3.8K to 3.5K).
+- **Tokens per request by lab [Weekly Summary].** DeepSeek went from 5.8K in the week of 5-Jan to 54K in the week of 14-Dec and has been above Anthropic every week since 2-Nov. In the week of 14-Dec Anthropic was 34K, OpenAI 14K and Google 10K.
+- **Inside one request, by week [Open vs Closed Drivers].** Re-read (cached) text per open-weight request rose from 6.8K in the week of 18-May to 35.5K in the week of 14-Dec, while fresh input stayed at 3-4K. This supports longer sessions, not deeper thinking: reasoning is about 0.4K.
+- **Smaller labs [Weekly Summary].** In the week of 14-Dec the named smaller labs were 47T of the 65T outside the top six; Meta was the largest at 15.5T, then TypeSafe 8.5T and NVIDIA 7.6T.
 - **Requests [Weekly Summary].** Weekly text requests rose from 3.6B to 7.5B. DeepSeek is 36% of the increase and OpenAI 19%.
 - **What offset the coding share gain at OpenAI and Anthropic [Coding Split].** Growth came from small, cheap models and Opus: OpenAI Luna +7.9T a week, Claude Opus +3.4T, OpenAI Sol +3.1T, Claude Haiku +2.6T. Claude Code itself rose 9.2T and Codex 2.9T, but part of that runs on other labs' models.
 - **Other coding tools [Coding Split].** Hermes +5.3T, Kilo Code +5.3T and pi +4.4T a week from summer to November. pi added another 4.2T in the last four weeks.

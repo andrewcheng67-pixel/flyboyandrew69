@@ -100,7 +100,7 @@ Peter asked for fewer tabs, the important ones first, and no typed-in numbers wh
 - **Excel's 255-character limit.** Excel silently ignores AppleScript's `set formula` above 255 characters and keeps the old value. `tell()` now sends long formulas with `set value`, and `link_workbook.rb` fails its QA check if any linked range still holds typed numbers. (The 22-Dec morning clean-up left some cells typed for this reason; fixed the same day.)
 
 ### Weekly tabs for Peter (built 22-Dec-2026)
-Four tabs, 24 charts, all formulas. Charts sit on top, weekly data below, small summary tables to the right of the data.
+Four tabs, 29 charts, all formulas. Charts sit on top, weekly data below, small summary tables to the right of the data.
 
 | Tab | Shows | Weeks |
 |---|---|---|
@@ -110,6 +110,7 @@ Four tabs, 24 charts, all formulas. Charts sit on top, weekly data below, small 
 | Price and Spend | Price, tokens and spend; Jevons test by quarter and month; dollars per 1,000 requests, open vs closed | 5-Jan to 23-Nov-2026 (State of AI ends there) |
 
 - **Scripts:** `weekly_drivers.rb` (runs with the scrapers) writes `clean/or_weekly_drivers.csv`; `load_weekly_tabs.rb` (runs in `--build`) loads it to Data_OR_Weekly_Drivers and adds new weeks. `load_weekly_tabs.rb --rebuild` recreates the four tabs and charts from `weekly_tabs_charts.rb`; **anything drawn on them is lost**, so back up first.
+- **Five chart panels added 22-Dec** for cuts that had data but no chart: tokens per request by lab and the smaller labs (Weekly Summary); weekly requests closed vs open, and what is inside one closed / open request by week (Open vs Closed Drivers). The two inside-a-request charts share a fixed 0-60K axis so they compare: raise `max` in `weekly_tabs_charts.rb` and in Excel if a week passes 60K (open was 39K in w/c 14-Dec).
 - **Peak and dip captions** are typed in `EVENTS` (`weekly_tabs_charts.rb`). New weeks are added automatically; new captions are not.
 - **Caveats:**
   - *TypeSafe* (classifier models, many tiny requests) distorts closed-weight request counts from mid-September. "Excl. TypeSafe" columns are blank 14-Sep to 2-Nov, when the per-model feed was incomplete.
