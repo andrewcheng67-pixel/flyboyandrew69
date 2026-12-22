@@ -152,6 +152,7 @@ There are no databases and no `.env` files. Configuration is only the environmen
   - complete days and weeks only
   - OpenRouter use-case data is a 0.25% sample, so label it as an estimate
   - cite OpenRouter (CC BY 4.0)
+- **Tell Peter which tab (Andrew, 22-Dec).** Whenever giving instructions to Peter, tell him the workbook tab where he can find the data. He mostly cares about the tabs at the front.
 - **Every new data cut gets a chart (Andrew, 22-Dec).** When data is split a new way, add a chart for Peter and clients, not just the columns.
 - **Workbook hygiene (Peter, 22-Dec):**
   - Key tabs and exhibits at the front, data at the back, no tab sprawl. Add new tabs to `workbook_layout.rb`.
