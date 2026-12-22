@@ -1,4 +1,4 @@
-# Formats the supporting tabs of Token-Tracker_Dec-2026.xlsx (Data_* tabs, Data Status, Change Log, External Link Register):
+# Formats the supporting tabs of Token-Tracker_Dec-2026.xlsx (Data_* tabs, Data Status, Change Log):
 # readable headers, header styling, frozen panes, number formats (tokens in billions, % shares, $ prices), column widths.
 # Safe to re-run; called by run_all.rb after the data is loaded.
 require_relative 'build_workbook'
@@ -19,7 +19,7 @@ osa('tell application "Microsoft Excel" to set calculation to calculation manual
 NICE = { 'Others' => 'Others', 'anthropic' => 'Anthropic', 'deepseek' => 'DeepSeek', 'google' => 'Google', 'minimax' => 'MiniMax',
          'mistralai' => 'Mistral', 'openai' => 'OpenAI', 'tencent' => 'Tencent', 'z-ai' => 'Z.ai', 'x-ai' => 'xAI', 'xiaomi' => 'Xiaomi',
          'nvidia' => 'NVIDIA', 'moonshotai' => 'Moonshot', 'stepfun' => 'StepFun', 'qwen' => 'Qwen', 'stealth' => 'Stealth (unnamed)',
-         'typesafe' => 'Typesafe', 'meta-llama' => 'Meta', 'arcee-ai' => 'Arcee', 'inclusionai' => 'InclusionAI', 'openrouter' => 'OpenRouter',
+         'typesafe' => 'Typesafe', 'meta-llama' => 'Meta (Llama)', 'meta' => 'Meta (Muse)', 'amazon' => 'Amazon', 'arcee-ai' => 'Arcee', 'inclusionai' => 'InclusionAI', 'openrouter' => 'OpenRouter',
          'open' => 'Open-weight', 'closed' => 'Closed-weight' }.freeze
 RENAME = {
   'period_start' => 'Week start', 'period_end' => 'Week end', 'token_type' => 'Token type', 'token_volume_index' => 'Volume index',
@@ -50,7 +50,7 @@ SPEC = {
   'Data_OR_ContextLen_Weekly' => { fmt: { 'B:F' => TRILLIONS } },
   'Data_OR_Routing_v2' => { fmt: { 'B:D' => TRILLIONS, 'E:E' => PCT } },
   'Data_OR_UseCase_v2' => { fmt: { 'F:F' => PCT, 'G:G' => '0' } },
-  'Data_OR_CodingApps_Weekly' => { fmt: { 'B:AE' => '#,##0.0' } },
+  'Data_OR_CodingApps_Weekly' => { fmt: { 'B:BZ' => '#,##0.0' } },
   'Data_Ramp_TokenTypes' => { fmt: { 'D:D' => '0.00', 'E:E' => PCT, 'F:F' => '0.00', 'G:G' => PCT } },
   'Data_Ramp_TokenPrices' => { fmt: { 'D:D' => '$0.000' } },
   'Data_Ramp_Discounts' => { fmt: { 'C:D' => PCT } },
@@ -66,7 +66,6 @@ SPEC = {
   'Data_OR_Lab_Weekly_Long' => { fmt: {} }, 'Data_OR_OpenClosed_Long' => { fmt: {} }, # number formats set by load_history_tabs.rb
   'Data_SoAI_Weekly' => { fmt: {} }, 'Data_SoAI_Monthly' => { fmt: {} }, 'Data_SoAI_Coding_Labs' => { fmt: {} }, 'Data_OR_Hyperscalers' => { fmt: {} }, 'Data_SensorTower_Apps' => { fmt: {} }, 'Data_SensorTower_DAU' => { fmt: {} }, 'Data_Users_Intensity' => { fmt: {} },
   'Data Status' => { width: { 'A' => 46, 'B' => 26, 'C' => 22, 'D' => 70 } },
-  'External Link Register' => { hdr: 3, width: { 'A' => 26, 'B' => 10, 'C' => 44, 'D' => 100, 'E' => 18 } },
   'Change Log' => { hdr: 4, width: { 'A' => 9, 'B' => 26, 'C' => 30, 'D' => 26, 'E' => 90, 'F' => 40 } }
 }.freeze
 
@@ -110,7 +109,7 @@ SPEC.each do |sh, sp|
     body << "set wrap text of range \"A1\" of s to false"
     osa(tell(body.join("\n")), "fmt_#{sh}")
     # freeze header rows (and first column for wide tables)
-    osa(tell("activate object worksheet #{q(sh)} of wb\nset freeze panes of active window to false\nselect range \"#{sp[:width] ? 'A' : 'B'}#{hdr + 1}\" of worksheet #{q(sh)} of wb\nset freeze panes of active window to true\nselect range \"A1\" of worksheet #{q(sh)} of wb"), "frz_#{sh}") rescue warn("freeze skipped: #{sh}")
+    osa(tell("activate object wb\nactivate object worksheet #{q(sh)} of wb\nset freeze panes of active window to false\nselect range \"#{sp[:width] ? 'A' : 'B'}#{hdr + 1}\" of worksheet #{q(sh)} of wb\nset freeze panes of active window to true\nselect range \"A1\" of worksheet #{q(sh)} of wb"), "frz_#{sh}") rescue warn("freeze skipped: #{sh}")
     puts "formatted #{sh} (#{used})"
   rescue => e
     warn "skip #{sh}: #{e.message[0, 160]}"

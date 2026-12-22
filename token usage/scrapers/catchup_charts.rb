@@ -10,7 +10,7 @@ require_relative 'common'
 require 'shellwords'
 require 'tmpdir'
 
-xlsx = File.join(TU::ROOT, 'Token-Tracker_Dec-2026.xlsx')
+xlsx = File.join(TU::ROOT, (ARGV.find { |a| a.start_with?('--file=') } || '--file=Token-Tracker_Dec-2026.xlsx').sub('--file=', ''))
 apply = ARGV.include?('--apply')
 force = (ARGV.find { |a| a.start_with?('--force=') } || '--force=').sub('--force=', '').split(',').map { |x| c, n = x.split(':'); [c, n.to_i] }.to_h
 skip = (ARGV.find { |a| a.start_with?('--skip=') } || '--skip=').sub('--skip=', '').split(',')

@@ -5,11 +5,12 @@
 require_relative 'common'
 require 'shellwords'
 require 'tmpdir'
+require_relative 'workbook_layout'
 
-xlsx = File.join(TU::ROOT, 'Token-Tracker_Dec-2026.xlsx')
 # every loader writes its chart extensions to raw/<date>/build_log*.json
 ext = Dir[File.join(TU::RAW, 'build_log*.json')].flat_map { |f| JSON.parse(File.read(f))['charts'] || [] }.uniq
 changed = 0
+[MAIN_XLSX, RAW_XLSX].map { |x| File.join(TU::ROOT, x) }.select { |x| File.exist?(x) }.each do |xlsx|
 Dir.mktmpdir do |dir|
   system('unzip', '-q', xlsx, '-d', dir) or abort 'unzip failed'
   Dir[File.join(dir, 'xl', 'charts', 'chart*.xml')].each do |path|
@@ -25,9 +26,24 @@ Dir.mktmpdir do |dir|
     end
     File.write(path, xml) if xml != orig
   end
+  if File.basename(xlsx) == MAIN_XLSX # tab colours: dark blue = in use, light blue = supporting, grey = data
+    col = {}; (['Contents'] + FRONT.map(&:first)).each { |t| col[t] = 'FF1F497D' }; SUPPORT.each { |r| col[r[0]] = 'FF1E9BD7' }; DATA.each { |r| col[r[0]] = 'FFBFBFBF' }
+    rel = File.read(File.join(dir, 'xl/_rels/workbook.xml.rels')).scan(/<Relationship [^>]*>/).map { |r| [r[/Id="([^"]+)"/, 1], r[/Target="([^"]+)"/, 1]] }.to_h
+    File.read(File.join(dir, 'xl/workbook.xml')).scan(/<sheet [^>]*>/).each do |t|
+      c = col[t[/name="([^"]+)"/, 1].gsub('&amp;', '&')] or next
+      p = File.join(dir, 'xl', rel[t[/r:id="([^"]+)"/, 1]].sub(%r{^/?xl/}, '')); x = File.read(p)
+      tag = "<tabColor rgb=\"#{c}\"/>"
+      y = if x =~ /<tabColor[^>]*\/>/ then x.sub(/<tabColor[^>]*\/>/, tag)
+          elsif x =~ /<sheetPr[^>]*\/>/ then x.sub(/<sheetPr([^>]*)\/>/) { "<sheetPr#{Regexp.last_match(1)}>#{tag}</sheetPr>" }
+          elsif x =~ /<sheetPr[^>]*>/ then x.sub(/<sheetPr[^>]*>/) { "#{Regexp.last_match(0)}#{tag}" }
+          else x.sub(/(<worksheet[^>]*>)/) { "#{Regexp.last_match(1)}<sheetPr>#{tag}</sheetPr>" } end
+      File.write(p, y) if y != x
+    end
+  end
   tmp = xlsx.sub('.xlsx', '.tmp.xlsx')
   File.delete(tmp) if File.exist?(tmp)
   Dir.chdir(dir) { system("zip -q -X -r #{Shellwords.escape(tmp)} '[Content_Types].xml' . -x '.*'") or abort 'zip failed' }
   File.rename(tmp, xlsx)
+end
 end
 puts "chart range references extended: #{changed}"

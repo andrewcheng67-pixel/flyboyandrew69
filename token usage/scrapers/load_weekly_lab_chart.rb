@@ -82,3 +82,5 @@ osa(<<~AS)
   close access f
 AS
 puts "#{SHEET}: #{rows.size} weeks #{weeks.first}..#{weeks.last}; last week OpenAI #{rows.last[1]}B, Anthropic #{rows.last[2]}B -> #{File.basename(PNG)}"
+# numbers become links to the data tabs, and the new tab goes back to its place at the front
+system('ruby', '-E', 'UTF-8:UTF-8', File.join(__dir__, 'link_workbook.rb')) && system('ruby', '-E', 'UTF-8:UTF-8', File.join(__dir__, 'organize_workbook.rb'))

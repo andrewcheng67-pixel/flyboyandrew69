@@ -22,9 +22,11 @@ if ARGV.include?('--build')
   run.('load_similarweb.rb')                                         # OpenAI/Anthropic web-traffic tabs + Data_Similarweb (from inputs/similarweb exports)
   run.('load_history_tabs.rb')                                       # Datadog segment tables + long lab/open-closed history (Data_DDOG_*, Data_OR_*_Long)
   run.('format_workbook.rb')                                         # readable headers, number formats, frozen panes on supporting tabs
-  system('osascript', '-e', 'tell application "Microsoft Excel" to close (every workbook whose name is "Token-Tracker_Dec-2026.xlsx") saving yes')
+  run.('link_workbook.rb')                                           # typed numbers -> formulas pointing at the data tabs; checks the note exhibits
+  run.('organize_workbook.rb')                                       # Contents tab, tab order and colours (workbook_layout.rb)
+  %w[Token-Tracker_Dec-2026.xlsx Token-Tracker_Raw-Data_Dec-2026.xlsx].each { |x| system('osascript', '-e', "tell application \"Microsoft Excel\" to close (every workbook whose name is \"#{x}\") saving yes") }
   run.('extend_charts.rb')                                           # charts follow the new last rows (file must be closed)
-  system('ruby', File.join(__dir__, 'catchup_charts.rb'), '--apply')  # charts that were already behind their data catch up (contiguous data only)
+  %w[Token-Tracker_Dec-2026.xlsx Token-Tracker_Raw-Data_Dec-2026.xlsx].each { |x| system('ruby', File.join(__dir__, 'catchup_charts.rb'), '--apply', "--file=#{x}") }  # charts that were already behind their data catch up (contiguous data only)
 end
 run.('dashboard.rb') if File.exist?(File.join(__dir__, 'dashboard.rb'))
 

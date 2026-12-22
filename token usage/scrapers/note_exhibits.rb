@@ -32,7 +32,7 @@ av = ->(a, ws) { ws.sum { |w| lw[w][a] } / ws.size }
 dtot = av.('TOTAL', nov) - av.('TOTAL', aug)
 labs = lw.values.flat_map(&:keys).uniq - ['TOTAL']
 con = labs.map { |a| [nice[a] || a, av.(a, nov) - av.(a, aug)] }.sort_by { |_, v| -v }
-top = con.first(8); rest = con.drop(8).sum { |_, v| v }
+top = con.first(8); rest = dtot - top.sum { |_, v| v } # incl. labs OpenRouter only reports as "Others" (fixed 22-Dec-2026)
 blocks << { n: 2, type: 'bar', header: ['Lab', 'Change in weekly tokens (T)', 'Share of increase (%)'],
             rows: (top + [['All others', rest]]).map { |l, v| [l, r1.(v / 1e12, 1), r1.(v / dtot * 100, 0)] }, plot_cols: [1],
             title: "Change in weekly OpenRouter tokens, early Aug to late Nov 2026 (T/week; #{r1.(av.('TOTAL', aug) / 1e12, 0)}T to #{r1.(av.('TOTAL', nov) / 1e12, 0)}T)",
@@ -152,6 +152,7 @@ blocks << { n: 12, type: 'clustered', header: ['Quarter', 'OpenAI', 'Anthropic',
             source: 'OpenRouter, Bernstein analysis' }
 
 blocks.sort_by! { |b| b[:n] }
+blocks[0][:data_through] = (TU::TODAY - 1).iso8601 # cut-off date for the linked month-to-date figures (Note Exhibits F2)
 File.write(File.join(TU::ROOT, 'clean', 'note_exhibits.json'), JSON.pretty_generate(blocks))
 TU.qa(SRC, 'exhibit blocks', blocks.size == 12, "#{blocks.size} exhibits: #{blocks.map { |b| "#{b[:n]}(#{b[:rows].size})" }.join(' ')}")
 puts 'note_exhibits done'

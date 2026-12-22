@@ -105,6 +105,7 @@ unless sq.empty?
                'Who serves the tokens (OpenRouter provider pages, from Sep-2026). Non-Chinese inference hosts (DeepInfra, Together, Fireworks, CoreWeave...) are plausible Datadog customers even when the model is Chinese.')
   lw = TU.read_csv('lab_weekly_spliced')
   tot = lw.select { |r| r['author'] != 'TOTAL' }.group_by { |r| r['author'] }.map { |a, rs| [a, rs.sum { |r| r['tokens'].to_f }] }.sort_by { |_, v| -v }.first(20).map(&:first)
+  tot |= %w[anthropic openai google x-ai meta-llama mistralai amazon nvidia] # Western labs are always needed (Note Exhibits, Exhibit 3)
   lwk = lw.group_by { |r| r['week_start'] }
   add_data_tab('Data_OR_Lab_Weekly_Long', ['Week starting', 'Source', 'Total'] + tot,
                lwk.keys.sort.map { |w| x = lwk[w].map { |r| [r['author'], r] }.to_h; [w, x['TOTAL'] && x['TOTAL']['source'], x['TOTAL'] && x['TOTAL']['tokens'].to_f] + tot.map { |a| x[a] && x[a]['tokens'].to_f } },

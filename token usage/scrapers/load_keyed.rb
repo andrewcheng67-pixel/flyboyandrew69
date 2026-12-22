@@ -62,14 +62,18 @@ add_data_tab('Data_OR_ContextLen_Weekly', ['Week starting'] + order.map { |b| "T
 ca = TU.read_csv('or_coding_apps_weekly')
 top = ca.select { |r| r['week_start'] >= '2026-09-01' }.group_by { |r| r['app_name'] }.map { |n, rs| [n, rs.sum { |r| r['total_tokens'].to_f }] }.sort_by { |_, v| -v }.first(15).map(&:first)
 wks = ca.map { |r| r['week_start'] }.uniq.sort
-by = ca.group_by { |r| [r['week_start'], r['app_name']] }
-mt = wks.map { |w| [w] + top.flat_map { |n| x = (by[[w, n]] || []).first; [x && x['total_tokens'].to_f / 1e9, x && x['total_requests'].to_f / 1e6] } }
-add_data_tab('Data_OR_CodingApps_Weekly', ['Week starting'] + top.flat_map { |n| ["#{n} tokens (B)", "#{n} requests (M)"] }, mt,
-             'OpenRouter weekly tokens AND requests for the top coding apps (app-rankings dataset, category=coding, API key). Requests were not available before the key.')
+# one tokens + requests pair for every app column of the analysis tab (its formulas look the app up by name), then the other
+# top apps, then the total over all ranked apps
+nz = ->(x) { x.to_s.downcase.gsub(/[^a-z0-9]/, '') }
+names = hdr.keys.reject { |h| h == 'Others' }.sort_by { |h| -ca.select { |r| nz.(r['app_name']) == nz.(h) && r['week_start'] >= '2026-09-01' }.sum { |r| r['total_tokens'].to_f } }
+names += top.reject { |t| names.any? { |h| nz.(h) == nz.(t) } }
+by = ca.group_by { |r| [r['week_start'], nz.(r['app_name'])] }
+wkall = ca.group_by { |r| r['week_start'] }
+mt = wks.map { |w| [w] + names.flat_map { |n| x = by[[w, nz.(n)]]; [x && x.sum { |r| r['total_tokens'].to_f } / 1e9, x && x.sum { |r| r['total_requests'].to_f } / 1e6] } + [wkall[w].sum { |r| r['total_tokens'].to_f } / 1e9, wkall[w].sum { |r| r['total_requests'].to_f } / 1e6] }
+add_data_tab('Data_OR_CodingApps_Weekly', ['Week starting'] + names.flat_map { |n| ["#{n} tokens (B)", "#{n} requests (M)"] } + ['Total tokens, all ranked apps (B)', 'Total requests, all ranked apps (M)'], mt,
+             'OpenRouter weekly tokens AND requests by coding app; the last two columns total every ranked app (app-rankings dataset, category=coding, API key). Requests were not available before the key.')
 
-# Change log rows
-cl_last = sheet_info('Change Log', 'A', 24, 200)
-write_block('Change Log', cl_last + 1, 'A', LOG.each_with_index.map { |(s, r, w), i| ["K#{i + 1}", s, r, 'Data refresh (API key)', w, ''] })
+# (no Change Log rows here: build_workbook.rb writes one summary row a day)
 osa(tell("set calculation to calculation automatic\ncalculate full\nsave wb"), 'save')
 File.write(File.join(TU::RAW, 'build_log_keyed.json'), JSON.generate(log: LOG, charts: CHART_EXT))
 puts "done: coding weeks #{weeks.first}..#{weeks.last}; log #{LOG.size}"

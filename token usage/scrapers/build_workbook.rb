@@ -4,6 +4,7 @@
 # last row's formula columns down, and extend formula ranges that stopped at the old last row.
 # Usage: ruby scrapers/build_workbook.rb  [--src "<cleaned xlsx>"] [--out "<new xlsx>"]
 require_relative 'common'
+require_relative "workbook_layout"
 
 SRC_XLSX = File.join(TU::ROOT, 'Token-Tracker_Nov-2026 - cleaned.xlsx')
 OUT_XLSX = File.join(TU::ROOT, 'Token-Tracker_Dec-2026.xlsx')
@@ -26,7 +27,13 @@ def osa(script, label)
 end
 require 'shellwords'
 
-def tell(body) "tell application \"Microsoft Excel\"\nset wb to workbook #{q(WB)}\n#{body}\nend tell" end
+# Commands that name a tab kept in the raw-data workbook (workbook_layout.rb) go to that workbook; everything else to the main one.
+def tell(body)
+  raw = body.scan(/worksheet "([^"]+)"/).flatten.any? { |t| RAW_TABS.include?(t) }
+  body += "\ntry\nsave workbook #{q(RAW_XLSX)}\nend try" if !raw && body =~ /^save wb$/
+  open_raw = "try\nset wb to workbook #{q(RAW_XLSX)}\non error\nopen (POSIX file #{q(File.join(TU::ROOT, RAW_XLSX))})\nset wb to workbook #{q(RAW_XLSX)}\nend try"
+  "tell application \"Microsoft Excel\"\n#{raw ? open_raw : "set wb to workbook #{q(WB)}"}\n#{body}\nend tell"
+end
 
 # Read the last row and formula columns of a sheet straight from Excel (current state of the copy)
 def sheet_info(sheet, key_col, first_row, max_row = 2000)

@@ -37,6 +37,9 @@ done
 if [ ! -e "$LOGDIR/build_$TODAY.done" ]; then
   # rolling backup of the workbook before it is changed
   [ -f "$WB" ] && cp "$WB" "$BACKUPS/Token-Tracker_Dec-2026_$TODAY.xlsx"
+  RAWWB="$PROJECT/Token-Tracker_Raw-Data_Dec-2026.xlsx"
+  [ -f "$RAWWB" ] && cp "$RAWWB" "$BACKUPS/Token-Tracker_Raw-Data_Dec-2026_$TODAY.xlsx"
+  ls -1t "$BACKUPS"/Token-Tracker_Raw-Data_Dec-2026_20[0-9][0-9]-[0-9][0-9]-[0-9][0-9].xlsx 2>/dev/null | tail -n +15 | while read -r f; do rm -f "$f"; done
   # rotate only the dated daily copies (Token-Tracker_Dec-2026_YYYY-MM-DD.xlsx); named backups taken before manual
   # edits (e.g. ..._BEFORE-H-I-refill_2026-12-09.xlsx) are never deleted automatically
   ls -1t "$BACKUPS"/Token-Tracker_Dec-2026_20[0-9][0-9]-[0-9][0-9]-[0-9][0-9].xlsx 2>/dev/null | tail -n +15 | while read -r f; do rm -f "$f"; done

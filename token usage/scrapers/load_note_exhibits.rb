@@ -121,3 +121,5 @@ blocks.each do |b|
 end
 osa(%(tell application "Microsoft Excel" to save workbook #{q(WB)}))
 puts 'note exhibits loaded and saved'
+# numbers become links to the data tabs, and the new tab goes back to its place at the front
+system('ruby', '-E', 'UTF-8:UTF-8', File.join(__dir__, 'link_workbook.rb'), '--reset-cutoff') && system('ruby', '-E', 'UTF-8:UTF-8', File.join(__dir__, 'organize_workbook.rb'))
