@@ -211,7 +211,7 @@ There are no databases and no `.env` files. Configuration is only the environmen
   - **Formula corrected:** Peter's column divided every week by the latest week's total (B190 locked), showing 0.3% rising to 25%. Over the same week's total, coding share is ~23-29% since May apart from three weeks (35% in w/c 28-Sep; 19% and 21% in w/c 16 and 23-Nov, when Tencent and DeepSeek jumped), after a 39% peak in March.
   - Two columns were inserted at C:D, so later columns on that tab moved right by two (scripts updated).
   - Peter still edits the old 76-tab layout; send the current workbook.
-- **"SPLIT OAI/ANT" (22-Dec):** the Datadog chart in Weekly Token_Coding Agents is now split into Claude Code and Codex, with the "what grew" model-family chart below it. Peter's note text is still on the chart.
+- **"SPLIT OAI/ANT" (22-Dec):** the Datadog chart in Weekly Token_Coding Agents is now split into Claude Code and Codex, with the "what grew" model-family chart below it. Peter's note text was removed from the chart once both parts were answered (Andrew's OK).
 - **Workbook clean-up (22-Dec):** 76 tabs down to 35, typed numbers linked, Peter's two cell notes and his annotations on four charts carried over from his edited copy.
   - *Weekly Total Token* now uses official totals from 31-Aug on (week of 16-Nov: 315T, was 213T).
   - **Exhibit 2 in the BlueMatrix note still shows "All others" at -4.2T; the correct figure is +18.0T (11%).** Andrew needs to republish that chart from his work laptop. The caption is right.
