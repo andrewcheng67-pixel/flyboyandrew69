@@ -205,6 +205,15 @@ chart.(DRV, [2, 0], :stack, 'What is inside one request (K tokens)', [1, 2, 3, 4
 chart.(DRV, [2, 1], :line, 'Cached share of input tokens', [ser.(DRV, 'M', c: PAL[1]), ser.(DRV, 'N', c: PAL[0])], f: '0%', min: 0.4, max: 1)
 chart.(DRV, [3, 0], :line, 'Tool calls per request', [ser.(DRV, 'O', c: PAL[1]), ser.(DRV, 'P', c: PAL[0])], f: '0.00', min: 0)
 
+# Added 22-Dec: cuts that had data but no chart (Andrew: every new data cut gets a chart). Third column of chart slots; DRV [3, 1].
+chart.(SUM, [1, 2], :line, 'Tokens per request by lab (K)', ('AA'..'AD').map.with_index { |c, i| ser.(SUM, c, c: [PAL[1], PAL[2], PAL[4], PAL[0]][i]) } + [ser.(SUM, 'Z', c: PAL[8])], min: 0)
+chart.(SUM, [2, 2], :stack, 'Inside "the rest": smaller labs, weekly tokens (T; zero when OpenRouter does not list the lab)', ('AH'..'AP').map.with_index { |c, i| ser.(SUM, c, c: [PAL[0], PAL[1], PAL[2], PAL[3], PAL[4], PAL[5], PAL[6], PAL[7], PAL[8]][i]) })
+chart.(DRV, [3, 1], :line, 'Weekly requests, closed vs. open-weight (M; undercounted 14-Sep to 2-Nov, feed incomplete)', [ser.(DRV, 'D', c: PAL[1]), ser.(DRV, 'E', c: PAL[0]), ser.(DRV, 'F', c: PAL[2])], min: 0)
+{ 2 => ['closed', 'Q'..'T'], 3 => ['open', 'U'..'X'] }.each do |row, (w, cs)| # same fixed scale on both, so they compare; raise max if a week passes it
+  chart.(DRV, [row, 2], :stack, "What is inside one #{w}-weight request, by week (K tokens)", cs.map.with_index { |c, i| ser.(DRV, c, c: [PAL[1], PAL[0], PAL[2], PAL[3]][i]) }, min: 0, max: 60)
+end
+# end of 22-Dec additions
+
 chart.(COD, [0, 0], :col, 'Claude Code: weekly tokens (T) and share of all coding-tool tokens', [ser.(COD, 'B', c: PAL[1]), ser.(COD, 'E', c: PAL[0], y2: true)])
 chart.(COD, [0, 1], :col, 'Codex: weekly tokens (T) and share of all coding-tool tokens', [ser.(COD, 'C', c: PAL[1]), ser.(COD, 'F', c: PAL[0], y2: true)], f: '0.0')
 chart.(COD, [1, 0], :stack, 'What grew at OpenAI and Anthropic: weekly tokens by model family (T)', ('M'..'S').map.with_index { |c, i| ser.(COD, c, c: [PAL[0], PAL[6], PAL[8], PAL[1], PAL[2], PAL[3], PAL[4]][i]) })
