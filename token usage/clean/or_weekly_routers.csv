@@ -229,10 +229,10 @@ week_start,series,metric,value,complete_week
 2026-12-14,openrouter/fusion,tokens,113394115,true
 2026-12-14,openrouter/pareto-code,tokens,2195149013,true
 2026-12-14,typesafe/jev-router,tokens,13411373257,true
-2026-12-21,openrouter/auto,tokens,39605064449,false
-2026-12-21,openrouter/auto-beta,tokens,5622719054,false
-2026-12-21,openrouter/auto-code,tokens,6388579773,false
-2026-12-21,openrouter/free,tokens,113369485756,false
-2026-12-21,openrouter/fusion,tokens,18917183,false
-2026-12-21,openrouter/pareto-code,tokens,92739287,false
-2026-12-21,typesafe/jev-router,tokens,2410273002,false
+2026-12-21,openrouter/auto,tokens,61395670012,false
+2026-12-21,openrouter/auto-beta,tokens,9142277283,false
+2026-12-21,openrouter/auto-code,tokens,8991882552,false
+2026-12-21,openrouter/free,tokens,176153881182,false
+2026-12-21,openrouter/fusion,tokens,24478287,false
+2026-12-21,openrouter/pareto-code,tokens,162886348,false
+2026-12-21,typesafe/jev-router,tokens,4072642671,false

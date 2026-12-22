@@ -74,7 +74,8 @@
     ],
     "title": "OpenRouter tokens per day (monthly average, trillions)",
     "caption": "Token usage on OpenRouter grew +57%, +32% and +39% MoM in Sep–Nov to ~35T tokens/day, and December to date is up a further 8% (~38T/day)",
-    "source": "OpenRouter, Bernstein analysis"
+    "source": "OpenRouter, Bernstein analysis",
+    "data_through": "2026-12-20"
   },
   {
     "n": 2,
@@ -127,8 +128,8 @@
       ],
       [
         "All others",
-        -4.2,
-        -3
+        18.0,
+        11
       ]
     ],
     "plot_cols": [
