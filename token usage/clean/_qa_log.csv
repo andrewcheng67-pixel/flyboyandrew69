@@ -1376,3 +1376,6 @@ run_date,source,check,result,detail
 2026-12-22,link_workbook,note exhibit links match computed values,FAIL,"327 cells, 2 differ: Ex 2 All others Change in weekly tokens (T): 18.074920180565 vs -4.2; Ex 2 All others Share of increase (%): 11.514527390601 vs -3"
 2026-12-22,link_workbook,note exhibit links match computed values,PASS,"327 cells, 0 differ"
 2026-12-22,link_workbook,note exhibit links match computed values,PASS,"318 cells, 0 differ"
+2026-12-22,weekly_drivers,last week is the last complete week,PASS,"2025-12-01..2026-12-14, 55 weeks"
+2026-12-22,link_workbook,no typed numbers left in linked ranges,PASS,44 ranges
+2026-12-22,link_workbook,note exhibit links match computed values,PASS,"318 cells, 0 differ"
