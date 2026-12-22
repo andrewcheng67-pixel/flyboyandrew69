@@ -32,6 +32,7 @@ Dir.mktmpdir do |dir|
   Dir[File.join(dir, 'xl/charts/chart*.xml')].sort_by { |p| p[/\d+/].to_i }.each do |path|
     cname = File.basename(path, '.xml')
     xml = File.read(path)
+    next if xml[%r{<c:title>.*?</c:title>}m].to_s.scan(%r{<a:t>([^<]*)}).join.start_with?("H1'26") # Peter's first-half chart ends in June on purpose
     refs = xml.scan(%r{<c:f>([^<]+)</c:f>}).flatten.uniq.map do |f|
       m = f.gsub('&apos;', "'").gsub('&amp;', '&').match(/\A'?(.+?)'?!\$([A-Z]+)\$(\d+):\$([A-Z]+)\$(\d+)\z/)
       m && m[2] == m[4] && m[5].to_i - m[3].to_i > 3 && sheets[m[1]] ? [f, m[1], m[2], m[5].to_i] : nil

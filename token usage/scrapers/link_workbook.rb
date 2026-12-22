@@ -2,7 +2,7 @@
 # data if possible and not just hardcode a number"). Safe to re-run; run_all.rb --build calls it after the loaders, which
 # still write plain values first. Also run by load_note_exhibits.rb and the two weekly chart loaders.
 #   Weekly Total Token          B (total), H:R (top 3 closed, top 3 open, the rest), V/W (OpenAI, Anthropic)
-#   Weekly Token_Coding Agents  every app column, Others, OpenAI + Anthropic tokens (BI), total tokens (BM)
+#   Weekly Token_Coding Agents  every app column, Others, OpenAI + Anthropic tokens (BK), total tokens (BO), coding share (C)
 #   Daily Total Token_Lab       CA from 4-Nov-2026 (row 321); earlier rows are the original pull and stay as they are
 #   Weekly OpenAI vs Anthropic, Weekly Coding vs Agent PRs, Note Exhibits (all 12), Monthly Total Token_Lab revenue inputs, Data_Lab_Revenue growth
 # Builds Data_Note_Inputs (inputs of Exhibits 3, 5, 6, 8 and 9 that had no data tab).
@@ -73,10 +73,11 @@ osa(tell("set number format of range \"H141:Q#{last}\" of worksheet #{q(sh)} of 
 
 # ---------- Weekly Token_Coding Agents ----------
 sh = 'Weekly Token_Coding Agents'; last = sheet_info(sh, 'A', 4, 600)
-osa(tell("set formula of range \"C4:AC#{last}\" of worksheet #{q(sh)} of wb to #{q("=INDEX('#{CA}'!$B$4:$DZ$400,MATCH($A4,#{CAD},0),MATCH(C$3&\" tokens (B)\",'#{CA}'!$B$3:$DZ$3,0))")}"), 'lk_apps')
-fcol(sh, 'T', 4, last, "=#{at.(CA, '"Total tokens, all ranked apps (B)"', '$A4')}-SUM(C4:S4)-SUM(U4:AC4)")
-fcol(sh, 'BI', 4, last, "=(#{at.(LW, '"OpenAI"', '$A4')}+#{at.(LW, '"Anthropic"', '$A4')})/10^9")
-fcol(sh, 'BM', 4, last, "=INDEX('Weekly Total Token'!$B$2:$B$600,MATCH($A4,'Weekly Total Token'!$A$2:$A$600,0))")
+osa(tell("set formula of range \"E4:AE#{last}\" of worksheet #{q(sh)} of wb to #{q("=INDEX('#{CA}'!$B$4:$DZ$400,MATCH($A4,#{CAD},0),MATCH(E$3&\" tokens (B)\",'#{CA}'!$B$3:$DZ$3,0))")}"), 'lk_apps')
+fcol(sh, 'V', 4, last, "=#{at.(CA, '"Total tokens, all ranked apps (B)"', '$A4')}-SUM(E4:U4)-SUM(W4:AE4)")
+fcol(sh, 'BK', 4, last, "=(#{at.(LW, '"OpenAI"', '$A4')}+#{at.(LW, '"Anthropic"', '$A4')})/10^9")
+fcol(sh, 'BO', 4, last, "=INDEX('Weekly Total Token'!$B$2:$B$600,MATCH($A4,'Weekly Total Token'!$A$2:$A$600,0))")
+fcol(sh, 'C', 24, last, '=B24/$BO24') # Peter's coding share: each week over the SAME week's total
 
 # ---------- Daily Total Token_Lab ----------
 sh = 'Daily Total Token_Lab'; last = sheet_info(sh, 'A', 4, 1000)

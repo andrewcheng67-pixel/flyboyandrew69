@@ -17,26 +17,26 @@ LOG << [sh, "CA321:CA#{last}", 'Grand Total replaced with the official OpenRoute
 
 # 2) Weekly Token_Coding Agents
 sh = 'Weekly Token_Coding Agents'
-hdr = header_map(sh, 3, 'C', 'AC')
+hdr = header_map(sh, 3, 'E', 'AE') # C = coding share of total (Peter), D blank
 norm = hdr.map { |h, c| [h.downcase.gsub(/[^a-z0-9]/, ''), c] }.to_h
 apps = TU.read_csv('or_coding_apps_weekly').group_by { |r| r['week_start'] }
 first_row = 58 # 2026-08-31 (was a manual chart read)
 prev_last = sheet_info(sh, 'A', 4, 300)
 weeks = apps.keys.select { |w| w >= '2026-08-31' && Date.parse(w) + 7 <= TU::TODAY }.sort
 matrix = weeks.map do |w|
-  row = [serial(w), nil] + [nil] * 27 # A, B, C..AC
+  row = [serial(w), nil] + [nil] * 29 # A, B, C, D, E..AE
   apps[w].each do |a|
-    c = norm[a['app_name'].to_s.downcase.gsub(/[^a-z0-9]/, '')] || 'T'
+    c = norm[a['app_name'].to_s.downcase.gsub(/[^a-z0-9]/, '')] || 'V'
     row[ci(c) - 1] = row[ci(c) - 1].to_f + a['total_tokens'].to_f / 1e9
   end
   row
 end
-fcols = formula_cols(sh, 57, 'B', 'BP')
+fcols = formula_cols(sh, 57, 'B', 'BR')
 write_block(sh, first_row, 'A', matrix.map { |r| r[0, 1] })
-write_block(sh, first_row, 'C', matrix.map { |r| r[2..28] })
+write_block(sh, first_row, 'E', matrix.map { |r| r[4..30] })
 fill_down(sh, fcols, 57, first_row + weeks.size - 1)
-copy_format(sh, 57, "A#{first_row}:BP#{first_row + weeks.size - 1}")
-LOG << [sh, "A58:BP#{first_row + weeks.size - 1}", "Rows 58-63 (rounded manual chart reads) replaced with exact OpenRouter app-rankings tokens (API key) and weeks appended through #{weeks.last}. Per-agent values match the earlier chart data exactly on overlap. Apps without a column (top-100 by tokens) summed into Others (col T)."]
+copy_format(sh, 57, "A#{first_row}:BR#{first_row + weeks.size - 1}")
+LOG << [sh, "A58:BR#{first_row + weeks.size - 1}", "Rows 58-63 (rounded manual chart reads) replaced with exact OpenRouter app-rankings tokens (API key) and weeks appended through #{weeks.last}. Per-agent values match the earlier chart data exactly on overlap. Apps without a column (top-100 by tokens) summed into Others (col V)."]
 CHART_EXT << [sh, prev_last, first_row + weeks.size - 1] if first_row + weeks.size - 1 > prev_last
 # ratio denominators (typed per week in the original model): OpenAI+Anthropic tokens and official weekly total, in billions
 oa = Hash.new(0); TU.read_csv('or_weekly_author_tokens').each { |r| oa[r['week_start']] += r['value'].to_f if %w[openai anthropic].include?(r['series']) }
@@ -44,8 +44,8 @@ off = Hash.new(0); TU.read_csv('or_rankings_daily_all').each { |r| off[TU.week_s
 late = weeks.each_with_index.select { |w, _| w >= '2026-10-12' } # rows 58-63 keep the original typed values
 unless late.empty?
   r1 = first_row + late.first[1]
-  write_block(sh, r1, 'BI', late.map { |w, _| [oa[w] / 1e9] })
-  write_block(sh, r1, 'BM', late.map { |w, _| [off[w] / 1e9] })
+  write_block(sh, r1, 'BK', late.map { |w, _| [oa[w] / 1e9] })
+  write_block(sh, r1, 'BO', late.map { |w, _| [off[w] / 1e9] })
 end
 
 # 3) Data tabs
