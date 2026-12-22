@@ -1379,3 +1379,5 @@ run_date,source,check,result,detail
 2026-12-22,weekly_drivers,last week is the last complete week,PASS,"2025-12-01..2026-12-14, 55 weeks"
 2026-12-22,link_workbook,no typed numbers left in linked ranges,PASS,44 ranges
 2026-12-22,link_workbook,note exhibit links match computed values,PASS,"318 cells, 0 differ"
+2026-12-22,link_workbook,no typed numbers left in linked ranges,PASS,55 ranges
+2026-12-22,link_workbook,note exhibit links match computed values,PASS,"318 cells, 0 differ"
