@@ -141,15 +141,93 @@ fill = lambda do |s, a, z| # formulas for rows a..z
   b << "set horizontal alignment of range \"E#{a}:E#{z}\" of s to horizontal align left" if s == SUM
   osa(tell(b.join("\n")), "wt_fill_#{s}")
 end
+# Growth with and without the outlier labs (Peter, 23-Dec-2026: adjust for outliers but show them). Weekly Summary, columns BD:BJ, chart at L4.
+OUTC = 56 # column BD, right of the side tables
+g28 = ->(c, r) { "=IFERROR(#{c}#{r}/SUMIFS(#{c}$#{R0[SUM]}:#{c}$400,$A$#{R0[SUM]}:$A$400,$A#{r}-28)-1,\"n/a\")" } # first four weeks have no base
+OUTL = [
+  ['Week', 'Week starting', ->(r) { "=$A#{r}" }, 'd-mmm-yy'],
+  ['Tokens (T)', 'All tokens', ->(r) { "=B#{r}" }, d1],
+  ['Tokens (T)', 'Excl. Tencent', ->(r) { "=B#{r}-K#{r}" }, d1],
+  ['Tokens (T)', 'Excl. Tencent and DeepSeek', ->(r) { "=B#{r}-K#{r}-J#{r}" }, d1],
+  ['MoM growth (vs. 4 weeks earlier)', 'All tokens', ->(r) { "=D#{r}" }, pc],
+  ['MoM growth (vs. 4 weeks earlier)', 'Excl. Tencent', ->(r) { g28.('BF', r) }, pc],
+  ['MoM growth (vs. 4 weeks earlier)', 'Excl. Tencent and DeepSeek', ->(r) { g28.('BG', r) }, pc]
+].freeze
+outl_fill = lambda do |a, z|
+  l = ->(i) { cn(OUTC + i) }
+  b = ["set s to worksheet #{q(SUM)} of wb"]
+  OUTL.each_with_index { |(_, _, f, nf), i| b << "set formula of range \"#{l.(i)}#{a}:#{l.(i)}#{z}\" of s to #{q(f.(a))}" << "set number format of range \"#{l.(i)}#{a}:#{l.(i)}#{z}\" of s to \"#{nf}\"" }
+  b << "set name of font object of range \"#{l.(0)}#{a}:#{l.(6)}#{z}\" of s to \"Arial\"" << "set font size of font object of range \"#{l.(0)}#{a}:#{l.(6)}#{z}\" of s to 9"
+  b << "set horizontal alignment of range \"#{l.(1)}#{a}:#{l.(6)}#{z}\" of s to horizontal align right"
+  osa(tell(b.join("\n")), 'wt_outl_fill')
+end
+outl_build = lambda do # headers, formulas and the chart; only when the block is not there yet
+  h = R0[SUM] - 1; z = LASTROW[SUM]; w = cn(OUTC + 6)
+  free = osa(tell("set n to 0\nrepeat with r in (get formula of range \"BD1:#{w}400\" of worksheet #{q(SUM)} of wb)\nrepeat with x in r\nif (x as string) is not \"\" then set n to n + 1\nend repeat\nend repeat\nreturn n"), 'wt_outl_free').to_i
+  abort "stopped: #{free} cells in Weekly Summary BD:#{w} are already in use" unless free.zero?
+  write_block(SUM, h - 2, 'BD', [['Outliers stay in the totals; these columns show growth without them. Tencent spiked to 116T in the week of 16-Nov-2026 (Hy4 Flash launch). Source: OpenRouter, Bernstein analysis.']])
+  write_block(SUM, h - 1, 'BD', [OUTL.each_with_index.map { |c, i| i.zero? || OUTL[i - 1][0] != c[0] ? c[0] : nil }])
+  write_block(SUM, h, 'BD', [OUTL.map { |c| c[1] }])
+  outl_fill.(R0[SUM], z)
+  f = R0[SUM] + 4 # first week with a base four weeks earlier
+  ser = [['BH', 'All tokens', PAL3[0]], ['BI', 'Excl. Tencent', PAL3[1]], ['BJ', 'Excl. Tencent and DeepSeek', PAL3[2]]]
+  osa(tell(<<~AS), 'wt_outl_chart')
+    set ws to worksheet #{q(SUM)} of wb
+    set name of font object of range "BD#{h - 2}:#{w}#{h}" of ws to "Arial"
+    set font size of font object of range "BD#{h - 2}:#{w}#{h}" of ws to 9
+    set bold of font object of range "BD#{h - 1}:#{w}#{h}" of ws to true
+    set wrap text of range "BD#{h - 2}:#{w}#{h - 1}" of ws to false
+    set wrap text of range "BD#{h}:#{w}#{h}" of ws to true
+    set color of interior object of range "BD#{h}:#{w}#{h}" of ws to {231, 236, 245}
+    set vertical alignment of range "BD#{h}:#{w}#{h}" of ws to vertical alignment bottom
+    set horizontal alignment of range "BE#{h}:#{w}#{h}" of ws to horizontal align right
+    set column width of range "BD:#{w}" of ws to 12
+    calculate ws
+    set co to make new chart object at end of ws with properties {left position:1030, top:(top of range "A4" of ws), width:500, height:285}
+    set ch to chart of co
+    #{ser.map { |c, n, _| "make new series at end of ch with properties {name:\"#{n}\", series values:\"='#{SUM}'!$#{c}$#{f}:$#{c}$#{z}\", xvalues:\"='#{SUM}'!$BD$#{f}:$BD$#{z}\"}" }.join("\n    ")}
+    set chart type of ch to line chart
+    #{ser.each_with_index.map { |(_, _, c), i| "set color of border of series #{i + 1} of ch to {#{c.join(', ')}}\n    set weight of border of series #{i + 1} of ch to border weight medium" }.join("\n    ")}
+    set cx to (get axis ch axis type category axis which axis primary axis)
+    set vx to (get axis ch axis type value axis which axis primary axis)
+    set has major gridlines of vx to false
+    set number format of tick labels of vx to "0%"
+    try
+      set category type of cx to category scale
+    end try
+    try
+      set number format of tick labels of cx to "d-mmm"
+      set tick label spacing of cx to 4
+      set tick label position of cx to tick label position low
+    end try
+    set has title of ch to true
+    set caption of chart title of ch to "MoM growth in weekly tokens, with and without outliers (vs. 4 weeks earlier)"
+    set has legend of ch to true
+    set position of legend object of ch to legend position bottom
+    set name of font object of chart area object of ch to "Arial"
+    set font size of font object of chart area object of ch to 8
+    set font size of font object of chart title of ch to 9.6
+    set bold of font object of chart title of ch to false
+    try
+      set line style of border of chart area object of ch to line style none
+    end try
+  AS
+end
+PAL3 = [[31, 73, 125], [30, 155, 215], [28, 216, 192]].freeze
+
 names = osa(tell("set r to \"\"\nrepeat with s in (get worksheets of wb)\nset r to r & (name of s) & \"|\"\nend repeat\nreturn r"), 'wt_names').split('|')
 if !ARGV.include?('--rebuild') && ([SUM, DRV, COD, PRI] - names).empty?
   ext = []
+  has_outl = osa(tell("return (value of range \"BD#{R0[SUM] - 1}\" of worksheet #{q(SUM)} of wb) as string"), 'wt_outl_has').strip == 'Week starting'
   [SUM, DRV, COD].each do |s|
     l = sheet_info(s, 'A', R0[s], 400); next unless LASTROW[s] > l
-    fill.(s, l + 1, LASTROW[s]); ext << [s, l, LASTROW[s]]; puts "#{s}: +#{LASTROW[s] - l} weeks"
+    fill.(s, l + 1, LASTROW[s]); outl_fill.(l + 1, LASTROW[s]) if s == SUM && has_outl; ext << [s, l, LASTROW[s]]; puts "#{s}: +#{LASTROW[s] - l} weeks"
   end
   File.write(File.join(TU::RAW, 'build_log_weekly_tabs.json'), JSON.generate('charts' => ext)) if ext.any? # extend_charts.rb moves the charts
+  outl_build.call unless has_outl
   osa(tell("set calculation to calculation automatic\ncalculate\nsave wb"), 'wt_save')
   exit
 end
 _f = File.join(__dir__, 'weekly_tabs_charts.rb'); eval(File.read(_f), binding, _f) # shares the lambdas above
+outl_build.call
+osa(tell("calculate\nsave wb"), 'wt_outl_save')
