@@ -10991,3 +10991,19 @@ date,agent,package,downloads
 2026-12-21,Cline,cline,12523
 2026-12-21,Codebuff,codebuff,103
 2026-12-21,opencode,opencode-ai,495810
+2026-12-22,Amp,@ampcode/cli,13652
+2026-12-22,Claude Code,@anthropic-ai/claude-code,2912435
+2026-12-22,Crush,@charmland/crush,795
+2026-12-22,DeepSeek dsh,@deepseek-ai/dsh,117925
+2026-12-22,Pi,@earendil-works/pi-coding-agent,1487234
+2026-12-22,GitHub Copilot,@github/copilot,360880
+2026-12-22,Gemini CLI / Antigravity CLI,@google/gemini-cli,96751
+2026-12-22,Kilo Code,@kilocode/cli,6814
+2026-12-22,Pi,@mariozechner/pi-coding-agent,101947
+2026-12-22,OpenAI Codex,@openai/codex,4688276
+2026-12-22,opencode,@opencode/cli,177585
+2026-12-22,Qwen Code,@qwen-code/qwen-code,60785
+2026-12-22,Amp,@sourcegraph/amp,2298
+2026-12-22,Cline,cline,13020
+2026-12-22,Codebuff,codebuff,78
+2026-12-22,opencode,opencode-ai,733310

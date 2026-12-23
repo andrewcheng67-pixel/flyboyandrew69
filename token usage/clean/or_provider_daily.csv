@@ -71,8 +71,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-05,recraft,Recraft,8814269,8814269,0
 2026-09-05,fish-audio,Fish Audio,1163440,1163440,0
 2026-09-05,deepgram,Deepgram,726470,726470,0
-2026-09-05,runway,Runway,0,0,0
 2026-09-05,heygen,HeyGen,0,0,0
+2026-09-05,runway,Runway,0,0,0
 2026-09-06,openai,OpenAI,2559561807547,0,2559561807547
 2026-09-06,tencent,Tencent Cloud,2054262649070,0,2054262649070
 2026-09-06,z-ai,Z.ai,892533808393,0,892533808393
@@ -145,8 +145,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-06,perceptron,Perceptron,6892018,6892018,0
 2026-09-06,fish-audio,Fish Audio,1608959,1608959,0
 2026-09-06,deepgram,Deepgram,877692,877692,0
-2026-09-06,runway,Runway,0,0,0
 2026-09-06,heygen,HeyGen,0,0,0
+2026-09-06,runway,Runway,0,0,0
 2026-09-07,tencent,Tencent Cloud,3803546781534,0,3803546781534
 2026-09-07,openai,OpenAI,3130842298239,0,3130842298239
 2026-09-07,z-ai,Z.ai,926630634363,0,926630634363
@@ -219,8 +219,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-07,sourceful,Sourceful,10588588,10588588,0
 2026-09-07,fish-audio,Fish Audio,1708151,1708151,0
 2026-09-07,deepgram,Deepgram,375260,375260,0
-2026-09-07,runway,Runway,0,0,0
 2026-09-07,heygen,HeyGen,0,0,0
+2026-09-07,runway,Runway,0,0,0
 2026-09-08,tencent,Tencent Cloud,3965183875241,0,3965183875241
 2026-09-08,openai,OpenAI,2636448171744,0,2636448171744
 2026-09-08,xiaomi,Xiaomi,1406649220788,0,1406649220788
@@ -441,8 +441,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-10,sourceful,Sourceful,14455786,14455786,0
 2026-09-10,fish-audio,Fish Audio,1670241,1670241,0
 2026-09-10,deepgram,Deepgram,517765,517765,0
-2026-09-10,runway,Runway,0,0,0
 2026-09-10,heygen,HeyGen,0,0,0
+2026-09-10,runway,Runway,0,0,0
 2026-09-11,openai,OpenAI,2387809901870,0,2387809901870
 2026-09-11,tencent,Tencent Cloud,2296319660395,0,2296319660395
 2026-09-11,xiaomi,Xiaomi,1184567442102,0,1184567442102
@@ -515,8 +515,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-11,sourceful,Sourceful,10031412,10031412,0
 2026-09-11,fish-audio,Fish Audio,2260539,2260539,0
 2026-09-11,deepgram,Deepgram,432236,432236,0
-2026-09-11,runway,Runway,0,0,0
 2026-09-11,heygen,HeyGen,0,0,0
+2026-09-11,runway,Runway,0,0,0
 2026-09-12,openai,OpenAI,4235454086582,0,4235454086582
 2026-09-12,tencent,Tencent Cloud,1960403659149,0,1960403659149
 2026-09-12,xiaomi,Xiaomi,975133818086,0,975133818086
@@ -1049,8 +1049,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-18,krea,Krea,10302131,10302131,0
 2026-09-18,fish-audio,Fish Audio,1693543,1693543,0
 2026-09-18,deepgram,Deepgram,636401,636401,0
-2026-09-18,runway,Runway,0,0,0
 2026-09-18,heygen,HeyGen,0,0,0
+2026-09-18,runway,Runway,0,0,0
 2026-09-19,tencent,Tencent Cloud,1888471556589,0,1888471556589
 2026-09-19,deepseek,DeepSeek,1502125450375,0,1502125450375
 2026-09-19,openai,OpenAI,1463239526784,0,1463239526784
@@ -1126,8 +1126,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-19,perceptron,Perceptron,6529656,6529656,0
 2026-09-19,fish-audio,Fish Audio,1542919,1542919,0
 2026-09-19,deepgram,Deepgram,1008652,1008652,0
-2026-09-19,heygen,HeyGen,0,0,0
 2026-09-19,runway,Runway,0,0,0
+2026-09-19,heygen,HeyGen,0,0,0
 2026-09-20,tencent,Tencent Cloud,2454806991135,0,2454806991135
 2026-09-20,openai,OpenAI,1522788108237,0,1522788108237
 2026-09-20,relace,Relace,1237647726535,1237552715380,95011155
@@ -1203,8 +1203,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-20,perceptron,Perceptron,2880473,2880473,0
 2026-09-20,fish-audio,Fish Audio,1676470,1676470,0
 2026-09-20,deepgram,Deepgram,632774,632774,0
-2026-09-20,heygen,HeyGen,0,0,0
 2026-09-20,runway,Runway,0,0,0
+2026-09-20,heygen,HeyGen,0,0,0
 2026-09-21,coreweave,CoreWeave,2902525380215,2902525380215,0
 2026-09-21,tencent,Tencent Cloud,2379374834779,0,2379374834779
 2026-09-21,openai,OpenAI,1872234418427,0,1872234418427
@@ -1357,9 +1357,9 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-22,sourceful,Sourceful,9795322,9795322,0
 2026-09-22,fish-audio,Fish Audio,2564689,2564689,0
 2026-09-22,deepgram,Deepgram,665018,665018,0
+2026-09-22,runway,Runway,0,0,0
 2026-09-22,assemblyai,AssemblyAI,0,0,0
 2026-09-22,heygen,HeyGen,0,0,0
-2026-09-22,runway,Runway,0,0,0
 2026-09-23,openai,OpenAI,2363208424350,0,2363208424350
 2026-09-23,tencent,Tencent Cloud,2054343314228,0,2054343314228
 2026-09-23,together,Together,1450130209329,1450130209329,0
@@ -1437,9 +1437,9 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-23,sourceful,Sourceful,9226102,9226102,0
 2026-09-23,fish-audio,Fish Audio,2243039,2243039,0
 2026-09-23,deepgram,Deepgram,564485,564485,0
-2026-09-23,runway,Runway,0,0,0
-2026-09-23,assemblyai,AssemblyAI,0,0,0
 2026-09-23,heygen,HeyGen,0,0,0
+2026-09-23,assemblyai,AssemblyAI,0,0,0
+2026-09-23,runway,Runway,0,0,0
 2026-09-24,stealth,Stealth,2655544741927,2655544741927,0
 2026-09-24,openai,OpenAI,2376778377372,0,2376778377372
 2026-09-24,tencent,Tencent Cloud,1708435401689,0,1708435401689
@@ -1517,8 +1517,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-24,sourceful,Sourceful,8747141,8747141,0
 2026-09-24,fish-audio,Fish Audio,2272374,2272374,0
 2026-09-24,deepgram,Deepgram,644320,644320,0
-2026-09-24,heygen,HeyGen,0,0,0
 2026-09-24,runway,Runway,0,0,0
+2026-09-24,heygen,HeyGen,0,0,0
 2026-09-24,assemblyai,AssemblyAI,0,0,0
 2026-09-25,stealth,Stealth,3302418984099,3302418984099,0
 2026-09-25,openai,OpenAI,2272707444612,0,2272707444612
@@ -1555,6 +1555,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-25,inference-net,inference.net,93725096328,93725096328,0
 2026-09-25,venice,Venice,74275609167,74275609167,0
 2026-09-25,baseten,Baseten,62430609660,62430609660,0
+2026-09-25,thinkingmachines,Thinking Machines,53562104527,53562104527,0
 2026-09-25,digitalocean,DigitalOcean,51306061617,51306061617,0
 2026-09-25,cohere,Cohere,43604480400,25460703489,18143776911
 2026-09-25,nextbit,Nextbit,39165634364,39165634364,0
@@ -1597,8 +1598,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-25,sourceful,Sourceful,7822952,7822952,0
 2026-09-25,fish-audio,Fish Audio,2768429,2768429,0
 2026-09-25,deepgram,Deepgram,668664,668664,0
-2026-09-25,assemblyai,AssemblyAI,0,0,0
 2026-09-25,heygen,HeyGen,0,0,0
+2026-09-25,assemblyai,AssemblyAI,0,0,0
 2026-09-25,runway,Runway,0,0,0
 2026-09-26,stealth,Stealth,3620272401396,3620272401396,0
 2026-09-26,openai,OpenAI,2148154813611,0,2148154813611
@@ -1633,6 +1634,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-26,modal,Modal,102135530643,102135530643,0
 2026-09-26,xai,SpaceXSI,99438259646,0,99438259646
 2026-09-26,inference-net,inference.net,83837045413,83837045413,0
+2026-09-26,thinkingmachines,Thinking Machines,50699233754,50699233754,0
 2026-09-26,baseten,Baseten,49763915702,49763915702,0
 2026-09-26,venice,Venice,46763914904,46763914904,0
 2026-09-26,digitalocean,DigitalOcean,46420958716,46420958716,0
@@ -1677,9 +1679,9 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-26,sourceful,Sourceful,7718140,7718140,0
 2026-09-26,fish-audio,Fish Audio,2255978,2255978,0
 2026-09-26,deepgram,Deepgram,826456,826456,0
-2026-09-26,runway,Runway,0,0,0
-2026-09-26,heygen,HeyGen,0,0,0
 2026-09-26,assemblyai,AssemblyAI,0,0,0
+2026-09-26,heygen,HeyGen,0,0,0
+2026-09-26,runway,Runway,0,0,0
 2026-09-27,stealth,Stealth,3992030630843,3992030630843,0
 2026-09-27,openai,OpenAI,2043117178353,0,2043117178353
 2026-09-27,xiaomi,Xiaomi,1512748979982,0,1512748979982
@@ -1713,6 +1715,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-27,siliconflow,SiliconFlow,99321366601,99321366601,0
 2026-09-27,open-inference,Open Inference,83371987892,83371987892,0
 2026-09-27,xai,SpaceXSI,73114295649,0,73114295649
+2026-09-27,thinkingmachines,Thinking Machines,52145575191,52145575191,0
 2026-09-27,digitalocean,DigitalOcean,52038017364,52038017364,0
 2026-09-27,baseten,Baseten,45059056588,45059056588,0
 2026-09-27,venice,Venice,43406063378,43406063378,0
@@ -1757,8 +1760,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-27,sourceful,Sourceful,8842134,8842134,0
 2026-09-27,fish-audio,Fish Audio,2390051,2390051,0
 2026-09-27,deepgram,Deepgram,643843,643843,0
-2026-09-27,runway,Runway,0,0,0
 2026-09-27,assemblyai,AssemblyAI,0,0,0
+2026-09-27,runway,Runway,0,0,0
 2026-09-27,heygen,HeyGen,0,0,0
 2026-09-28,stealth,Stealth,4320990064607,4320990064607,0
 2026-09-28,openai,OpenAI,2727036978430,0,2727036978430
@@ -1798,6 +1801,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-28,venice,Venice,59454225229,59454225229,0
 2026-09-28,cohere,Cohere,54110873639,35771392869,18339480770
 2026-09-28,decart,Decart,50431779909,50431779909,0
+2026-09-28,thinkingmachines,Thinking Machines,48043819900,48043819900,0
 2026-09-28,baseten,Baseten,43976386531,43976386531,0
 2026-09-28,nextbit,Nextbit,40913320828,40913320828,0
 2026-09-28,open-inference,Open Inference,40670994652,40670994652,0
@@ -1839,8 +1843,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-28,fish-audio,Fish Audio,1593083,1593083,0
 2026-09-28,deepgram,Deepgram,900057,900057,0
 2026-09-28,scaledown,ScaleDown,2688,2688,0
-2026-09-28,heygen,HeyGen,0,0,0
 2026-09-28,runway,Runway,0,0,0
+2026-09-28,heygen,HeyGen,0,0,0
 2026-09-28,assemblyai,AssemblyAI,0,0,0
 2026-09-29,stealth,Stealth,5202730029816,5202730029816,0
 2026-09-29,openai,OpenAI,2612872414775,0,2612872414775
@@ -1882,6 +1886,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-29,cohere,Cohere,54268280635,34798777121,19469503514
 2026-09-29,baseten,Baseten,52425819917,52425819917,0
 2026-09-29,baidu,Baidu Qianfan,49503798162,49503798162,0
+2026-09-29,thinkingmachines,Thinking Machines,46598787502,46598787502,0
 2026-09-29,makora,Makora,39968127013,39968127013,0
 2026-09-29,reka,Reka AI,38547536846,38541504823,6032023
 2026-09-29,nextbit,Nextbit,36114641717,36114641717,0
@@ -1921,8 +1926,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-29,fish-audio,Fish Audio,2268139,2268139,0
 2026-09-29,deepgram,Deepgram,719347,719347,0
 2026-09-29,heygen,HeyGen,0,0,0
-2026-09-29,assemblyai,AssemblyAI,0,0,0
 2026-09-29,runway,Runway,0,0,0
+2026-09-29,assemblyai,AssemblyAI,0,0,0
 2026-09-30,stealth,Stealth,5331227812143,5331227812143,0
 2026-09-30,openai,OpenAI,2133553890645,0,2133553890645
 2026-09-30,together,Together,1989680317932,1989680317932,0
@@ -1963,6 +1968,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-09-30,digitalocean,DigitalOcean,58745913767,58745913767,0
 2026-09-30,cohere,Cohere,57257743446,39604225932,17653517514
 2026-09-30,decart,Decart,55798604852,55798604852,0
+2026-09-30,thinkingmachines,Thinking Machines,48772548626,48772548626,0
 2026-09-30,makora,Makora,40739660760,40739660760,0
 2026-09-30,reka,Reka AI,37153126425,37153126425,0
 2026-09-30,nextbit,Nextbit,28267827288,28267827288,0
@@ -2043,6 +2049,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-01,upstage,Upstage,59078988903,59078988903,0
 2026-10-01,sail-research,Sail Research,57659908672,57659908672,0
 2026-10-01,baseten,Baseten,51441276224,51441276224,0
+2026-10-01,thinkingmachines,Thinking Machines,48282769511,48282769511,0
 2026-10-01,digitalocean,DigitalOcean,46604736598,46604736598,0
 2026-10-01,reka,Reka AI,37400107828,37400107828,0
 2026-10-01,makora,Makora,33538234885,33538234885,0
@@ -2083,9 +2090,9 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-01,fish-audio,Fish Audio,1977268,1977268,0
 2026-10-01,deepgram,Deepgram,760288,760288,0
 2026-10-01,scaledown,ScaleDown,2789,2789,0
-2026-10-01,heygen,HeyGen,0,0,0
-2026-10-01,runway,Runway,0,0,0
 2026-10-01,assemblyai,AssemblyAI,0,0,0
+2026-10-01,runway,Runway,0,0,0
+2026-10-01,heygen,HeyGen,0,0,0
 2026-10-02,stealth,Stealth,5888229479936,5888229479936,0
 2026-10-02,openai,OpenAI,1958754506722,0,1958754506722
 2026-10-02,together,Together,1685291093687,1685291093687,0
@@ -2126,6 +2133,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-02,digitalocean,DigitalOcean,60532597051,60532597051,0
 2026-10-02,baseten,Baseten,56955989504,56955989504,0
 2026-10-02,cohere,Cohere,49683550160,35127807461,14555742699
+2026-10-02,thinkingmachines,Thinking Machines,47265195841,47265195841,0
 2026-10-02,nextbit,Nextbit,39408814523,39408814523,0
 2026-10-02,makora,Makora,39223479055,39223479055,0
 2026-10-02,modelrun,ModelRun [by Modular],34811088817,34811088817,0
@@ -2165,8 +2173,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-02,fish-audio,Fish Audio,5267028,5267028,0
 2026-10-02,deepgram,Deepgram,547377,547377,0
 2026-10-02,heygen,HeyGen,0,0,0
-2026-10-02,runway,Runway,0,0,0
 2026-10-02,assemblyai,AssemblyAI,0,0,0
+2026-10-02,runway,Runway,0,0,0
 2026-10-03,stealth,Stealth,6020532595343,6020532595343,0
 2026-10-03,xiaomi,Xiaomi,1509729709865,0,1509729709865
 2026-10-03,together,Together,1314855325376,1314855325376,0
@@ -2208,6 +2216,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-03,makora,Makora,52333130766,52333130766,0
 2026-10-03,cohere,Cohere,47909352643,34445451536,13463901107
 2026-10-03,xai,SpaceXSI,47531283517,0,47531283517
+2026-10-03,thinkingmachines,Thinking Machines,43479079284,43479079284,0
 2026-10-03,digitalocean,DigitalOcean,40395749378,40395749378,0
 2026-10-03,friendli,Friendli,40163929852,40163929852,0
 2026-10-03,reka,Reka AI,34928099505,34917197803,10901702
@@ -2246,8 +2255,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-03,sourceful,Sourceful,10000301,10000301,0
 2026-10-03,fish-audio,Fish Audio,3970603,3970603,0
 2026-10-03,deepgram,Deepgram,216393,216393,0
-2026-10-03,assemblyai,AssemblyAI,0,0,0
 2026-10-03,heygen,HeyGen,0,0,0
+2026-10-03,assemblyai,AssemblyAI,0,0,0
 2026-10-03,runway,Runway,0,0,0
 2026-10-04,stealth,Stealth,6726450923233,6726450923233,0
 2026-10-04,xiaomi,Xiaomi,1511721474048,0,1511721474048
@@ -2289,6 +2298,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-04,cohere,Cohere,51409532213,36390688397,15018843816
 2026-10-04,venice,Venice,50937005770,50937005770,0
 2026-10-04,makora,Makora,48762301804,48762301804,0
+2026-10-04,thinkingmachines,Thinking Machines,45167369184,45167369184,0
 2026-10-04,mistral,Mistral,43248738162,38604176444,4644561718
 2026-10-04,reka,Reka AI,38787988077,38776208606,11779471
 2026-10-04,digitalocean,DigitalOcean,36061843899,36061843899,0
@@ -2328,9 +2338,9 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-04,sourceful,Sourceful,13447834,13447834,0
 2026-10-04,fish-audio,Fish Audio,2240464,2240464,0
 2026-10-04,deepgram,Deepgram,134346,134346,0
+2026-10-04,heygen,HeyGen,0,0,0
 2026-10-04,runway,Runway,0,0,0
 2026-10-04,assemblyai,AssemblyAI,0,0,0
-2026-10-04,heygen,HeyGen,0,0,0
 2026-10-05,stealth,Stealth,4196744834641,4196744834641,0
 2026-10-05,relace,Relace,2296531679732,2296531679732,0
 2026-10-05,openai,OpenAI,1789950343507,0,1789950343507
@@ -2371,6 +2381,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-05,cohere,Cohere,58917294493,41932654421,16984640072
 2026-10-05,venice,Venice,56611590551,56611590551,0
 2026-10-05,modal,Modal,56580448686,56580448686,0
+2026-10-05,thinkingmachines,Thinking Machines,53411999562,53411999562,0
 2026-10-05,digitalocean,DigitalOcean,48910230835,48910230835,0
 2026-10-05,nextbit,Nextbit,41916329549,41916329549,0
 2026-10-05,open-inference,Open Inference,40834475334,40834475334,0
@@ -2410,8 +2421,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-05,sourceful,Sourceful,12476350,12476350,0
 2026-10-05,fish-audio,Fish Audio,5140145,5140145,0
 2026-10-05,deepgram,Deepgram,153121,153121,0
-2026-10-05,assemblyai,AssemblyAI,0,0,0
 2026-10-05,heygen,HeyGen,0,0,0
+2026-10-05,assemblyai,AssemblyAI,0,0,0
 2026-10-05,runway,Runway,0,0,0
 2026-10-06,openai,OpenAI,2298594045442,0,2298594045442
 2026-10-06,together,Together,2061928937210,2061928937210,0
@@ -2451,6 +2462,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-06,baseten,Baseten,70285070073,70285070073,0
 2026-10-06,modal,Modal,69372740042,69372740042,0
 2026-10-06,cohere,Cohere,69059798541,44987172369,24072626172
+2026-10-06,thinkingmachines,Thinking Machines,68068526634,68068526634,0
 2026-10-06,venice,Venice,60755496567,60755496567,0
 2026-10-06,friendli,Friendli,48176484819,48176484819,0
 2026-10-06,stepfun,StepFun,45434139775,0,45434139775
@@ -2492,8 +2504,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-06,fish-audio,Fish Audio,2791908,2791908,0
 2026-10-06,deepgram,Deepgram,234154,234154,0
 2026-10-06,heygen,HeyGen,0,0,0
-2026-10-06,runway,Runway,0,0,0
 2026-10-06,assemblyai,AssemblyAI,0,0,0
+2026-10-06,runway,Runway,0,0,0
 2026-10-07,together,Together,2380633156139,2380633156139,0
 2026-10-07,openai,OpenAI,2159907329889,0,2159907329889
 2026-10-07,relace,Relace,1936740576563,1936740576563,0
@@ -2533,6 +2545,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-07,makora,Makora,67786807032,67786807032,0
 2026-10-07,modal,Modal,67408276959,67408276959,0
 2026-10-07,cohere,Cohere,67360346452,43734445854,23625900598
+2026-10-07,thinkingmachines,Thinking Machines,65313768534,65313768534,0
 2026-10-07,open-inference,Open Inference,53144251647,53144251647,0
 2026-10-07,friendli,Friendli,46985972747,46985972747,0
 2026-10-07,stepfun,StepFun,45237112377,0,45237112377
@@ -2573,8 +2586,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-07,fish-audio,Fish Audio,2699281,2699281,0
 2026-10-07,elevenlabs,ElevenLabs,982376,982376,0
 2026-10-07,deepgram,Deepgram,303639,303639,0
-2026-10-07,heygen,HeyGen,0,0,0
 2026-10-07,runway,Runway,0,0,0
+2026-10-07,heygen,HeyGen,0,0,0
 2026-10-07,assemblyai,AssemblyAI,0,0,0
 2026-10-08,openai,OpenAI,2125950448590,0,2125950448590
 2026-10-08,xiaomi,Xiaomi,1804327395563,0,1804327395563
@@ -2615,6 +2628,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-08,venice,Venice,94329936920,94329936920,0
 2026-10-08,makora,Makora,84010262922,84010262922,0
 2026-10-08,baidu,Baidu Qianfan,65238475875,65238475875,0
+2026-10-08,thinkingmachines,Thinking Machines,63329212386,63329212386,0
 2026-10-08,cohere,Cohere,62783373577,36373130336,26410243241
 2026-10-08,modal,Modal,51616100712,51616100712,0
 2026-10-08,friendli,Friendli,51145594809,51145594809,0
@@ -2655,9 +2669,9 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-08,elevenlabs,ElevenLabs,2551008,2551008,0
 2026-10-08,fish-audio,Fish Audio,2486728,2486728,0
 2026-10-08,deepgram,Deepgram,147659,147659,0
-2026-10-08,assemblyai,AssemblyAI,0,0,0
 2026-10-08,heygen,HeyGen,0,0,0
 2026-10-08,runway,Runway,0,0,0
+2026-10-08,assemblyai,AssemblyAI,0,0,0
 2026-10-09,stepfun,StepFun,2588504984267,0,2588504984267
 2026-10-09,openai,OpenAI,2295708973875,0,2295708973875
 2026-10-09,xiaomi,Xiaomi,1867085657928,0,1867085657928
@@ -2702,6 +2716,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-09,moonshotai,Moonshot AI,73595806592,0,73595806592
 2026-10-09,friendli,Friendli,71284018543,71284018543,0
 2026-10-09,baidu,Baidu Qianfan,65108972506,65108972506,0
+2026-10-09,thinkingmachines,Thinking Machines,58319099195,58319099195,0
 2026-10-09,reka,Reka AI,52270369956,52265047325,5322631
 2026-10-09,perplexity,Perplexity,28179379106,0,28179379106
 2026-10-09,primeintellect,Prime Intellect,25089079336,25089079336,0
@@ -2739,8 +2754,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-09,fish-audio,Fish Audio,2638592,2638592,0
 2026-10-09,deepgram,Deepgram,162439,162439,0
 2026-10-09,scaledown,ScaleDown,3855,3855,0
-2026-10-09,runway,Runway,0,0,0
 2026-10-09,heygen,HeyGen,0,0,0
+2026-10-09,runway,Runway,0,0,0
 2026-10-09,assemblyai,AssemblyAI,0,0,0
 2026-10-10,stepfun,StepFun,3150532414497,0,3150532414497
 2026-10-10,xiaomi,Xiaomi,1745025536599,0,1745025536599
@@ -2786,6 +2801,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-10,baidu,Baidu Qianfan,63765100921,63765100921,0
 2026-10-10,mistral,Mistral,60870631428,46951529298,13919102130
 2026-10-10,moonshotai,Moonshot AI,57013872210,0,57013872210
+2026-10-10,thinkingmachines,Thinking Machines,53956158479,53956158479,0
 2026-10-10,reka,Reka AI,43168946150,43162125303,6820847
 2026-10-10,inceptron,Inceptron,31431097112,31431097112,0
 2026-10-10,primeintellect,Prime Intellect,25192768069,25192768069,0
@@ -2822,9 +2838,9 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-10,elevenlabs,ElevenLabs,2881853,2881853,0
 2026-10-10,deepgram,Deepgram,154194,154194,0
 2026-10-10,scaledown,ScaleDown,2310,2310,0
-2026-10-10,heygen,HeyGen,0,0,0
-2026-10-10,assemblyai,AssemblyAI,0,0,0
 2026-10-10,runway,Runway,0,0,0
+2026-10-10,assemblyai,AssemblyAI,0,0,0
+2026-10-10,heygen,HeyGen,0,0,0
 2026-10-11,stepfun,StepFun,2468087812271,0,2468087812271
 2026-10-11,xiaomi,Xiaomi,1532956803338,0,1532956803338
 2026-10-11,nvidia,NVIDIA,1393585537983,0,1393585537983
@@ -2867,6 +2883,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-11,friendli,Friendli,69895710733,69895710733,0
 2026-10-11,venice,Venice,65941321189,65941321189,0
 2026-10-11,cohere,Cohere,64812941481,41636708168,23176233313
+2026-10-11,thinkingmachines,Thinking Machines,56780522422,56780522422,0
 2026-10-11,xai,SpaceXSI,48372185409,0,48372185409
 2026-10-11,reka,Reka AI,41207410529,41200529079,6881450
 2026-10-11,moonshotai,Moonshot AI,36281549805,0,36281549805
@@ -2904,9 +2921,9 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-11,elevenlabs,ElevenLabs,3327572,3327572,0
 2026-10-11,fish-audio,Fish Audio,3088902,3088902,0
 2026-10-11,deepgram,Deepgram,80004,80004,0
-2026-10-11,runway,Runway,0,0,0
 2026-10-11,heygen,HeyGen,0,0,0
 2026-10-11,assemblyai,AssemblyAI,0,0,0
+2026-10-11,runway,Runway,0,0,0
 2026-10-12,stepfun,StepFun,3249815092790,0,3249815092790
 2026-10-12,deepseek,DeepSeek,1845851746270,0,1845851746270
 2026-10-12,xiaomi,Xiaomi,1818501479185,0,1818501479185
@@ -2951,6 +2968,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-12,cohere,Cohere,71090185931,47248509656,23841676275
 2026-10-12,perplexity,Perplexity,70140145561,0,70140145561
 2026-10-12,modal,Modal,62864024500,62864024500,0
+2026-10-12,thinkingmachines,Thinking Machines,57753948989,57753948989,0
 2026-10-12,moonshotai,Moonshot AI,56148504327,0,56148504327
 2026-10-12,reka,Reka AI,45532430681,45523556135,8874546
 2026-10-12,inceptron,Inceptron,30713351887,30713351887,0
@@ -2987,9 +3005,9 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-12,fish-audio,Fish Audio,3462296,3462296,0
 2026-10-12,scaledown,ScaleDown,1601468,1601468,0
 2026-10-12,deepgram,Deepgram,118494,118494,0
-2026-10-12,heygen,HeyGen,0,0,0
 2026-10-12,assemblyai,AssemblyAI,0,0,0
 2026-10-12,runway,Runway,0,0,0
+2026-10-12,heygen,HeyGen,0,0,0
 2026-10-13,stepfun,StepFun,2967532650458,0,2967532650458
 2026-10-13,xiaomi,Xiaomi,1925499276873,0,1925499276873
 2026-10-13,openai,OpenAI,1837573749379,0,1837573749379
@@ -3033,6 +3051,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-13,cohere,Cohere,72162924556,43577324458,28585600098
 2026-10-13,friendli,Friendli,70966511601,70966511601,0
 2026-10-13,reka,Reka AI,63362918895,63354949558,7969337
+2026-10-13,thinkingmachines,Thinking Machines,61023627160,61023627160,0
 2026-10-13,modal,Modal,54394002418,54394002418,0
 2026-10-13,perplexity,Perplexity,48616514973,0,48616514973
 2026-10-13,moonshotai,Moonshot AI,35393748763,0,35393748763
@@ -3071,8 +3090,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-13,fish-audio,Fish Audio,4462028,4462028,0
 2026-10-13,deepgram,Deepgram,112764,112764,0
 2026-10-13,heygen,HeyGen,5998,5998,0
-2026-10-13,runway,Runway,0,0,0
 2026-10-13,assemblyai,AssemblyAI,0,0,0
+2026-10-13,runway,Runway,0,0,0
 2026-10-14,stepfun,StepFun,3740489549684,0,3740489549684
 2026-10-14,openai,OpenAI,2022213676424,0,2022213676424
 2026-10-14,xiaomi,Xiaomi,1735561085277,0,1735561085277
@@ -3117,6 +3136,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-14,modal,Modal,67247942917,67247942917,0
 2026-10-14,reka,Reka AI,66705877255,66698556127,7321128
 2026-10-14,makora,Makora,64559492484,64559492484,0
+2026-10-14,thinkingmachines,Thinking Machines,60631933822,60631933822,0
 2026-10-14,inceptron,Inceptron,46380968111,46380968111,0
 2026-10-14,ionstream,Ionstream,38941483086,38941483086,0
 2026-10-14,cloudflare,Cloudflare,28761389645,28761389645,0
@@ -3198,6 +3218,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-15,mistral,Mistral,83289449732,62324524404,20964925328
 2026-10-15,makora,Makora,65951740500,65951740500,0
 2026-10-15,venice,Venice,62473774388,62473774388,0
+2026-10-15,thinkingmachines,Thinking Machines,58450147675,58450147675,0
 2026-10-15,reka,Reka AI,53014595655,52992671056,21924599
 2026-10-15,friendli,Friendli,51773015983,51773015983,0
 2026-10-15,primeintellect,Prime Intellect,51320238589,51320238589,0
@@ -3280,6 +3301,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-16,mistral,Mistral,79820968553,55413218898,24407749655
 2026-10-16,xai,SpaceXSI,77379022660,0,77379022660
 2026-10-16,cohere,Cohere,72842463385,39886863281,32955600104
+2026-10-16,thinkingmachines,Thinking Machines,58037599751,58037599751,0
 2026-10-16,reka,Reka AI,55165829713,55148513803,17315910
 2026-10-16,primeintellect,Prime Intellect,53471834994,53471834994,0
 2026-10-16,makora,Makora,48035181315,48035181315,0
@@ -3321,8 +3343,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-16,fish-audio,Fish Audio,6015813,6015813,0
 2026-10-16,deepgram,Deepgram,87065,87065,0
 2026-10-16,heygen,HeyGen,54913,54913,0
-2026-10-16,assemblyai,AssemblyAI,0,0,0
 2026-10-16,runway,Runway,0,0,0
+2026-10-16,assemblyai,AssemblyAI,0,0,0
 2026-10-17,deepseek,DeepSeek,1489759002716,0,1489759002716
 2026-10-17,xiaomi,Xiaomi,1338541251806,0,1338541251806
 2026-10-17,openai,OpenAI,1325170981643,0,1325170981643
@@ -3361,6 +3383,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-17,modal,Modal,111268412239,111268412239,0
 2026-10-17,reka,Reka AI,83881149601,83857902387,23247214
 2026-10-17,venice,Venice,69597483306,69597483306,0
+2026-10-17,thinkingmachines,Thinking Machines,62305772512,62305772512,0
 2026-10-17,makora,Makora,60521925657,60521925657,0
 2026-10-17,xai,SpaceXSI,50410282337,0,50410282337
 2026-10-17,friendli,Friendli,48954554670,48954554670,0
@@ -3405,8 +3428,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-17,fish-audio,Fish Audio,4414825,4414825,0
 2026-10-17,heygen,HeyGen,165821,165821,0
 2026-10-17,deepgram,Deepgram,114265,114265,0
-2026-10-17,runway,Runway,0,0,0
 2026-10-17,assemblyai,AssemblyAI,0,0,0
+2026-10-17,runway,Runway,0,0,0
 2026-10-18,deepseek,DeepSeek,1426135523623,0,1426135523623
 2026-10-18,openai,OpenAI,1201869337005,0,1201869337005
 2026-10-18,xiaomi,Xiaomi,1196099840668,0,1196099840668
@@ -3447,6 +3470,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-18,reka,Reka AI,84889053005,84866931900,22121105
 2026-10-18,xai,SpaceXSI,66538019719,0,66538019719
 2026-10-18,makora,Makora,66348897705,66348897705,0
+2026-10-18,thinkingmachines,Thinking Machines,61804793356,61804793356,0
 2026-10-18,venice,Venice,60443292803,60443292803,0
 2026-10-18,ionstream,Ionstream,50762479445,50762479445,0
 2026-10-18,friendli,Friendli,48352085610,48352085610,0
@@ -3532,6 +3556,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-19,xai,SpaceXSI,71112739856,0,71112739856
 2026-10-19,ionstream,Ionstream,63608333467,63608333467,0
 2026-10-19,decart,Decart,62524878667,62524878667,0
+2026-10-19,thinkingmachines,Thinking Machines,59741277805,59741277805,0
 2026-10-19,cohere,Cohere,57281117224,37309992448,19971124776
 2026-10-19,friendli,Friendli,49683989028,49683989028,0
 2026-10-19,makora,Makora,48896102929,48896102929,0
@@ -3573,8 +3598,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-19,fish-audio,Fish Audio,5788991,5788991,0
 2026-10-19,heygen,HeyGen,518883,518883,0
 2026-10-19,deepgram,Deepgram,318185,318185,0
-2026-10-19,assemblyai,AssemblyAI,0,0,0
 2026-10-19,runway,Runway,0,0,0
+2026-10-19,assemblyai,AssemblyAI,0,0,0
 2026-10-20,minimax,MiniMax,4070426599985,0,4070426599985
 2026-10-20,tencent,Tencent Cloud,1834270471301,0,1834270471301
 2026-10-20,openai,OpenAI,1829647650598,0,1829647650598
@@ -3617,6 +3642,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-20,reka,Reka AI,74187774745,74174635236,13139509
 2026-10-20,mistral,Mistral,72374982224,32015278150,40359704074
 2026-10-20,ionstream,Ionstream,61171926197,61171926197,0
+2026-10-20,thinkingmachines,Thinking Machines,57094862991,57094862991,0
 2026-10-20,near-ai,NEAR AI,55567256856,55567256856,0
 2026-10-20,cohere,Cohere,55348354882,36224786337,19123568545
 2026-10-20,friendli,Friendli,52900076964,52900076964,0
@@ -3703,6 +3729,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-21,reka,Reka AI,60731266389,60720287545,10978844
 2026-10-21,ionstream,Ionstream,58450892507,58450892507,0
 2026-10-21,friendli,Friendli,56321980685,56321980685,0
+2026-10-21,thinkingmachines,Thinking Machines,55991958048,55991958048,0
 2026-10-21,makora,Makora,54946898737,54946898737,0
 2026-10-21,cohere,Cohere,46937725044,28176162886,18761562158
 2026-10-21,near-ai,NEAR AI,45186117422,45186117422,0
@@ -3788,6 +3815,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-22,mistral,Mistral,96378967979,13274121650,83104846329
 2026-10-22,decart,Decart,93299594981,93299594981,0
 2026-10-22,reka,Reka AI,79889701763,79878359345,11342418
+2026-10-22,thinkingmachines,Thinking Machines,67837123971,67837123971,0
 2026-10-22,ionstream,Ionstream,63833887174,63833887174,0
 2026-10-22,cohere,Cohere,62441978112,42293573321,20148404791
 2026-10-22,makora,Makora,60976466137,60976466137,0
@@ -3876,6 +3904,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-23,cloudflare,Cloudflare,88067754683,88067754683,0
 2026-10-23,decart,Decart,87351215024,87351215024,0
 2026-10-23,primeintellect,Prime Intellect,86005279602,86005279602,0
+2026-10-23,thinkingmachines,Thinking Machines,81481018062,81481018062,0
 2026-10-23,makora,Makora,68267754609,68267754609,0
 2026-10-23,nebius,Nebius Token Factory,67125320214,67125320214,0
 2026-10-23,ionstream,Ionstream,57451890695,57451890695,0
@@ -3916,8 +3945,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-23,elevenlabs,ElevenLabs,5172758,5172758,0
 2026-10-23,heygen,HeyGen,282075,282075,0
 2026-10-23,deepgram,Deepgram,90411,90411,0
-2026-10-23,runway,Runway,0,0,0
 2026-10-23,assemblyai,AssemblyAI,0,0,0
+2026-10-23,runway,Runway,0,0,0
 2026-10-24,openai,OpenAI,2256204417732,0,2256204417732
 2026-10-24,inference-net,inference.net,1384024080696,1384024080696,0
 2026-10-24,deepseek,DeepSeek,1301380153459,0,1301380153459
@@ -3959,6 +3988,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-24,modal,Modal,97824758591,97824758591,0
 2026-10-24,venice,Venice,90075459586,90075459586,0
 2026-10-24,makora,Makora,87272053124,87272053124,0
+2026-10-24,thinkingmachines,Thinking Machines,83765423784,83765423784,0
 2026-10-24,reka,Reka AI,76357204943,76316858817,40346126
 2026-10-24,decart,Decart,74462382922,74462382922,0
 2026-10-24,cloudflare,Cloudflare,74112974804,74112974804,0
@@ -4002,8 +4032,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-24,elevenlabs,ElevenLabs,4537133,4537133,0
 2026-10-24,heygen,HeyGen,263785,263785,0
 2026-10-24,deepgram,Deepgram,89973,89973,0
-2026-10-24,runway,Runway,0,0,0
 2026-10-24,assemblyai,AssemblyAI,0,0,0
+2026-10-24,runway,Runway,0,0,0
 2026-10-25,openai,OpenAI,2095897763401,0,2095897763401
 2026-10-25,together,Together,2087270782038,2087270782038,0
 2026-10-25,inference-net,inference.net,1367894732665,1367894732665,0
@@ -4045,6 +4075,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-25,makora,Makora,91364818534,91364818534,0
 2026-10-25,venice,Venice,91295213541,91295213541,0
 2026-10-25,reka,Reka AI,89487501902,89481784337,5717565
+2026-10-25,thinkingmachines,Thinking Machines,81571553469,81571553469,0
 2026-10-25,decart,Decart,80634854197,80634854197,0
 2026-10-25,siliconflow,SiliconFlow,77462860498,77462860498,0
 2026-10-25,xai,SpaceXSI,76658435116,0,76658435116
@@ -4088,8 +4119,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-25,featherless,Featherless,5700691,5700691,0
 2026-10-25,heygen,HeyGen,380686,380686,0
 2026-10-25,deepgram,Deepgram,88512,88512,0
-2026-10-25,runway,Runway,0,0,0
 2026-10-25,assemblyai,AssemblyAI,0,0,0
+2026-10-25,runway,Runway,0,0,0
 2026-10-26,openai,OpenAI,2378053505806,0,2378053505806
 2026-10-26,together,Together,2128159639527,2128159639527,0
 2026-10-26,tencent,Tencent Cloud,1850524634739,0,1850524634739
@@ -4134,6 +4165,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-26,venice,Venice,96669547689,96669547689,0
 2026-10-26,primeintellect,Prime Intellect,95044587248,95044587248,0
 2026-10-26,reka,Reka AI,86991578217,86986614310,4963907
+2026-10-26,thinkingmachines,Thinking Machines,83425754031,83425754031,0
 2026-10-26,xai,SpaceXSI,78051312976,0,78051312976
 2026-10-26,ionstream,Ionstream,63407902442,63407902442,0
 2026-10-26,modelrun,ModelRun [by Modular],62125674366,62125674366,0
@@ -4174,8 +4206,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-26,featherless,Featherless,4923842,4923842,0
 2026-10-26,heygen,HeyGen,1309134,1309134,0
 2026-10-26,deepgram,Deepgram,78689,78689,0
-2026-10-26,assemblyai,AssemblyAI,0,0,0
 2026-10-26,runway,Runway,0,0,0
+2026-10-26,assemblyai,AssemblyAI,0,0,0
 2026-10-27,openai,OpenAI,2101374346974,0,2101374346974
 2026-10-27,tencent,Tencent Cloud,1773491478784,0,1773491478784
 2026-10-27,together,Together,1653479065081,1653479065081,0
@@ -4220,6 +4252,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-27,primeintellect,Prime Intellect,103155313229,103155313229,0
 2026-10-27,makora,Makora,92965440127,92965440127,0
 2026-10-27,venice,Venice,84073292724,84073292724,0
+2026-10-27,thinkingmachines,Thinking Machines,83121121388,83121121388,0
 2026-10-27,ionstream,Ionstream,81423684495,81423684495,0
 2026-10-27,modelrun,ModelRun [by Modular],80585445211,80585445211,0
 2026-10-27,xai,SpaceXSI,71145035452,0,71145035452
@@ -4307,6 +4340,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-28,makora,Makora,106382908417,106382908417,0
 2026-10-28,sail-research,Sail Research,104402286850,104402286850,0
 2026-10-28,venice,Venice,86167020540,86167020540,0
+2026-10-28,thinkingmachines,Thinking Machines,83309106486,83309106486,0
 2026-10-28,modelrun,ModelRun [by Modular],83041527846,83041527846,0
 2026-10-28,xai,SpaceXSI,71539481613,0,71539481613
 2026-10-28,perplexity,Perplexity,55928400001,0,55928400001
@@ -4390,6 +4424,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-29,primeintellect,Prime Intellect,108880438792,108880438792,0
 2026-10-29,cloudflare,Cloudflare,108564339422,108564339422,0
 2026-10-29,ionstream,Ionstream,98561951782,98561951782,0
+2026-10-29,thinkingmachines,Thinking Machines,84649567384,84649567384,0
 2026-10-29,venice,Venice,82881064992,82881064992,0
 2026-10-29,decart,Decart,79254426690,79254426690,0
 2026-10-29,xai,SpaceXSI,76241550437,0,76241550437
@@ -4476,6 +4511,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-30,modal,Modal,94613557636,94613557636,0
 2026-10-30,cloudflare,Cloudflare,94068524417,94068524417,0
 2026-10-30,particle-ai,Particle AI,92468403287,92468403287,0
+2026-10-30,thinkingmachines,Thinking Machines,84075109461,84075109461,0
 2026-10-30,primeintellect,Prime Intellect,78693005003,78693005003,0
 2026-10-30,mistral,Mistral,73031663610,18722099135,54309564475
 2026-10-30,modelrun,ModelRun [by Modular],72261406625,72261406625,0
@@ -4562,6 +4598,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-10-31,primeintellect,Prime Intellect,95418739765,95418739765,0
 2026-10-31,crusoe,Crusoe,90173293208,90173293208,0
 2026-10-31,siliconflow,SiliconFlow,87882042707,87882042707,0
+2026-10-31,thinkingmachines,Thinking Machines,72989067494,72989067494,0
 2026-10-31,cloudflare,Cloudflare,69196784862,69196784862,0
 2026-10-31,venice,Venice,63620724279,63620724279,0
 2026-10-31,makora,Makora,63316165287,63316165287,0
@@ -4648,6 +4685,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-11-01,particle-ai,Particle AI,111239486699,111239486699,0
 2026-11-01,ionstream,Ionstream,108368728161,108368728161,0
 2026-11-01,cloudflare,Cloudflare,108347518584,108347518584,0
+2026-11-01,thinkingmachines,Thinking Machines,81190243428,81190243428,0
 2026-11-01,primeintellect,Prime Intellect,78855670227,78855670227,0
 2026-11-01,siliconflow,SiliconFlow,71452409950,71452409950,0
 2026-11-01,makora,Makora,65677017966,65677017966,0
@@ -4739,6 +4777,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-11-02,ionstream,Ionstream,111723724004,111723724004,0
 2026-11-02,siliconflow,SiliconFlow,103408939479,103408939479,0
 2026-11-02,sail-research,Sail Research,93741949441,93741949441,0
+2026-11-02,thinkingmachines,Thinking Machines,86132765729,86132765729,0
 2026-11-02,makora,Makora,78337938470,78337938470,0
 2026-11-02,venice,Venice,76545295883,76545295883,0
 2026-11-02,mistral,Mistral,67890102104,49563089239,18327012865
@@ -4782,8 +4821,8 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-11-02,heygen,HeyGen,3369389,3369389,0
 2026-11-02,deepgram,Deepgram,134571,134571,0
 2026-11-02,assemblyai,AssemblyAI,34312,34312,0
-2026-11-02,runway,Runway,0,0,0
 2026-11-02,recursive,Recursive,0,0,0
+2026-11-02,runway,Runway,0,0,0
 2026-11-03,deepseek,DeepSeek,3382348942431,0,3382348942431
 2026-11-03,deepinfra,DeepInfra,2428036288763,2428036288763,0
 2026-11-03,openai,OpenAI,2104371127977,0,2104371127977
@@ -4831,6 +4870,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-11-03,venice,Venice,84376313796,84376313796,0
 2026-11-03,mistral,Mistral,70524262480,49424470744,21099791736
 2026-11-03,xai,SpaceXSI,68315909604,0,68315909604
+2026-11-03,thinkingmachines,Thinking Machines,61507249099,61507249099,0
 2026-11-03,decart,Decart,55855495021,55855495021,0
 2026-11-03,perplexity,Perplexity,52548574763,0,52548574763
 2026-11-03,nebius,Nebius Token Factory,48741022040,48741022040,0
@@ -4923,6 +4963,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-11-04,venice,Venice,54604734189,54604734189,0
 2026-11-04,nebius,Nebius Token Factory,48696963017,48696963017,0
 2026-11-04,decart,Decart,46489765185,46489765185,0
+2026-11-04,thinkingmachines,Thinking Machines,39765621623,39765621623,0
 2026-11-04,reka,Reka AI,35136384160,35108527421,27856739
 2026-11-04,inceptron,Inceptron,34068991605,34068991605,0
 2026-11-04,friendli,Friendli,28950923064,28950923064,0
@@ -5393,6 +5434,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-11-09,io-net,io.net,6279171198,6279171198,0
 2026-11-09,respan,Respan,6045832943,6045832943,0
 2026-11-09,chutes,Chutes,5517597650,5517597650,0
+2026-11-09,thinkingmachines,Thinking Machines,5174519802,5174519802,0
 2026-11-09,tenstorrent,Tenstorrent,4875422647,4875422647,0
 2026-11-09,parallel,Parallel,4869116366,4869116366,0
 2026-11-09,scaledown,ScaleDown,3602929634,3602929634,0
@@ -5455,6 +5497,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-11-10,baseten,Baseten,175378574841,175378574841,0
 2026-11-10,xai,SpaceXSI,155387872576,0,155387872576
 2026-11-10,moonshotai,Moonshot AI,137132150575,0,137132150575
+2026-11-10,thinkingmachines,Thinking Machines,135590049476,135590049476,0
 2026-11-10,decart,Decart,111094236329,111094236329,0
 2026-11-10,ionstream,Ionstream,108399773740,108399773740,0
 2026-11-10,cloudflare,Cloudflare,106316364557,106316364557,0
@@ -5545,6 +5588,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-11-11,z-ai,Z.ai,235697698451,0,235697698451
 2026-11-11,minimax,MiniMax,232419263212,0,232419263212
 2026-11-11,mistral,Mistral,206133620322,185944273793,20189346529
+2026-11-11,thinkingmachines,Thinking Machines,179449593252,179449593252,0
 2026-11-11,baseten,Baseten,172911006449,172911006449,0
 2026-11-11,ionstream,Ionstream,165608509699,165608509699,0
 2026-11-11,perplexity,Perplexity,130145957105,0,130145957105
@@ -5637,6 +5681,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-11-12,upstage,Upstage,234377586382,234377586382,0
 2026-11-12,streamlake,StreamLake,222210784305,222210784305,0
 2026-11-12,particle-ai,Particle AI,213191288623,213191288623,0
+2026-11-12,thinkingmachines,Thinking Machines,186680830618,186680830618,0
 2026-11-12,ionstream,Ionstream,184923256978,184923256978,0
 2026-11-12,modal,Modal,167040274488,167040274488,0
 2026-11-12,baseten,Baseten,167008845422,167008845422,0
@@ -5728,6 +5773,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-11-13,crusoe,Crusoe,257683531937,257683531937,0
 2026-11-13,upstage,Upstage,257266726706,257266726706,0
 2026-11-13,parasail,Parasail,228772839814,228772839814,0
+2026-11-13,thinkingmachines,Thinking Machines,205114707413,205114707413,0
 2026-11-13,modal,Modal,197870548362,197870548362,0
 2026-11-13,mistral,Mistral,196568928367,176803241075,19765687292
 2026-11-13,sail-research,Sail Research,193032078236,193032078236,0
@@ -5818,6 +5864,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-11-14,fireworks,Fireworks,261013954918,261013954918,0
 2026-11-14,upstage,Upstage,245480087012,245480087012,0
 2026-11-14,river,River,239782194146,239782194146,0
+2026-11-14,thinkingmachines,Thinking Machines,179513425931,179513425931,0
 2026-11-14,modal,Modal,171383023215,171383023215,0
 2026-11-14,parasail,Parasail,169759790056,169759790056,0
 2026-11-14,baseten,Baseten,162852934217,162852934217,0
@@ -5913,6 +5960,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-11-15,fireworks,Fireworks,224859781943,224859781943,0
 2026-11-15,z-ai,Z.ai,222140146124,0,222140146124
 2026-11-15,river,River,196614825253,196614825253,0
+2026-11-15,thinkingmachines,Thinking Machines,194051605802,194051605802,0
 2026-11-15,baseten,Baseten,173692545979,173692545979,0
 2026-11-15,streamlake,StreamLake,163612597159,163612597159,0
 2026-11-15,modal,Modal,153635441293,153635441293,0
@@ -6009,6 +6057,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-11-16,parasail,Parasail,248767835188,248767835188,0
 2026-11-16,baseten,Baseten,215562826846,215562826846,0
 2026-11-16,crusoe,Crusoe,209392161862,209392161862,0
+2026-11-16,thinkingmachines,Thinking Machines,201574888117,201574888117,0
 2026-11-16,z-ai,Z.ai,154340219675,0,154340219675
 2026-11-16,streamlake,StreamLake,148226667411,148226667411,0
 2026-11-16,xai,SpaceXSI,140422397293,0,140422397293
@@ -6104,6 +6153,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-11-17,parasail,Parasail,264088939701,264088939701,0
 2026-11-17,sail-research,Sail Research,256476765274,256476765274,0
 2026-11-17,upstage,Upstage,233638622747,233638622747,0
+2026-11-17,thinkingmachines,Thinking Machines,207552587373,207552587373,0
 2026-11-17,crusoe,Crusoe,206293492357,206293492357,0
 2026-11-17,modal,Modal,176953802346,176953802346,0
 2026-11-17,cloudflare,Cloudflare,175379719213,175379719213,0
@@ -6201,6 +6251,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-11-18,baseten,Baseten,229840020261,229840020261,0
 2026-11-18,crusoe,Crusoe,226191723522,226191723522,0
 2026-11-18,upstage,Upstage,222557129863,222557129863,0
+2026-11-18,thinkingmachines,Thinking Machines,221391121368,221391121368,0
 2026-11-18,cloudflare,Cloudflare,196885574259,196885574259,0
 2026-11-18,moonshotai,Moonshot AI,185574747783,0,185574747783
 2026-11-18,modal,Modal,184913643323,184913643323,0
@@ -6302,6 +6353,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-11-19,crusoe,Crusoe,162577134546,162577134546,0
 2026-11-19,streamlake,StreamLake,143996004978,143996004978,0
 2026-11-19,perplexity,Perplexity,127029765583,0,127029765583
+2026-11-19,thinkingmachines,Thinking Machines,119572432439,119572432439,0
 2026-11-19,modal,Modal,97468327451,97468327451,0
 2026-11-19,siliconflow,SiliconFlow,89126633529,89126633529,0
 2026-11-19,mistral,Mistral,80116775525,49250782986,30865992539
@@ -9147,6 +9199,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-12-18,confidential-ai,Confidential AI,2533651154,2533651154,0
 2026-12-18,aion-labs,AionLabs,1143804063,1143804063,0
 2026-12-18,reflection,Reflection,981943239,981943239,0
+2026-12-18,ornn,Ornn,820683599,820683599,0
 2026-12-18,open-inference,Open Inference,681007260,681007260,0
 2026-12-18,recraft,Recraft,623154655,623154655,0
 2026-12-18,black-forest-labs,Black Forest Labs,478062113,0,478062113
@@ -9244,6 +9297,7 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-12-19,langchain,LangChain,9484854100,9484854100,0
 2026-12-19,voyageai,Voyage AI by MongoDB,9370280471,9370280471,0
 2026-12-19,moonshotai,Moonshot AI,6987773615,0,6987773615
+2026-12-19,ornn,Ornn,6720022461,6720022461,0
 2026-12-19,nex-agi,Nex AGI,4147030906,4147030906,0
 2026-12-19,baidu,Baidu Qianfan,4063889324,2902913343,1160975981
 2026-12-19,seed,Seed,3293219820,0,3293219820
@@ -9374,69 +9428,69 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-12-20,deepgram,Deepgram,97829,97829,0
 2026-12-20,assemblyai,AssemblyAI,23402,23402,0
 2026-12-20,runway,Runway,0,0,0
-2026-12-21,deepinfra,DeepInfra,2630339958433,2630339958433,0
-2026-12-21,relace,Relace,2061616626954,2061614109177,2517777
-2026-12-21,openai,OpenAI,2036696806957,0,2036696806957
-2026-12-21,fireworks,Fireworks,1976288873436,1976288873436,0
-2026-12-21,google-vertex,Google Vertex,1524820992138,709278086843,815542905295
-2026-12-21,inference-net,inference.net,1402201602151,1402201602151,0
-2026-12-21,modelrun,ModelRun [by Modular],1287514313709,1287514313709,0
+2026-12-21,deepinfra,DeepInfra,2630340369416,2630340369416,0
+2026-12-21,relace,Relace,2061617111049,2061614593272,2517777
+2026-12-21,openai,OpenAI,2036927150299,0,2036927150299
+2026-12-21,fireworks,Fireworks,1976288873749,1976288873749,0
+2026-12-21,google-vertex,Google Vertex,1524821513581,709278128730,815543384851
+2026-12-21,inference-net,inference.net,1402202311155,1402202311155,0
+2026-12-21,modelrun,ModelRun [by Modular],1287514332690,1287514332690,0
 2026-12-21,morph,Morph,1151824844975,1151734481981,90362994
-2026-12-21,deepseek,DeepSeek,1125118623368,0,1125118623368
+2026-12-21,deepseek,DeepSeek,1125119137327,0,1125119137327
 2026-12-21,typesafe,TypeSafe,981061581745,0,981061581745
-2026-12-21,cohere,Cohere,977860744343,973535640094,4325104249
+2026-12-21,cohere,Cohere,977860764432,973535660183,4325104249
 2026-12-21,tencent,Tencent Cloud,973816175548,0,973816175548
-2026-12-21,cloudflare,Cloudflare,971854372480,971854372480,0
-2026-12-21,together,Together,964028196026,964028196026,0
-2026-12-21,coreweave,CoreWeave,925544298251,925544298251,0
-2026-12-21,amazon-bedrock,Amazon Bedrock,893939815820,893939815820,0
+2026-12-21,cloudflare,Cloudflare,971858449699,971858449699,0
+2026-12-21,together,Together,964028579277,964028579277,0
+2026-12-21,coreweave,CoreWeave,925544391229,925544391229,0
+2026-12-21,amazon-bedrock,Amazon Bedrock,893939839758,893939839758,0
 2026-12-21,particle-ai,Particle AI,881884537791,881884537791,0
 2026-12-21,mistral,Mistral,819263365705,36196998478,783066367227
-2026-12-21,nvidia,NVIDIA,784600254451,0,784600254451
-2026-12-21,upstage,Upstage,779131942198,779131942198,0
-2026-12-21,meta,Meta,776476855383,0,776476855383
+2026-12-21,nvidia,NVIDIA,784600255355,0,784600255355
+2026-12-21,upstage,Upstage,779132229886,779132229886,0
+2026-12-21,meta,Meta,776477011459,0,776477011459
 2026-12-21,sail-research,Sail Research,726422359857,726422359857,0
-2026-12-21,claude-on-aws,Claude Platform on AWS,679018237050,679018237050,0
-2026-12-21,pearl-research,Pearl Research,669880248878,669880248878,0
-2026-12-21,wafer,Wafer,624680177166,624680177166,0
-2026-12-21,anthropic,Anthropic,584169138597,0,584169138597
-2026-12-21,primeintellect,Prime Intellect,519540248571,519540248571,0
-2026-12-21,azure,Azure,507435333093,507435333093,0
-2026-12-21,minimax,MiniMax,502705273836,0,502705273836
+2026-12-21,claude-on-aws,Claude Platform on AWS,679018247639,679018247639,0
+2026-12-21,pearl-research,Pearl Research,669880342010,669880342010,0
+2026-12-21,wafer,Wafer,624680424392,624680424392,0
+2026-12-21,anthropic,Anthropic,584169159081,0,584169159081
+2026-12-21,primeintellect,Prime Intellect,519540435572,519540435572,0
+2026-12-21,azure,Azure,507435344642,507435344642,0
+2026-12-21,minimax,MiniMax,502706701263,0,502706701263
 2026-12-21,digitalocean,DigitalOcean,463296427183,463296427183,0
-2026-12-21,river,River,456453322917,456453322917,0
+2026-12-21,river,River,456453898815,456453898815,0
 2026-12-21,doubleword,Doubleword,456185365282,456185365282,0
-2026-12-21,inferact-vllm,Inferact vLLM,419696127770,419696127770,0
-2026-12-21,alibaba,Alibaba Cloud Int.,397878624053,183026197991,214852426062
-2026-12-21,google-ai-studio,Google AI Studio,374110497776,0,374110497776
-2026-12-21,parasail,Parasail,343079158647,343079158647,0
+2026-12-21,inferact-vllm,Inferact vLLM,419696200992,419696200992,0
+2026-12-21,alibaba,Alibaba Cloud Int.,397878630302,183026200866,214852429436
+2026-12-21,google-ai-studio,Google AI Studio,374110724356,0,374110724356
+2026-12-21,parasail,Parasail,343079159526,343079159526,0
 2026-12-21,xiaomi,Xiaomi,334870342889,0,334870342889
 2026-12-21,perplexity,Perplexity,296674240336,115305103953,181369136383
-2026-12-21,pareto-inference,Pareto Inference,295019817242,295019817242,0
+2026-12-21,pareto-inference,Pareto Inference,295022193794,295022193794,0
 2026-12-21,modal,Modal,279450535390,279450535390,0
 2026-12-21,crusoe,Crusoe,271432468575,271432468575,0
 2026-12-21,anyscale,Anyscale,219003946330,219003946330,0
 2026-12-21,stepfun,StepFun,212714402863,208568170357,4146232506
-2026-12-21,nebius,Nebius Token Factory,204179647147,204179647147,0
-2026-12-21,ionstream,Ionstream,186100662783,186100662783,0
+2026-12-21,nebius,Nebius Token Factory,204180686688,204180686688,0
+2026-12-21,ionstream,Ionstream,186101002195,186101002195,0
 2026-12-21,baseten,Baseten,181270369364,181270369364,0
 2026-12-21,reka,Reka AI,177791402924,177791402924,0
-2026-12-21,makora,Makora,150211499869,150211499869,0
-2026-12-21,siliconflow,SiliconFlow,148618175247,148618175247,0
+2026-12-21,makora,Makora,150211509526,150211509526,0
+2026-12-21,siliconflow,SiliconFlow,148618180029,148618180029,0
 2026-12-21,hyperbolic,Hyperbolic,140246462435,140246462435,0
-2026-12-21,inworld,Inworld,124896181760,124896181760,0
+2026-12-21,inworld,Inworld,124896184744,124896184744,0
 2026-12-21,scaledown,ScaleDown,120289685491,120289685491,0
-2026-12-21,z-ai,Z.ai,101548297044,0,101548297044
+2026-12-21,z-ai,Z.ai,101548300727,0,101548300727
 2026-12-21,streamlake,StreamLake,95366714339,95366714339,0
 2026-12-21,venice,Venice,73253631628,73253631628,0
 2026-12-21,inceptron,Inceptron,72039534270,72039534270,0
-2026-12-21,recursive,Recursive,67612670075,67612670075,0
+2026-12-21,recursive,Recursive,67612682797,67612682797,0
 2026-12-21,decart,Decart,64990306644,64990306644,0
 2026-12-21,langchain,LangChain,57243173084,57243173084,0
-2026-12-21,friendli,Friendli,52478910276,52478910276,0
+2026-12-21,friendli,Friendli,52478943025,52478943025,0
 2026-12-21,primalabs,PrimaLabs,50686686866,50686686866,0
 2026-12-21,liquid,Liquid,41422782873,0,41422782873
-2026-12-21,nextbit,Nextbit,37647738729,37647738729,0
+2026-12-21,nextbit,Nextbit,37647799073,37647799073,0
 2026-12-21,xai,SpaceXSI,34158705760,0,34158705760
 2026-12-21,dekallm,DekaLLM,32265290875,32265290875,0
 2026-12-21,near-ai,NEAR AI,28937125172,28937125172,0
@@ -9444,15 +9498,15 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-12-21,chutes,Chutes,26744119681,26744119681,0
 2026-12-21,tenstorrent,Tenstorrent,26225458071,26225458071,0
 2026-12-21,featherless,Featherless,25515375373,25515375373,0
-2026-12-21,darkbloom,Darkbloom,23784260659,23784260659,0
-2026-12-21,kt,KT,23373321655,23373321655,0
+2026-12-21,darkbloom,Darkbloom,23784268521,23784268521,0
+2026-12-21,kt,KT,23373326934,23373326934,0
 2026-12-21,groq,Groq,21592618561,21592618561,0
 2026-12-21,ambient,Ambient,18117498955,18117498955,0
 2026-12-21,akashml,AkashML,15310969740,15310969740,0
 2026-12-21,voyageai,Voyage AI by MongoDB,14927115520,14927115520,0
 2026-12-21,moonshotai,Moonshot AI,14044050951,0,14044050951
 2026-12-21,tinfoil,Tinfoil,13501036930,13501036930,0
-2026-12-21,baidu,Baidu Qianfan,12710978110,11722408577,988569533
+2026-12-21,baidu,Baidu Qianfan,12710979332,11722409799,988569533
 2026-12-21,io-net,io.net,11357095528,11357095528,0
 2026-12-21,krea,Krea,9240808860,9240808860,0
 2026-12-21,subquadratic,Subquadratic,7268342234,7268342234,0
@@ -9477,5 +9531,112 @@ date,provider_slug,provider,total_tokens,indirect_tokens_est,direct_tokens_est
 2026-12-21,sourceful,Sourceful,7643803,7643803,0
 2026-12-21,speechify,Speechify,389857,389857,0
 2026-12-21,deepgram,Deepgram,132843,132843,0
+2026-12-21,alchemy,Alchemy,29859,29859,0
 2026-12-21,assemblyai,AssemblyAI,17437,17437,0
 2026-12-21,runway,Runway,0,0,0
+2026-12-22,deepseek,DeepSeek,8220727896218,0,8220727896218
+2026-12-22,deepinfra,DeepInfra,2580872520223,2580872520223,0
+2026-12-22,openai,OpenAI,2336478128885,0,2336478128885
+2026-12-22,fireworks,Fireworks,2216357798044,2216357798044,0
+2026-12-22,relace,Relace,1725526027915,1725523604019,2423896
+2026-12-22,google-vertex,Google Vertex,1709407990054,772455999365,936951990689
+2026-12-22,cloudflare,Cloudflare,1233725758583,1233725758583,0
+2026-12-22,modelrun,ModelRun [by Modular],1212480802154,1212480802154,0
+2026-12-22,typesafe,TypeSafe,1129396070147,0,1129396070147
+2026-12-22,coreweave,CoreWeave,1120830970135,1120830970135,0
+2026-12-22,cohere,Cohere,1080703590411,1072556127480,8147462931
+2026-12-22,nvidia,NVIDIA,1055669421406,0,1055669421406
+2026-12-22,morph,Morph,1053393631778,1053089828564,303803214
+2026-12-22,inference-net,inference.net,1053138865378,1053138865378,0
+2026-12-22,tencent,Tencent Cloud,980446425676,0,980446425676
+2026-12-22,together,Together,971530020972,971530020972,0
+2026-12-22,particle-ai,Particle AI,932691129582,932691129582,0
+2026-12-22,amazon-bedrock,Amazon Bedrock,900977826507,900977826507,0
+2026-12-22,pearl-research,Pearl Research,861982568620,861982568620,0
+2026-12-22,claude-on-aws,Claude Platform on AWS,812184286122,812184286122,0
+2026-12-22,meta,Meta,810031700174,0,810031700174
+2026-12-22,sail-research,Sail Research,777182510369,777182510369,0
+2026-12-22,upstage,Upstage,754642882038,754642882038,0
+2026-12-22,mistral,Mistral,753655771604,30976436837,722679334767
+2026-12-22,anthropic,Anthropic,694594435669,0,694594435669
+2026-12-22,primeintellect,Prime Intellect,609303587276,609303587276,0
+2026-12-22,inferact-vllm,Inferact vLLM,542130751216,542130751216,0
+2026-12-22,doubleword,Doubleword,530483889660,530483889660,0
+2026-12-22,perplexity,Perplexity,500195682173,226177711862,274017970311
+2026-12-22,azure,Azure,439617147694,439617147694,0
+2026-12-22,minimax,MiniMax,395231618510,0,395231618510
+2026-12-22,google-ai-studio,Google AI Studio,390806271781,0,390806271781
+2026-12-22,wafer,Wafer,364346072365,364346072365,0
+2026-12-22,digitalocean,DigitalOcean,347653405750,347653405750,0
+2026-12-22,pareto-inference,Pareto Inference,347126314573,347126314573,0
+2026-12-22,parasail,Parasail,344645516753,344645516753,0
+2026-12-22,alibaba,Alibaba Cloud Int.,344048881585,150456907625,193591973960
+2026-12-22,xiaomi,Xiaomi,323682014150,0,323682014150
+2026-12-22,modal,Modal,320729129445,320729129445,0
+2026-12-22,river,River,313967155917,313967155917,0
+2026-12-22,stepfun,StepFun,239771366800,236721741410,3049625390
+2026-12-22,crusoe,Crusoe,225934113773,225934113773,0
+2026-12-22,nebius,Nebius Token Factory,223361395698,223361395698,0
+2026-12-22,anyscale,Anyscale,222015103749,222015103749,0
+2026-12-22,reka,Reka AI,158270803404,158270803404,0
+2026-12-22,inworld,Inworld,152730642466,152730642466,0
+2026-12-22,siliconflow,SiliconFlow,147749931653,147749931653,0
+2026-12-22,baseten,Baseten,144910188562,144910188562,0
+2026-12-22,ionstream,Ionstream,141124948246,141124948246,0
+2026-12-22,primalabs,PrimaLabs,133285879168,133285879168,0
+2026-12-22,scaledown,ScaleDown,126809833185,126809833185,0
+2026-12-22,hyperbolic,Hyperbolic,123239517211,123239517211,0
+2026-12-22,krea,Krea,105296096447,105296096447,0
+2026-12-22,z-ai,Z.ai,103580871153,0,103580871153
+2026-12-22,streamlake,StreamLake,87176530101,87176530101,0
+2026-12-22,nex-agi,Nex AGI,83951433667,83951433667,0
+2026-12-22,venice,Venice,74937789994,74937789994,0
+2026-12-22,inceptron,Inceptron,70257725546,70257725546,0
+2026-12-22,xai,SpaceXSI,67761506608,0,67761506608
+2026-12-22,decart,Decart,61828927546,61828927546,0
+2026-12-22,recursive,Recursive,57696436413,57696436413,0
+2026-12-22,dekallm,DekaLLM,56740950325,56740950325,0
+2026-12-22,friendli,Friendli,46081874654,46081874654,0
+2026-12-22,subquadratic,Subquadratic,45976008353,45976008353,0
+2026-12-22,liquid,Liquid,41638089643,0,41638089643
+2026-12-22,nextbit,Nextbit,38203558727,38203558727,0
+2026-12-22,moonshotai,Moonshot AI,36601160695,0,36601160695
+2026-12-22,makora,Makora,33745071011,33745071011,0
+2026-12-22,kt,KT,31054841011,31054841011,0
+2026-12-22,chutes,Chutes,29597428561,29597428561,0
+2026-12-22,near-ai,NEAR AI,29025881827,29025881827,0
+2026-12-22,tenstorrent,Tenstorrent,28343578184,28343578184,0
+2026-12-22,darkbloom,Darkbloom,26419963692,26419963692,0
+2026-12-22,voyageai,Voyage AI by MongoDB,22356144564,22356144564,0
+2026-12-22,ambient,Ambient,18895332879,18895332879,0
+2026-12-22,featherless,Featherless,18404095767,18404095767,0
+2026-12-22,antdigital,Ant Digital,17839897288,17839897288,0
+2026-12-22,baidu,Baidu Qianfan,17619966703,16987093649,632873054
+2026-12-22,groq,Groq,16397143630,16397143630,0
+2026-12-22,akashml,AkashML,15729605718,15729605718,0
+2026-12-22,io-net,io.net,13538320407,13538320407,0
+2026-12-22,langchain,LangChain,13224132549,13224132549,0
+2026-12-22,tinfoil,Tinfoil,10412713379,10412713379,0
+2026-12-22,respan,Respan,4503812446,4503812446,0
+2026-12-22,confidential-ai,Confidential AI,4339660088,4339660088,0
+2026-12-22,cerebras,Cerebras,3602113048,3602113048,0
+2026-12-22,seed,Seed,2971348577,0,2971348577
+2026-12-22,reflection,Reflection,2550111008,2550111008,0
+2026-12-22,aion-labs,AionLabs,1157491592,1157491592,0
+2026-12-22,celeris,Celeris,1152107439,1152107439,0
+2026-12-22,recraft,Recraft,543902622,543902622,0
+2026-12-22,heygen,HeyGen,509846542,509846542,0
+2026-12-22,open-inference,Open Inference,504606143,504606143,0
+2026-12-22,black-forest-labs,Black Forest Labs,485999237,0,485999237
+2026-12-22,sambanova,SambaNova,352675346,352675346,0
+2026-12-22,sakana,Sakana,265747980,265747980,0
+2026-12-22,parallel,Parallel,239578641,239578641,0
+2026-12-22,perceptron,Perceptron,41049280,41049280,0
+2026-12-22,fish-audio,Fish Audio,23126970,23126970,0
+2026-12-22,elevenlabs,ElevenLabs,20030247,20030247,0
+2026-12-22,juice,Juice,14377037,14377037,0
+2026-12-22,sourceful,Sourceful,9560436,9560436,0
+2026-12-22,speechify,Speechify,446889,446889,0
+2026-12-22,deepgram,Deepgram,86016,86016,0
+2026-12-22,assemblyai,AssemblyAI,53294,53294,0
+2026-12-22,runway,Runway,0,0,0

@@ -47,7 +47,7 @@ allenai/olmo-3.1-32b-think-20251215,allenai/olmo-3.1-32b-think,allenai,AllenAI: 
 allenai/olmo-7b-instruct,allenai/olmo-7b-instruct,allenai,OLMo 7B Instruct,true,allenai/OLMo-7B-Instruct,true,false,2024-05-10T00:00:00.000Z,allenai/olmo-7b-instruct
 alpindale/goliath-120b,alpindale/goliath-120b,alpindale,Goliath 120B,true,alpindale/goliath-120b,true,false,2023-11-10T00:00:00.000Z,alpindale/goliath-120b
 alpindale/magnum-72b,alpindale/magnum-72b,alpindale,Magnum 72B,true,alpindale/magnum-72b-v1,true,false,2024-07-11T00:00:00.000Z,alpindale/magnum-72b
-amazon/ergo-1.0-20261201,amazon/ergo-1.0,amazon,Amazon Ergo (TEE),true,Amazon-FMR/Ergo,true,true,2026-12-01T17:50:13.422Z,amazon/ergo-1.0
+amazon/ergo-1.0-20261201,amazon/ergo-1.0,amazon,Amazon Ergo,true,Amazon-FMR/Ergo,true,true,2026-12-01T17:50:13.422Z,amazon/ergo-1.0
 amazon/nova-2-lite-v1,amazon/nova-2-lite-v1,amazon,Amazon: Nova 2 Lite,false,"",true,true,2025-12-02T17:31:12.000Z,amazon/nova-2-lite-v1
 amazon/nova-lite-v1,amazon/nova-lite-v1,amazon,Amazon: Nova Lite 1.0,false,"",true,false,2024-12-05T22:22:43.403Z,amazon/nova-lite-v1
 amazon/nova-micro-v1,amazon/nova-micro-v1,amazon,Amazon: Nova Micro 1.0,false,"",true,false,2024-12-05T22:20:37.903Z,amazon/nova-micro-v1
@@ -143,7 +143,7 @@ black-forest-labs/flux-3-image-20261001,black-forest-labs/flux-3-image,black-for
 black-forest-labs/flux-3-image-klein-20261015,black-forest-labs/flux-3-image-klein,black-forest-labs,Black Forest Labs: FLUX 3 Image Klein,false,,false,false,2026-10-15T17:04:23.865Z,black-forest-labs/flux-3-image-klein
 black-forest-labs/flux-3-video-20260804,black-forest-labs/flux-3-video,black-forest-labs,Black Forest Labs: FLUX 3 Video,false,,false,false,2026-08-04T15:53:51.654Z,black-forest-labs/flux-3-video
 black-forest-labs/flux-video-edit-20260910,black-forest-labs/flux-video-edit,black-forest-labs,Black Forest Labs: FLUX Video Edit,false,,false,false,2026-09-10T20:52:12.304Z,black-forest-labs/flux-video-edit
-black-forest-labs/flux-video-upscale-20260819,black-forest-labs/flux-video-upscale,black-forest-labs,Black Forest Labs: FLUX Video Upscale,false,,false,false,2026-08-19T21:11:59.076Z,black-forest-labs/flux-video-upscale
+black-forest-labs/flux-video-upscale-20260819,black-forest-labs/flux-video-upscale,black-forest-labs,Black Forest Labs: FLUX Video Upscale V2,false,,false,false,2026-12-22T16:00:00.000Z,black-forest-labs/flux-video-upscale
 black-forest-labs/flux.2-flex,black-forest-labs/flux.2-flex,black-forest-labs,Black Forest Labs: FLUX.2 Flex,false,"",false,false,2025-11-25T04:46:27.810Z,black-forest-labs/flux.2-flex
 black-forest-labs/flux.2-klein-4b,black-forest-labs/flux.2-klein-4b,black-forest-labs,Black Forest Labs: FLUX.2 Klein 4B,true,black-forest-labs/FLUX.2-klein-4B,false,false,2026-01-14T22:20:28.450Z,black-forest-labs/flux.2-klein-4b
 black-forest-labs/flux.2-max,black-forest-labs/flux.2-max,black-forest-labs,Black Forest Labs: FLUX.2 Max,false,"",false,false,2025-12-16T03:59:30.221Z,black-forest-labs/flux.2-max
@@ -171,6 +171,7 @@ bytedance/seedance-2.0-mini-20260811,bytedance/seedance-2.0-mini,bytedance,ByteD
 bytedance/seedance-2.5-20260807,bytedance/seedance-2.5,bytedance,ByteDance: Seedance 2.5,false,,false,false,2026-08-07T22:20:53.235Z,bytedance/seedance-2.5
 bytedance/seedance-2.5-flash-20261115,bytedance/seedance-2.5-flash,bytedance,ByteDance: Seedance 2.5 Flash,false,,false,false,2026-11-17T00:21:41.930Z,bytedance/seedance-2.5-flash
 bytedance/seedance-2.6-20261218,bytedance/seedance-2.6,bytedance,ByteDance: Seedance 2.6,false,,false,false,2026-12-18T16:58:56.795Z,bytedance/seedance-2.6
+bytedance/seedance-2.6-flash-20261222,bytedance/seedance-2.6-flash,bytedance,ByteDance: Seedance 2.6 Flash,false,,false,false,2026-12-22T13:03:39.644Z,bytedance/seedance-2.6-flash
 bytedance/ui-tars-1.5-7b,bytedance/ui-tars-1.5-7b,bytedance,ByteDance: UI-TARS 7B ,true,ByteDance-Seed/UI-TARS-1.5-7B,true,false,2025-07-22T17:24:16.947Z,bytedance/ui-tars-1.5-7b
 canopylabs/orpheus-3b-0.1-ft,canopylabs/orpheus-3b-0.1-ft,canopylabs,Canopy Labs: Orpheus 3B,false,,false,false,2026-04-23T22:26:08.238Z,canopylabs/orpheus-3b-0.1-ft
 celeris/celeris-1.1-decision-20261203,celeris/celeris-1.1-decision,celeris,Celeris: Celeris 1.1 Decision,false,,false,false,2026-12-03T00:16:51.629Z,celeris/celeris-1.1-decision
@@ -1014,6 +1015,8 @@ rekaai/reka-edge-2603,rekaai/reka-edge,rekaai,Reka Edge,true,RekaAI/reka-edge-26
 rekaai/reka-flash-3,rekaai/reka-flash-3,rekaai,Reka Flash 3,true,RekaAI/reka-flash-3,true,true,2025-03-12T20:53:33.296Z,rekaai/reka-flash-3
 relace/relace-apply-3,relace/relace-apply-3,relace,Relace: Relace Apply 3,false,"",true,false,2025-09-26T12:59:32.878Z,relace/relace-apply-3
 relace/relace-search-20251208,relace/relace-search,relace,Relace: Relace Search,false,,true,false,2025-12-08T17:06:00.000Z,relace/relace-search
+resembleai/chatterbox-multilingual-20261222,resembleai/chatterbox-multilingual,resembleai,Resemble AI: Chatterbox Multilingual,false,,false,false,2026-12-22T20:42:14.943Z,resembleai/chatterbox-multilingual
+resembleai/chatterbox-turbo-20261222,resembleai/chatterbox-turbo,resembleai,Resemble AI: Chatterbox Turbo,false,,false,false,2026-12-22T20:42:10.639Z,resembleai/chatterbox-turbo
 respan/span-01-20260925,respan/span-01,respan,Respan: Span-01,false,,false,false,2026-09-26T01:52:30.538Z,respan/span-01
 respan/span-01-lite-20260925,respan/span-01-lite,respan,Respan: Span-01 Lite (free),false,,false,false,2026-09-26T01:52:22.831Z,respan/span-01-lite
 respan/span-02-20261015,respan/span-02,respan,Respan: Span-02,false,,false,false,2026-10-16T00:02:53.168Z,respan/span-02
@@ -1037,7 +1040,7 @@ scaledown/classify-1-20260928,scaledown/classify-1,scaledown,ScaleDown: Classify
 scaledown/extract-20260928,scaledown/extract,scaledown,ScaleDown: Extract,false,,true,false,2026-10-13T12:09:11.728Z,scaledown/extract
 scaledown/summarize-20260928,scaledown/summarize,scaledown,ScaleDown: Summarize,false,,true,false,2026-10-13T12:09:20.785Z,scaledown/summarize
 scaledown/toolcall-20261201,scaledown/toolcall,scaledown,ScaleDown: Toolcall (free),false,,true,false,2026-12-01T14:04:25.175Z,scaledown/toolcall
-scaledown/toolcall-fast-20261215,scaledown/toolcall-fast,scaledown,ScaleDown: Toolcall Fast (free),false,,true,false,2026-12-15T17:48:18.395Z,scaledown/toolcall-fast
+scaledown/toolcall-fast-20261215,scaledown/toolcall-fast,scaledown,ScaleDown: Toolcall Fast,false,,true,false,2026-12-15T17:48:18.395Z,scaledown/toolcall-fast
 scb10x/llama3.1-typhoon2-70b-instruct,scb10x/llama3.1-typhoon2-70b-instruct,scb10x,Typhoon2 70B Instruct,true,scb10x/llama3.1-typhoon2-70b-instruct,true,false,2025-03-28T21:09:30.941Z,scb10x/llama3.1-typhoon2-70b-instruct
 scb10x/llama3.1-typhoon2-8b-instruct,scb10x/llama3.1-typhoon2-8b-instruct,scb10x,Typhoon2 8B Instruct,true,scb10x/llama3.1-typhoon2-8b-instruct,true,false,2025-03-28T21:15:11.257Z,scb10x/llama3.1-typhoon2-8b-instruct
 sentence-transformers/all-minilm-l12-v2-20251117,sentence-transformers/all-minilm-l12-v2,sentence-transformers,Sentence Transformers: all-MiniLM-L12-v2,true,sentence-transformers/all-MiniLM-L12-v2,false,false,2025-11-18T02:15:55.450Z,sentence-transformers/all-minilm-l12-v2
@@ -1057,6 +1060,7 @@ sourceful/riverflow-v2-standard-preview,sourceful/riverflow-v2-standard-preview,
 sourceful/riverflow-v2.5-fast-20260605,sourceful/riverflow-v2.5-fast,sourceful,Sourceful: Riverflow V2.5 Fast,false,,false,true,2026-06-04T14:56:23.369Z,sourceful/riverflow-v2.5-fast
 sourceful/riverflow-v2.5-pro-20260605,sourceful/riverflow-v2.5-pro,sourceful,Sourceful: Riverflow V2.5 Pro,false,,false,true,2026-06-04T14:56:31.002Z,sourceful/riverflow-v2.5-pro
 sourceful/riverflow-v2.6-pro-20261029,sourceful/riverflow-v2.6-pro,sourceful,Sourceful: Riverflow V2.6 Pro,false,,false,true,2026-10-29T15:58:48.613Z,sourceful/riverflow-v2.6-pro
+sourceful/riverflow-v2.7-pro-20261222,sourceful/riverflow-v2.7-pro,sourceful,Sourceful: Riverflow V2.7 Pro,false,,false,true,2026-12-21T20:11:01.483Z,sourceful/riverflow-v2.7-pro
 speechify/simba-3.5-20261111,speechify/simba-3.5,speechify,Speechify: Simba 3.5,false,,false,false,2026-11-11T18:29:00.172Z,speechify/simba-3.5
 stealth/crouton-alpha,stealth/crouton-alpha,stealth,Crouton Alpha,false,,true,true,2026-11-03T01:38:50.767Z,stealth/crouton-alpha
 stealth/ox-alpha,stealth/ox-alpha,stealth,Ox Alpha,false,,true,true,2026-08-20T20:04:55.369Z,stealth/ox-alpha
