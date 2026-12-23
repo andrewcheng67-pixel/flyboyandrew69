@@ -14,8 +14,8 @@ SUM = 'Weekly Summary'; DRV = 'Open vs Closed Drivers'; COD = 'Coding Split'; PR
 
 csv = CSV.read(File.join(TU::ROOT, 'clean', 'or_weekly_drivers.csv'), headers: true)
 add_data_tab(DR, ['Week starting'] + csv.headers[1..], csv.map { |r| [r[0]] + csv.headers[1..].map { |h| v = r[h]; v.to_s =~ /\A\d+\z/ ? v.to_f : v } },
-             "Weekly series not held on other data tabs. Tokens: OpenRouter's official per-model dataset (top 50 models a day). Requests: per-model feed; blank where days are missing; TypeSafe in October is estimated from its tokens at 3.2K per request. Built by scrapers/weekly_drivers.rb.")
-osa(tell("set s to worksheet #{q(DR)} of wb\nset number format of range \"A4:A400\" of s to \"d-mmm-yy\"\nset number format of range \"B4:AB400\" of s to \"#,##0\"\nset wrap text of range \"A3:AB3\" of s to true\nset bold of font object of range \"A3:AB3\" of s to true\nset wrap text of range \"A1\" of s to false\nset column width of range \"A:AB\" of s to 14"), 'dr_fmt')
+             "Weekly series not held on other data tabs. Tokens: OpenRouter's official per-model dataset (top 50 models a day). Requests: per-model feed; blank where days are missing; TypeSafe in October is estimated from its tokens at 3.2K per request. BYO key = sent with the customer's own provider key (per-model feed, complete weeks from 9-Nov-2026). Built by scrapers/weekly_drivers.rb.")
+osa(tell("set s to worksheet #{q(DR)} of wb\nset number format of range \"A4:A400\" of s to \"d-mmm-yy\"\nset number format of range \"B4:AD400\" of s to \"#,##0\"\nset wrap text of range \"A3:AD3\" of s to true\nset bold of font object of range \"A3:AD3\" of s to true\nset wrap text of range \"A1\" of s to false\nset column width of range \"A:AD\" of s to 14"), 'dr_fmt')
 LASTW = ENV['WEEKLY_TABS_LAST'] || csv.map { |r| r[0] }.max # override only to test adding a week
 
 ix = ->(sheet, h, d) { "INDEX('#{sheet}'!$B$4:$DZ$400,MATCH(#{d},'#{sheet}'!$A$4:$A$400,0),MATCH(\"#{h}\",'#{sheet}'!$B$3:$DZ$3,0))" }
@@ -215,19 +215,101 @@ outl_build = lambda do # headers, formulas and the chart; only when the block is
 end
 PAL3 = [[31, 73, 125], [30, 155, 215], [28, 216, 192]].freeze
 
+# Bring-your-own-key (BYO key) tokens as separate volume (Peter, 23-Dec-2026). Weekly Summary, columns BL:BQ, chart to the right of the growth chart.
+byd = ->(h, r) { dr.(h, "$A#{r}") }
+BYO = [
+  ['Week', 'Week starting', ->(r) { "=$A#{r}" }, 'd-mmm-yy'],
+  ['BYO key tokens (T)', 'All BYO keys', ->(r) { "=IF(#{byd.('BYO key tokens', r)}=0,\"n/a\",#{byd.('BYO key tokens', r)}/10^12)" }, d1],
+  ['BYO key tokens (T)', 'BYO keys: Tencent', ->(r) { "=IF(BM#{r}=\"n/a\",\"n/a\",#{byd.('Tencent BYO key tokens', r)}/10^12)" }, d1],
+  ['BYO key tokens (T)', 'BYO keys: all other labs', ->(r) { "=IF(BM#{r}=\"n/a\",\"n/a\",BM#{r}-BN#{r})" }, d1],
+  ['Rest of total', 'All other tokens (T)', ->(r) { "=IF(BM#{r}=\"n/a\",\"n/a\",B#{r}-BM#{r})" }, d1],
+  ['Rest of total', 'BYO keys, share of total', ->(r) { "=IF(BM#{r}=\"n/a\",\"n/a\",BM#{r}/B#{r})" }, pc]
+].freeze
+BYOC = 64 # column BL
+byo_fill = lambda do |a, z|
+  l = ->(i) { cn(BYOC + i) }
+  b = ["set s to worksheet #{q(SUM)} of wb"]
+  BYO.each_with_index { |(_, _, f, nf), i| b << "set formula of range \"#{l.(i)}#{a}:#{l.(i)}#{z}\" of s to #{q(f.(a))}" << "set number format of range \"#{l.(i)}#{a}:#{l.(i)}#{z}\" of s to \"#{nf}\"" }
+  b << "set name of font object of range \"BL#{a}:BQ#{z}\" of s to \"Arial\"" << "set font size of font object of range \"BL#{a}:BQ#{z}\" of s to 9" << "set horizontal alignment of range \"BM#{a}:BQ#{z}\" of s to horizontal align right"
+  osa(tell(b.join("\n")), 'wt_byo_fill')
+end
+byo_build = lambda do
+  h = R0[SUM] - 1; z = LASTROW[SUM]
+  free = osa(tell("set n to 0\nrepeat with r in (get formula of range \"BL1:BQ400\" of worksheet #{q(SUM)} of wb)\nrepeat with x in r\nif (x as string) is not \"\" then set n to n + 1\nend repeat\nend repeat\nreturn n"), 'wt_byo_free').to_i
+  abort "stopped: #{free} cells in Weekly Summary BL:BQ are already in use" unless free.zero?
+  write_block(SUM, h - 3, 'BL', [["BYO key = the customer pays the model provider directly with their own account. Real usage, so it stays in the total. Complete weeks from 9-Nov-2026 only (OpenRouter's per-model feed). Source: OpenRouter, Bernstein analysis."]])
+  write_block(SUM, h - 1, 'BL', [BYO.each_with_index.map { |c, i| i.zero? || BYO[i - 1][0] != c[0] ? c[0] : nil }])
+  write_block(SUM, h, 'BL', [BYO.map { |c| c[1] }])
+  byo_fill.(R0[SUM], z)
+  f = R0[SUM] + (Date.parse('2026-11-09') - Date.parse(FIRST[SUM])).to_i / 7
+  ser = [['BO', [31, 73, 125]], ['BN', [28, 216, 192]], ['BP', [165, 215, 239]], ['BQ', [140, 140, 140]]]
+  osa(tell(<<~AS), 'wt_byo_chart')
+    set ws to worksheet #{q(SUM)} of wb
+    set name of font object of range "BL#{h - 3}:BQ#{h}" of ws to "Arial"
+    set font size of font object of range "BL#{h - 3}:BQ#{h}" of ws to 9
+    set bold of font object of range "BL#{h - 1}:BQ#{h}" of ws to true
+    set wrap text of range "BL#{h - 3}:BQ#{h - 1}" of ws to false
+    set wrap text of range "BL#{h}:BQ#{h}" of ws to true
+    set color of interior object of range "BL#{h}:BQ#{h}" of ws to {231, 236, 245}
+    set vertical alignment of range "BL#{h}:BQ#{h}" of ws to vertical alignment bottom
+    set horizontal alignment of range "BM#{h}:BQ#{h}" of ws to horizontal align right
+    set column width of range "BL:BQ" of ws to 12
+    calculate ws
+    set co to make new chart object at end of ws with properties {left position:1542, top:(top of range "A4" of ws), width:500, height:285}
+    set ch to chart of co
+    #{ser.map { |c, _| "make new series at end of ch with properties {name:\"='#{SUM}'!$#{c}$#{h}\", series values:\"='#{SUM}'!$#{c}$#{f}:$#{c}$#{z}\", xvalues:\"='#{SUM}'!$BL$#{f}:$BL$#{z}\"}" }.join("\n    ")}
+    set chart type of ch to column stacked
+    set axis group of series 4 of ch to secondary axis
+    set chart type of series 4 of ch to line chart
+    #{ser.first(3).each_with_index.map { |(_, c), i| "set color of interior object of series #{i + 1} of ch to {#{c.join(', ')}}" }.join("\n    ")}
+    set color of border of series 4 of ch to {140, 140, 140}
+    set weight of border of series 4 of ch to border weight medium
+    set cx to (get axis ch axis type category axis which axis primary axis)
+    set vx to (get axis ch axis type value axis which axis primary axis)
+    set v2 to (get axis ch axis type value axis which axis secondary axis)
+    set has major gridlines of vx to false
+    set number format of tick labels of vx to "#,##0"
+    set number format of tick labels of v2 to "0%"
+    set minimum scale of v2 to 0
+    try
+      set category type of cx to category scale
+    end try
+    try
+      set number format of tick labels of cx to "d-mmm"
+    end try
+    try
+      set gap width of chart group 1 of ch to 40
+    end try
+    set has title of ch to true
+    set caption of chart title of ch to "Weekly tokens (T): BYO keys vs. all other, and BYO key share of total (right axis)"
+    set has legend of ch to true
+    set position of legend object of ch to legend position bottom
+    set name of font object of chart area object of ch to "Arial"
+    set font size of font object of chart area object of ch to 8
+    set font size of font object of chart title of ch to 9.6
+    set bold of font object of chart title of ch to false
+    try
+      set line style of border of chart area object of ch to line style none
+    end try
+  AS
+end
+
 names = osa(tell("set r to \"\"\nrepeat with s in (get worksheets of wb)\nset r to r & (name of s) & \"|\"\nend repeat\nreturn r"), 'wt_names').split('|')
 if !ARGV.include?('--rebuild') && ([SUM, DRV, COD, PRI] - names).empty?
   ext = []
   has_outl = osa(tell("return (value of range \"BD#{R0[SUM] - 1}\" of worksheet #{q(SUM)} of wb) as string"), 'wt_outl_has').strip == 'Week starting'
+  has_byo = osa(tell("return (value of range \"BL#{R0[SUM] - 1}\" of worksheet #{q(SUM)} of wb) as string"), 'wt_byo_has').strip == 'Week starting'
   [SUM, DRV, COD].each do |s|
     l = sheet_info(s, 'A', R0[s], 400); next unless LASTROW[s] > l
-    fill.(s, l + 1, LASTROW[s]); outl_fill.(l + 1, LASTROW[s]) if s == SUM && has_outl; ext << [s, l, LASTROW[s]]; puts "#{s}: +#{LASTROW[s] - l} weeks"
+    fill.(s, l + 1, LASTROW[s]); outl_fill.(l + 1, LASTROW[s]) if s == SUM && has_outl; byo_fill.(l + 1, LASTROW[s]) if s == SUM && has_byo; ext << [s, l, LASTROW[s]]; puts "#{s}: +#{LASTROW[s] - l} weeks"
   end
   File.write(File.join(TU::RAW, 'build_log_weekly_tabs.json'), JSON.generate('charts' => ext)) if ext.any? # extend_charts.rb moves the charts
   outl_build.call unless has_outl
+  byo_build.call unless has_byo
   osa(tell("set calculation to calculation automatic\ncalculate\nsave wb"), 'wt_save')
   exit
 end
 _f = File.join(__dir__, 'weekly_tabs_charts.rb'); eval(File.read(_f), binding, _f) # shares the lambdas above
 outl_build.call
+byo_build.call
 osa(tell("calculate\nsave wb"), 'wt_outl_save')
