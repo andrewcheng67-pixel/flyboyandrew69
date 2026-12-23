@@ -45,6 +45,7 @@ scrapers/                     all code (Ruby stdlib + AppleScript for Excel)
   weekly_drivers.rb           weekly model-family, TypeSafe and open-model series -> clean/or_weekly_drivers.csv
   load_weekly_tabs.rb         Weekly Summary, Open vs Closed Drivers, Coding Split, Price and Spend (runs in --build; --rebuild recreates)
   weekly_tabs_charts.rb       layout, side tables, captions and charts of those four tabs
+  load_method_comparison.rb   one-off: old vs. new MoM chart and table on Weekly Total Token (H64:Y94)
   link_workbook.rb            typed numbers -> formulas to the data tabs; checks the note exhibits (runs in --build)
   organize_workbook.rb        Contents tab and tab order (runs in --build)
   dashboard.rb + dashboard_template.html + vendor/chart.umd.min.js   dashboard generator
@@ -213,6 +214,7 @@ There are no databases and no `.env` files. Configuration is only the environmen
   - **Formula corrected:** Peter's column divided every week by the latest week's total (B190 locked), showing 0.3% rising to 25%. Over the same week's total, coding share is ~23-29% since May apart from three weeks (35% in w/c 28-Sep; 19% and 21% in w/c 16 and 23-Nov, when Tencent and DeepSeek jumped), after a 39% peak in March.
   - Two columns were inserted at C:D, so later columns on that tab moved right by two (scripts updated).
   - Peter still edits the old 76-tab layout; send the current workbook.
+- **Old vs. new token count (23-Dec):** Peter asked why MoM growth changed. The old source caps bring-your-own-key traffic; the official totals don't (FINDINGS.md). Chart, table and note: Weekly Total Token H64:Y94. Peter is fine adjusting for outliers but wants them shown, so keep the Tencent spike (week of 16-Nov) in totals and show growth excluding it alongside.
 - **"SPLIT OAI/ANT" (22-Dec):** the Datadog chart in Weekly Token_Coding Agents is now split into Claude Code and Codex, with the "what grew" model-family chart below it. Peter's note text was removed from the chart once both parts were answered (Andrew's OK).
 - **Workbook clean-up (22-Dec):** 76 tabs down to 35, typed numbers linked, Peter's two cell notes and his annotations on four charts carried over from his edited copy.
   - *Weekly Total Token* now uses official totals from 31-Aug on (week of 16-Nov: 315T, was 213T).
