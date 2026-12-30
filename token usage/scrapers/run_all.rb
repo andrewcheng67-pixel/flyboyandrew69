@@ -26,6 +26,7 @@ if ARGV.include?('--build')
   run.('load_model_launches.rb')                                     # Model Launches: launch pace, time to peak, other closed-weight labs
   run.('load_model_mix.rb')                                          # Heavy-Mid-Light Mix: token split by model tier
   run.('load_model_replacement.rb')                                  # Model Replacement: each lab's tokens by model
+  run.('load_model_prices.rb')                                       # Model Replacement: list price per model over time (inputs/model_list_prices.csv)
   run.(%q(load_jevons.rb))                                             # Price and Spend AC on: Jevons multiplier (Robin Zhu method)
   run.('link_workbook.rb')                                           # typed numbers -> formulas pointing at the data tabs; checks the note exhibits
   run.('organize_workbook.rb')                                       # Contents tab, tab order and colours (workbook_layout.rb)
