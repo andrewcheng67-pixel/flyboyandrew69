@@ -73,7 +73,7 @@ end
 bcols = ['BYO key tokens', 'Tencent BYO key tokens']
 old = File.exist?(OUT) ? CSV.read(OUT, headers: true).map { |r| [r['week_start'], r.to_h] }.to_h : {}
 tcols = ['Google open models (Gemma) tokens'] + LABS.values.map { |l| "#{l} tokens" } + FAM['openai'].map { |f| "#{f[0]} tokens" } + ['Other OpenAI tokens'] + FAM['anthropic'].map { |f| "#{f[0]} tokens" } + ['Other Claude tokens']
-qcols = ['TypeSafe requests', 'Open-weight text requests', 'Closed-weight text requests']
+qcols = ['TypeSafe requests', 'Closed-weight text requests', 'Open-weight text requests'] # closed first, as in the like-for-like columns (Peter, 30-Dec)
 OCTF = File.join(TU::CLEAN, 'or_october_estimate.csv') # october_estimate.rb: weeks of 5 to 26-Oct, no per-model feed
 OCTE = File.exist?(OCTF) ? CSV.read(OCTF, headers: true).map { |r| [r['week_start'], r.to_h] }.to_h : {}
 OCTC = ['October estimate: closed-weight tokens', 'October estimate: open-weight tokens', 'October estimate: closed-weight requests', 'October estimate: open-weight requests'].freeze
