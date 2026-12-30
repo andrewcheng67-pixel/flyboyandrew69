@@ -25,6 +25,7 @@ if ARGV.include?('--build')
   run.('load_weekly_tabs.rb')                                        # Weekly Summary, Open vs Closed Drivers, Coding Split, Price and Spend: adds new weeks
   run.('load_model_launches.rb')                                     # Model Launches: launch pace, time to peak, other closed-weight labs
   run.('load_model_mix.rb')                                          # Heavy-Mid-Light Mix: token split by model tier
+  run.(%q(load_jevons.rb))                                             # Price and Spend AC on: Jevons multiplier (Robin Zhu method)
   run.('link_workbook.rb')                                           # typed numbers -> formulas pointing at the data tabs; checks the note exhibits
   run.('organize_workbook.rb')                                       # Contents tab, tab order and colours (workbook_layout.rb)
   %w[Token-Tracker_Dec-2026.xlsx Token-Tracker_Raw-Data_Dec-2026.xlsx].each { |x| system('osascript', '-e', "tell application \"Microsoft Excel\" to close (every workbook whose name is \"#{x}\") saving yes") }
