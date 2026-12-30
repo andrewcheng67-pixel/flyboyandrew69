@@ -6,10 +6,12 @@
 #             Weeks with any missing day are left blank, except TypeSafe requests, which the Internet Archive captures also cover (6-Oct to 2-Nov).
 #   like-for-like  text models only, without TypeSafe and without stealth (unnamed test) models: the same basket in every week.
 #             Blank for the weeks of 5-Oct to 26-Oct: the archive misses small models, which overstates tokens per request by about 2K.
+#   tiers     open-weight tokens by heavy / mid / light model (rules in model_tiers.rb), same per-model dataset
 #   BYO keys  tokens sent with the customer's own provider key (per-model feed, from 3-Nov-2026), all labs and Tencent; complete weeks only
 # Output: clean/or_weekly_drivers.csv (complete Mon-Sun weeks from 1-Dec-2025)
 require_relative 'common'
 require 'csv'
+require_relative 'model_tiers'
 OUT = File.join(TU::ROOT, 'clean', 'or_weekly_drivers.csv')
 CODEX = File.join(TU::ROOT, 'inputs', 'codex', 'openrouter_model_daily_activity_extended_clean.csv')
 mon = Hash.new { |h, d| x = Date.parse(d); h[d] = (x - x.cwday + 1).iso8601 }
@@ -18,11 +20,14 @@ LABS = { 'tencent' => 'Tencent', 'z-ai' => 'Z.ai', 'meta' => 'Meta (Muse)', 'xia
          'nvidia' => 'NVIDIA', 'x-ai' => 'xAI', 'stepfun' => 'StepFun', 'typesafe' => 'TypeSafe' }.freeze
 FAM = { 'openai' => [['GPT Luna', /luna/], ['GPT Sol', /sol/], ['GPT Terra', /terra/], ['GPT Astra', /astra/], ['gpt-oss (open-weight)', /gpt-oss/]],
         'anthropic' => [['Claude Opus', /opus/], ['Claude Sonnet', /sonnet/], ['Claude Haiku', /haiku/], ['Claude Fable', /fable/]] }.freeze
+CAT = TU.read_csv('or_model_catalog').each_with_object({}) { |r, h| h[r['permaslug']] = h[r['model_clean']] = r['open_weight'] == 'true' }
+TIER = %w[heavy mid light].map { |x| [x, "Open-weight #{x} model tokens"] }.to_h.freeze
 t = Hash.new { |h, k| h[k] = Hash.new(0.0) }; seen = Hash.new(0)
 CSV.foreach(File.join(TU::ROOT, 'clean', 'or_rankings_daily_all.csv'), headers: true) do |r|
   next if r['date'] < '2025-12-01'
   w = mon[r['date']]; v = r['total_tokens'].to_f; m = r['model_clean']; a = r['author']
   seen[a] += v
+  t[w][TIER[Tiers.open(m)]] += v if CAT[m]
   t[w]['Google open models (Gemma) tokens'] += v if a == 'google' && m =~ /gemma/
   t[w]["#{LABS[a]} tokens"] += v if LABS[a]
   if FAM[a]
@@ -31,7 +36,6 @@ CSV.foreach(File.join(TU::ROOT, 'clean', 'or_rankings_daily_all.csv'), headers: 
   end
 end
 q = Hash.new { |h, k| h[k] = Hash.new(0.0) }; days = Hash.new { |h, k| h[k] = {} }; tsd = Hash.new { |h, k| h[k] = {} }; wbts = Hash.new(0.0)
-CAT = TU.read_csv('or_model_catalog').each_with_object({}) { |r, h| h[r['permaslug']] = h[r['model_clean']] = r['open_weight'] == 'true' }
 OFF = TU.read_csv('or_rankings_daily_all_totals').map { |r| [r['date'], r['total_tokens'].to_f] }.to_h
 LFL = ['Closed-weight tokens, like-for-like', 'Open-weight tokens, like-for-like', 'Closed-weight requests, like-for-like', 'Open-weight requests, like-for-like'].freeze
 STE = ['Stealth tokens', 'Stealth requests'].freeze
@@ -79,8 +83,8 @@ rows = t.keys.sort.select { |w| w <= last }.map do |w|
   lq = (LFL + STE).map { |c| near ? q[w][c].round : (old[w] && old[w][c].to_s != '' ? old[w][c].to_i : nil) }
   if qs[0].nil? && w >= '2026-05-18' then qs[0] = (t[w]['TypeSafe tokens'] / 3200.0).round; est = t[w]['TypeSafe tokens'] > 0 ? 'estimate' : nil end
   [w] + tcols.map { |c| t[w][c].round } + qs + [est || (old[w] && !full ? old[w]['TypeSafe basis'] : nil)] +
-    bcols.each_with_index.map { |c, i| bdays[w].size == 7 ? byo[w][i].round : (old[w] && old[w][c].to_s != '' ? old[w][c].to_i : nil) } + lq
+    bcols.each_with_index.map { |c, i| bdays[w].size == 7 ? byo[w][i].round : (old[w] && old[w][c].to_s != '' ? old[w][c].to_i : nil) } + lq + TIER.values.map { |c| t[w][c].round }
 end
-CSV.open(OUT, 'w') { |c| c << ['week_start'] + tcols + qcols + ['TypeSafe basis'] + bcols + LFL + STE; rows.each { |r| c << r } }
+CSV.open(OUT, 'w') { |c| c << ['week_start'] + tcols + qcols + ['TypeSafe basis'] + bcols + LFL + STE + TIER.values; rows.each { |r| c << r } }
 TU.qa('weekly_drivers', 'last week is the last complete week', rows.last[0] == last, "#{rows.first[0]}..#{rows.last[0]}, #{rows.size} weeks")
 puts "or_weekly_drivers: #{rows.size} weeks to #{rows.last[0]}"

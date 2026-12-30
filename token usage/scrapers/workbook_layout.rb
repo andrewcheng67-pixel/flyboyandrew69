@@ -15,6 +15,7 @@ FRONT = [
   ['Coding Split', 'Claude Code and Codex separately; what else grew at OpenAI and Anthropic; other coding tools', 'OpenRouter, State of AI 2026', '', 'Daily refresh'],
   ['Price and Spend', 'Price, tokens and spend (Jevons test); dollars per 1,000 requests, open vs. closed', 'OpenRouter State of AI 2026', '', 'To 23-Nov-2026 (annual report)'],
   ['Model Launches', 'Launches per month vs. token growth, how fast models hit peak usage, who the other closed-weight labs are', 'OpenRouter', '', 'Daily refresh'],
+  ['Heavy-Mid-Light Mix', 'How token usage splits between heavy, mid and light models: OpenAI + Anthropic (Robin\'s list) and open-weight models', 'OpenRouter', '', 'Daily refresh'],
   ['Weekly Total Token', 'Total weekly tokens, MoM growth, OpenAI + Anthropic share', 'OpenRouter', '', 'Daily refresh'],
   ['Weekly OpenAI vs Anthropic', 'Weekly tokens, OpenAI vs Anthropic', 'OpenRouter', '', 'Linked; weeks added on request'],
   ['Weekly Requests_Lab', 'Weekly requests by lab, with quarterly growth (AO3)', 'OpenRouter', '', 'Daily refresh'],
