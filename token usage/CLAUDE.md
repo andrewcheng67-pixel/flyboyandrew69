@@ -49,6 +49,7 @@ scrapers/                     all code (Ruby stdlib + AppleScript for Excel)
   model_launches.rb, load_model_launches.rb   data and tab for Model Launches (scrape / --build)
   model_tiers.rb, load_model_mix.rb   heavy/mid/light rules and the Heavy-Mid-Light Mix tab (weekly_drivers.rb / --build)
   load_jevons.rb              Jevons multiplier on Price and Spend, AC onward (--build); December estimates in inputs/jevons/
+  october_estimate.rb, load_october_estimate.rb   one-off estimate for the weeks of 5 to 26-Oct on Open vs Closed Drivers (30-Dec)
   load_use_case_groups.rb     regrouped use cases, Share by use case rows 57+ (run by hand to add snapshot dates)
   chart_tools.rb              Bernstein-format chart builder used by the two loaders above
   link_workbook.rb            typed numbers -> formulas to the data tabs; checks the note exhibits (runs in --build)
@@ -287,7 +288,7 @@ The skill is at `claude/skills/bluematrix-skill/SKILL.md` in the repo; install i
    - 12-Dec: OpenAI $40B corroborated by only one outlet.
 5. **AWS SSO metric (awsapps.com)** stepped down ~19% on 9-Nov-2026, with no matching move on other AWS domains. Unresolved and flagged.
 6. **Data gaps:**
-   - Per-model input/cache/tool-call data has a permanent gap from 3-Sep to 2-Nov-2026 (30-day rolling endpoint). Oct-6..Nov-2 was rebuilt from Internet Archive captures (`clean/or_model_daily_wayback.csv`); October request counts are partial.
+   - Per-model input/cache/tool-call data has a permanent gap from 3-Sep to 2-Nov-2026 (30-day rolling endpoint). Oct-6..Nov-2 was rebuilt from Internet Archive captures (`clean/or_model_daily_wayback.csv`); October request counts are partial, so Open vs Closed Drivers uses an estimate for 5 to 26-Oct (`october_estimate.rb`, REFRESH.md). The dashboard and the *Open Closed* tab still use the partial copies.
    - The keyed rankings dataset has no rows for 2025-06-15 or 2025-07-15.
    - tokensperday (to 16-Jul-2026), HF agent-usage (to 30-Sep) and linear.app (to 3-Aug) are stale at the source.
 7. **Rolling endpoints** (task-spend, context length, Vercel) only build history if the scraper runs regularly. Missed days are lost.
