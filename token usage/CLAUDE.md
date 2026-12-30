@@ -205,7 +205,7 @@ There are no databases and no `.env` files. Configuration is only the environmen
   - open-weight share ~77% from ~71%
   - closed-weight growth ~16% MoM in Nov vs ~30%/month average earlier in the year
   - OpenRouter 2%+ of all tokens (tokensperday.com estimate, Jul-26)
-  - input/output tokens ~+135% (30-Dec: should be ~+145% after the output fix; Andrew to approve the wording), cache re-reads ~+390%, requests ~+165% (total ~+315%)
+  - input/output tokens ~+135% (~+145% after the 30-Dec output fix; the note no longer quotes it), cache re-reads ~+390%, requests ~+165% (total ~+315%)
   - implied spend ~+66% (State of AI paid-spend index)
   - DeepSeek (Andrew's pick for "XXX") ~39% share from ~20%
   - Sources: `open_closed_weekly_spliced`, `lab_weekly_spliced`, `or_soai_weekly`, `or_model_daily` + the Codex file.
