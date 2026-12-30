@@ -1,3 +1,5 @@
+# NOT IN USE since 30-Dec-2026 (left out until Peter confirms; kept in raw/backups/...BEFORE-peter-base_with-23-Dec-charts...). Cell positions below are for
+# the layout before Peter inserted a column, so check them before running again.
 # Weekly Total Token, Q64:Y94 and the chart at H64: MoM growth under the old and the new counting method (Peter, 23-Dec-2026).
 # One-off and fixed-period (weeks of 24-Aug to 14-Dec-2026). Stops if any target cell is in use, so it never overwrites anything.
 #   Old method = OpenRouter's top-models rankings chart, which caps bring-your-own-key traffic; typed in as a frozen snapshot of

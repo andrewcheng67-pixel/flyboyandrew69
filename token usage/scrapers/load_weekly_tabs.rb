@@ -13,8 +13,15 @@ CAP = 'Data_OR_CodingApps_Weekly'; SO = 'Data_SoAI_Weekly'; SCL = 'Data_SoAI_Cod
 SUM = 'Weekly Summary'; DRV = 'Open vs Closed Drivers'; COD = 'Coding Split'; PRI = 'Price and Spend'
 
 csv = CSV.read(File.join(TU::ROOT, 'clean', 'or_weekly_drivers.csv'), headers: true)
+# Growth without outliers (BD:BJ) and BYO key volume (BL:BQ) on Weekly Summary are off until Peter confirms them (Andrew, 30-Dec-2026).
+# To add them back: WEEKLY_TABS_EXTRAS=1 ruby scrapers/load_weekly_tabs.rb (once; the daily refresh then keeps them up to date).
+EXTRAS = ENV['WEEKLY_TABS_EXTRAS'] == '1'
+has_block = ->(c) { osa(tell("try\nreturn (value of range \"#{c}65\" of worksheet \"Weekly Summary\" of wb) as string\non error\nreturn \"\"\nend try"), "wt_has_#{c}").strip == 'Week starting' }
+SHOW_BYO = EXTRAS || has_block.('BL')
+byo_h = csv.headers.grep(/BYO key/)
+csv.each { |r| byo_h.each { |h| r.delete(h) } } unless SHOW_BYO
 add_data_tab(DR, ['Week starting'] + csv.headers[1..], csv.map { |r| [r[0]] + csv.headers[1..].map { |h| v = r[h]; v.to_s =~ /\A\d+\z/ ? v.to_f : v } },
-             "Weekly series not held on other data tabs. Tokens: OpenRouter's official per-model dataset (top 50 models a day). Requests: per-model feed; blank where days are missing; TypeSafe in October is estimated from its tokens at 3.2K per request. BYO key = sent with the customer's own provider key (per-model feed, complete weeks from 9-Nov-2026). Built by scrapers/weekly_drivers.rb.")
+             "Weekly series not held on other data tabs. Tokens: OpenRouter's official per-model dataset (top 50 models a day). Requests: per-model feed; blank where days are missing; TypeSafe in October is estimated from its tokens at 3.2K per request.#{SHOW_BYO ? " BYO key = sent with the customer's own provider key (per-model feed, complete weeks from 9-Nov-2026)." : ""} Built by scrapers/weekly_drivers.rb.")
 osa(tell("set s to worksheet #{q(DR)} of wb\nset number format of range \"A4:A400\" of s to \"d-mmm-yy\"\nset number format of range \"B4:AD400\" of s to \"#,##0\"\nset wrap text of range \"A3:AD3\" of s to true\nset bold of font object of range \"A3:AD3\" of s to true\nset wrap text of range \"A1\" of s to false\nset column width of range \"A:AD\" of s to 14"), 'dr_fmt')
 LASTW = ENV['WEEKLY_TABS_LAST'] || csv.map { |r| r[0] }.max # override only to test adding a week
 
@@ -301,15 +308,19 @@ if !ARGV.include?('--rebuild') && ([SUM, DRV, COD, PRI] - names).empty?
   has_byo = osa(tell("return (value of range \"BL#{R0[SUM] - 1}\" of worksheet #{q(SUM)} of wb) as string"), 'wt_byo_has').strip == 'Week starting'
   [SUM, DRV, COD].each do |s|
     l = sheet_info(s, 'A', R0[s], 400); next unless LASTROW[s] > l
+    if s == DRV # Peter's charts and notes sit directly under this table: insert rows so they move down, then fill Peter's gap columns too
+      osa(tell("insert into range (range \"#{l + 1}:#{LASTROW[s]}\" of worksheet #{q(s)} of wb) shift shift down"), 'wt_drv_ins')
+      fill_down(s, %w[AH AI AJ AK], l, LASTROW[s])
+    end
     fill.(s, l + 1, LASTROW[s]); outl_fill.(l + 1, LASTROW[s]) if s == SUM && has_outl; byo_fill.(l + 1, LASTROW[s]) if s == SUM && has_byo; ext << [s, l, LASTROW[s]]; puts "#{s}: +#{LASTROW[s] - l} weeks"
   end
   File.write(File.join(TU::RAW, 'build_log_weekly_tabs.json'), JSON.generate('charts' => ext)) if ext.any? # extend_charts.rb moves the charts
-  outl_build.call unless has_outl
-  byo_build.call unless has_byo
+  outl_build.call if EXTRAS && !has_outl
+  byo_build.call if EXTRAS && !has_byo
   osa(tell("set calculation to calculation automatic\ncalculate\nsave wb"), 'wt_save')
   exit
 end
 _f = File.join(__dir__, 'weekly_tabs_charts.rb'); eval(File.read(_f), binding, _f) # shares the lambdas above
-outl_build.call
-byo_build.call
+outl_build.call if EXTRAS
+byo_build.call if EXTRAS
 osa(tell("calculate\nsave wb"), 'wt_outl_save')

@@ -84,6 +84,20 @@ def fill_down(sheet, cols, from_row, to_row)
   osa(tell("set ws to worksheet #{q(sheet)} of wb\n#{body}"), "fill_#{sheet}")
 end
 
+# Moves charts, arrows and text boxes that sit at or below first_row down by n rows, so new data rows do not run underneath them
+# (Peter placed charts directly under the weekly tables, 29-Dec-2026).
+def shift_shapes(sheet, first_row, n)
+  osa(tell(<<~AS), "shift_#{sheet}")
+    set ws to worksheet #{q(sheet)} of wb
+    set t to top of range "A#{first_row}" of ws
+    set d to (top of range "A#{first_row + n}" of ws) - t
+    repeat with i from 1 to (count of shapes of ws)
+      set sp to shape i of ws
+      if (top of sp) >= t - 1 then set top of sp to (top of sp) + d
+    end repeat
+  AS
+end
+
 def copy_format(sheet, src_row, rows_rng)
   osa(tell("set ws to worksheet #{q(sheet)} of wb\ncopy range range #{q("A#{src_row}:DZ#{src_row}")} of ws\npaste special range #{q(rows_rng)} of ws what paste formats"), "fmt_#{sheet}")
 rescue => e
@@ -211,26 +225,27 @@ step('Weekly Total Token') do
   next if new.empty?
   matrix = new.map { |r| [serial(r['week_start']), r['total_tokens'].to_f / 1e9] }
   write_block(sh, last + 1, 'A', matrix)
-  fill_down(sh, %w[C D E F], last, last + new.size)
-  copy_format(sh, last, "A#{last + 1}:F#{last + new.size}")
-# monthly block H:Q - add only months not already present; formulas copied from the row above
-mlast = sheet_info(sh, "H", 2, 120)
-have = osa(tell("set v to value of range \"J2:J#{mlast}\" of worksheet #{q(sh)} of wb\nset res to \"\"\nrepeat with x in v\nset res to res & (item 1 of x as string) & \"|\"\nend repeat\nreturn res"), "mhave").split("|")
+  shift_shapes(sh, last + 1, new.size)
+  fill_down(sh, %w[C D E F G H], last, last + new.size) # G, H = Peter's outlier-adjusted total and its MoM growth (adjustments are typed by Peter in column T)
+  copy_format(sh, last, "A#{last + 1}:H#{last + new.size}")
+# monthly block I:R (moved right by one when Peter inserted a column, 29-Dec-2026) - add only months not already present; formulas copied from the row above
+mlast = sheet_info(sh, "I", 2, 120)
+have = osa(tell("set v to value of range \"K2:K#{mlast}\" of worksheet #{q(sh)} of wb\nset res to \"\"\nrepeat with x in v\nset res to res & (item 1 of x as string) & \"|\"\nend repeat\nreturn res"), "mhave").split("|")
 have_m = have.map { |x| (x =~ /\A[\d.]+(E\+?\d+)?\z/i ? Date.new(1899, 12, 30) + Float(x).round : (Date.parse(x) rescue nil)) }.compact.map { |d| Date.new(d.year, d.month, 1) }
 months = (wk.map { |r| Date.parse(r["week_start"]) }.map { |d| Date.new(d.year, d.month, 1) }.uniq.sort) - have_m
 months.select! { |m| m > have_m.max }
 mrow = mlast
 months.each do |m|
   mrow += 1
-  write_block(sh, mrow, "H", [[m.month, m.year, serial(m)]])
-  fill_down(sh, %w[K L M N O P Q], mrow - 1, mrow)
+  write_block(sh, mrow, "I", [[m.month, m.year, serial(m)]])
+  fill_down(sh, %w[L M N O P Q R], mrow - 1, mrow)
 end
 # monthly SUMIFS/COUNTIFS ranges must cover the weekly rows: extend from their current end row
-kf = osa(tell("return formula of range \"K2\" of worksheet #{q(sh)} of wb"), "kf")
+kf = osa(tell("return formula of range \"L2\" of worksheet #{q(sh)} of wb"), "kf")
 kend = kf[/\$B\$2:\$B\$(\d+)/, 1].to_i
-extend_refs(sh, "K2:Q#{mrow}", kend, last + new.size) if kend.positive? && kend < last + new.size
+extend_refs(sh, "L2:R#{mrow}", kend, last + new.size) if kend.positive? && kend < last + new.size
 CHART_EXT << [sh, mlast, mrow] if mrow > mlast
-LOG << [sh, "A#{last + 1}:F#{last + new.size}; H#{mlast + 1}:Q#{mrow}", "Appended weeks #{new.first["week_start"]}..#{new.last["week_start"]} from OpenRouter model-rankings chart (complete weeks only). #{months.empty? ? "No new month rows." : "Added month rows " + months.map { |m| m.strftime("%b-%y") }.join(", ") + "."} Monthly formulas cover weekly rows to #{last + new.size}. Quarterly block (T:V) picks up new months automatically."]
+LOG << [sh, "A#{last + 1}:H#{last + new.size}; I#{mlast + 1}:R#{mrow}", "Appended weeks #{new.first["week_start"]}..#{new.last["week_start"]} from OpenRouter model-rankings chart (complete weeks only). #{months.empty? ? "No new month rows." : "Added month rows " + months.map { |m| m.strftime("%b-%y") }.join(", ") + "."} Monthly formulas cover weekly rows to #{last + new.size}. Quarterly block (T:V) picks up new months automatically."]
   CHART_EXT << [sh, last, last + new.size]
 end
 

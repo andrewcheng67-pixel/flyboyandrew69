@@ -172,7 +172,8 @@ end
 # missed some OpenAI models in May-Jun). Since 9-Dec H and I come from our OpenRouter weekly lab totals (lab_weekly_spliced,
 # billions) for every week of the block, and the block's formulas are filled down to the last week with a total. Columns
 # (On 22-Dec the block moved from H:AF to V:AT to make room for the top-3 section, and was filled back to w/c 5-Jan-26.)
-# AG, AH, AS, AT (was S, T, AE, AF) are not filled: they compare with inputs (R, AD) that only exist for the old weeks.
+# (On 29-Dec Peter inserted a column, so the block is now W:AU, and added share tables in AX:BF.)
+# AH, AI, AT, AU (was S, T, AE, AF) are not filled: they compare with inputs (R, AD) that only exist for the old weeks.
 lab_w = TU.read_csv('lab_weekly_spliced') rescue []
 unless lab_w.empty?
   WTT = 'Weekly Total Token'; WTT_FIRST = 141; WTT_SRC = 171
@@ -189,9 +190,9 @@ unless lab_w.empty?
   end
   if rows_hi.size > WTT_SRC - WTT_FIRST
     last = WTT_FIRST + rows_hi.size - 1
-    write_block(WTT, WTT_FIRST, 'V', rows_hi)
-    fill_down(WTT, %w[X Y Z AA AC AJ AK AL AO AP], WTT_SRC, last)
-    puts "Weekly Total Token: V/W refilled rows #{WTT_FIRST}-#{last} (w/c 5-Jan-26 onward), formulas to row #{last}"
+    write_block(WTT, WTT_FIRST, 'W', rows_hi)
+    fill_down(WTT, %w[Y Z AA AB AD AK AL AM AP AQ AX AY AZ BA BC BD BE BF], WTT_SRC, last)
+    puts "Weekly Total Token: W/X refilled rows #{WTT_FIRST}-#{last} (w/c 5-Jan-26 onward), formulas to row #{last}"
   end
 end
 

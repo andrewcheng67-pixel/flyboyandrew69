@@ -60,5 +60,6 @@ osa(tell("set number format of range \"A5:A1000\" of worksheet \"Open Closed\" o
 # --- order (colours are set by extend_charts.rb: Excel's AppleScript has no tab-colour property) ---
 want = MAIN_TABS - missing
 (names.reject { |n| extra.include?(n) } == want) || want.reverse_each { |t| osa(tell("move worksheet #{q(t)} of wb to before sheet 1 of wb"), 'org_mv') }
-osa(tell("activate object wb\nactivate object worksheet \"Contents\" of wb\nset display gridlines of active window to false\nselect range \"A1\" of worksheet \"Contents\" of wb\nsave wb"), 'org_save')
+# Peter hid the Contents tab (29-Dec-2026): leave it hidden and open on Weekly Summary
+osa(tell("activate object wb\ntry\nactivate object worksheet \"Contents\" of wb\nset display gridlines of active window to false\nselect range \"A1\" of worksheet \"Contents\" of wb\non error\nactivate object worksheet \"Weekly Summary\" of wb\nend try\nsave wb"), 'org_save')
 puts "organized: #{want.size} tabs, #{extra.size} unlisted"
