@@ -407,6 +407,7 @@ OpenAI + Anthropic tiers are Robin's (Astra/Sol/Fable/Opus, Terra/Sonnet, Luna/H
 
 ## Coding agents' share of tokens (Peter, 30-Dec-2026) [Weekly Token_Coding Agents, column C]
 - **No 50% peak.** On actual totals the 2026 high is 39% (week of 23-Mar), with 37% the weeks before and after; the 53% came from cutting total tokens without cutting coding tokens. Xiaomi (MiMo-V2-Pro) and Qwen (Qwen3.6-Plus) launches lifted both. Taking both labs out, those weeks are 38-39% on published 4-week averages (Peter's approach) or about 23-30% if the averages are unwound to single weeks (our estimate).
+- **The March-April dip in open-weight share is mostly two launches, not tokenmaxxing.** [Weekly Summary, columns I and Q] Open share fell from 50% (week of 9-Mar) to 31% (30-Mar). Without MiMo-V2-Pro/Omni and Qwen3.6-Plus it holds at 47-49% through the week of 6-Apr. All 6.2T of Qwen3.6-Plus tokens in the week of 30-Mar were on the free version; Xiaomi offered MiMo free for the first week through five agent tools (how much later use was paid is unknown). OpenAI, Anthropic and Google together were flat at about 7T a week.
 
 ## What the weekly spikes were (Peter, 30-Dec-2026) [Open vs Closed Drivers, list at AS83]
 - **Open tokens per request, week of 16-Nov: Tencent, a one-off.** Hy4-Flash launched with 903M requests at 121K tokens each, almost all on customers' own Tencent keys for the first days. Without it the week is 28.9K, not 43.8K.
