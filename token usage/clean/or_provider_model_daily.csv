@@ -67186,6 +67186,9 @@ date,provider,provider_slug,model,author,tokens,route
 2026-12-24,OpenAI,openai,openai/gpt-6.2-astra-20261117,openai,25106046060,direct
 2026-12-24,OpenAI,openai,openai/gpt-6.2-sol-20261117,openai,193538233034,direct
 2026-12-24,OpenAI,openai,openai/gpt-6.3-astra-20261211,openai,178993366835,direct
+2026-12-24,Ornn,ornn,deepseek/deepseek-v4.1-flash-20261214,deepseek,25147800052,indirect
+2026-12-24,Ornn,ornn,moonshotai/kimi-k3.1-pro-20261023,moonshotai,21798918423,indirect
+2026-12-24,Ornn,ornn,z-ai/glm-5.4-20261202,z-ai,12596694,indirect
 2026-12-24,Parallel,parallel,parallel/decisions-fast-20261106,parallel,102571311,indirect
 2026-12-24,Parasail,parasail,Others,,32212041487,unknown
 2026-12-24,Parasail,parasail,baai/bge-m3-20251117,baai,5355070338,indirect
@@ -67920,6 +67923,9 @@ date,provider,provider_slug,model,author,tokens,route
 2026-12-25,OpenAI,openai,openai/gpt-6.2-sol-20261117,openai,192626569473,direct
 2026-12-25,OpenAI,openai,openai/gpt-6.3-astra-20261211,openai,121117345460,direct
 2026-12-25,OpenAI,openai,openai/text-embedding-3-small,openai,16759289340,direct
+2026-12-25,Ornn,ornn,deepseek/deepseek-v4.1-flash-20261214,deepseek,104179511174,indirect
+2026-12-25,Ornn,ornn,moonshotai/kimi-k3.1-pro-20261023,moonshotai,13777552189,indirect
+2026-12-25,Ornn,ornn,z-ai/glm-5.4-20261202,z-ai,323325356,indirect
 2026-12-25,Parallel,parallel,parallel/decisions-fast-20261106,parallel,114286393,indirect
 2026-12-25,Parasail,parasail,Others,,27123953488,unknown
 2026-12-25,Parasail,parasail,baai/bge-m3-20251117,baai,3744760319,indirect
@@ -68650,6 +68656,16 @@ date,provider,provider_slug,model,author,tokens,route
 2026-12-26,OpenAI,openai,openai/gpt-6.2-astra-20261117,openai,25488829841,direct
 2026-12-26,OpenAI,openai,openai/gpt-6.2-sol-20261117,openai,130955714687,direct
 2026-12-26,OpenAI,openai,openai/gpt-6.3-astra-20261211,openai,127313017270,direct
+2026-12-26,Ornn,ornn,Others,,176463718,unknown
+2026-12-26,Ornn,ornn,deepseek/deepseek-v4-flash-20260423,deepseek,1207374479,indirect
+2026-12-26,Ornn,ornn,deepseek/deepseek-v4-pro-20260423,deepseek,370116932,indirect
+2026-12-26,Ornn,ornn,deepseek/deepseek-v4.1-flash-20261017,deepseek,400755132,indirect
+2026-12-26,Ornn,ornn,deepseek/deepseek-v4.1-flash-20261214,deepseek,30029180774,indirect
+2026-12-26,Ornn,ornn,moonshotai/kimi-k3.1-pro-20261023,moonshotai,72470285417,indirect
+2026-12-26,Ornn,ornn,qwen/qwen4-35b-a3b-20261203,qwen,883025564,indirect
+2026-12-26,Ornn,ornn,z-ai/glm-5.2-20260616,z-ai,217204150,indirect
+2026-12-26,Ornn,ornn,z-ai/glm-5.3-20260816,z-ai,850929877,indirect
+2026-12-26,Ornn,ornn,z-ai/glm-5.4-20261202,z-ai,7210330320,indirect
 2026-12-26,Parallel,parallel,parallel/decisions-fast-20261106,parallel,51160495,indirect
 2026-12-26,Parasail,parasail,Others,,23067048029,unknown
 2026-12-26,Parasail,parasail,deepseek/deepseek-v4-flash-20260423,deepseek,4442917465,indirect
@@ -69382,6 +69398,8 @@ date,provider,provider_slug,model,author,tokens,route
 2026-12-27,OpenAI,openai,openai/gpt-6.2-sol-20261117,openai,128357588690,direct
 2026-12-27,OpenAI,openai,openai/gpt-6.3-astra-20261211,openai,139761618378,direct
 2026-12-27,OpenAI,openai,openai/text-embedding-3-small,openai,14933280705,direct
+2026-12-27,Ornn,ornn,moonshotai/kimi-k3.1-pro-20261023,moonshotai,50124019383,indirect
+2026-12-27,Ornn,ornn,z-ai/glm-5.4-20261202,z-ai,13889836607,indirect
 2026-12-27,Parallel,parallel,parallel/decisions-fast-20261106,parallel,67583657,indirect
 2026-12-27,Parasail,parasail,Others,,23538491436,unknown
 2026-12-27,Parasail,parasail,baai/bge-m3-20251117,baai,4112862941,indirect
@@ -70111,6 +70129,9 @@ date,provider,provider_slug,model,author,tokens,route
 2026-12-28,OpenAI,openai,openai/gpt-6.2-sol-20261117,openai,189607628560,direct
 2026-12-28,OpenAI,openai,openai/gpt-6.3-astra-20261211,openai,151935328879,direct
 2026-12-28,OpenAI,openai,openai/text-embedding-3-small,openai,18967991008,direct
+2026-12-28,Ornn,ornn,deepseek/deepseek-v4.1-flash-20261214,deepseek,18993706621,indirect
+2026-12-28,Ornn,ornn,moonshotai/kimi-k3.1-pro-20261023,moonshotai,53954978773,indirect
+2026-12-28,Ornn,ornn,z-ai/glm-5.4-20261202,z-ai,22054224075,indirect
 2026-12-28,Parallel,parallel,parallel/decisions-fast-20261106,parallel,79691677,indirect
 2026-12-28,Parasail,parasail,Others,,33752555070,unknown
 2026-12-28,Parasail,parasail,baai/bge-m3-20251117,baai,5524437259,indirect
@@ -70414,7 +70435,7 @@ date,provider,provider_slug,model,author,tokens,route
 2026-12-29,Ambient,ambient,tbc/mischief-2-20261221,tbc,0,indirect
 2026-12-29,Ant Digital,antdigital,antdigital/lingdt-decision-fast-1.0-20261126:free,antdigital,127962108,indirect
 2026-12-29,Ant Digital,antdigital,inclusionai/ling-3.1-flash-20261002,inclusionai,1050340454,indirect
-2026-12-29,Anthropic,anthropic,Others,,11227257742,unknown
+2026-12-29,Anthropic,anthropic,Others,,11258509451,unknown
 2026-12-29,Anthropic,anthropic,anthropic/claude-4.6-sonnet-20260217,anthropic,3379850053,direct
 2026-12-29,Anthropic,anthropic,anthropic/claude-fable-5.2-20261109,anthropic,46012537675,direct
 2026-12-29,Anthropic,anthropic,anthropic/claude-haiku-5.5-20261007,anthropic,85385891785,direct
@@ -70841,6 +70862,10 @@ date,provider,provider_slug,model,author,tokens,route
 2026-12-29,OpenAI,openai,openai/gpt-6.2-astra-20261117,openai,23074675898,direct
 2026-12-29,OpenAI,openai,openai/gpt-6.2-sol-20261117,openai,177122431070,direct
 2026-12-29,OpenAI,openai,openai/gpt-6.3-astra-20261211,openai,196667536742,direct
+2026-12-29,Ornn,ornn,deepseek/deepseek-v4.1-flash-20261214,deepseek,170347224771,indirect
+2026-12-29,Ornn,ornn,moonshotai/kimi-k3.1-pro-20261023,moonshotai,63230857323,indirect
+2026-12-29,Ornn,ornn,z-ai/glm-5.3-flash-20260826,z-ai,34009021161,indirect
+2026-12-29,Ornn,ornn,z-ai/glm-5.4-20261202,z-ai,7399790480,indirect
 2026-12-29,Parallel,parallel,parallel/decisions-fast-20261106,parallel,94041719,indirect
 2026-12-29,Parasail,parasail,Others,,37534760811,unknown
 2026-12-29,Parasail,parasail,baai/bge-m3-20251117,baai,4554078335,indirect
