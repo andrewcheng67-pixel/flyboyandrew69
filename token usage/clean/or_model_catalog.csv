@@ -47,7 +47,7 @@ allenai/olmo-3.1-32b-think-20251215,allenai/olmo-3.1-32b-think,allenai,AllenAI: 
 allenai/olmo-7b-instruct,allenai/olmo-7b-instruct,allenai,OLMo 7B Instruct,true,allenai/OLMo-7B-Instruct,true,false,2024-05-10T00:00:00.000Z,allenai/olmo-7b-instruct
 alpindale/goliath-120b,alpindale/goliath-120b,alpindale,Goliath 120B,true,alpindale/goliath-120b,true,false,2023-11-10T00:00:00.000Z,alpindale/goliath-120b
 alpindale/magnum-72b,alpindale/magnum-72b,alpindale,Magnum 72B,true,alpindale/magnum-72b-v1,true,false,2024-07-11T00:00:00.000Z,alpindale/magnum-72b
-amazon/ergo-1.0-20261201,amazon/ergo-1.0,amazon,Amazon Ergo,true,Amazon-FMR/Ergo,true,true,2026-12-01T17:50:13.422Z,amazon/ergo-1.0
+amazon/ergo-1.0-20261201,amazon/ergo-1.0,amazon,Amazon Ergo (TEE),true,Amazon-FMR/Ergo,true,true,2026-12-01T17:50:13.422Z,amazon/ergo-1.0
 amazon/nova-2-lite-v1,amazon/nova-2-lite-v1,amazon,Amazon: Nova 2 Lite,false,"",true,true,2025-12-02T17:31:12.000Z,amazon/nova-2-lite-v1
 amazon/nova-lite-v1,amazon/nova-lite-v1,amazon,Amazon: Nova Lite 1.0,false,"",true,false,2024-12-05T22:22:43.403Z,amazon/nova-lite-v1
 amazon/nova-micro-v1,amazon/nova-micro-v1,amazon,Amazon: Nova Micro 1.0,false,"",true,false,2024-12-05T22:20:37.903Z,amazon/nova-micro-v1
@@ -235,7 +235,7 @@ deepseek/deepseek-r1-zero,deepseek/deepseek-r1-zero,deepseek,DeepSeek: DeepSeek 
 deepseek/deepseek-v3-base,deepseek/deepseek-v3-base,deepseek,DeepSeek: DeepSeek V3 Base,true,deepseek-ai/Deepseek-v3-base,true,false,2025-03-29T18:13:43.339Z,deepseek/deepseek-v3-base
 deepseek/deepseek-v3.1-base,deepseek/deepseek-v3.1-base,deepseek,DeepSeek: DeepSeek V3.1 Base,true,deepseek-ai/DeepSeek-V3.1-Base,true,false,2025-08-20T21:56:57.365Z,deepseek/deepseek-v3.1-base
 deepseek/deepseek-v3.1-terminus,deepseek/deepseek-v3.1-terminus,deepseek,DeepSeek: DeepSeek V3.1 Terminus,true,deepseek-ai/DeepSeek-V3.1-Terminus,true,true,2025-09-22T13:37:55.611Z,deepseek/deepseek-v3.1-terminus
-deepseek/deepseek-v3.2-20251201,deepseek/deepseek-v3.2,deepseek,DeepSeek: DeepSeek V3.2,true,deepseek-ai/DeepSeek-V3.2,true,true,2025-12-01T13:10:42.818Z,deepseek/deepseek-v3.2
+deepseek/deepseek-v3.2-20251201,deepseek/deepseek-v3.2,deepseek,DeepSeek: DeepSeek V3.2 (TEE),true,deepseek-ai/DeepSeek-V3.2,true,true,2025-12-01T13:10:42.818Z,deepseek/deepseek-v3.2
 deepseek/deepseek-v3.2-exp,deepseek/deepseek-v3.2-exp,deepseek,DeepSeek: DeepSeek V3.2 Exp,true,deepseek-ai/DeepSeek-V3.2-Exp,true,true,2025-09-29T12:54:41.802Z,deepseek/deepseek-v3.2-exp
 deepseek/deepseek-v3.2-speciale-20251201,deepseek/deepseek-v3.2-speciale,deepseek,DeepSeek: DeepSeek V3.2 Speciale,true,deepseek-ai/DeepSeek-V3.2-Speciale,true,true,2025-12-01T13:13:57.971Z,deepseek/deepseek-v3.2-speciale
 deepseek/deepseek-v4-flash-20260423,deepseek/deepseek-v4-flash,deepseek,DeepSeek: DeepSeek V4 Flash 0423,true,deepseek-ai/DeepSeek-V4-Flash,true,true,2026-04-24T03:17:46.710Z,deepseek/deepseek-v4-flash
@@ -243,7 +243,7 @@ deepseek/deepseek-v4-flash-20260731,deepseek/deepseek-v4-flash-0731,deepseek,Dee
 deepseek/deepseek-v4-flash-vision-exp-20260821,deepseek/deepseek-v4-flash-vision-exp,deepseek,DeepSeek: DeepSeek V4 Flash Vision Exp,true,deepseek-ai/DeepSeek-V4-Flash-Vision-Exp,true,true,2026-08-21T11:26:03.963Z,deepseek/deepseek-v4-flash-vision-exp
 deepseek/deepseek-v4-pro-20260423,deepseek/deepseek-v4-pro,deepseek,DeepSeek: DeepSeek V4 Pro 0423,true,deepseek-ai/DeepSeek-V4-Pro,true,true,2026-04-24T03:17:59.654Z,deepseek/deepseek-v4-pro
 deepseek/deepseek-v4-pro-20260813,deepseek/deepseek-v4-pro-0813,deepseek,DeepSeek: DeepSeek V4 Pro 0813,true,deepseek-ai/DeepSeek-V4-Pro-0813,true,true,2026-08-12T15:42:44.768Z,deepseek/deepseek-v4-pro
-deepseek/deepseek-v4.1-flash-20260910,deepseek/deepseek-v4.1-flash,deepseek,DeepSeek: DeepSeek V4.1 Flash (batch),true,deepseek-ai/DeepSeek-V4.1-Flash,true,true,2026-09-10T06:21:25.180Z,deepseek/deepseek-v4.1-flash
+deepseek/deepseek-v4.1-flash-20260910,deepseek/deepseek-v4.1-flash,deepseek,DeepSeek: DeepSeek V4.1 Flash,true,deepseek-ai/DeepSeek-V4.1-Flash,true,true,2026-09-10T06:21:25.180Z,deepseek/deepseek-v4.1-flash
 deepseek/deepseek-v4.1-flash-20261017,deepseek/deepseek-v4.1-flash-1017,deepseek,DeepSeek: DeepSeek V4.1 Flash 1017 (TEE),true,deepseek-ai/DeepSeek-V4.1-Flash-1017,true,true,2026-10-17T08:27:04.046Z,deepseek/deepseek-v4.1-flash
 deepseek/deepseek-v4.1-flash-20261214,deepseek/deepseek-v4.1-flash-1214,deepseek,DeepSeek: DeepSeek V4.1 Flash 1214 (TEE),true,deepseek-ai/DeepSeek-V4.1-Flash-1214,true,true,2026-12-14T12:23:00.242Z,deepseek/deepseek-v4.1-flash
 dots-studio/dots-3-note-preview-20260813,dots-studio/dots-3-note-preview,dots-studio,Dots Studio: Dots3-Note Preview,true,dots-studio/dots3-note-prev,true,true,2026-08-14T04:06:01.117Z,dots-studio/dots-3-note-preview
@@ -256,6 +256,7 @@ elevenlabs/eleven-v3-20260930,elevenlabs/eleven-v3,elevenlabs,ElevenLabs: Eleven
 elevenlabs/eleven-v3-conversational-20260930,elevenlabs/eleven-v3-conversational,elevenlabs,ElevenLabs: Eleven v3 Conversational,false,,false,false,2026-10-07T15:17:46.311Z,elevenlabs/eleven-v3-conversational
 elevenlabs/eleven-v4-20260930,elevenlabs/eleven-v4,elevenlabs,ElevenLabs: Eleven v4,false,,false,false,2026-10-07T15:18:05.639Z,elevenlabs/eleven-v4
 elevenlabs/eleven-v4-turbo-20260930,elevenlabs/eleven-v4-turbo,elevenlabs,ElevenLabs: Eleven v4 Turbo,false,,false,false,2026-10-07T15:18:00.111Z,elevenlabs/eleven-v4-turbo
+elevenlabs/realtime-v1-max-20261223,elevenlabs/realtime-v1-max,elevenlabs,ElevenLabs: Realtime v1 Max,false,,true,false,2026-12-23T22:39:41.635Z,elevenlabs/realtime-v1-max
 elevenlabs/realtime-v1-mini,elevenlabs/realtime-v1-mini,elevenlabs,ElevenLabs: Realtime v1 Mini,false,,true,false,2026-11-25T20:26:22.771Z,elevenlabs/realtime-v1-mini
 elevenlabs/scribe-v2-20260929,elevenlabs/scribe-v2,elevenlabs,ElevenLabs: Scribe v2,false,,false,false,2026-10-07T15:16:30.405Z,elevenlabs/scribe-v2
 elevenlabs/scribe-v2-medical-20260929,elevenlabs/scribe-v2-medical,elevenlabs,ElevenLabs: Scribe v2 Medical,false,,false,false,2026-10-07T15:06:59.051Z,elevenlabs/scribe-v2-medical
@@ -321,6 +322,7 @@ google/gemini-3.8-live,google/gemini-3.8-live,google,Google: Gemini 3.8 Live,fal
 google/gemini-4-argon-20261013,google/gemini-4-argon,google,Google: Gemini 4 Argon,false,,true,true,2026-10-13T16:04:37.284Z,google/gemini-4-argon
 google/gemini-4-carbon-20261110,google/gemini-4-carbon,google,Google: Gemini 4 Carbon,false,,true,true,2026-11-10T16:07:51.800Z,google/gemini-4-carbon
 google/gemini-4-hydrogen-20261112,google/gemini-4-hydrogen,google,Google: Gemini 4 Hydrogen,false,,true,true,2026-11-12T18:01:00.240Z,google/gemini-4-hydrogen
+google/gemini-4-live-20261223,google/gemini-4-live,google,Google: Gemini 4 Live,false,,true,false,2026-12-23T22:39:29.200Z,google/gemini-4-live
 google/gemini-4-neon-20261118,google/gemini-4-neon,google,Google: Gemini 4 Neon (batch),false,,true,true,2026-11-18T13:02:57.810Z,google/gemini-4-neon
 google/gemini-decision-1-20261111,google/gemini-decision-1,google,Google: Gemini Decision 1,false,,false,false,2026-11-11T13:11:26.062Z,google/gemini-decision-1
 google/gemini-decision-2-20261215,google/gemini-decision-2,google,Google: Gemini Decision 2,false,,false,false,2026-12-15T21:46:04.270Z,google/gemini-decision-2
@@ -351,7 +353,7 @@ google/gemma-3-4b-it,google/gemma-3-4b-it,google,Google: Gemma 3 4B,true,google/
 google/gemma-3n-e2b-it,google/gemma-3n-e2b-it,google,Google: Gemma 3n 2B,true,google/gemma-3n-E2B-it,true,false,2025-07-09T15:28:24.676Z,google/gemma-3n-e2b-it
 google/gemma-3n-e4b-it,google/gemma-3n-e4b-it,google,Google: Gemma 3n 4B,true,google/gemma-3n-E4B-it,true,false,2025-05-20T21:33:44.157Z,google/gemma-3n-e4b-it
 google/gemma-4-26b-a4b-it-20260403,google/gemma-4-26b-a4b-it,google,Google: Gemma 4 26B A4B ,true,google/gemma-4-26B-A4B-it,true,true,2026-04-03T14:53:09.504Z,google/gemma-4-26b-a4b-it
-google/gemma-4-31b-it-20260402,google/gemma-4-31b-it,google,Google: Gemma 4 31B,true,google/gemma-4-31B-it,true,true,2026-04-02T16:48:06.471Z,google/gemma-4-31b-it
+google/gemma-4-31b-it-20260402,google/gemma-4-31b-it,google,Google: Gemma 4 31B (TEE),true,google/gemma-4-31B-it,true,true,2026-04-02T16:48:06.471Z,google/gemma-4-31b-it
 google/gemma-7b-it,google/gemma-7b-it,google,Google: Gemma 7B,true,google/gemma-1.1-7b-it,true,false,2024-02-22T00:00:00.000Z,google/gemma-7b-it
 google/lyria-3-clip-preview-20260330,google/lyria-3-clip-preview,google,Google: Lyria 3 Clip Preview,false,,true,false,2026-03-30T21:47:35.284Z,google/lyria-3-clip-preview
 google/lyria-3-pro-preview-20260330,google/lyria-3-pro-preview,google,Google: Lyria 3 Pro Preview,false,,true,false,2026-03-30T21:48:06.546Z,google/lyria-3-pro-preview
@@ -492,7 +494,7 @@ meta-llama/llama-guard-3-8b,meta-llama/llama-guard-3-8b,meta-llama,Llama Guard 3
 meta-llama/llama-guard-4-12b,meta-llama/llama-guard-4-12b,meta-llama,Meta: Llama Guard 4 12B,true,meta-llama/Llama-Guard-4-12B,true,false,2025-04-30T01:06:33.531Z,meta-llama/llama-guard-4-12b
 meta/muse-ember-1.1-20261208,meta/muse-ember-1.1,meta,Meta: Muse Ember 1.1,false,,true,true,2026-12-08T14:53:55.779Z,meta/muse-ember-1.1
 meta/muse-ember-20261109,meta/muse-ember,meta,Meta: Muse Ember,false,,true,true,2026-11-09T18:07:28.739Z,meta/muse-ember
-meta/muse-glimmer-1.5-20261218,meta/muse-glimmer-1.5,meta,Meta: Muse Glimmer 1.5,true,meta-models/Muse-Glimmer-1.5-30B,true,true,2026-12-18T21:52:37.589Z,meta/muse-glimmer-1.5
+meta/muse-glimmer-1.5-20261218,meta/muse-glimmer-1.5,meta,Meta: Muse Glimmer 1.5 (TEE),true,meta-models/Muse-Glimmer-1.5-30B,true,true,2026-12-18T21:52:37.589Z,meta/muse-glimmer-1.5
 meta/muse-glimmer-30b-20260810,meta/muse-glimmer-30b,meta,Meta: Muse Glimmer 30B,true,meta-models/Muse-Glimmer-30B,true,true,2026-08-09T19:06:34.984Z,meta/muse-glimmer-30b
 meta/muse-image-1.0-eval-20260824,meta/muse-image,meta,Meta: Muse Image,false,,false,false,2026-08-26T17:15:32.372Z,meta/muse-image-1.0-eval
 meta/muse-image-2-20261216,meta/muse-image-2,meta,Meta: Muse Image 2,false,,false,false,2026-12-16T22:37:56.628Z,meta/muse-image-2
@@ -583,7 +585,7 @@ mistralai/mistral-medium,mistralai/mistral-medium,mistralai,Mistral Medium,false
 mistralai/mistral-medium-3,mistralai/mistral-medium-3,mistralai,Mistral: Mistral Medium 3,false,"",true,false,2025-05-07T14:15:41.980Z,mistralai/mistral-medium-3
 mistralai/mistral-medium-3.1,mistralai/mistral-medium-3.1,mistralai,Mistral: Mistral Medium 3.1,false,"",true,false,2025-08-13T14:33:59.459Z,mistralai/mistral-medium-3.1
 mistralai/mistral-medium-3.5-20260430,mistralai/mistral-medium-3-5,mistralai,Mistral: Mistral Medium 3.5,true,mistralai/Mistral-Medium-3.5-128B,true,true,2026-04-30T17:33:59.822Z,mistralai/mistral-medium-3.5
-mistralai/mistral-nemo,mistralai/mistral-nemo,mistralai,Mistral: Mistral Nemo,true,mistralai/Mistral-Nemo-Instruct-2407,true,false,2024-07-19T00:00:00.000Z,mistralai/mistral-nemo
+mistralai/mistral-nemo,mistralai/mistral-nemo,mistralai,Mistral: Mistral Nemo (TEE),true,mistralai/Mistral-Nemo-Instruct-2407,true,false,2024-07-19T00:00:00.000Z,mistralai/mistral-nemo
 mistralai/mistral-saba-2502,mistralai/mistral-saba,mistralai,Mistral: Saba,false,"",true,false,2025-02-17T14:40:39.116Z,mistralai/mistral-saba-2502
 mistralai/mistral-small,mistralai/mistral-small,mistralai,Mistral Small,false,,true,false,2024-01-10T00:00:00.000Z,mistralai/mistral-small
 mistralai/mistral-small-24b-instruct-2501,mistralai/mistral-small-24b-instruct-2501,mistralai,Mistral: Mistral Small 3,true,mistralai/Mistral-Small-24B-Instruct-2501,true,false,2025-01-30T16:43:29.335Z,mistralai/mistral-small-24b-instruct-2501
@@ -602,6 +604,8 @@ mistralai/voxtral-mini-3b-2507-20260813,mistralai/voxtral-mini-3b-2507,mistralai
 mistralai/voxtral-mini-transcribe-2602,mistralai/voxtral-mini-transcribe,mistralai,Mistral: Voxtral Mini Transcribe,false,,false,false,2026-05-15T20:30:24.202Z,mistralai/voxtral-mini-transcribe-2602
 mistralai/voxtral-mini-transcribe-3-0-20261020,mistralai/voxtral-mini-transcribe-3-0,mistralai,Mistral: Voxtral Mini Transcribe 3,false,,false,false,2026-10-20T16:13:16.348Z,mistralai/voxtral-mini-transcribe-3-0
 mistralai/voxtral-mini-transcribe-3-1-20261221,mistralai/voxtral-mini-transcribe-3-1,mistralai,Mistral: Voxtral Mini Transcribe 3.1,false,,false,false,2026-12-21T20:29:33.274Z,mistralai/voxtral-mini-transcribe-3-1
+mistralai/voxtral-mini-transcribe-realtime-3-1-20261221,mistralai/voxtral-mini-transcribe-realtime-3-1,mistralai,Mistral: Voxtral Mini Transcribe Realtime 3.1,false,,true,false,2026-12-24T17:41:18.044Z,mistralai/voxtral-mini-transcribe-realtime-3-1
+mistralai/voxtral-mini-transcribe-realtime-3-20261020,mistralai/voxtral-mini-transcribe-realtime-3,mistralai,Mistral: Voxtral Mini Transcribe Realtime 3,false,,true,false,2026-12-24T17:41:20.375Z,mistralai/voxtral-mini-transcribe-realtime-3
 mistralai/voxtral-mini-tts-2603,mistralai/voxtral-mini-tts-2603,mistralai,Mistral: Voxtral Mini TTS,false,,false,false,2026-04-19T04:02:17.260Z,mistralai/voxtral-mini-tts-2603
 mistralai/voxtral-mini-tts-3-0-20261020,mistralai/voxtral-mini-tts-3-0,mistralai,Mistral: Voxtral TTS 3,false,,false,false,2026-10-20T16:13:33.618Z,mistralai/voxtral-mini-tts-3-0
 mistralai/voxtral-mini-tts-3-1-20261221,mistralai/voxtral-mini-tts-3-1,mistralai,Mistral: Voxtral Mini TTS 3.1,false,,false,false,2026-12-21T20:29:38.334Z,mistralai/voxtral-mini-tts-3-1
@@ -621,6 +625,7 @@ moonshotai/kimi-k2.6-20260420,moonshotai/kimi-k2.6,moonshotai,MoonshotAI: Kimi K
 moonshotai/kimi-k2.7-code-20260612,moonshotai/kimi-k2.7-code,moonshotai,MoonshotAI: Kimi K2.7 Code,true,moonshotai/Kimi-K2.7-Code,true,true,2026-06-12T12:12:41.358Z,moonshotai/kimi-k2.7-code
 moonshotai/kimi-k3-20260715,moonshotai/kimi-k3,moonshotai,MoonshotAI: Kimi K3 (batch),true,moonshotai/Kimi-K3,true,true,2026-07-16T15:30:58.110Z,moonshotai/kimi-k3
 moonshotai/kimi-k3.1-pro-20261023,moonshotai/kimi-k3.1-pro,moonshotai,MoonshotAI: Kimi K3.1 Pro (TEE),true,moonshotai/Kimi-K3.1-Pro,true,true,2026-10-23T17:56:28.151Z,moonshotai/kimi-k3.1-pro
+moonshotai/kimi-k3.2-flash-20261221,moonshotai/kimi-k3.2-flash,moonshotai,MoonshotAI: Kimi K3.2 Flash,false,,true,true,2026-12-25T13:57:46.079Z,moonshotai/kimi-k3.2-flash
 moonshotai/kimi-vl-a3b-thinking,moonshotai/kimi-vl-a3b-thinking,moonshotai,MoonshotAI: Kimi VL A3B Thinking,true,moonshotai/Kimi-VL-A3B-Thinking,true,true,2025-04-10T17:07:21.175Z,moonshotai/kimi-vl-a3b-thinking
 moonshotai/moonlight-16b-a3b-instruct,moonshotai/moonlight-16b-a3b-instruct,moonshotai,MoonshotAI: Moonlight 16B A3B Instruct,true,moonshotai/Moonlight-16B-A3B-Instruct,true,false,2025-02-28T05:16:41.979Z,moonshotai/moonlight-16b-a3b-instruct
 morph/morph-v2,morph/morph-v2,morph,Morph: Fast Apply,false,"",true,false,2025-06-26T13:55:08.000Z,morph/morph-v2
@@ -787,10 +792,11 @@ openai/gpt-image-2.6-flare-20261104,openai/gpt-image-2.6-flare,openai,OpenAI: GP
 openai/gpt-image-2.6-sunburst-20261104,openai/gpt-image-2.6-sunburst,openai,OpenAI: GPT Image 2.6 Sunburst,false,,false,false,2026-11-04T23:35:57.325Z,openai/gpt-image-2.6-sunburst
 openai/gpt-live-1,openai/gpt-live-1,openai,OpenAI: GPT-Live 1,false,,true,false,2026-11-25T20:26:17.960Z,openai/gpt-live-1
 openai/gpt-live-1.2-20261218,openai/gpt-live-1.2,openai,OpenAI: GPT-Live 1.2,false,,true,false,2026-12-18T18:19:45.490Z,openai/gpt-live-1.2
-openai/gpt-oss-120b,openai/gpt-oss-120b,openai,OpenAI: gpt-oss-120b,true,openai/gpt-oss-120b,true,true,2025-08-05T17:17:11.000Z,openai/gpt-oss-120b
+openai/gpt-oss-120b,openai/gpt-oss-120b,openai,OpenAI: gpt-oss-120b (TEE),true,openai/gpt-oss-120b,true,true,2025-08-05T17:17:11.000Z,openai/gpt-oss-120b
 openai/gpt-oss-20b,openai/gpt-oss-20b,openai,OpenAI: gpt-oss-20b (batch),true,openai/gpt-oss-20b,true,true,2025-08-05T17:17:09.000Z,openai/gpt-oss-20b
 openai/gpt-oss-safeguard-20b,openai/gpt-oss-safeguard-20b,openai,OpenAI: gpt-oss-safeguard-20b,true,openai/gpt-oss-safeguard-20b,true,true,2025-10-29T15:47:16.557Z,openai/gpt-oss-safeguard-20b
 openai/gpt-realtime-2.1,openai/gpt-realtime-2.1,openai,OpenAI: GPT Realtime 2.1,false,"",true,true,2026-09-04T23:38:34.993Z,openai/gpt-realtime-2.1
+openai/gpt-realtime-2.1-mini-20261223,openai/gpt-realtime-2.1-mini,openai,OpenAI: GPT Realtime 2.1 Mini,false,,true,true,2026-12-23T22:31:53.295Z,openai/gpt-realtime-2.1-mini
 openai/gpt-transcribe-20260805,openai/gpt-transcribe,openai,OpenAI: GPT Transcribe,false,,false,false,2026-08-05T23:51:37.271Z,openai/gpt-transcribe
 openai/o1-2024-12-17,openai/o1,openai,OpenAI: o1,false,"",true,true,2024-12-17T18:26:39.576Z,openai/o1-2024
 openai/o1-mini,openai/o1-mini,openai,OpenAI: o1-mini,false,,true,true,2024-09-12T00:00:00.000Z,openai/o1-mini
@@ -925,7 +931,7 @@ qwen/qwen3-235b-a22b-04-28,qwen/qwen3-235b-a22b,qwen,Qwen: Qwen3 235B A22B,true,
 qwen/qwen3-235b-a22b-07-25,qwen/qwen3-235b-a22b-2507,qwen,Qwen: Qwen3 235B A22B Instruct 2507,true,Qwen/Qwen3-235B-A22B-Instruct-2507,true,false,2025-07-21T17:39:15.880Z,qwen/qwen3-235b-a22b
 qwen/qwen3-235b-a22b-thinking-2507,qwen/qwen3-235b-a22b-thinking-2507,qwen,Qwen: Qwen3 235B A22B Thinking 2507,true,Qwen/Qwen3-235B-A22B-Thinking-2507,true,true,2025-07-25T13:19:17.179Z,qwen/qwen3-235b-a22b-thinking-2507
 qwen/qwen3-30b-a3b-04-28,qwen/qwen3-30b-a3b,qwen,Qwen: Qwen3 30B A3B,true,Qwen/Qwen3-30B-A3B,true,true,2025-04-28T22:16:44.177Z,qwen/qwen3-30b-a3b
-qwen/qwen3-30b-a3b-instruct-2507,qwen/qwen3-30b-a3b-instruct-2507,qwen,Qwen: Qwen3 30B A3B Instruct 2507,true,Qwen/Qwen3-30B-A3B-Instruct-2507,true,false,2025-07-29T16:36:05.687Z,qwen/qwen3-30b-a3b-instruct-2507
+qwen/qwen3-30b-a3b-instruct-2507,qwen/qwen3-30b-a3b-instruct-2507,qwen,Qwen: Qwen3 30B A3B Instruct 2507 (TEE),true,Qwen/Qwen3-30B-A3B-Instruct-2507,true,false,2025-07-29T16:36:05.687Z,qwen/qwen3-30b-a3b-instruct-2507
 qwen/qwen3-30b-a3b-thinking-2507,qwen/qwen3-30b-a3b-thinking-2507,qwen,Qwen: Qwen3 30B A3B Thinking 2507,true,Qwen/Qwen3-30B-A3B-Thinking-2507,true,true,2025-08-28T16:39:52.539Z,qwen/qwen3-30b-a3b-thinking-2507
 qwen/qwen3-32b-04-28,qwen/qwen3-32b,qwen,Qwen: Qwen3 32B,true,Qwen/Qwen3-32B,true,true,2025-04-28T21:32:25.189Z,qwen/qwen3-32b
 qwen/qwen3-4b-04-28,qwen/qwen3-4b,qwen,Qwen: Qwen3 4B,true,Qwen/Qwen3-4B,true,true,2025-04-30T16:38:24.032Z,qwen/qwen3-4b
@@ -951,7 +957,7 @@ qwen/qwen3-reranker-8b,qwen/qwen3-reranker-8b,qwen,Qwen3 Reranker 8B,true,Qwen/Q
 qwen/qwen3-tts-1.7b,qwen/qwen3-tts-1.7b,qwen,Qwen: Qwen3 TTS 1.7B,false,,false,false,2026-11-20T03:42:33.801Z,qwen/qwen3-tts-1.7b
 qwen/qwen3-vl-235b-a22b-instruct,qwen/qwen3-vl-235b-a22b-instruct,qwen,Qwen: Qwen3 VL 235B A22B Instruct,true,Qwen/Qwen3-VL-235B-A22B-Instruct,true,false,2025-09-23T23:04:47.000Z,qwen/qwen3-vl-235b-a22b-instruct
 qwen/qwen3-vl-235b-a22b-thinking,qwen/qwen3-vl-235b-a22b-thinking,qwen,Qwen: Qwen3 VL 235B A22B Thinking,true,Qwen/Qwen3-VL-235B-A22B-Thinking,true,true,2025-09-23T23:04:50.000Z,qwen/qwen3-vl-235b-a22b-thinking
-qwen/qwen3-vl-30b-a3b-instruct,qwen/qwen3-vl-30b-a3b-instruct,qwen,Qwen: Qwen3 VL 30B A3B Instruct,true,Qwen/Qwen3-VL-30B-A3B-Instruct,true,false,2025-10-06T23:47:56.430Z,qwen/qwen3-vl-30b-a3b-instruct
+qwen/qwen3-vl-30b-a3b-instruct,qwen/qwen3-vl-30b-a3b-instruct,qwen,Qwen: Qwen3 VL 30B A3B Instruct (TEE),true,Qwen/Qwen3-VL-30B-A3B-Instruct,true,false,2025-10-06T23:47:56.430Z,qwen/qwen3-vl-30b-a3b-instruct
 qwen/qwen3-vl-30b-a3b-thinking,qwen/qwen3-vl-30b-a3b-thinking,qwen,Qwen: Qwen3 VL 30B A3B Thinking,true,Qwen/Qwen3-VL-30B-A3B-Thinking,true,true,2025-10-06T23:47:59.575Z,qwen/qwen3-vl-30b-a3b-thinking
 qwen/qwen3-vl-32b-instruct,qwen/qwen3-vl-32b-instruct,qwen,Qwen: Qwen3 VL 32B Instruct,true,Qwen/Qwen3-VL-32B-Instruct,true,false,2025-10-23T14:55:32.539Z,qwen/qwen3-vl-32b-instruct
 qwen/qwen3-vl-8b-instruct,qwen/qwen3-vl-8b-instruct,qwen,Qwen: Qwen3 VL 8B Instruct,true,Qwen/Qwen3-VL-8B-Instruct,true,false,2025-10-14T17:35:08.402Z,qwen/qwen3-vl-8b-instruct
@@ -981,6 +987,7 @@ qwen/qwen3.8-max-20260803,qwen/qwen3.8-max,qwen,Qwen: Qwen3.8 Max (0803),false,,
 qwen/qwen3.8-max-20260902,qwen/qwen3.8-max-0902,qwen,Qwen: Qwen3.8 Max (0902),false,,true,true,2026-09-03T21:08:24.810Z,qwen/qwen3.8-max
 qwen/qwen3.8-max-prime-20260923,qwen/qwen3.8-max-prime,qwen,Qwen: Qwen3.8 Max Prime,false,,true,true,2026-09-23T19:20:28.825Z,qwen/qwen3.8-max-prime
 qwen/qwen3.8-omni-flash-20260918,qwen/qwen3.8-omni-flash,qwen,Qwen: Qwen3.8 Omni Flash,false,,true,true,2026-09-21T03:05:54.456Z,qwen/qwen3.8-omni-flash
+qwen/qwen3.8-omni-flash-realtime-20261223,qwen/qwen3.8-omni-flash-realtime,qwen,Qwen: Qwen3.8 Omni Flash Realtime,false,,true,false,2026-12-23T23:50:12.516Z,qwen/qwen3.8-omni-flash-realtime
 qwen/qwen4-35b-a3b-20261203,qwen/qwen4-35b-a3b,qwen,Qwen: Qwen4 35B A3B (batch),true,Qwen/Qwen4-35B-A3B,true,true,2026-12-04T02:21:08.493Z,qwen/qwen4-35b-a3b
 qwen/qwen4-max-20261115,qwen/qwen4-max,qwen,Qwen: Qwen4 Max,false,,true,true,2026-11-16T02:18:46.030Z,qwen/qwen4-max
 qwen/qwq-32b,qwen/qwq-32b,qwen,Qwen: QwQ 32B,true,Qwen/QwQ-32B,true,true,2025-03-05T21:06:54.875Z,qwen/qwq-32b
@@ -1083,6 +1090,7 @@ tbc/mischief-2-20261221,tbc/mischief-2,tbc,TBC: mischief 2,false,,false,false,20
 teknium/openhermes-2-mistral-7b,teknium/openhermes-2-mistral-7b,teknium,OpenHermes 2 Mistral 7B,true,teknium/OpenHermes-2-Mistral-7B,true,false,2023-11-01T00:00:00.000Z,teknium/openhermes-2-mistral-7b
 teknium/openhermes-2.5-mistral-7b,teknium/openhermes-2.5-mistral-7b,teknium,OpenHermes 2.5 Mistral 7B,true,teknium/OpenHermes-2.5-Mistral-7B,true,false,2023-11-20T00:00:00.000Z,teknium/openhermes-2.5-mistral-7b
 tencent/hunyuan-a13b-instruct,tencent/hunyuan-a13b-instruct,tencent,Tencent: Hunyuan A13B Instruct,true,tencent/Hunyuan-A13B-Instruct,true,true,2025-07-08T15:14:24.006Z,tencent/hunyuan-a13b-instruct
+tencent/hy-3d-3.6-20261127,tencent/hy-3d-3.6,tencent,Tencent: HY 3D 3.6,false,,false,false,2026-12-21T01:58:19.510Z,tencent/hy-3d-3.6
 tencent/hy-image-v3.5-preview-20260922,tencent/hy-image-v3.5-preview,tencent,Tencent: Hy Image 3.5 Preview,false,,false,false,2026-10-05T20:26:57.734Z,tencent/hy-image-v3.5-preview
 tencent/hy-mt2-1.8b-20260521,tencent/hy-mt2-1.8b,tencent,Tencent: Hy-MT2-1.8B,true,tencent/Hy-MT2-1.8B,true,false,2026-08-20T13:13:01.796Z,tencent/hy-mt2-1.8b
 tencent/hy-mt2-30b-a3b-20260521,tencent/hy-mt2-30b-a3b,tencent,Tencent: Hy-MT2-30B-A3B,true,tencent/Hy-MT2-30B-A3B,true,false,2026-08-20T13:12:41.940Z,tencent/hy-mt2-30b-a3b
@@ -1093,6 +1101,7 @@ tencent/hy3-preview-20260421,tencent/hy3-preview,tencent,Tencent: Hy3 preview,tr
 tencent/hy4-20261104,tencent/hy4,tencent,Tencent: Hy4,true,tencent/Hy4,true,true,2026-11-04T04:20:31.291Z,tencent/hy4
 tencent/hy4-flash-20261116,tencent/hy4-flash,tencent,Tencent: Hy4 flash,true,tencent/Hy4-flash,true,true,2026-11-16T14:18:26.781Z,tencent/hy4-flash
 tencent/hy4-preview-20260827,tencent/hy4-preview,tencent,Tencent: Hy4 preview,true,tencent/Hy4-preview,true,true,2026-08-28T06:09:35.164Z,tencent/hy4-preview
+tencent/hy4.1-flash-20261224,tencent/hy4.1-flash,tencent,Tencent: Hy4.1 flash (TEE),true,tencent/Hy4.1-flash,true,true,2026-12-24T04:01:42.464Z,tencent/hy4.1-flash
 thedrummer/cydonia-24b-v4.1,thedrummer/cydonia-24b-v4.1,thedrummer,TheDrummer: Cydonia 24B V4.1,true,thedrummer/cydonia-24b-v4.1,true,false,2025-09-27T00:11:18.116Z,thedrummer/cydonia-24b-v4.1
 thedrummer/rocinante-12b,thedrummer/rocinante-12b,thedrummer,TheDrummer: Rocinante 12B,true,TheDrummer/Rocinante-12B-v1.1,true,false,2024-09-30T00:00:00.000Z,thedrummer/rocinante-12b
 thedrummer/skyfall-36b-v2,thedrummer/skyfall-36b-v2,thedrummer,TheDrummer: Skyfall 36B V2,true,TheDrummer/Skyfall-36B-v2,true,false,2025-03-10T19:56:06.007Z,thedrummer/skyfall-36b-v2
@@ -1103,7 +1112,7 @@ thenlper/gte-large-20251117,thenlper/gte-large,thenlper,Thenlper: GTE-Large,true
 thinkingmachines/inkling-2-mini-20261120,thinkingmachines/inkling-2-mini,thinkingmachines,Thinking Machines: Inkling 2 Mini (TEE),true,thinkingmachines/Inkling-2-Mini,true,true,2026-11-21T02:19:45.432Z,thinkingmachines/inkling-2-mini
 thinkingmachines/inkling-2-small-20261107,thinkingmachines/inkling-2-small,thinkingmachines,Thinking Machines: Inkling 2 Small (TEE),true,thinkingmachines/Inkling-2-Small,true,true,2026-11-09T22:04:07.465Z,thinkingmachines/inkling-2-small
 thinkingmachines/inkling-20260715,thinkingmachines/inkling,thinkingmachines,Thinking Machines: Inkling,true,thinkingmachines/Inkling,true,true,2026-07-17T22:05:56.456Z,thinkingmachines/inkling
-thinkingmachines/inkling-small-20260730,thinkingmachines/inkling-small,thinkingmachines,Thinking Machines: Inkling Small,true,thinkingmachines/Inkling-Small,true,true,2026-07-30T20:25:17.934Z,thinkingmachines/inkling-small
+thinkingmachines/inkling-small-20260730,thinkingmachines/inkling-small,thinkingmachines,Thinking Machines: Inkling Small (batch),true,thinkingmachines/Inkling-Small,true,true,2026-07-30T20:25:17.934Z,thinkingmachines/inkling-small
 thudm/glm-4-32b-0414,thudm/glm-4-32b,thudm,THUDM: GLM 4 32B,true,THUDM/GLM-4-32B-0414,true,false,2025-04-17T20:15:15.766Z,thudm/glm-4-32b
 thudm/glm-4-9b-0414,thudm/glm-4-9b,thudm,THUDM: GLM 4 9B,true,THUDM/GLM-4-9B-0414,true,false,2025-04-25T17:10:23.758Z,thudm/glm-4-9b
 thudm/glm-4.1v-9b-thinking,thudm/glm-4.1v-9b-thinking,thudm,THUDM: GLM 4.1V 9B Thinking,true,THUDM/GLM-4.1V-9B-Thinking,true,true,2025-07-11T14:33:05.378Z,thudm/glm-4.1v-9b-thinking
@@ -1223,7 +1232,7 @@ zyphra/zonos-v0.1-transformer,zyphra/zonos-v0.1-transformer,zyphra,Zyphra: Zonos
 ~google/gemini-pro-latest,~google/gemini-pro-latest,google,Google: Gemini Pro Latest,false,,true,true,2026-04-27T19:34:11.587Z,~google/gemini-pro-latest
 ~liquid/d1-latest,~liquid/d1-latest,liquid,LiquidAI: d1 Latest,false,,false,false,2026-10-27T18:57:55.972Z,~liquid/d1-latest
 ~liquid/d1-ultra-latest,~liquid/d1-ultra-latest,liquid,LiquidAI: d1-ultra Latest,false,,false,false,2026-10-27T18:57:57.837Z,~liquid/d1-ultra-latest
-~moonshotai/kimi-latest,~moonshotai/kimi-latest,moonshotai,MoonshotAI: Kimi Latest (TEE),false,,true,true,2026-04-27T19:33:48.140Z,~moonshotai/kimi-latest
+~moonshotai/kimi-latest,~moonshotai/kimi-latest,moonshotai,MoonshotAI: Kimi Latest,false,,true,true,2026-04-27T19:33:48.140Z,~moonshotai/kimi-latest
 ~moonshotai/kimi-pro-latest,~moonshotai/kimi-pro-latest,moonshotai,MoonshotAI: Kimi Pro Latest (TEE),false,,true,true,2026-11-30T14:10:03.207Z,~moonshotai/kimi-pro-latest
 ~openai/gpt-astra-latest,~openai/gpt-astra-latest,openai,OpenAI: GPT Astra Latest,false,,true,true,2026-09-11T12:48:52.386Z,~openai/gpt-astra-latest
 ~openai/gpt-luna-latest,~openai/gpt-luna-latest,openai,OpenAI: GPT Luna Latest,false,,true,true,2026-09-11T12:48:42.492Z,~openai/gpt-luna-latest
