@@ -77,10 +77,11 @@ COLS[DRV] = [
   ['Tokens and requests', 'Open-weight requests (M)', ->(r) { "=#{wk.('O', r)}/10^6" }, '#,##0'],
   ['Tokens and requests', 'of which TypeSafe (closed, M)', ->(r) { "=#{dr.('TypeSafe requests', "$A#{r}")}/10^6" }, '#,##0'],
   ['Open-weight share', 'Share of tokens', ->(r) { "=#{other.(SUM, 'Q', r)}" }, pc],
-  ['Open-weight share', 'Share of requests', ->(r) { "=E#{r}/(D#{r}+E#{r})" }, pc],
+  # Main columns H and K leave TypeSafe out (Peter, 30-Dec); I and Y show the version with it.
   ['Open-weight share', 'Share of requests excl. TypeSafe', ->(r) { "=E#{r}/(D#{r}+E#{r}-F#{r})" }, pc],
+  ['Open-weight share', 'Share of requests incl. TypeSafe', ->(r) { "=E#{r}/(D#{r}+E#{r})" }, pc],
   ['Open-weight share', 'Share of text requests', ->(r) { "=IF(#{dr.('Open-weight text requests', "$A#{r}")}=0,\"n/a\",#{dr.('Open-weight text requests', "$A#{r}")}/(#{dr.('Open-weight text requests', "$A#{r}")}+#{dr.('Closed-weight text requests', "$A#{r}")}))" }, pc],
-  ['Tokens per request (K)', 'Closed-weight', ->(r) { "=B#{r}*1000/D#{r}" }, d1],
+  ['Tokens per request (K)', 'Closed-weight excl. TypeSafe', ->(r) { "=(B#{r}-#{dr.('TypeSafe tokens', "$A#{r}")}/10^12)*1000/(D#{r}-F#{r})" }, d1],
   ['Tokens per request (K)', 'Open-weight', ->(r) { "=C#{r}*1000/E#{r}" }, d1],
   ['Cached share of input', 'Closed-weight', ->(r) { "=#{wk.('E', r)}/#{wk.('B', r)}" }, pc],
   ['Cached share of input', 'Open-weight', ->(r) { "=#{wk.('M', r)}/#{wk.('J', r)}" }, pc],
@@ -90,7 +91,7 @@ COLS[DRV] = [
                ['Inside one closed-weight request (K)', 'Reasoning', ->(r) { wk.('D', r) }], ['Inside one closed-weight request (K)', 'Visible output', ->(r) { wk.('C', r) }]]),
   *comp.('O', [['Inside one open-weight request (K)', 'Fresh input', ->(r) { "#{wk.('J', r)}-#{wk.('M', r)}" }], ['Inside one open-weight request (K)', 'Cached input', ->(r) { wk.('M', r) }],
                ['Inside one open-weight request (K)', 'Reasoning', ->(r) { wk.('L', r) }], ['Inside one open-weight request (K)', 'Visible output', ->(r) { wk.('K', r) }]]),
-  ['Tokens per request (K), excl. TypeSafe', 'Closed-weight excl. TypeSafe', ->(r) { "=(B#{r}-#{dr.('TypeSafe tokens', "$A#{r}")}/10^12)*1000/(D#{r}-F#{r})" }, d1]
+  ['Tokens per request (K), incl. TypeSafe', 'Closed-weight incl. TypeSafe', ->(r) { "=B#{r}*1000/D#{r}" }, d1]
 ]
 app = ->(a, r) { "IFERROR(#{ix.(CAP, "#{a} tokens (B)", "$A#{r}")},0)/1000" }
 fam = ->(f, r) { "#{dr.("#{f} tokens", "$A#{r}")}/10^12" }
@@ -127,13 +128,13 @@ COLS[PRI] = [
   ['Price paid per 1M tokens ($)', 'Open-weight', ->(r) { "=#{so.('P', r)}" }, '0.00'],
   ['Tokens per request (K)', 'All models', ->(r) { "=#{so.('B', r)}/#{so.('C', r)}/1000" }, d1],
   ['Dollars per 1,000 requests (estimate)', 'All models', ->(r) { "=E#{r}*H#{r}" }, '0.00'],
-  ['Dollars per 1,000 requests (estimate)', 'Closed-weight', ->(r) { "=IFERROR(F#{r}*#{other.(DRV, 'K', r)},\"n/a\")" }, '0.00'],
+  ['Dollars per 1,000 requests (estimate)', 'Closed-weight excl. TypeSafe', ->(r) { "=IFERROR(F#{r}*#{other.(DRV, 'K', r)},\"n/a\")" }, '0.00'],
   ['Dollars per 1,000 requests (estimate)', 'Open-weight', ->(r) { "=IFERROR(G#{r}*#{other.(DRV, 'L', r)},\"n/a\")" }, '0.00'],
-  ['Dollars per 1,000 requests (estimate)', 'Cost per request, closed / open (x)', ->(r) { "=IFERROR(J#{r}/K#{r},\"n/a\")" }, '0.0'],
+  ['Dollars per 1,000 requests (estimate)', 'Cost per request, closed excl. TypeSafe / open (x)', ->(r) { "=IFERROR(J#{r}/K#{r},\"n/a\")" }, '0.0'],
   ['Why closed costs more', 'Price per token, closed / open (x)', ->(r) { "=F#{r}/G#{r}" }, '0.0'],
-  ['Why closed costs more', 'Tokens per request, closed / open (x)', ->(r) { "=IFERROR(#{other.(DRV, 'K', r)}/#{other.(DRV, 'L', r)},\"n/a\")" }, '0.00'],
-  ['Excl. TypeSafe', 'Closed-weight excl. TypeSafe ($)', ->(r) { "=IFERROR(F#{r}*#{other.(DRV, 'Y', r)},\"n/a\")" }, '0.00'],
-  ['Excl. TypeSafe', 'Cost per request, closed excl. TypeSafe / open (x)', ->(r) { "=IFERROR(O#{r}/K#{r},\"n/a\")" }, '0.0']
+  ['Why closed costs more', 'Tokens per request, closed excl. TypeSafe / open (x)', ->(r) { "=IFERROR(#{other.(DRV, 'K', r)}/#{other.(DRV, 'L', r)},\"n/a\")" }, '0.00'],
+  ['Incl. TypeSafe', 'Closed-weight incl. TypeSafe', ->(r) { "=IFERROR(F#{r}*#{other.(DRV, 'Y', r)},\"n/a\")" }, '0.00'],
+  ['Incl. TypeSafe', 'Cost per request, closed incl. TypeSafe / open (x)', ->(r) { "=IFERROR(O#{r}/K#{r},\"n/a\")" }, '0.0']
 ]
 FIRST = { SUM => '2026-01-05', DRV => '2026-05-18', COD => '2026-01-05', PRI => '2026-01-05' }.freeze
 LASTROW = COLS.keys.map { |s| e = s == PRI ? '2026-11-23' : LASTW; [s, R0[s] + (Date.parse(e) - Date.parse(FIRST[s])).to_i / 7] }.to_h

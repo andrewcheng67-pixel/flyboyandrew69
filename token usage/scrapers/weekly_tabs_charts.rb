@@ -3,7 +3,7 @@ PAL = [[30, 155, 215], [31, 73, 125], [28, 216, 192], [14, 108, 96], [140, 140, 
 CTY = { col: 'column clustered', stack: 'column stacked', line: 'line chart', bar: 'bar clustered' }.freeze
 TITLES = {
   SUM => ['Weekly summary: total tokens, top labs open and closed, requests, price', 'Source: OpenRouter; State of AI 2026 (price). Complete Mon-Sun weeks. Stealth = unnamed test models whose weights are unknown. n/l = not listed by OpenRouter that week. Price series ends 23-Nov.'],
-  DRV => ['Open vs. closed-weight drivers: requests, tokens per request, caching, tool calls', 'Source: OpenRouter per-model feed, all models, from 18-May-2026. Summer = Jun-Aug 2026. TypeSafe = classifier models with many tiny requests; excluded line blank 14-Sep to 2-Nov (feed incomplete). This feed counts stealth models as closed and misses most of Meta Muse Ember 1.1 (December); share of tokens is from Weekly Summary.'],
+  DRV => ['Open vs. closed-weight drivers: requests, tokens per request, caching, tool calls', 'Source: OpenRouter per-model feed, all models, from 18-May-2026. Summer = Jun-Aug 2026. TypeSafe = classifier models with many tiny requests; share of requests and tokens per request leave it out unless marked "incl.". This feed counts stealth models as closed and misses most of Meta Muse Ember 1.1 (December); share of tokens is from Weekly Summary.'],
   COD => ['Coding split: Claude Code vs. Codex, what else grew at OpenAI and Anthropic, other coding tools', 'Source: OpenRouter app rankings and per-model data; State of AI 2026. Coding vs. other is an estimate: each lab\'s share of programming tokens x all coding-tool tokens (4-week average), to 23-Nov.'],
   PRI => ['Price and spend: does cheaper usage raise or lower total spend, and what does a request cost?', 'Source: OpenRouter State of AI 2026 (paid tokens only, to 23-Nov-2026), Bernstein analysis. Dollars per request = average paid price x average tokens per request; an estimate, because free models have no price.']
 }.freeze
@@ -121,8 +121,6 @@ end
 jev.(per, r); jev.(mon, r + 6)
 put.(PRI, r + 5, k, 'By month')
 
-# TypeSafe requests are estimates or partial while the per-model feed had gaps (3-Sep to 2-Nov): leave those weeks blank
-osa(tell("clear contents range \"O#{R0[PRI] + 36}:P#{R0[PRI] + 43}\" of worksheet #{q(PRI)} of wb\nclear contents range \"Y#{R0[DRV] + 17}:Y#{R0[DRV] + 24}\" of worksheet #{q(DRV)} of wb\nclear contents range \"I#{R0[DRV] + 17}:I#{R0[DRV] + 24}\" of worksheet #{q(DRV)} of wb"), 'wt_gap')
 
 cellf.group_by { |(s, _), _| s }.each do |s, cs|
   cs.each_slice(60).with_index do |sl, i|
