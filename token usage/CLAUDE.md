@@ -12,7 +12,7 @@ Read this first. It hands the project over to a new Claude session, written 15-D
 
 **What it does.** It tracks AI token usage from public web data to support research notes on the AI labs, Datadog's born-in-AI revenue and AWS AI revenue. It produces:
 1. **Data.** Ruby scrapers pull OpenRouter, Vercel AI Gateway, Ramp AI Index, Amplifying (agent PRs), npm, Hugging Face, Linear, tokensperday, SEC EDGAR and Google News, plus manual Similarweb, Sensor Tower, Gartner and IDC exports. Output: tidy CSVs in `clean/`.
-2. **The Excel model, `Token-Tracker_Dec-2026.xlsx`.** 42 tabs: Contents, **"Note Exhibits"** (the 12 charts for the note), four weekly tabs built for Peter on 22-Dec (Weekly Summary, Open vs Closed Drivers, Coding Split, Price and Spend) and the analysis tabs in use first, then the data they link to. Other live data is in `Token-Tracker_Raw-Data_Dec-2026.xlsx`; the full 76-tab version is in `archive/`. Both live files are rebuilt daily. Structure: REFRESH.md, "Workbook structure".
+2. **The Excel model, `Token-Tracker_Dec-2026.xlsx`.** 43 tabs: Contents, **"Note Exhibits"** (the 12 charts for the note), four weekly tabs built for Peter on 22-Dec (Weekly Summary, Open vs Closed Drivers, Coding Split, Price and Spend) and the analysis tabs in use first, then the data they link to. Other live data is in `Token-Tracker_Raw-Data_Dec-2026.xlsx`; the full 76-tab version is in `archive/`. Both live files are rebuilt daily. Structure: REFRESH.md, "Workbook structure".
 3. **The dashboard, `dashboard/index.html`.** Self-contained Chart.js. It has about 71 exhibits, numbered automatically in page order. "Ex. N" in our docs means dashboard exhibit N.
 4. **Findings and briefings:**
    - `FINDINGS.md`: findings for each note section and the hypothesis scorecard.
@@ -48,6 +48,7 @@ scrapers/                     all code (Ruby stdlib + AppleScript for Excel)
   load_method_comparison.rb   NOT IN USE since 30-Dec: old vs. new MoM chart (held until Peter confirms)
   model_launches.rb, load_model_launches.rb   data and tab for Model Launches (scrape / --build)
   model_tiers.rb, load_model_mix.rb   heavy/mid/light rules and the Heavy-Mid-Light Mix tab (weekly_drivers.rb / --build)
+  load_jevons.rb              Jevons multiplier on Price and Spend, AC onward (--build); December estimates in inputs/jevons/
   load_use_case_groups.rb     regrouped use cases, Share by use case rows 57+ (run by hand to add snapshot dates)
   chart_tools.rb              Bernstein-format chart builder used by the two loaders above
   link_workbook.rb            typed numbers -> formulas to the data tabs; checks the note exhibits (runs in --build)
@@ -222,7 +223,7 @@ There are no databases and no `.env` files. Configuration is only the environmen
 - **Held until Peter confirms (30-Dec):** old vs. new token count, growth excluding the Tencent spike, bring-your-own-key volume. They are in `raw/backups/Token-Tracker_Dec-2026_BEFORE-peter-base_with-23-Dec-charts_2026-12-30.xlsx` (Mac only). To rebuild the last two: `WEEKLY_TABS_EXTRAS=1 ruby scrapers/load_weekly_tabs.rb`.
 - **Morning-meeting build (30-Dec).** Added: *Model Launches* tab (release pace, time to peak, closed-weight "others"), regrouped use cases (Share by use case, row 57 on), a like-for-like series and two charts on Open vs Closed Drivers (AM:AQ, G135, K135). Fixed: TypeSafe missing from closed-weight until 5-Oct, and 3-Sep / 6-Oct counted twice. Closed-weight is not getting more efficient and open is not losing request share; Peter's note text says otherwise and is Peter's call. Still open: price vs. performance chart (needs a score source).
 - **Heavy-Mid-Light Mix tab (30-Dec).** Peter asked for it on 28-Dec; Robin gave the OpenAI + Anthropic tiers on 29-Dec. The open-weight tiers are our proposal and wait for Robin's check.
-- **Robin's Jevons workbook (30-Dec).** `~/Downloads/Jevons_OR_combined.xlsx`: inputs match ours exactly. Peter wants the method in our master file; not added yet. Open with Robin: DeepSeek V4.1 Flash cache price (14-Dec version), and the Q4 bar is an estimate.
+- **Robin's Jevons workbook (30-Dec).** `~/Downloads/Jevons_OR_combined.xlsx`: inputs match ours exactly. Added 30-Dec to Price and Spend (columns N to BP), every value matching. Open with Robin: DeepSeek V4.1 Flash cache price (14-Dec version), and the Q4 bar is an estimate.
 - **Old vs. new token count (23-Dec):** Peter asked why MoM growth changed. The old source caps bring-your-own-key traffic; the official totals don't (FINDINGS.md).
 - **"SPLIT OAI/ANT" (22-Dec):** the Datadog chart in Weekly Token_Coding Agents is now split into Claude Code and Codex, with the "what grew" model-family chart below it. Peter's note text was removed from the chart once both parts were answered (Andrew's OK).
 - **Workbook clean-up (22-Dec):** 76 tabs down to 35, typed numbers linked, Peter's two cell notes and his annotations on four charts carried over from his edited copy.

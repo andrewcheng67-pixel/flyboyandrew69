@@ -396,6 +396,12 @@ OpenAI + Anthropic tiers are Robin's (Astra/Sol/Fable/Opus, Terra/Sonnet, Luna/H
 - **OpenAI + Anthropic: heavy peaked at 71% in June, fell to 17% in the week of 7-Sep after GPT-5.6 Luna, and was 42-52% in December.** Heavy volume was 10-13T a week from October to November and 11-19T in December.
 - Older GPT models have no tier name and are left out: 20-38% of OpenAI + Anthropic tokens until mid-July, about 0% since September.
 
+## Jevons multiplier (30-Dec-2026) [Price and Spend, charts N4:AB42, tables from AC]
+Robin Zhu's method: latest four weeks vs. the four weeks ended 13 (or 26) weeks earlier. Multiplier = LN(token growth factor) / LN(token growth factor / spend growth factor). Above 1x, total spend rose while the price per token fell. It describes price and usage moving together; it does not show that price cuts caused the growth.
+- **Jevons still holds, by less.** 13 weeks: Ramp 1.22x (to 18-Dec: tokens +94%, price -42%, spend +13%), down from 2.18x in late August, with a low of 1.04x in early November. OpenRouter 1.54x on published data (to 29-Nov: tokens +232%, price -54%, spend +52%), close to 1.5-1.7x since late August.
+- **By quarter:** Ramp 1.75x, 1.92x, 1.19x in Q2, Q3 and Q4 to date. OpenRouter, our calculation, 4.04x, 1.65x, 1.28x (to 29-Nov). OpenRouter's own published ratios are 5.4x, 5.5x, 1.6x, 1.2x for Q1 to Q4.
+- **December is Robin's estimate.** With it OpenRouter is 1.45x for 13 weeks and Q4. It would be about 1.39x with a lower DeepSeek V4.1 Flash cache price (open question with Robin).
+
 ## Weekly tabs for Peter (22-Dec-2026)
 Numbers from the workbook tabs named in brackets. Summer = Jun-Aug 2026 weekly average; November = weeks of 2 to 23-Nov.
 
