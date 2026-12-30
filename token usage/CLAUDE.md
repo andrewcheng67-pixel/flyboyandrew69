@@ -290,7 +290,7 @@ The skill is at `claude/skills/bluematrix-skill/SKILL.md` in the repo; install i
 5. **AWS SSO metric (awsapps.com)** stepped down ~19% on 9-Nov-2026, with no matching move on other AWS domains. Unresolved and flagged.
 6. **Data gaps:**
    - Per-model input/cache/tool-call data has a permanent gap from 3-Sep to 2-Nov-2026 (30-day rolling endpoint). Oct-6..Nov-2 was rebuilt from Internet Archive captures (`clean/or_model_daily_wayback.csv`); October request counts are partial, so all tabs and the dashboard use corrected October figures since 30-Dec (REFRESH.md, "October correction"). Cached share and tool calls per request for October are still partial.
-   - **Open:** Exhibit 5's caption ("surged after Opus 4.8") is not supported by the corrected data; new wording waits for Andrew's OK, and Exhibits 5 and 9 need republishing from the work laptop.
+   - Exhibit 5's caption was reworded on 30-Dec (Andrew's OK): the old "surged after Opus 4.8" was not supported by the corrected data. **Open:** Exhibits 5 and 9 need republishing from the work laptop; then update Exhibit 5's source line in BlueMatrix, which still says October is partial.
    - The keyed rankings dataset has no rows for 2025-06-15 or 2025-07-15.
    - tokensperday (to 16-Jul-2026), HF agent-usage (to 30-Sep) and linear.app (to 3-Aug) are stale at the source.
 7. **Rolling endpoints** (task-spend, context length, Vercel) only build history if the scraper runs regularly. Missed days are lost.
