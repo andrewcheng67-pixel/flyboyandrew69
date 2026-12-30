@@ -1856,3 +1856,19 @@ run_date,source,check,result,detail
 2026-12-30,dashboard,dashboard built,PASS,data through 2026-12-29
 2026-12-30,weekly_drivers,last week is the last complete week,PASS,"2025-12-01..2026-12-21, 56 weeks"
 2026-12-30,weekly_drivers,last week is the last complete week,PASS,"2025-12-01..2026-12-21, 56 weeks"
+2026-12-30,history-import,visible output before 25-Jul corrected,PASS,"81% of tokens matched to official totals; other models x0.28 open, x0.53 closed"
+2026-12-30,history-import,October scaling factors plausible,PASS,"tokens 0.95-1.23, requests 1.14-1.59"
+2026-12-30,history-import,duplicates,PASS,""
+2026-12-30,history-import,coverage,PASS,"2026-05-17..2026-11-02, 170 days; dropped as partial (<70% of official tokens): "
+2026-12-30,weekly_drivers,last week is the last complete week,PASS,"2025-12-01..2026-12-21, 56 weeks"
+2026-12-30,weekly_drivers,last week is the last complete week,PASS,"2025-12-01..2026-12-21, 56 weeks"
+2026-12-30,weekly_drivers,last week is the last complete week,PASS,"2025-12-01..2026-12-21, 56 weeks"
+2026-12-30,weekly_drivers,last week is the last complete week,PASS,"2025-12-01..2026-12-21, 56 weeks"
+2026-12-30,note_exhibits,exhibit blocks,PASS,12 exhibits: 1(12) 2(9) 3(12) 4(44) 5(8) 6(6) 7(5) 8(13) 9(8) 10(7) 11(3) 12(4)
+2026-12-30,dashboard,dashboard built,PASS,data through 2026-12-29
+2026-12-30,link_workbook,no typed numbers left in linked ranges,PASS,57 ranges
+2026-12-30,link_workbook,note exhibit links match computed values,FAIL,"321 cells, 145 differ: Ex 1 Dec-26 (MTD) Tokens per day (T): 38.037944354725 vs 39.2; Ex 1 Dec-26 (MTD) MoM growth (%): 7.599694952373 vs 11; Ex 3 Dec-26 (MTD) Total: 247.158643220114 vs 258.1"
+2026-12-30,link_workbook,no typed numbers left in linked ranges,PASS,57 ranges
+2026-12-30,link_workbook,note exhibit links match computed values,FAIL,"319 cells, 1 differ: Ex 4 12/20/2026 Agent-marked PRs (M/week): 2.143896 vs "
+2026-12-30,link_workbook,no typed numbers left in linked ranges,PASS,57 ranges
+2026-12-30,link_workbook,note exhibit links match computed values,PASS,"318 cells, 0 differ"
