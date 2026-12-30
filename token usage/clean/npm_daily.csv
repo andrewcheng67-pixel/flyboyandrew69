@@ -11103,19 +11103,19 @@ date,agent,package,downloads
 2026-12-28,Cline,cline,13122
 2026-12-28,Codebuff,codebuff,363
 2026-12-28,opencode,opencode-ai,485680
-2026-12-29,Amp,@ampcode/cli,0
-2026-12-29,Claude Code,@anthropic-ai/claude-code,0
-2026-12-29,Crush,@charmland/crush,0
-2026-12-29,DeepSeek dsh,@deepseek-ai/dsh,0
-2026-12-29,Pi,@earendil-works/pi-coding-agent,0
-2026-12-29,GitHub Copilot,@github/copilot,0
-2026-12-29,Gemini CLI / Antigravity CLI,@google/gemini-cli,0
-2026-12-29,Kilo Code,@kilocode/cli,0
-2026-12-29,Pi,@mariozechner/pi-coding-agent,0
-2026-12-29,OpenAI Codex,@openai/codex,0
-2026-12-29,opencode,@opencode/cli,0
-2026-12-29,Qwen Code,@qwen-code/qwen-code,0
-2026-12-29,Amp,@sourcegraph/amp,0
-2026-12-29,Cline,cline,0
-2026-12-29,Codebuff,codebuff,0
-2026-12-29,opencode,opencode-ai,0
+2026-12-29,Amp,@ampcode/cli,27837
+2026-12-29,Claude Code,@anthropic-ai/claude-code,1601814
+2026-12-29,Crush,@charmland/crush,1059
+2026-12-29,DeepSeek dsh,@deepseek-ai/dsh,118583
+2026-12-29,Pi,@earendil-works/pi-coding-agent,1592034
+2026-12-29,GitHub Copilot,@github/copilot,303545
+2026-12-29,Gemini CLI / Antigravity CLI,@google/gemini-cli,89319
+2026-12-29,Kilo Code,@kilocode/cli,53316
+2026-12-29,Pi,@mariozechner/pi-coding-agent,37805
+2026-12-29,OpenAI Codex,@openai/codex,4586556
+2026-12-29,opencode,@opencode/cli,162872
+2026-12-29,Qwen Code,@qwen-code/qwen-code,71445
+2026-12-29,Amp,@sourcegraph/amp,2394
+2026-12-29,Cline,cline,15277
+2026-12-29,Codebuff,codebuff,375
+2026-12-29,opencode,opencode-ai,789237
