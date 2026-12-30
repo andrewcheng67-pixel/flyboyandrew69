@@ -64,6 +64,39 @@ agg.keys.map(&:first).uniq.sort.each do |d|
     rows << { 'date' => d, 'segment' => s }.merge(F.map { |f| [f, a[f].round] }.to_h).merge('models' => nil, 'source' => src[d], 'coverage_pct' => (cov * 100).round(1))
   end
 end
+# October correction (30-Dec-2026): the archive copies miss many models, mostly closed-weight. Scale 6-Oct to 2-Nov so each week matches october_estimate.rb (open, closed)
+# and OpenRouter's complete weekly text requests (text models). The mix inside a day (input, cached, output, reasoning; tool calls per request) stays the archive's.
+EST = File.join(TU::CLEAN, 'or_october_estimate.csv')
+if File.exist?(EST)
+  monday = ->(d) { x = Date.parse(d); (x - (x.cwday - 1)).to_s }
+  oe = CSV.read(EST, headers: true).map { |r| [r['week_start'], r] }.to_h
+  live = TU.read_csv('or_daily_totals').select { |r| r['date'] >= '2026-11-09' && r['date'] <= '2026-11-22' }
+  off_t = Hash.new(0.0); TU.read_csv('or_weekly_text_requests_author').each { |r| off_t[r['week_start']] += r['value'].to_f }
+  sum = ->(set, w, sg, c) { set.select { |r| r['segment'] == sg && monday.(r['date']) == w }.map { |r| r[c].to_f }.sum }
+  nb = %w[2026-09-21 2026-09-28].map { |w| [rows, w] } + %w[2026-11-09 2026-11-16].map { |w| [live, w] }
+  kr = nb.map { |z, w| sum.(z, w, 'text_models', 'requests') / off_t[w] }.sum / nb.size # this feed's normal share of official text requests
+  kt = nb.map { |z, w| sum.(z, w, 'text_models', 'total_tokens') / (sum.(z, w, 'open_weight', 'total_tokens') + sum.(z, w, 'closed_weight', 'total_tokens')) }.sum / nb.size
+  fac = {}
+  oe.each do |w, r|
+    tg = { 'closed_weight' => [r['October estimate: closed-weight tokens'].to_f, r['October estimate: closed-weight requests'].to_f],
+           'open_weight' => [r['October estimate: open-weight tokens'].to_f, r['October estimate: open-weight requests'].to_f] }
+    tg['text_models'] = [(tg['closed_weight'][0] + tg['open_weight'][0]) * kt, off_t[w] * kr]
+    tg.each do |sg, (tk, rq)|
+      ar = rows.select { |x| x['segment'] == sg && monday.(x['date']) == w }; ok, ax = ar.partition { |x| x['source'] !~ /Internet Archive/ }
+      fac[[w, sg]] = [[tk, 'total_tokens'], [rq, 'requests']].map { |t, c| (t - ok.map { |x| x[c].to_f }.sum) / ax.map { |x| x[c].to_f }.sum }
+    end
+  end
+  %w[closed_weight open_weight text_models].each { |sg| fac[['2026-11-02', sg]] = fac[['2026-10-26', sg]] } # Monday 2-Nov is the last archive day
+  rows.each do |x|
+    k = fac[[monday.(x['date']), x['segment']]]; next unless k && x['source'] =~ /Internet Archive/
+    (F - %w[requests tool_calls]).each { |c| x[c] = (x[c] * k[0]).round }
+    %w[requests tool_calls].each { |c| x[c] = (x[c] * k[1]).round }
+    x['source'] = 'estimate: Internet Archive captures scaled to weekly totals'
+  end
+  fac.sort.each { |k, v| puts "  scale #{k.join(' ')}: tokens x#{v[0].round(2)}, requests x#{v[1].round(2)}" }
+  bad = fac.values.flatten.reject { |v| v.between?(0.85, 2.0) }
+  TU.qa(SRC, 'October scaling factors plausible', bad.empty?, "tokens #{fac.values.map(&:first).minmax.map { |v| v.round(2) }.join('-')}, requests #{fac.values.map(&:last).minmax.map { |v| v.round(2) }.join('-')}")
+end
 dropped = agg.keys.map(&:first).uniq.select { |d| d >= '2026-05-01' && !(off[d] && all[d] / off[d] >= MIN_COV) }.sort
 TU.qa(SRC, 'duplicates', !TU.dupes?(rows, %w[date segment]))
 days = rows.map { |r| r['date'] }.uniq.sort

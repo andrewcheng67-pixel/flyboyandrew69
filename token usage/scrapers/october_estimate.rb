@@ -3,7 +3,7 @@
 #      requests were too low, tokens per request too high and TypeSafe's share too large (Peter, 30-Dec).
 # How: requests = OpenRouter's complete weekly text requests by lab x each lab's closed/open split in the two full weeks before and after.
 #      tokens   = OpenRouter's official per-model tokens (top 50 a day) by weight. Both are then scaled by actual / estimate in those same full weeks.
-#      All-model rows add TypeSafe (archive count, scaled up on days when a model is missing), stealth models and non-text models (average of the full weeks around October).
+#      All-model rows add TypeSafe and other non-text models (actual weekly requests from OpenRouter's rankings, or_request_categories.rb; non-text tokens = average of the full weeks around October) and stealth models.
 require_relative 'common'
 require 'date'
 CODEX_F = File.join(TU::ROOT, 'inputs', 'codex', 'openrouter_model_daily_activity_extended_clean.csv')
@@ -48,16 +48,18 @@ errs = FULL.map do |w|
   e = est.(w); a = act[w]; r = [e[0] / e[2] / (a[0] / a[2]) - 1, e[1] / e[3] / (a[1] / a[3]) - 1, e[3] / (e[2] + e[3]) - a[3] / (a[2] + a[3])]
   puts format('  %s  est %.1f / %.1f / %.0f%%  actual %.1f / %.1f / %.0f%%  error %+.0f%% / %+.0f%% / %+.1f pts', w, e[0] / e[2] / 1e3, e[1] / e[3] / 1e3, 100 * e[3] / (e[2] + e[3]), a[0] / a[2] / 1e3, a[1] / a[3] / 1e3, 100 * a[3] / (a[2] + a[3]), r[0] * 100, r[1] * 100, r[2] * 100); r
 end
-wb = Hash.new { |h, d| h[d] = [0.0, 0.0] } # TypeSafe in the archive copies: tokens, requests
-TU.read_csv('or_model_daily_wayback').each { |r| next unless r['author'] == 'typesafe'; a = wb["ts#{r['date']}"]; a[0] += r['total_tokens'].to_f; a[1] += r['requests'].to_f }
-ts5 = 0.0; CSV.foreach(CODEX_F, headers: true) { |r| ts5 += r['requests'].to_f if r['date'] == '2026-10-05' && r['model_clean'] =~ /typesafe/ }
+# actual weekly requests of the non-text models (or_request_categories.rb): TypeSafe on its own, the rest by weight ("Others" and unknown split like the rest)
+cat = Hash.new { |h, k| h[k] = { ts: 0.0, 0 => 0.0, 1 => 0.0, u: 0.0 } }
+TU.read_csv('or_weekly_requests_by_category').each { |r| m = r['series'].sub(/:.*\z/, ''); n = r['requests'].to_f; z = cat[r['week_start']]; z[m.start_with?('typesafe/') ? :ts : (CAT_O[m].nil? ? :u : (CAT_O[m] ? 1 : 0))] += n }
+cat.each_value { |z| t = z[0] + z[1]; [0, 1].each { |k| z[k] += z[:u] * z[k] / t if t > 0 } }
+FULL[2, 4].each { |w| puts format('  non-text check %s: rankings closed %.0fM open %.0fM, per-model feed closed %.0fM open %.0fM', w, cat[w][0] / 1e6, cat[w][1] / 1e6, non[w][2] / 1e6, non[w][3] / 1e6) }
 nr = FULL[2, 4].map { |w| non[w] } # two full weeks each side
 hdr = ['week_start'] + ['Closed-weight tokens, like-for-like', 'Open-weight tokens, like-for-like', 'Closed-weight requests, like-for-like', 'Open-weight requests, like-for-like', 'TypeSafe requests',
                         'October estimate: closed-weight tokens', 'October estimate: open-weight tokens', 'October estimate: closed-weight requests', 'October estimate: open-weight requests']
 rows = OCT.map do |w|
-  e = est.(w); ts = 0.0; tk = 0.0
-  7.times { |i| d = (Date.parse(w) + i).to_s; tk += tst2[d]; a = wb["ts#{d}"]; ts += d == '2026-10-05' ? ts5 : a[1] * [tst2[d] / a[0], 1].max }
-  sr = req[w].select { |k, _| k =~ /stealth/i }.values.sum; n = (0..3).map { |i| nr.map { |x| x[i] }.sum / nr.size }
+  e = est.(w); ts = cat[w][:ts]; tk = 0.0
+  7.times { |i| d = (Date.parse(w) + i).to_s; tk += tst2[d] }
+  sr = req[w].select { |k, _| k =~ /stealth/i }.values.sum; n = (0..3).map { |i| nr.map { |x| x[i] }.sum / nr.size }; n[2] = cat[w][0]; n[3] = cat[w][1]
   all = [e[0] + tk + ste[w] + n[0], e[1] + n[1], e[2] + ts + sr + n[2], e[3] + n[3]]
   puts format('%s  like-for-like %.1fK closed, %.1fK open, open share %.0f%% | all models %.1fK closed, %.1fK open | TypeSafe %.0fM = %.0f%% of closed requests | tokens %.1fT', w, e[0] / e[2] / 1e3, e[1] / e[3] / 1e3, 100 * e[3] / (e[2] + e[3]), all[0] / all[2] / 1e3, all[1] / all[3] / 1e3, ts / 1e6, 100 * ts / all[2], (all[0] + all[1]) / 1e12)
   ([w] + e + [ts] + all).map { |v| v.is_a?(String) ? v : v.round }

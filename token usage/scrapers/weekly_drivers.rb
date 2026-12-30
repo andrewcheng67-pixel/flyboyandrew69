@@ -35,7 +35,7 @@ CSV.foreach(File.join(TU::ROOT, 'clean', 'or_rankings_daily_all.csv'), headers: 
     t[w]["#{f ? f[0] : (a == 'openai' ? 'Other OpenAI' : 'Other Claude')} tokens"] += v
   end
 end
-q = Hash.new { |h, k| h[k] = Hash.new(0.0) }; days = Hash.new { |h, k| h[k] = {} }; tsd = Hash.new { |h, k| h[k] = {} }; wbts = Hash.new(0.0)
+q = Hash.new { |h, k| h[k] = Hash.new(0.0) }; days = Hash.new { |h, k| h[k] = {} }
 OFF = TU.read_csv('or_rankings_daily_all_totals').map { |r| [r['date'], r['total_tokens'].to_f] }.to_h
 LFL = ['Closed-weight tokens, like-for-like', 'Open-weight tokens, like-for-like', 'Closed-weight requests, like-for-like', 'Open-weight requests, like-for-like'].freeze
 STE = ['Stealth tokens', 'Stealth requests'].freeze
@@ -46,7 +46,7 @@ lfl = lambda do |d, m, text, open, tk, n|
   end
 end
 add = lambda do |d, ts, text, open, n|
-  w = mon[d]; days[w][d] = 1; tsd[w][d] = 1
+  w = mon[d]; days[w][d] = 1
   q[w]['TypeSafe requests'] += n if ts
   q[w][open ? 'Open-weight text requests' : 'Closed-weight text requests'] += n if text && !ts && !open.nil?
 end
@@ -61,7 +61,7 @@ if File.exist?(CODEX)
     add.(r['date'], r['model_clean'] =~ /typesafe/i || r['provider'] =~ /typesafe/i, r['output_modalities'].to_s =~ /text/, { 'Open-weight' => true, 'Closed-weight' => false }[r['weight_availability']], r['requests'].to_f)
   end
 end
-TU.read_csv('or_model_daily_wayback').each { |r| d = r['date']; next if days[mon[d]][d]; tsd[mon[d]][d] = 1; wbts[mon[d]] += r['requests'].to_f if r['author'] == 'typesafe' }
+tsr = Hash.new(0.0); TU.read_csv('or_weekly_requests_by_category').each { |r| tsr[r['week_start']] += r['requests'].to_f if r['series'].start_with?('typesafe/') } # actual weekly count, OpenRouter's Decisions rankings
 TU.read_csv('or_model_daily').each { |r| lfl.(r['date'], r['model_clean'], r['text_output'] == 'true', r['open_weight'] == 'true', r['total_tokens'].to_f, r['requests'].to_f) if r['date'] >= '2026-11-03' }
 TU.read_csv('or_model_daily').each { |r| add.(r['date'], r['author'] == 'typesafe', r['text_output'] == 'true', r['open_weight'] == 'true', r['requests'].to_f) if r['date'] >= '2026-11-03' }
 byo = Hash.new { |h, k| h[k] = [0.0, 0.0] }; bdays = Hash.new { |h, k| h[k] = {} }
@@ -81,12 +81,12 @@ rows = t.keys.sort.select { |w| w <= last }.map do |w|
   full = days[w].size == 7
   qs = qcols.map { |c| full ? q[w][c].round : (old[w] && old[w][c].to_s != '' ? old[w][c].to_i : nil) }
   est = nil
-  if !full && tsd[w].size == 7 && File.exist?(CODEX) then qs[0] = (q[w]['TypeSafe requests'] + wbts[w]).round; est = 'archive count' end
+  if !full && tsr[w] > 0 then qs[0] = tsr[w].round; est = 'OpenRouter Decisions rankings' end
   near = days[w].size >= 5 # w/c 31-Aug and 2-Nov miss one or two days; the ratios still hold
   lq = (LFL + STE).map { |c| near ? q[w][c].round : (old[w] && old[w][c].to_s != '' ? old[w][c].to_i : nil) }
   if qs[0].nil? && w >= '2026-05-18' then qs[0] = (t[w]['TypeSafe tokens'] / 3200.0).round; est = t[w]['TypeSafe tokens'] > 0 ? 'estimate' : nil end
   oe = OCTE[w]
-  if oe then qs[0] = oe['TypeSafe requests'].to_i; est = 'October estimate'; lq = LFL.map { |c| oe[c].to_i } + lq[LFL.size..-1] end
+  if oe then qs[0] = oe['TypeSafe requests'].to_i; est = 'OpenRouter Decisions rankings'; lq = LFL.map { |c| oe[c].to_i } + lq[LFL.size..-1] end
   [w] + tcols.map { |c| t[w][c].round } + qs + [est || (old[w] && !full ? old[w]['TypeSafe basis'] : nil)] +
     bcols.each_with_index.map { |c, i| bdays[w].size == 7 ? byo[w][i].round : (old[w] && old[w][c].to_s != '' ? old[w][c].to_i : nil) } + lq + TIER.values.map { |c| t[w][c].round } + OCTC.map { |c| oe ? oe[c].to_i : nil }
 end

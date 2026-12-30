@@ -72,18 +72,18 @@ fam_file = File.join(TU::ROOT, 'clean', 'note_cost_per_request.json')
 if File.exist?(fam_file)
   cpr = JSON.parse(File.read(fam_file))
   op = cpr.select { |r| r['family'] == 'Claude Opus' }
-  blocks << { n: 5, type: 'column', y2: [2], header: ['Month', 'Opus requests (M)', 'Tokens per request (K)'],
-              rows: op.map { |r| [Date.parse(r['month'] + '-01').strftime('%b-%y'), r['requests_m'], r['tokens_per_req_k']] },
-              title: 'Claude Opus on OpenRouter: monthly requests and tokens per request',
+  blocks << { n: 5, type: 'column', y2: [2], header: ['Month', 'Opus requests per day (M)', 'Tokens per request (K)'],
+              rows: op.map { |r| [Date.parse(r['month'] + '-01').strftime('%b-%y'), r['requests_per_day_m'], r['tokens_per_req_k']] },
+              title: 'Claude Opus on OpenRouter: requests per day and tokens per request',
               caption: 'Claude Opus requests surged after Opus 4.8, fell after Opus 5 and rebounded after Opus 5.5, while tokens per request more than doubled',
-              source: 'OpenRouter, Bernstein analysis', note: 'October request counts are partial (Internet Archive captures)' }
+              source: 'OpenRouter, Bernstein analysis', note: 'May from 17-May; December to 20-Dec; October from Internet Archive captures' }
   al = cpr.select { |r| r['family'] == 'ALL priced' }
   b = al.first
   blocks << { n: 9, type: 'line', header: ['Month', 'Price per 1M tokens', 'Cost per request', 'Cost per 1K output tokens'],
               rows: al.map { |r| [Date.parse(r['month'] + '-01').strftime('%b-%y'), r1.(r['cost_per_mtok'] / b['cost_per_mtok'] * 100, 0), r1.(r['cost_per_req_cents'] / b['cost_per_req_cents'] * 100, 0), r1.(r['cost_per_1k_output_tokens'] / b['cost_per_1k_output_tokens'] * 100, 0)] },
               title: 'OpenRouter list-price cost, indexed (May-26 = 100)',
               caption: 'Price per token fell 83% since May, but the cost per 1,000 output tokens is down only ~10% and frontier cost per request rose through September',
-              source: 'OpenRouter, Bernstein analysis' }
+              source: 'OpenRouter, Bernstein analysis', note: 'October estimated' }
 end
 
 # ---- Exhibits 6 and 8: State of AI decomposition and model age ----

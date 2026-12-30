@@ -42,18 +42,18 @@ west = %w[anthropic openai google x-ai meta-llama mistralai amazon nvidia]
 day = Hash.new { |h, k| h[k] = Hash.new(0.0) }
 TU.read_csv('or_lab_daily').each { |r| day[r['date']][r['author']] += r['total_tokens'].to_f if r['date'] >= '2026-12-01' && Date.parse(r['date']) < TU::TODAY }
 t1 = day.keys.sort.map { |d| v = day[d]; [serial(d), v.values.sum, v['deepseek'], v['tencent'], west.sum { |a| v[a] }] }
-t2 = cpr.map { |r| [r['family'], serial(r['month'] + '-01'), r['requests_m'], r['tokens_per_req_k'], r['cost_per_mtok'], r['cost_per_req_cents'], r['cost_per_1k_output_tokens']] }
+t2 = cpr.map { |r| [r['family'], serial(r['month'] + '-01'), r['requests_m'], r['tokens_per_req_k'], r['cost_per_mtok'], r['cost_per_req_cents'], r['cost_per_1k_output_tokens'], r['requests_per_day_m']] }
 wf = soai['chart_data'].find { |c| c['id'] == 'III.2' }
 t3 = wf['steps'].map { |s, v, _| [s, v * 100] }
 ag = soai['chart_data'].find { |c| c['id'] == 'II.8' }
 t4 = ag['x'].map { |x| [serial(x + '-01')] + ag['series'].map { |s| (p = s['pts'].find { |z| z[0] == x }) && p[1] * 100 } }
 hd = ['Date', 'All labs (tokens)', 'DeepSeek', 'Tencent', 'Western labs', nil, 'Model family', 'Month', 'Requests (M)', 'Tokens per request (K)', 'Price per 1M tokens ($)',
-      'Cost per request (cents)', 'Cost per 1K output tokens ($)', nil, 'Price driver', 'Points of January price', nil, 'Month'] + ag['series'].map { |s| s['name'] }
+      'Cost per request (cents)', 'Cost per 1K output tokens ($)', 'Requests per day (M)', 'Price driver', 'Points of January price', nil, 'Month'] + ag['series'].map { |s| s['name'] }
 pad = ->(t, i, w) { t[i] || [nil] * w }
 n = [t1, t2, t3, t4].map(&:size).max
-rows = (0...n).map { |i| pad.(t1, i, 5) + [nil] + pad.(t2, i, 7) + [nil] + pad.(t3, i, 2) + [nil] + pad.(t4, i, 1 + ag['series'].size) }
+rows = (0...n).map { |i| pad.(t1, i, 5) + [nil] + pad.(t2, i, 8) + pad.(t3, i, 2) + [nil] + pad.(t4, i, 1 + ag['series'].size) }
 add_data_tab(NI, hd, rows, 'Inputs for the note exhibits that have no other data tab. A-E: daily tokens (Exhibit 3, month to date; Western labs = Anthropic, OpenAI, Google, xAI, Meta Llama, Mistral, Amazon, NVIDIA). ' \
-  'G-M: cost per request at list prices (Exhibits 5, 9). O-P: what drove the price fall (Exhibit 6). R-W: model age (Exhibit 8). Sources: OpenRouter; OpenRouter State of AI 2026.')
+  'G-N: requests and cost per request at list prices, to 20-Dec-2026 (Exhibits 5, 9; October estimated). O-P: what drove the price fall (Exhibit 6). R-W: model age (Exhibit 8). Sources: OpenRouter; OpenRouter State of AI 2026.')
 osa(tell("set s to worksheet #{q(NI)} of wb\nset number format of range \"A4:A400\" of s to \"d-mmm-yy\"\nset number format of range \"B4:E400\" of s to \"#,##0\"\nset number format of range \"H4:H400\" of s to \"mmm-yy\"\n" \
   "set number format of range \"R4:R400\" of s to \"mmm-yy\"\nset number format of range \"P4:P400\" of s to \"0.0\"\nset number format of range \"S4:W400\" of s to \"0.0\"\nset column width of range \"A:W\" of s to 14\n" \
   "set bold of font object of range \"A3:W3\" of s to true\nset wrap text of range \"A3:W3\" of s to true\nset bold of font object of range \"A1\" of s to true\nset wrap text of range \"A1\" of s to false"), 'ni_fmt')
@@ -146,7 +146,7 @@ fcol(NE, 'C', a, z - nopr, "=#{at.(PRS, '"Total"', "DATEVALUE($A#{a})")}/10^6")
 
 ni = ->(c, fam, r) { "SUMIFS('#{NI}'!$#{c}$4:$#{c}$400,'#{NI}'!$G$4:$G$400,\"#{fam}\",'#{NI}'!$H$4:$H$400,#{r})" }
 a, z = pos[5]
-fcol(NE, 'B', a, z, "=#{ni.('I', 'Claude Opus', mon.(a))}")
+fcol(NE, 'B', a, z, "=#{ni.('N', 'Claude Opus', mon.(a))}")
 fcol(NE, 'C', a, z, "=#{ni.('J', 'Claude Opus', mon.(a))}")
 a, z = pos[9]
 { 'B' => 'K', 'C' => 'L', 'D' => 'M' }.each { |c, src| fcol(NE, c, a, z, "=#{ni.(src, 'ALL priced', mon.(a))}/#{ni.(src, 'ALL priced', mon.("$#{a}"))}*100") }
