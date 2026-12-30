@@ -79,7 +79,7 @@ fcol(sh, 'V', 4, last, "=#{at.(CA, '"Total tokens, all ranked apps (B)"', '$A4')
 fcol(sh, 'BK', 4, last, "=(#{at.(LW, '"OpenAI"', '$A4')}+#{at.(LW, '"Anthropic"', '$A4')})/10^9")
 fcol(sh, 'BO', 4, 23, "=INDEX('Weekly Total Token'!$B$2:$B$600,MATCH($A4,'Weekly Total Token'!$A$2:$A$600,0))")
 fcol(sh, 'BO', 24, last, "='Weekly Total Token'!G141") # Peter, 29-Dec-2026: 2026 coding share is over the outlier-adjusted total
-[[24, 33], [38, last]].each { |a, z| fcol(sh, 'C', a, z, "=B#{a}/$BO#{a}") } # Peter's coding share: each week over the SAME week's total; rows 34-37 (16-Mar to 6-Apr) leave out Xiaomi and Qwen (load_coding_backout.rb)
+fcol(sh, 'C', 24, last, '=B24/$BO24') # Peter's coding share: each week over the SAME week's total
 
 # ---------- Daily Total Token_Lab ----------
 sh = 'Daily Total Token_Lab'; last = sheet_info(sh, 'A', 4, 1000)

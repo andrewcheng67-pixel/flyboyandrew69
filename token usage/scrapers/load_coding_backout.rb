@@ -1,3 +1,5 @@
+# NOT IN USE since 30-Dec-2026: Peter kept actual totals (no cuts in the weeks of 23 and 30-Mar), so the coding share reads 39% and 37%. Kept for reference.
+abort 'not in use: see the first line' unless ENV['CODING_BACKOUT'] == '1'
 # One-off, 30-Dec-2026 (Peter: "I think we can back them out using the SoAI coding lab data"). "Weekly Token_Coding Agents" C and BQ, coding share of total tokens, weeks of 16-Mar to 6-Apr:
 # Xiaomi (MiMo-V2-Pro) and Qwen (Qwen3.6-Plus) launch bursts are taken out of BOTH coding and total tokens. Before, Peter's outlier cuts (Weekly Total Token T) came off total tokens only, so the share read 53%.
 # State of AI gives each lab's share of programming tokens as a trailing 4-week average; the week's own share = 4 x (this average - last week's) + the share four weeks earlier. Working: BS:BZ, rows 19-37.
