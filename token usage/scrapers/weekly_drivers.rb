@@ -74,6 +74,9 @@ bcols = ['BYO key tokens', 'Tencent BYO key tokens']
 old = File.exist?(OUT) ? CSV.read(OUT, headers: true).map { |r| [r['week_start'], r.to_h] }.to_h : {}
 tcols = ['Google open models (Gemma) tokens'] + LABS.values.map { |l| "#{l} tokens" } + FAM['openai'].map { |f| "#{f[0]} tokens" } + ['Other OpenAI tokens'] + FAM['anthropic'].map { |f| "#{f[0]} tokens" } + ['Other Claude tokens']
 qcols = ['TypeSafe requests', 'Open-weight text requests', 'Closed-weight text requests']
+OCTF = File.join(TU::CLEAN, 'or_october_estimate.csv') # october_estimate.rb: weeks of 5 to 26-Oct, no per-model feed
+OCTE = File.exist?(OCTF) ? CSV.read(OCTF, headers: true).map { |r| [r['week_start'], r.to_h] }.to_h : {}
+OCTC = ['October estimate: closed-weight tokens', 'October estimate: open-weight tokens', 'October estimate: closed-weight requests', 'October estimate: open-weight requests'].freeze
 rows = t.keys.sort.select { |w| w <= last }.map do |w|
   full = days[w].size == 7
   qs = qcols.map { |c| full ? q[w][c].round : (old[w] && old[w][c].to_s != '' ? old[w][c].to_i : nil) }
@@ -82,9 +85,11 @@ rows = t.keys.sort.select { |w| w <= last }.map do |w|
   near = days[w].size >= 5 # w/c 31-Aug and 2-Nov miss one or two days; the ratios still hold
   lq = (LFL + STE).map { |c| near ? q[w][c].round : (old[w] && old[w][c].to_s != '' ? old[w][c].to_i : nil) }
   if qs[0].nil? && w >= '2026-05-18' then qs[0] = (t[w]['TypeSafe tokens'] / 3200.0).round; est = t[w]['TypeSafe tokens'] > 0 ? 'estimate' : nil end
+  oe = OCTE[w]
+  if oe then qs[0] = oe['TypeSafe requests'].to_i; est = 'October estimate'; lq = LFL.map { |c| oe[c].to_i } + lq[LFL.size..-1] end
   [w] + tcols.map { |c| t[w][c].round } + qs + [est || (old[w] && !full ? old[w]['TypeSafe basis'] : nil)] +
-    bcols.each_with_index.map { |c, i| bdays[w].size == 7 ? byo[w][i].round : (old[w] && old[w][c].to_s != '' ? old[w][c].to_i : nil) } + lq + TIER.values.map { |c| t[w][c].round }
+    bcols.each_with_index.map { |c, i| bdays[w].size == 7 ? byo[w][i].round : (old[w] && old[w][c].to_s != '' ? old[w][c].to_i : nil) } + lq + TIER.values.map { |c| t[w][c].round } + OCTC.map { |c| oe ? oe[c].to_i : nil }
 end
-CSV.open(OUT, 'w') { |c| c << ['week_start'] + tcols + qcols + ['TypeSafe basis'] + bcols + LFL + STE + TIER.values; rows.each { |r| c << r } }
+CSV.open(OUT, 'w') { |c| c << ['week_start'] + tcols + qcols + ['TypeSafe basis'] + bcols + LFL + STE + TIER.values + OCTC; rows.each { |r| c << r } }
 TU.qa('weekly_drivers', 'last week is the last complete week', rows.last[0] == last, "#{rows.first[0]}..#{rows.last[0]}, #{rows.size} weeks")
 puts "or_weekly_drivers: #{rows.size} weeks to #{rows.last[0]}"
