@@ -1874,3 +1874,6 @@ run_date,source,check,result,detail
 2026-12-30,link_workbook,note exhibit links match computed values,PASS,"318 cells, 0 differ"
 2026-12-30,october_split,known weeks: fresh input within 10%,PASS,worst 6%
 2026-12-30,weekly_drivers,last week is the last complete week,PASS,"2025-12-01..2026-12-21, 56 weeks"
+2026-12-30,weekly_drivers,last week is the last complete week,PASS,"2025-12-01..2026-12-21, 56 weeks"
+2026-12-30,weekly_drivers,last week is the last complete week,PASS,"2025-12-01..2026-12-21, 56 weeks"
+2026-12-30,weekly_drivers,columns fit the range the workbook reads,PASS,123 of 130
