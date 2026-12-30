@@ -82,7 +82,7 @@ Peter asked for fewer tabs, the important ones first, and no typed-in numbers wh
 
 | File | What's in it | Refreshed? |
 |---|---|---|
-| `Token-Tracker_Dec-2026.xlsx` (40 tabs) | Contents, Note Exhibits and the analysis tabs in use (dark blue); supporting analysis (light blue); the data they use (grey); Data Status and Change Log | Daily |
+| `Token-Tracker_Dec-2026.xlsx` (41 tabs) | Contents, Note Exhibits and the analysis tabs in use (dark blue); supporting analysis (light blue); the data they use (grey); Data Status and Change Log | Daily |
 | `Token-Tracker_Raw-Data_Dec-2026.xlsx` (20 tabs) | Live sources that no main tab uses: Vercel by lab, npm, Ramp, hyperscalers, AWS SSO, Gartner/IDC and others | Daily |
 | `archive/Token-Tracker_Dec-2026_full-76-tabs_2026-12-22.xlsx` | The workbook before the clean-up. Tabs that had stopped updating or weren't used are only here (AI Index, Model serving share, Latest Model, Lab share in open/closed, External Link Register and others) | No |
 
@@ -112,13 +112,20 @@ Four tabs, 29 charts, all formulas. Charts sit on top, weekly data below, small 
 - **Scripts:** `weekly_drivers.rb` (runs with the scrapers) writes `clean/or_weekly_drivers.csv`; `load_weekly_tabs.rb` (runs in `--build`) loads it to Data_OR_Weekly_Drivers and adds new weeks. `load_weekly_tabs.rb --rebuild` recreates the four tabs and charts from `weekly_tabs_charts.rb`; **anything drawn on them is lost**, so back up first.
 - **Five chart panels added 22-Dec** for cuts that had data but no chart: tokens per request by lab and the smaller labs (Weekly Summary); weekly requests closed vs open, and what is inside one closed / open request by week (Open vs Closed Drivers). The two inside-a-request charts share a fixed 0-60K axis so they compare: raise `max` in `weekly_tabs_charts.rb` and in Excel if a week passes 60K (open was 39K in w/c 14-Dec).
 - **Legend check (22-Dec):** every legend in both workbooks was compared with the column it plots. Fixed: Claude Code and Codex charts now say "% share of all coding-agent tokens" (not total tokens); Z.AI line restored in Weekly Requests_Lab; Vercel closed-weight chart dates realigned; Math added to the spend bars in Share by use case.
+- **Do not use `load_weekly_tabs.rb --rebuild`.** It would delete Peter's columns, notes and charts; the script now stops unless `REBUILD_OK=1`.
 - **Peak and dip captions** are typed in `EVENTS` (`weekly_tabs_charts.rb`). New weeks are added automatically; new captions are not.
 - **Caveats:**
-  - *TypeSafe* (classifier models, many tiny requests) distorts closed-weight request counts from mid-September. "Excl. TypeSafe" columns are blank 14-Sep to 2-Nov, when the per-model feed was incomplete.
+  - *TypeSafe* (classifier models, many tiny requests) distorts closed-weight request counts from mid-September. "Excl. TypeSafe" columns now run through every week (actual counts, 30-Dec). For trends use the *like-for-like* series on Open vs Closed Drivers (AM:AQ, charts at G135 and K135): text models only, without TypeSafe and stealth models, blank for the weeks of 5-Oct to 26-Oct because the archive misses small models and overstates tokens per request by about 2K.
   - *Stealth models* count as closed in the per-model feed and are shown separately in Weekly Summary.
   - *Claude Code tokens / Anthropic tokens* is a ratio, not a share. It passed 100% in September because people run other labs' models in Claude Code.
   - *Coding vs other* and *dollars per request* are estimates (State of AI shares and average paid prices).
   - *Weekly Requests_Lab* keeps the values first loaded; OpenRouter has since restated past weeks by under 0.8%.
+
+### Morning-meeting additions (30-Dec-2026)
+- **Source fix (`import_sra_history.rb`).** The senior associate's file tags TypeSafe "Unverified", so it was left out of closed-weight until 5-Oct but included from 7-Oct. It now counts as closed from launch (18-Sep). 3-Sep and 6-Oct had two sources added together; now one source per day. Open Closed and Daily Input vs. Output rows were corrected.
+- **Model Launches tab.** `model_launches.rb` (with the scrapers) writes `or_launch_pace_monthly`, `or_model_ramps` and `or_closed_others_weekly`; `load_model_launches.rb` (in `--build`) loads them and redraws its three charts. A launch = one lab on one day; 16 leading labs, text models. Models OpenRouter has removed may be missing, mostly from early 2026.
+- **Share by use case, rows 57 onward.** `load_use_case_groups.rb` regroups OpenRouter's tasks into eight groups (DevOps once, inside Coding; finance and math together). The last snapshot column follows the newest day by itself; re-run the script to add snapshot dates. Old and new categories don't join: OpenRouter changed them between 5-Oct and 3-Dec.
+- **`chart_tools.rb`** builds Bernstein-format charts for new loaders. Chart ranges must run down a column.
 
 ## Workbook refresh notes (Dec-2026)
 - `run_all.rb --build` appends new rows, extends formula ranges and chart ranges, updates the Data Status and Change Log tabs, then rebuilds the dashboard. A backup copy before each big refresh is worth keeping in `raw/`.
