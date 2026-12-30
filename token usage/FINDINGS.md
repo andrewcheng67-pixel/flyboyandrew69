@@ -405,6 +405,9 @@ OpenAI + Anthropic tiers are Robin's (Astra/Sol/Fable/Opus, Terra/Sonnet, Luna/H
 - **OpenAI runs much lighter than Anthropic (Peter's hunch, 30-Dec) [Heavy-Mid-Light Mix, W66].** Weeks of 30-Nov to 21-Dec: light models are 60% of OpenAI tokens (Luna) and 19% of Anthropic's (Haiku); heavy models are 33% and 62%. OpenAI's light share is down from 86% in the week of 7-Sep. Before GPT-5.6 (July) OpenAI models have no tier.
 - **Open-weight heavy use sits with a few smaller vendors (Peter, 30-Dec; from OpenRouter's daily data, not in the workbook).** December 1-27: Moonshot (Kimi) is 100% heavy, Nvidia 47%, Z.ai 34%, against 10% for all open-weight. Moonshot is 3% of open-weight tokens but 32% of heavy; Z.ai is 28% of heavy. DeepSeek is 71% of open-weight tokens and 1% heavy. Tencent went from 100% heavy in Jun-Aug to 7%. Uses our proposed open-weight tiers, which Robin has not checked.
 
+## Coding agents' share of tokens (Peter, 30-Dec-2026) [Weekly Token_Coding Agents, column C]
+- **No 50% peak.** Leaving Xiaomi (MiMo-V2-Pro) and Qwen (Qwen3.6-Plus) out of coding and total tokens, the share was 30%, 30%, 23% and 29% in the weeks of 16-Mar to 6-Apr (actual totals: 37%, 39%, 37%, 33%). The high for 2026 is now 35% (week of 28-Sep).
+
 ## What the weekly spikes were (Peter, 30-Dec-2026) [Open vs Closed Drivers, list at AS83]
 - **Open tokens per request, week of 16-Nov: Tencent, a one-off.** Hy4-Flash launched with 903M requests at 121K tokens each, almost all on customers' own Tencent keys for the first days. Without it the week is 28.9K, not 43.8K.
 - **Open tokens per request, weeks of 14 and 21-Dec: DeepSeek, not a one-off.** V4.1 Flash went from 1.9B requests at 51K tokens to 2.6B at 66K; it was still at 54-58K on 28-29 Dec. Left in (38.8K and 37.0K).
