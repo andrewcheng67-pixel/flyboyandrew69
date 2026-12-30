@@ -6,6 +6,9 @@
 #      Pre-May rows are sparse Wayback snapshots of a few models and are not used.
 #   2. Internet Archive captures of the same endpoint (clean/or_model_daily_wayback.csv, backfill_wayback_activity.rb)
 #      for the days nobody scraped: 3-4 Sep and 6-Oct..2-Nov-2026. Archived models only, but 83-95% of official daily tokens.
+# Fixed 30-Dec-2026: (a) models the scrape tags "Unverified" (mainly TypeSafe, launched 18-Sep) take their open/closed flag from OpenRouter's
+#      catalogue, so TypeSafe counts as closed-weight in every week, not only from 7-Oct; (b) on 3-Sep and 6-Oct the partial scrape was
+#      added to the archive capture (counted twice); now only the archive capture is used.
 # Days whose captured tokens are below 70% of OpenRouter's official daily total are dropped (partial scrape days).
 # Output: clean/or_daily_totals_sra.csv (or_daily_totals.csv columns + source, coverage_pct).
 require_relative 'common'
@@ -18,6 +21,7 @@ F = %w[input_tokens cached_input_tokens completion_tokens reasoning_tokens outpu
 agg = Hash.new { |h, k| h[k] = Hash.new(0.0) }
 all = Hash.new(0.0)
 src = {}
+CAT = TU.read_csv('or_model_catalog').each_with_object({}) { |r, h| h[r['permaslug']] = h[r['model_clean']] = r['open_weight'] == 'true' ? 'open_weight' : 'closed_weight' }
 add = lambda do |d, segs, vals, source|
   segs.each { |s| F.each { |f| agg[[d, s]][f] += vals[f].to_f } }
   all[d] += vals['total_tokens'].to_f
@@ -29,7 +33,7 @@ if File.exist?(CODEX)
     next unless r['source_kind'].to_s.start_with?('live')
     d = r['date']
     text = r['output_modalities'].to_s.split(/[|,;+ ]/).include?('text') && r['model_type'] != 'embedding'
-    w = { 'Open-weight' => 'open_weight', 'Closed-weight' => 'closed_weight' }[r['weight_availability']]
+    w = { 'Open-weight' => 'open_weight', 'Closed-weight' => 'closed_weight' }[r['weight_availability']] || CAT[r['model_clean']] || CAT[r['model_clean'].to_s.sub(/-20\d{6}\z/, '')]
     segs = [w, (text ? 'text_models' : nil)].compact
     vis = r['output_tokens_visible'].to_f; rea = r['reasoning_tokens'].to_f
     add.(d, segs, { 'input_tokens' => r['input_tokens'], 'cached_input_tokens' => r['cached_input_tokens'], 'completion_tokens' => vis + rea,
@@ -42,6 +46,7 @@ end
 
 codex_days = all.keys.select { |d| off[d] && all[d] / off[d] >= MIN_COV }
 wb = TU.read_csv('or_model_daily_wayback')
+(wb.map { |r| r['date'] }.uniq - codex_days).each { |d| %w[text_models open_weight closed_weight].each { |s| agg.delete([d, s]) }; all.delete(d) } # drop partial scrape days
 wb.each do |r|
   d = r['date']
   next if codex_days.include?(d) # live scrape wins where it is complete
