@@ -5,6 +5,5 @@ OpenRouter,12m,2025-11,2026-11,Google,7.62,1.83,4.18,30,39.12,0.19,,
 OpenRouter,6m,2026-05,2026-11,OpenAI,6.39,1.17,5.48,8,8.7,0.73,1.04,2026-05..2026-11
 OpenRouter,6m,2026-05,2026-11,Anthropic,3.34,1.75,1.9,47,8.7,0.38,1.12,2026-05..2026-11
 OpenRouter,6m,2026-05,2026-11,Google,2.24,1.21,1.86,23,8.7,0.26,,
-Company-announced,announced points,2025-05,2026-05,Google,6.65,2.76,2.41,54,,,,
-Company (tokensperday estimate),announced points,2024-12,2026-05,Anthropic,43.0,12.95,3.32,68,,,,
-Company-announced,announced points,2025-10,2026-03,OpenAI,2.51,1.17,2.14,17,,,,
+Company (tokensperday estimate),announced points,2024-12,2026-11,Anthropic,133.66,22.69,5.89,64,,,,
+Company-announced,announced points,2025-05,2026-05,Google,6.67,2.76,2.42,53,,,,

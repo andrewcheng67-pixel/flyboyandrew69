@@ -1,158 +1,498 @@
 group,series,date,tokens_per_day_trillions,measured_point,series_is_estimate
-total,Global floor,2024-01-16,0.1,true,false
-total,Global floor,2024-02-15,0.2,true,false
-total,Global floor,2024-04-15,0.6,true,false
-total,Global floor,2024-12-30,1.9,true,false
-total,Global floor,2025-02-27,2.7,true,false
-total,Global floor,2025-03-16,3,true,false
-total,Global floor,2025-05-16,18.4,true,false
-total,Global floor,2025-06-08,23.4,true,false
-total,Global floor,2025-07-16,39.8,true,false
-total,Global floor,2025-09-15,41.8,true,false
-total,Global floor,2025-10-14,46.8,true,false
-total,Global floor,2025-10-16,65.8,true,false
-total,Global floor,2025-12-16,165.7,true,false
-total,Global floor,2025-12-30,164.9,true,false
-total,Global floor,2026-03-16,217.9,true,false
-total,Global floor,2026-04-15,222.9,true,false
-total,Global floor,2026-05-16,285.3,true,false
-total,Global floor,2026-06-12,300.3,true,false
-total,Estimated total,2024-01-15,2.2,true,true
-total,Estimated total,2024-04-15,3.08,true,true
-total,Estimated total,2024-07-15,5.22,true,true
-total,Estimated total,2024-10-15,9.44,true,true
-total,Estimated total,2025-01-15,18.16,true,true
-total,Estimated total,2025-04-15,36.14,true,true
-total,Estimated total,2025-07-15,79.75,true,true
-total,Estimated total,2025-10-15,139.84,true,true
-total,Estimated total,2026-01-15,230.34,true,true
-total,Estimated total,2026-04-15,310.14,true,true
-total,Estimated total,2026-07-15,360.13,true,true
-total,Estimated total,2026-07-16,360.35,true,true
-country,China (measured),2024-01-16,0.1,true,false
-country,China (measured),2024-02-15,0.14,false,false
-country,China (measured),2024-03-16,0.18,false,false
-country,China (measured),2024-04-16,0.25,false,false
-country,China (measured),2024-05-16,0.33,false,false
-country,China (measured),2024-06-16,0.45,false,false
-country,China (measured),2024-07-16,0.61,false,false
-country,China (measured),2024-08-16,0.82,false,false
-country,China (measured),2024-09-15,1.11,false,false
-country,China (measured),2024-10-15,1.49,false,false
-country,China (measured),2024-11-15,2.02,false,false
-country,China (measured),2024-12-15,2.72,false,false
-country,China (measured),2025-01-15,3.67,false,false
-country,China (measured),2025-02-14,4.96,false,false
-country,China (measured),2025-03-17,6.7,false,false
-country,China (measured),2025-04-16,9.05,false,false
-country,China (measured),2025-05-16,12.22,false,false
-country,China (measured),2025-06-16,16.5,false,false
-country,China (measured),2025-07-16,22.28,false,false
-country,China (measured),2025-08-16,30.08,false,false
-country,China (measured),2025-09-15,40.62,false,false
-country,China (measured),2025-10-16,54.84,false,false
-country,China (measured),2025-11-15,74.06,false,false
-country,China (measured),2025-12-16,100,true,false
-country,China (measured),2026-01-15,111.87,false,false
-country,China (measured),2026-02-14,125.15,false,false
-country,China (measured),2026-03-16,140,true,false
-country,United States (est.),2024-01-16,0,true,false
-country,United States (est.),2024-02-15,0,true,false
-country,United States (est.),2024-04-15,0.2,true,false
-country,United States (est.),2024-12-30,0.8,true,false
-country,United States (est.),2025-02-27,1.2,true,false
-country,United States (est.),2025-03-16,1.4,true,false
-country,United States (est.),2025-05-16,8.6,true,false
-country,United States (est.),2025-06-08,11,true,false
-country,United States (est.),2025-07-16,18.7,true,false
-country,United States (est.),2025-09-15,19.6,true,false
-country,United States (est.),2025-10-14,21.9,true,false
-country,United States (est.),2025-10-16,30.9,true,false
-country,United States (est.),2025-12-16,30.9,true,false
-country,United States (est.),2025-12-30,30.5,true,false
-country,United States (est.),2026-03-16,36.6,true,false
-country,United States (est.),2026-04-15,39,true,false
-country,United States (est.),2026-05-16,68.3,true,false
-country,United States (est.),2026-06-12,75.3,true,false
-country,Europe (est.),2024-01-16,0,true,false
-country,Europe (est.),2024-02-15,0,true,false
-country,Europe (est.),2024-04-15,0.1,true,false
-country,Europe (est.),2024-12-30,0.3,true,false
-country,Europe (est.),2025-02-27,0.5,true,false
-country,Europe (est.),2025-03-16,0.5,true,false
-country,Europe (est.),2025-05-16,3.3,true,false
-country,Europe (est.),2025-06-08,4.2,true,false
-country,Europe (est.),2025-07-16,7.1,true,false
-country,Europe (est.),2025-09-15,7.5,true,false
-country,Europe (est.),2025-10-14,8.4,true,false
-country,Europe (est.),2025-10-16,11.8,true,false
-country,Europe (est.),2025-12-16,11.8,true,false
-country,Europe (est.),2025-12-30,11.7,true,false
-country,Europe (est.),2026-03-16,14,true,false
-country,Europe (est.),2026-04-15,14.9,true,false
-country,Europe (est.),2026-05-16,26.2,true,false
-country,Europe (est.),2026-06-12,28.9,true,false
-country,Asia ex-China (est.),2024-01-16,0,true,false
-country,Asia ex-China (est.),2024-02-15,0,true,false
-country,Asia ex-China (est.),2024-04-15,0.1,true,false
-country,Asia ex-China (est.),2024-12-30,0.2,true,false
-country,Asia ex-China (est.),2025-02-27,0.3,true,false
-country,Asia ex-China (est.),2025-03-16,0.4,true,false
-country,Asia ex-China (est.),2025-05-16,2.4,true,false
-country,Asia ex-China (est.),2025-06-08,3,true,false
-country,Asia ex-China (est.),2025-07-16,5.2,true,false
-country,Asia ex-China (est.),2025-09-15,5.4,true,false
-country,Asia ex-China (est.),2025-10-14,6.1,true,false
-country,Asia ex-China (est.),2025-10-16,8.5,true,false
-country,Asia ex-China (est.),2025-12-16,8.5,true,false
-country,Asia ex-China (est.),2025-12-30,8.4,true,false
-country,Asia ex-China (est.),2026-03-16,10.1,true,false
-country,Asia ex-China (est.),2026-04-15,10.8,true,false
-country,Asia ex-China (est.),2026-05-16,18.9,true,false
-country,Asia ex-China (est.),2026-06-12,20.8,true,false
-country,Rest of world (est.),2024-01-16,0,true,false
-country,Rest of world (est.),2024-02-15,0,true,false
-country,Rest of world (est.),2024-04-15,0.1,true,false
-country,Rest of world (est.),2024-12-30,0.4,true,false
-country,Rest of world (est.),2025-02-27,0.6,true,false
-country,Rest of world (est.),2025-03-16,0.6,true,false
-country,Rest of world (est.),2025-05-16,4,true,false
-country,Rest of world (est.),2025-06-08,5.1,true,false
-country,Rest of world (est.),2025-07-16,8.7,true,false
-country,Rest of world (est.),2025-09-15,9.2,true,false
-country,Rest of world (est.),2025-10-14,10.3,true,false
-country,Rest of world (est.),2025-10-16,14.5,true,false
-country,Rest of world (est.),2025-12-16,14.5,true,false
-country,Rest of world (est.),2025-12-30,14.3,true,false
-country,Rest of world (est.),2026-03-16,17.1,true,false
-country,Rest of world (est.),2026-04-15,18.2,true,false
-country,Rest of world (est.),2026-05-16,32,true,false
-country,Rest of world (est.),2026-06-12,35.3,true,false
-company,Doubao,2024-12-16,2,true,false
-company,Doubao,2026-01-16,63,true,false
-company,Doubao,2026-04-01,120,true,false
-company,Doubao,2026-06-08,180,true,false
-company,Google,2024-04-15,0.3,true,false
-company,Google,2025-05-16,15.8,true,false
-company,Google,2025-07-16,32.2,true,false
-company,Google,2025-10-16,42.7,true,false
-company,Google,2026-05-16,105.1,true,false
-company,Fireworks AI,2025-06-08,5,true,false
-company,Fireworks AI,2025-10-14,10,true,false
-company,Fireworks AI,2026-04-15,15,true,false
-company,Fireworks AI,2026-06-12,30,true,false
-company,Anthropic (est.),2024-12-15,0.6,true,true
-company,Anthropic (est.),2025-08-15,2.7,true,true
-company,Anthropic (est.),2025-12-15,4.9,true,true
-company,Anthropic (est.),2026-02-15,7.7,true,true
-company,Anthropic (est.),2026-03-15,10.4,true,true
-company,Anthropic (est.),2026-04-06,16.4,true,true
-company,Anthropic (est.),2026-05-29,25.8,true,true
-company,OpenAI,2024-02-15,0.1,true,false
-company,OpenAI,2025-10-16,8.6,true,false
-company,OpenAI,2026-03-16,21.6,true,false
-company,Together AI,2025-09-15,2,true,false
-company,Microsoft,2024-12-30,1.4,true,false
-company,Microsoft,2025-03-16,1.6,true,false
-company,Microsoft,2025-12-30,0.8,true,false
-company,DeepSeek,2025-02-27,0.8,true,false
+total,Reported subtotal,2024-01-16,0.1,,false
+total,Reported subtotal,2024-04-15,0.4,,false
+total,Reported subtotal,2024-12-30,1.8,,false
+total,Reported subtotal,2025-01-16,8.7,,false
+total,Reported subtotal,2025-05-20,24.1,,false
+total,Reported subtotal,2025-06-08,29.1,,false
+total,Reported subtotal,2025-06-15,52.1,,false
+total,Reported subtotal,2025-07-23,68.6,,false
+total,Reported subtotal,2025-09-18,70.6,,false
+total,Reported subtotal,2025-10-06,79.2,,false
+total,Reported subtotal,2025-10-14,84.2,,false
+total,Reported subtotal,2025-10-29,94.7,,false
+total,Reported subtotal,2025-12-16,164.7,,false
+total,Reported subtotal,2026-03-31,217.7,,false
+total,Reported subtotal,2026-04-06,222.7,,false
+total,Reported subtotal,2026-04-08,222.7,,false
+total,Reported subtotal,2026-05-19,285.1,,false
+total,Reported subtotal,2026-06-12,300.1,,false
+total,Reported subtotal,2026-06-30,660.1,,false
+total,Reported subtotal,2026-07-08,671.2,,false
+total,Reported subtotal,2026-07-15,681.2,,false
+total,Reported subtotal,2026-09-15,687.9,,false
+total,Reported subtotal,2026-09-25,727.9,,false
+total,Reported subtotal,2026-09-29,731,,false
+total,Reported subtotal,2026-11-02,732,,false
+total,Reported subtotal,2026-11-06,739,,false
+total,Reported subtotal,2026-11-16,739.4,,false
+total,Reported subtotal,2026-11-18,741.1,,false
+total,Reported subtotal,2026-11-30,1441.1,,false
+total,Reported subtotal,2026-12-11,1442.7,,false
+total,Reported subtotal,2026-12-28,1452.7,,false
+total,Estimated total,2024-01-15,2.46,,true
+total,Estimated total,2024-01-16,2.47,,true
+total,Estimated total,2024-02-09,2.69,,true
+total,Estimated total,2024-04-15,3.7,,true
+total,Estimated total,2024-07-15,6.22,,true
+total,Estimated total,2024-10-15,11.34,,true
+total,Estimated total,2024-12-05,16.4,,true
+total,Estimated total,2024-12-30,19.79,,true
+total,Estimated total,2025-01-15,22.29,,true
+total,Estimated total,2025-01-16,22.46,,true
+total,Estimated total,2025-04-01,38.81,,true
+total,Estimated total,2025-04-15,43.19,,true
+total,Estimated total,2025-05-20,56.81,,true
+total,Estimated total,2025-06-08,66.7,,true
+total,Estimated total,2025-06-15,70.84,,true
+total,Estimated total,2025-07-15,88.45,,true
+total,Estimated total,2025-07-23,93.96,,true
+total,Estimated total,2025-08-15,104.83,,true
+total,Estimated total,2025-09-18,124.49,,true
+total,Estimated total,2025-10-05,135.9,,true
+total,Estimated total,2025-10-06,145.31,,true
+total,Estimated total,2025-10-14,151.37,,true
+total,Estimated total,2025-10-15,152.11,,true
+total,Estimated total,2025-10-29,163.01,,true
+total,Estimated total,2025-11-15,178.7,,true
+total,Estimated total,2025-12-16,214.1,,true
+total,Estimated total,2026-01-15,244.4,,true
+total,Estimated total,2026-03-31,348.98,,true
+total,Estimated total,2026-04-01,352.15,,true
+total,Estimated total,2026-04-06,367.18,,true
+total,Estimated total,2026-04-08,373.68,,true
+total,Estimated total,2026-04-10,380.33,,true
+total,Estimated total,2026-04-15,397.79,,true
+total,Estimated total,2026-04-17,405.07,,true
+total,Estimated total,2026-04-24,432.02,,true
+total,Estimated total,2026-05-01,461.4,,true
+total,Estimated total,2026-05-08,493.56,,true
+total,Estimated total,2026-05-15,528.24,,true
+total,Estimated total,2026-05-19,549.31,,true
+total,Estimated total,2026-05-22,564.54,,true
+total,Estimated total,2026-05-29,602.01,,true
+total,Estimated total,2026-06-05,642.8,,true
+total,Estimated total,2026-06-12,687.44,,true
+total,Estimated total,2026-06-19,735.83,,true
+total,Estimated total,2026-06-26,788.79,,true
+total,Estimated total,2026-06-30,821.15,,true
+total,Estimated total,2026-07-03,833.68,,true
+total,Estimated total,2026-07-08,855.61,,true
+total,Estimated total,2026-07-10,864.56,,true
+total,Estimated total,2026-07-15,888.22,,true
+total,Estimated total,2026-07-17,897.2,,true
+total,Estimated total,2026-07-21,915.53,,true
+total,Estimated total,2026-07-22,964.07,,true
+total,Estimated total,2026-07-24,975.63,,true
+total,Estimated total,2026-07-31,1017.88,,true
+total,Estimated total,2026-08-07,1062.82,,true
+total,Estimated total,2026-08-14,1109.93,,true
+total,Estimated total,2026-08-15,1116.92,,true
+total,Estimated total,2026-08-21,1162.54,,true
+total,Estimated total,2026-08-28,1220.45,,true
+total,Estimated total,2026-08-31,1246.48,,true
+total,Estimated total,2026-09-04,1277.62,,true
+total,Estimated total,2026-09-11,1333.68,,true
+total,Estimated total,2026-09-14,1359.17,,true
+total,Estimated total,2026-09-15,1367.84,,true
+total,Estimated total,2026-09-18,1393.79,,true
+total,Estimated total,2026-09-24,1447.01,,true
+total,Estimated total,2026-09-25,1501.45,,true
+total,Estimated total,2026-09-28,1529.12,,true
+total,Estimated total,2026-09-29,1541.65,,true
+total,Estimated total,2026-10-02,1570.19,,true
+total,Estimated total,2026-10-07,1619.8,,true
+total,Estimated total,2026-10-08,1629.95,,true
+total,Estimated total,2026-10-09,1638,,true
+total,Estimated total,2026-10-15,1686.01,,true
+total,Estimated total,2026-10-16,1694.2,,true
+total,Estimated total,2026-10-23,1752.65,,true
+total,Estimated total,2026-10-28,1796.8,,true
+total,Estimated total,2026-10-30,1814.51,,true
+total,Estimated total,2026-10-31,1823.49,,true
+total,Estimated total,2026-11-01,1831.37,,true
+total,Estimated total,2026-11-02,1840.31,,true
+total,Estimated total,2026-11-05,1864.44,,true
+total,Estimated total,2026-11-06,1879.64,,true
+total,Estimated total,2026-11-13,1937.91,,true
+total,Estimated total,2026-11-15,1955.06,,true
+total,Estimated total,2026-11-16,1964.17,,true
+total,Estimated total,2026-11-18,1981.66,,true
+total,Estimated total,2026-11-20,1999.47,,true
+total,Estimated total,2026-11-27,2051.09,,true
+total,Estimated total,2026-11-30,2076.99,,true
+total,Estimated total,2026-12-04,2084.3,,true
+total,Estimated total,2026-12-11,2095.97,,true
+total,Estimated total,2026-12-18,2101.28,,true
+total,Estimated total,2026-12-27,2101.28,,true
+total,Estimated total,2026-12-28,2111.35,,true
+total,Estimated total,2026-12-29,2111.35,,true
+country,China national aggregate,2024-01-16,0.1,,false
+country,China national aggregate,2025-01-16,7,,false
+country,China national aggregate,2025-06-15,30,,false
+country,China national aggregate,2025-12-16,100,,false
+country,China national aggregate,2026-03-31,140,,false
+country,China national aggregate,2026-06-30,500,,false
+country,China national aggregate,2026-11-30,1200,,false
+country,US providers worldwide,2024-04-15,0.319,,false
+country,US providers worldwide,2024-12-30,1.7,,false
+country,US providers worldwide,2025-05-20,17.1,,false
+country,US providers worldwide,2025-06-08,22.1,,false
+country,US providers worldwide,2025-07-23,38.6,,false
+country,US providers worldwide,2025-09-18,40.6,,false
+country,US providers worldwide,2025-10-06,49.2,,false
+country,US providers worldwide,2025-10-14,54.2,,false
+country,US providers worldwide,2025-10-29,64.7,,false
+country,US providers worldwide,2026-03-31,77.7,,false
+country,US providers worldwide,2026-04-06,82.7,,false
+country,US providers worldwide,2026-05-19,145.1,,false
+country,US providers worldwide,2026-06-12,160.1,,false
+country,US providers worldwide,2026-07-08,171.2,,false
+country,US providers worldwide,2026-07-15,181.2,,false
+country,US providers worldwide,2026-09-15,187.8,,false
+country,US providers worldwide,2026-09-25,227.8,,false
+country,US providers worldwide,2026-09-29,231,,false
+country,US providers worldwide,2026-11-02,232,,false
+country,US providers worldwide,2026-11-06,239,,false
+country,US providers worldwide,2026-11-18,240.6,,false
+country,US providers worldwide,2026-12-11,242.2,,false
+country,US providers worldwide,2026-12-28,252.2,,false
+country,European providers worldwide,2026-09-15,0.037,,false
+country,Indian providers worldwide,2026-11-16,0.45,,false
+company,Doubao,2024-12-31,2,,false
+company,Doubao,2026-01-16,63,,false
+company,Doubao,2026-04-01,120,,false
+company,Doubao,2026-06-12,180,,false
+company,Doubao,2026-12-16,400,,false
+company,Anthropic (est.),2024-01-15,0.548,,true
+company,Anthropic (est.),2024-01-16,0.55,,true
+company,Anthropic (est.),2024-02-09,0.619,,true
+company,Anthropic (est.),2024-04-15,0.856,,true
+company,Anthropic (est.),2024-07-15,1.338,,true
+company,Anthropic (est.),2024-10-15,2.101,,true
+company,Anthropic (est.),2024-12-05,2.698,,true
+company,Anthropic (est.),2024-12-30,3.05,,true
+company,Anthropic (est.),2025-01-15,3.299,,true
+company,Anthropic (est.),2025-01-16,3.315,,true
+company,Anthropic (est.),2025-04-01,4.789,,true
+company,Anthropic (est.),2025-04-15,5.099,,true
+company,Anthropic (est.),2025-05-20,5.966,,true
+company,Anthropic (est.),2025-06-08,6.497,,true
+company,Anthropic (est.),2025-06-15,6.704,,true
+company,Anthropic (est.),2025-07-15,7.67,,true
+company,Anthropic (est.),2025-07-23,7.95,,true
+company,Anthropic (est.),2025-08-15,8.814,,true
+company,Anthropic (est.),2025-09-18,11.138,,true
+company,Anthropic (est.),2025-10-05,12.52,,true
+company,Anthropic (est.),2025-10-06,12.606,,true
+company,Anthropic (est.),2025-10-14,13.32,,true
+company,Anthropic (est.),2025-10-15,13.412,,true
+company,Anthropic (est.),2025-10-29,14.768,,true
+company,Anthropic (est.),2025-11-15,16.601,,true
+company,Anthropic (est.),2025-12-16,22.906,,true
+company,Anthropic (est.),2026-01-15,31.279,,true
+company,Anthropic (est.),2026-03-31,68.157,,true
+company,Anthropic (est.),2026-04-01,68.869,,true
+company,Anthropic (est.),2026-04-06,71.134,,true
+company,Anthropic (est.),2026-04-08,72.06,,true
+company,Anthropic (est.),2026-04-10,72.999,,true
+company,Anthropic (est.),2026-04-15,75.399,,true
+company,Anthropic (est.),2026-04-17,76.381,,true
+company,Anthropic (est.),2026-04-24,79.92,,true
+company,Anthropic (est.),2026-05-01,83.624,,true
+company,Anthropic (est.),2026-05-08,87.498,,true
+company,Anthropic (est.),2026-05-15,91.553,,true
+company,Anthropic (est.),2026-05-19,93.953,,true
+company,Anthropic (est.),2026-05-22,95.795,,true
+company,Anthropic (est.),2026-05-29,100.233,,true
+company,Anthropic (est.),2026-06-05,104.878,,true
+company,Anthropic (est.),2026-06-12,109.737,,true
+company,Anthropic (est.),2026-06-19,114.822,,true
+company,Anthropic (est.),2026-06-26,120.143,,true
+company,Anthropic (est.),2026-06-30,123.293,,true
+company,Anthropic (est.),2026-07-03,125.71,,true
+company,Anthropic (est.),2026-07-08,129.843,,true
+company,Anthropic (est.),2026-07-10,131.534,,true
+company,Anthropic (est.),2026-07-15,135.86,,true
+company,Anthropic (est.),2026-07-17,137.629,,true
+company,Anthropic (est.),2026-07-21,141.238,,true
+company,Anthropic (est.),2026-07-22,142.155,,true
+company,Anthropic (est.),2026-07-24,144.006,,true
+company,Anthropic (est.),2026-07-31,150.679,,true
+company,Anthropic (est.),2026-08-07,157.661,,true
+company,Anthropic (est.),2026-08-14,164.966,,true
+company,Anthropic (est.),2026-08-15,166.037,,true
+company,Anthropic (est.),2026-08-21,174.745,,true
+company,Anthropic (est.),2026-08-28,185.484,,true
+company,Anthropic (est.),2026-08-31,190.286,,true
+company,Anthropic (est.),2026-09-04,196.883,,true
+company,Anthropic (est.),2026-09-11,208.982,,true
+company,Anthropic (est.),2026-09-14,214.392,,true
+company,Anthropic (est.),2026-09-15,216.226,,true
+company,Anthropic (est.),2026-09-18,221.824,,true
+company,Anthropic (est.),2026-09-24,233.458,,true
+company,Anthropic (est.),2026-09-25,235.456,,true
+company,Anthropic (est.),2026-09-28,241.552,,true
+company,Anthropic (est.),2026-09-29,243.618,,true
+company,Anthropic (est.),2026-10-02,249.926,,true
+company,Anthropic (est.),2026-10-07,260.802,,true
+company,Anthropic (est.),2026-10-08,263.034,,true
+company,Anthropic (est.),2026-10-09,265.284,,true
+company,Anthropic (est.),2026-10-15,279.198,,true
+company,Anthropic (est.),2026-10-16,281.587,,true
+company,Anthropic (est.),2026-10-23,298.891,,true
+company,Anthropic (est.),2026-10-28,311.899,,true
+company,Anthropic (est.),2026-10-30,317.259,,true
+company,Anthropic (est.),2026-10-31,319.974,,true
+company,Anthropic (est.),2026-11-01,321.565,,true
+company,Anthropic (est.),2026-11-02,323.171,,true
+company,Anthropic (est.),2026-11-05,328.087,,true
+company,Anthropic (est.),2026-11-06,329.758,,true
+company,Anthropic (est.),2026-11-13,341.078,,true
+company,Anthropic (est.),2026-11-15,344.442,,true
+company,Anthropic (est.),2026-11-16,346.147,,true
+company,Anthropic (est.),2026-11-18,349.605,,true
+company,Anthropic (est.),2026-11-20,353.127,,true
+company,Anthropic (est.),2026-11-27,356.033,,true
+company,Anthropic (est.),2026-11-30,360.61,,true
+company,Anthropic (est.),2026-12-04,366.88,,true
+company,Anthropic (est.),2026-12-11,376.775,,true
+company,Anthropic (est.),2026-12-18,378.723,,true
+company,Anthropic (est.),2026-12-27,378.723,,true
+company,Anthropic (est.),2026-12-28,378.723,,true
+company,Anthropic (est.),2026-12-29,378.723,,true
+company,OpenAI (est.),2024-01-15,0.532,,true
+company,OpenAI (est.),2024-01-16,0.532,,true
+company,OpenAI (est.),2024-02-09,0.532,,true
+company,OpenAI (est.),2024-04-15,0.712,,true
+company,OpenAI (est.),2024-07-15,1.064,,true
+company,OpenAI (est.),2024-10-15,1.597,,true
+company,OpenAI (est.),2024-12-05,2,,true
+company,OpenAI (est.),2024-12-30,2.185,,true
+company,OpenAI (est.),2025-01-15,2.312,,true
+company,OpenAI (est.),2025-01-16,2.32,,true
+company,OpenAI (est.),2025-04-01,3.024,,true
+company,OpenAI (est.),2025-04-15,3.178,,true
+company,OpenAI (est.),2025-05-20,3.596,,true
+company,OpenAI (est.),2025-06-08,3.846,,true
+company,OpenAI (est.),2025-06-15,3.942,,true
+company,OpenAI (est.),2025-07-15,4.383,,true
+company,OpenAI (est.),2025-07-23,4.509,,true
+company,OpenAI (est.),2025-08-15,4.891,,true
+company,OpenAI (est.),2025-09-18,5.515,,true
+company,OpenAI (est.),2025-10-05,5.857,,true
+company,OpenAI (est.),2025-10-06,14.518,,true
+company,OpenAI (est.),2025-10-14,14.937,,true
+company,OpenAI (est.),2025-10-15,14.991,,true
+company,OpenAI (est.),2025-10-29,15.768,,true
+company,OpenAI (est.),2025-11-15,16.784,,true
+company,OpenAI (est.),2025-12-16,18.862,,true
+company,OpenAI (est.),2026-01-15,21.191,,true
+company,OpenAI (est.),2026-03-31,28.743,,true
+company,OpenAI (est.),2026-04-01,28.751,,true
+company,OpenAI (est.),2026-04-06,28.791,,true
+company,OpenAI (est.),2026-04-08,28.806,,true
+company,OpenAI (est.),2026-04-10,28.822,,true
+company,OpenAI (est.),2026-04-15,29.021,,true
+company,OpenAI (est.),2026-04-17,29.101,,true
+company,OpenAI (est.),2026-04-24,29.526,,true
+company,OpenAI (est.),2026-05-01,30.109,,true
+company,OpenAI (est.),2026-05-08,30.996,,true
+company,OpenAI (est.),2026-05-15,31.698,,true
+company,OpenAI (est.),2026-05-19,32.033,,true
+company,OpenAI (est.),2026-05-22,32.289,,true
+company,OpenAI (est.),2026-05-29,32.507,,true
+company,OpenAI (est.),2026-06-05,32.599,,true
+company,OpenAI (est.),2026-06-12,32.736,,true
+company,OpenAI (est.),2026-06-19,32.811,,true
+company,OpenAI (est.),2026-06-26,32.932,,true
+company,OpenAI (est.),2026-06-30,32.892,,true
+company,OpenAI (est.),2026-07-03,32.862,,true
+company,OpenAI (est.),2026-07-08,33.356,,true
+company,OpenAI (est.),2026-07-10,33.558,,true
+company,OpenAI (est.),2026-07-15,34.881,,true
+company,OpenAI (est.),2026-07-17,35.44,,true
+company,OpenAI (est.),2026-07-21,36.635,,true
+company,OpenAI (est.),2026-07-22,80.517,,true
+company,OpenAI (est.),2026-07-24,83.198,,true
+company,OpenAI (est.),2026-07-31,93.527,,true
+company,OpenAI (est.),2026-08-07,105.209,,true
+company,OpenAI (est.),2026-08-14,117.678,,true
+company,OpenAI (est.),2026-08-15,119.602,,true
+company,OpenAI (est.),2026-08-21,132.042,,true
+company,OpenAI (est.),2026-08-28,149.57,,true
+company,OpenAI (est.),2026-08-31,157.724,,true
+company,OpenAI (est.),2026-09-04,164.516,,true
+company,OpenAI (est.),2026-09-11,176.436,,true
+company,OpenAI (est.),2026-09-14,182.387,,true
+company,OpenAI (est.),2026-09-15,184.419,,true
+company,OpenAI (est.),2026-09-18,190.668,,true
+company,OpenAI (est.),2026-09-24,203.326,,true
+company,OpenAI (est.),2026-09-25,205.525,,true
+company,OpenAI (est.),2026-09-28,212.169,,true
+company,OpenAI (est.),2026-09-29,214.437,,true
+company,OpenAI (est.),2026-10-02,221.4,,true
+company,OpenAI (est.),2026-10-07,234.094,,true
+company,OpenAI (est.),2026-10-08,236.718,,true
+company,OpenAI (est.),2026-10-09,237.204,,true
+company,OpenAI (est.),2026-10-15,238.795,,true
+company,OpenAI (est.),2026-10-16,239.065,,true
+company,OpenAI (est.),2026-10-23,240.647,,true
+company,OpenAI (est.),2026-10-28,242.543,,true
+company,OpenAI (est.),2026-10-30,243.323,,true
+company,OpenAI (est.),2026-10-31,243.747,,true
+company,OpenAI (est.),2026-11-01,244.174,,true
+company,OpenAI (est.),2026-11-02,244.604,,true
+company,OpenAI (est.),2026-11-05,245.918,,true
+company,OpenAI (est.),2026-11-06,246.364,,true
+company,OpenAI (est.),2026-11-13,250.105,,true
+company,OpenAI (est.),2026-11-15,251.215,,true
+company,OpenAI (est.),2026-11-16,251.778,,true
+company,OpenAI (est.),2026-11-18,252.921,,true
+company,OpenAI (est.),2026-11-20,254.087,,true
+company,OpenAI (est.),2026-11-27,255.717,,true
+company,OpenAI (est.),2026-11-30,256.23,,true
+company,OpenAI (est.),2026-12-04,256.921,,true
+company,OpenAI (est.),2026-12-11,258.008,,true
+company,OpenAI (est.),2026-12-18,261.328,,true
+company,OpenAI (est.),2026-12-27,261.328,,true
+company,OpenAI (est.),2026-12-28,261.328,,true
+company,OpenAI (est.),2026-12-29,261.328,,true
+company,DeepSeek cluster,2026-10-20,155,,false
+company,Google (est.),2024-01-15,0.204,,true
+company,Google (est.),2024-01-16,0.205,,true
+company,Google (est.),2024-02-09,0.231,,true
+company,Google (est.),2024-04-15,0.319,,true
+company,Google (est.),2024-07-15,0.774,,true
+company,Google (est.),2024-10-15,1.899,,true
+company,Google (est.),2024-12-05,3.123,,true
+company,Google (est.),2024-12-30,3.986,,true
+company,Google (est.),2025-01-15,4.659,,true
+company,Google (est.),2025-01-16,4.705,,true
+company,Google (est.),2025-04-01,9.778,,true
+company,Google (est.),2025-04-15,11.209,,true
+company,Google (est.),2025-05-20,15.77,,true
+company,Google (est.),2025-06-08,19.492,,true
+company,Google (est.),2025-06-15,21.075,,true
+company,Google (est.),2025-07-15,29.449,,true
+company,Google (est.),2025-07-23,32.197,,true
+company,Google (est.),2025-08-15,34.405,,true
+company,Google (est.),2025-09-18,37.948,,true
+company,Google (est.),2025-10-05,39.855,,true
+company,Google (est.),2025-10-06,39.97,,true
+company,Google (est.),2025-10-14,40.903,,true
+company,Google (est.),2025-10-15,41.021,,true
+company,Google (est.),2025-10-29,42.71,,true
+company,Google (est.),2025-11-15,46.074,,true
+company,Google (est.),2025-12-16,52.905,,true
+company,Google (est.),2026-01-15,60.477,,true
+company,Google (est.),2026-03-31,84.497,,true
+company,Google (est.),2026-04-01,84.875,,true
+company,Google (est.),2026-04-06,86.789,,true
+company,Google (est.),2026-04-08,87.566,,true
+company,Google (est.),2026-04-10,88.351,,true
+company,Google (est.),2026-04-15,90.343,,true
+company,Google (est.),2026-04-17,91.152,,true
+company,Google (est.),2026-04-24,94.042,,true
+company,Google (est.),2026-05-01,97.024,,true
+company,Google (est.),2026-05-08,100.1,,true
+company,Google (est.),2026-05-15,103.274,,true
+company,Google (est.),2026-05-19,105.133,,true
+company,Google (est.),2026-05-22,105.322,,true
+company,Google (est.),2026-05-29,105.767,,true
+company,Google (est.),2026-06-05,106.219,,true
+company,Google (est.),2026-06-12,106.679,,true
+company,Google (est.),2026-06-19,107.147,,true
+company,Google (est.),2026-06-26,107.621,,true
+company,Google (est.),2026-06-30,107.896,,true
+company,Google (est.),2026-07-03,108.104,,true
+company,Google (est.),2026-07-08,108.453,,true
+company,Google (est.),2026-07-10,108.594,,true
+company,Google (est.),2026-07-15,108.949,,true
+company,Google (est.),2026-07-17,109.092,,true
+company,Google (est.),2026-07-21,109.381,,true
+company,Google (est.),2026-07-22,109.453,,true
+company,Google (est.),2026-07-24,109.696,,true
+company,Google (est.),2026-07-31,110.562,,true
+company,Google (est.),2026-08-07,111.452,,true
+company,Google (est.),2026-08-14,112.365,,true
+company,Google (est.),2026-08-15,112.498,,true
+company,Google (est.),2026-08-21,113.303,,true
+company,Google (est.),2026-08-28,114.267,,true
+company,Google (est.),2026-08-31,114.688,,true
+company,Google (est.),2026-09-04,115.257,,true
+company,Google (est.),2026-09-11,116.274,,true
+company,Google (est.),2026-09-14,116.718,,true
+company,Google (est.),2026-09-15,116.867,,true
+company,Google (est.),2026-09-18,117.318,,true
+company,Google (est.),2026-09-24,118.236,,true
+company,Google (est.),2026-09-25,118.391,,true
+company,Google (est.),2026-09-28,118.859,,true
+company,Google (est.),2026-09-29,119.017,,true
+company,Google (est.),2026-10-02,119.493,,true
+company,Google (est.),2026-10-07,120.298,,true
+company,Google (est.),2026-10-08,120.461,,true
+company,Google (est.),2026-10-09,120.624,,true
+company,Google (est.),2026-10-15,121.619,,true
+company,Google (est.),2026-10-16,121.787,,true
+company,Google (est.),2026-10-23,122.98,,true
+company,Google (est.),2026-10-28,123.853,,true
+company,Google (est.),2026-10-30,123.853,,true
+company,Google (est.),2026-10-31,123.853,,true
+company,Google (est.),2026-11-01,123.853,,true
+company,Google (est.),2026-11-02,123.853,,true
+company,Google (est.),2026-11-05,123.853,,true
+company,Google (est.),2026-11-06,123.853,,true
+company,Google (est.),2026-11-13,123.853,,true
+company,Google (est.),2026-11-15,123.853,,true
+company,Google (est.),2026-11-16,123.853,,true
+company,Google (est.),2026-11-18,123.853,,true
+company,Google (est.),2026-11-20,123.853,,true
+company,Google (est.),2026-11-27,123.853,,true
+company,Google (est.),2026-11-30,123.853,,true
+company,Google (est.),2026-12-04,123.853,,true
+company,Google (est.),2026-12-11,123.853,,true
+company,Google (est.),2026-12-18,123.853,,true
+company,Google (est.),2026-12-27,123.853,,true
+company,Google (est.),2026-12-28,123.853,,true
+company,Google (est.),2026-12-29,123.853,,true
+company,Google,2024-04-15,0.319,,false
+company,Google,2025-05-20,15.77,,false
+company,Google,2025-07-23,32.197,,false
+company,Google,2025-10-29,42.71,,false
+company,Google,2026-05-19,105.133,,false
+company,Google APIs,2025-10-29,10.08,,false
+company,Google APIs,2026-02-04,14.4,,false
+company,Google APIs,2026-04-29,23.04,,false
+company,Google APIs,2026-05-19,27.36,,false
+company,Google APIs,2026-07-22,31.68,,false
+company,Google APIs,2026-10-28,46.08,,false
+company,Fireworks AI,2025-06-08,5,,false
+company,Fireworks AI,2025-10-14,10,,false
+company,Fireworks AI,2026-04-06,15,,false
+company,Fireworks AI,2026-06-12,30,,false
+company,Fireworks AI,2026-07-15,40,,false
+company,Baseten,2026-09-25,40,,false
+company,OpenAI API,2025-10-06,8.64,,false
+company,OpenAI API,2026-03-31,21.6,,false
+company,OpenAI API,2026-04-08,21.6,,false
+company,Together AI,2025-09-18,2,,false
+company,Together AI,2026-07-08,13.142,,false
+company,Together AI,2026-09-15,19.713,,false
+company,Morph,2026-12-28,10,,false
+company,Relace,2026-12-21,9.9,,false
+company,PPIO,2026-04-15,1,,false
+company,PPIO,2026-07-16,2.2,,false
+company,PPIO,2026-09-15,3.4,,false
+company,PPIO,2026-10-31,8.8,,false
+company,Inferact,2026-11-06,7,,false
+company,China Telecom,2026-10-16,3.871,,false
+company,Luminal,2026-11-18,1.67,,false
+company,Luminal,2026-12-11,3.285,,false
+company,DeepInfra,2026-09-29,3.143,,false
+company,Microsoft,2024-12-30,1.369,,false
+company,Applied Compute,2026-11-02,1,,false
+company,SiliconFlow,2026-12-04,1,,false
+company,DeepSeek,2025-02-27,0.776,,false
+company,Sarvam,2026-11-16,0.45,,false
+company,TensorX,2026-09-15,0.037,,false
