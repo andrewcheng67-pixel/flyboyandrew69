@@ -12,7 +12,7 @@ Read this first. It hands the project over to a new Claude session, written 15-D
 
 **What it does.** It tracks AI token usage from public web data to support research notes on the AI labs, Datadog's born-in-AI revenue and AWS AI revenue. It produces:
 1. **Data.** Ruby scrapers pull OpenRouter, Vercel AI Gateway, Ramp AI Index, Amplifying (agent PRs), npm, Hugging Face, Linear, tokensperday, SEC EDGAR and Google News, plus manual Similarweb, Sensor Tower, Gartner and IDC exports. Output: tidy CSVs in `clean/`.
-2. **The Excel model, `Token-Tracker_Dec-2026.xlsx`.** 43 tabs: Contents, **"Note Exhibits"** (the 12 charts for the note), four weekly tabs built for Peter on 22-Dec (Weekly Summary, Open vs Closed Drivers, Coding Split, Price and Spend) and the analysis tabs in use first, then the data they link to. Other live data is in `Token-Tracker_Raw-Data_Dec-2026.xlsx`; the full 76-tab version is in `archive/`. Both live files are rebuilt daily. Structure: REFRESH.md, "Workbook structure".
+2. **The Excel model, `Token-Tracker_Dec-2026.xlsx`.** 44 tabs: Contents, **"Note Exhibits"** (the 12 charts for the note), four weekly tabs built for Peter on 22-Dec (Weekly Summary, Open vs Closed Drivers, Coding Split, Price and Spend) and the analysis tabs in use first, then the data they link to. Other live data is in `Token-Tracker_Raw-Data_Dec-2026.xlsx`; the full 76-tab version is in `archive/`. Both live files are rebuilt daily. Structure: REFRESH.md, "Workbook structure".
 3. **The dashboard, `dashboard/index.html`.** Self-contained Chart.js. It has about 71 exhibits, numbered automatically in page order. "Ex. N" in our docs means dashboard exhibit N.
 4. **Findings and briefings:**
    - `FINDINGS.md`: findings for each note section and the hypothesis scorecard.
@@ -48,6 +48,9 @@ scrapers/                     all code (Ruby stdlib + AppleScript for Excel)
   load_method_comparison.rb   NOT IN USE since 30-Dec: old vs. new MoM chart (held until Peter confirms)
   model_launches.rb, load_model_launches.rb   data and tab for Model Launches (scrape / --build)
   model_tiers.rb, load_model_mix.rb   heavy/mid/light rules and the Heavy-Mid-Light Mix tab (weekly_drivers.rb / --build)
+  load_model_replacement.rb   Model Replacement tab: each top lab's tokens = 100%, split by model (--build)
+  output_fix.rb, load_output_fix.rb   visible output before 25-Jul corrected to official totals (load_* is a one-off, 30-Dec)
+  fix_chart_display.rb        one-off, 30-Dec: event labels at their dates, missing titles and axes
   load_jevons.rb              Jevons multiplier on Price and Spend, AC onward (--build); December estimates in inputs/jevons/
   or_request_categories.rb    weekly requests for decision (TypeSafe Jev), embedding, image, video, speech models (daily)
   october_estimate.rb, load_october_estimate.rb, load_october_history.rb   one-off October correction, 30-Dec (REFRESH.md)
@@ -179,7 +182,7 @@ There are no databases and no `.env` files. Configuration is only the environmen
     - Fresh tokens per request rose only 2.9K→3.8K, while total tokens per request went 4.3K→22.6K (re-reading cached context).
   - **Price:** the −81% price per token decomposes into caching 41%, open-weight 35%, input mix 20%. Same-model list prices were +1pt.
   - **Launches:** step-ups four weeks after launch were Opus 5.5 +241%, DeepSeek V4.1 Flash +145% and GPT-5.6 +133% (market ~+47–50%). GPT-6 was −16% and Sonnet 5 −30%.
-  - **Jevons:** cost per 1K output tokens is flat at ~0.45¢. Frontier cost per request rose through Sep.
+  - **Jevons:** cost per 1K output tokens fell ~50% since May (0.84¢ to 0.43¢) while price per token fell 81% (corrected 30-Dec; it had read as flat because output before 25-Jul was overstated). Frontier cost per request rose through Sep.
   - **Revenue links:**
     - Anthropic QoQ revenue correlates 0.87 with OpenRouter tokens and 0.84 with claude.ai visits (same quarter, no lead).
     - OpenAI growth has moved to consumers: ChatGPT DAU +13% QoQ, in-app revenue +20%.
@@ -202,7 +205,7 @@ There are no databases and no `.env` files. Configuration is only the environmen
   - open-weight share ~77% from ~71%
   - closed-weight growth ~16% MoM in Nov vs ~30%/month average earlier in the year
   - OpenRouter 2%+ of all tokens (tokensperday.com estimate, Jul-26)
-  - input/output tokens ~+135%, cache re-reads ~+390%, requests ~+165% (total ~+315%)
+  - input/output tokens ~+135% (30-Dec: should be ~+145% after the output fix; Andrew to approve the wording), cache re-reads ~+390%, requests ~+165% (total ~+315%)
   - implied spend ~+66% (State of AI paid-spend index)
   - DeepSeek (Andrew's pick for "XXX") ~39% share from ~20%
   - Sources: `open_closed_weekly_spliced`, `lab_weekly_spliced`, `or_soai_weekly`, `or_model_daily` + the Codex file.
@@ -225,13 +228,16 @@ There are no databases and no `.env` files. Configuration is only the environmen
 - **Held until Peter confirms (30-Dec):** old vs. new token count, growth excluding the Tencent spike, bring-your-own-key volume. They are in `raw/backups/Token-Tracker_Dec-2026_BEFORE-peter-base_with-23-Dec-charts_2026-12-30.xlsx` (Mac only). To rebuild the last two: `WEEKLY_TABS_EXTRAS=1 ruby scrapers/load_weekly_tabs.rb`.
 - **Morning-meeting build (30-Dec).** Added: *Model Launches* tab (release pace, time to peak, closed-weight "others"), regrouped use cases (Share by use case, row 57 on), a like-for-like series and two charts on Open vs Closed Drivers (AM:AQ, G135, K135). Fixed: TypeSafe missing from closed-weight until 5-Oct, and 3-Sep / 6-Oct counted twice. Closed-weight is not getting more efficient and open is not losing request share; Peter's note text says otherwise and is Peter's call. Still open: price vs. performance chart (needs a score source).
 - **Peter's 30-Dec copy (2:35pm).** Based on our file before the October fixes; two edits, both on Open vs Closed Drivers: TypeSafe left out of H and K (adopted, REFRESH.md) and typed cuts to TypeSafe requests in F104:F109 (not adopted: the counts are now actual). Untouched copy: `raw/backups/Token-Tracker_Dec-2026_PETER-v7-ORIGINAL_2026-12-30.xlsx` (Mac only).
+- **Model Replacement tab (30-Dec).** Peter's request: each top lab's weekly tokens = 100%, split by its main models. New models take over within weeks (FINDINGS.md).
+- **Agent share vs. model share (30-Dec).** Peter's request: Coding Split AJ:AN and two charts (columns O to W). Claude Code's share of coding tools rose while Anthropic models' share of coding tokens fell.
+- **Output before 25-Jul corrected (30-Dec).** The senior associate's per-model file overstated visible output; it now ties to OpenRouter's official totals (REFRESH.md, "Output correction"). Exhibit 9 changed: Andrew must republish it from the work laptop, and its caption in BlueMatrix needs the new text.
 - **Heavy-Mid-Light Mix tab (30-Dec).** Peter asked for it on 28-Dec; Robin gave the OpenAI + Anthropic tiers on 29-Dec. The open-weight tiers are our proposal and wait for Robin's check.
 - **Robin's Jevons workbook (30-Dec).** `~/Downloads/Jevons_OR_combined.xlsx`: inputs match ours exactly. Added 30-Dec to Price and Spend (columns N to BP), every value matching. Open with Robin: DeepSeek V4.1 Flash cache price (14-Dec version), and the Q4 bar is an estimate.
 - **Old vs. new token count (23-Dec):** Peter asked why MoM growth changed. The old source caps bring-your-own-key traffic; the official totals don't (FINDINGS.md).
 - **"SPLIT OAI/ANT" (22-Dec):** the Datadog chart in Weekly Token_Coding Agents is now split into Claude Code and Codex, with the "what grew" model-family chart below it. Peter's note text was removed from the chart once both parts were answered (Andrew's OK).
 - **Workbook clean-up (22-Dec):** 76 tabs down to 35, typed numbers linked, Peter's two cell notes and his annotations on four charts carried over from his edited copy.
   - *Weekly Total Token* now uses official totals from 31-Aug on (week of 16-Nov: 315T, was 213T).
-  - **Exhibit 2 in the BlueMatrix note still shows "All others" at -4.2T; the correct figure is +18.0T (11%).** Andrew needs to republish that chart from his work laptop. The caption is right.
+  - Exhibit 2 in the BlueMatrix note now shows the corrected "All others" bar (+18.0T, 11%).
 
 ## 7. BlueMatrix workflow (the BlueMatrix Skill) and how captions are done
 
