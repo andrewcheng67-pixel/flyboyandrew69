@@ -45,7 +45,7 @@ scrapers/                     all code (Ruby stdlib + AppleScript for Excel)
   weekly_drivers.rb           weekly model-family, TypeSafe and open-model series -> clean/or_weekly_drivers.csv
   load_weekly_tabs.rb         Weekly Summary, Open vs Closed Drivers, Coding Split, Price and Spend (runs in --build; --rebuild recreates)
   weekly_tabs_charts.rb       layout, side tables, captions and charts of those four tabs
-  load_method_comparison.rb   one-off: old vs. new MoM chart and table on Weekly Total Token (H64:Y94)
+  load_method_comparison.rb   NOT IN USE since 30-Dec: old vs. new MoM chart (held until Peter confirms)
   link_workbook.rb            typed numbers -> formulas to the data tabs; checks the note exhibits (runs in --build)
   organize_workbook.rb        Contents tab and tab order (runs in --build)
   dashboard.rb + dashboard_template.html + vendor/chart.umd.min.js   dashboard generator
@@ -154,7 +154,7 @@ There are no databases and no `.env` files. Configuration is only the environmen
   - OpenRouter use-case data is a 0.25% sample, so label it as an estimate
   - cite OpenRouter (CC BY 4.0)
 - **Tell Peter which tab (Andrew, 22-Dec).** Whenever giving instructions to Peter, tell him the workbook tab where he can find the data. He mostly cares about the tabs at the front.
-- **Every new data cut gets a chart (Andrew, 22-Dec).** When data is split a new way, add a chart for Peter and clients, not just the columns.
+- **Only charts Peter made or asked for go in the workbook (Andrew, 30-Dec).** Suggest any other chart in chat first; Andrew checks with Peter, and it is added only if Peter confirms. This narrows the 22-Dec rule that every new data cut Peter asks for gets a chart, not just columns.
 - **Workbook hygiene (Peter, 22-Dec):**
   - Key tabs and exhibits at the front, data at the back, no tab sprawl. Add new tabs to `workbook_layout.rb`.
   - Always reference another tab's data where possible; never type a number that exists elsewhere in the workbook.
@@ -209,12 +209,14 @@ There are no databases and no `.env` files. Configuration is only the environmen
   - **Charts get into BlueMatrix via the BlueMatrix Excel plug-in, which only runs on Andrew's work laptop** (Peter's instruction, 21-Dec: no screenshots). Andrew downloads the workbook from GitHub, publishes the charts, then tells Claude, who drags the published charts into the note and sets captions/sources in each image's EDIT panel.
   - **21-Dec:** all 12 published charts are in the note with captions/sources set, and the approved text updates are applied (Details + Investment Implications). Exhibit 4 was first published with a broken range (the old 24-row layout let it overlap Exhibit 5); the layout was fixed and Andrew republished it the same day. Plug-in images in the note update in place when republished under the same name. Earlier pending list, now done: the Details and Investment Implications text updates (December +8% MoM; coding framed as *output* topping out, option B, consistent with Peter's first page; Opus ~108K; 83% price fall; weekend 74% in Dec; Anthropic Q4-to-date +180%; Datadog cohort +54/+164/+122%). Apply them together with the published charts.
 - **Peter's build list (22-Dec):** done as four weekly tabs, 29 charts (REFRESH.md, "Weekly tabs for Peter"). Findings are in FINDINGS.md. Not built: use-case shares (existing tab, frozen since 5-Oct) and the token primer (separate note, later).
-- **Weekly Total Token (22-Dec):** Peter's cell note "Top 3 AI Labs each open and closed" / "rest" is built in the tab itself (H138:R190), weekly from 5-Jan-2026. When Peter writes a note in a cell, build it where the note is.
+- **Weekly Total Token (22-Dec):** Peter's cell note "Top 3 AI Labs each open and closed" / "rest" is built in the tab itself (now I140 onward, column S = open share), weekly from 5-Jan-2026. When Peter writes a note in a cell, build it where the note is.
 - **Peter's edited workbook (22-Dec, 3pm copy, old 76-tab layout):** the only change since the midday copy was the weekly growth chart in Weekly Total Token. It now replaces ours, with Peter's labels as drawn and our corrected totals. A second copy ("(5)", 4pm) fixed that chart's labels (GPT 5.6, Steady growth) and added H1'26 and H2'26 weekly charts plus "Coding Agent % of TOTAL tokens" (Weekly Token_Coding Agents, column C, with a chart).
   - **Formula corrected:** Peter's column divided every week by the latest week's total (B190 locked), showing 0.3% rising to 25%. Over the same week's total, coding share is ~23-29% since May apart from three weeks (35% in w/c 28-Sep; 19% and 21% in w/c 16 and 23-Nov, when Tencent and DeepSeek jumped), after a 39% peak in March.
   - Two columns were inserted at C:D, so later columns on that tab moved right by two (scripts updated).
   - Peter still edits the old 76-tab layout; send the current workbook.
-- **Old vs. new token count (23-Dec):** Peter asked why MoM growth changed. The old source caps bring-your-own-key traffic; the official totals don't (FINDINGS.md). Chart, table and note: Weekly Total Token H64:Y94. Peter is fine adjusting for outliers but wants them shown, so keep the Tencent spike (week of 16-Nov) in totals and show growth excluding it alongside: Weekly Summary, columns BD:BJ and the chart at L4, updated by the daily refresh (`load_weekly_tabs.rb`). BYO keys are split out as separate volume in the same tab (columns BL:BQ, from the week of 9-Nov).
+- **Peter's file is the base (30-Dec).** The live workbook is Peter's edited copy of 29-Dec plus refreshed numbers. Peter's own columns must never be overwritten: Weekly Total Token G, H, S, T, AX:BF; Open vs Closed Drivers AH:AK; Weekly Token_Coding Agents AF, BM:BO. Column T holds Peter's typed outlier adjustments; new weeks have none until Peter adds one. Contents stays hidden.
+- **Held until Peter confirms (30-Dec):** old vs. new token count, growth excluding the Tencent spike, bring-your-own-key volume. They are in `raw/backups/Token-Tracker_Dec-2026_BEFORE-peter-base_with-23-Dec-charts_2026-12-30.xlsx` (Mac only). To rebuild the last two: `WEEKLY_TABS_EXTRAS=1 ruby scrapers/load_weekly_tabs.rb`. The heavy/mid/light model split is also on hold.
+- **Old vs. new token count (23-Dec):** Peter asked why MoM growth changed. The old source caps bring-your-own-key traffic; the official totals don't (FINDINGS.md).
 - **"SPLIT OAI/ANT" (22-Dec):** the Datadog chart in Weekly Token_Coding Agents is now split into Claude Code and Codex, with the "what grew" model-family chart below it. Peter's note text was removed from the chart once both parts were answered (Andrew's OK).
 - **Workbook clean-up (22-Dec):** 76 tabs down to 35, typed numbers linked, Peter's two cell notes and his annotations on four charts carried over from his edited copy.
   - *Weekly Total Token* now uses official totals from 31-Aug on (week of 16-Nov: 315T, was 213T).
