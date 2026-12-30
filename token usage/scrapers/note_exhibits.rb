@@ -75,7 +75,7 @@ if File.exist?(fam_file)
   blocks << { n: 5, type: 'column', y2: [2], header: ['Month', 'Opus requests per day (M)', 'Tokens per request (K)'],
               rows: op.map { |r| [Date.parse(r['month'] + '-01').strftime('%b-%y'), r['requests_per_day_m'], r['tokens_per_req_k']] },
               title: 'Claude Opus on OpenRouter: requests per day and tokens per request',
-              caption: 'Claude Opus requests surged after Opus 4.8, fell after Opus 5 and rebounded after Opus 5.5, while tokens per request more than doubled',
+              caption: 'Claude Opus requests slid over the summer, then more than doubled after Opus 5.5, while tokens per request have also more than doubled since May',
               source: 'OpenRouter, Bernstein analysis', note: 'May from 17-May; December to 20-Dec; October from Internet Archive captures' }
   al = cpr.select { |r| r['family'] == 'ALL priced' }
   b = al.first
