@@ -1,12 +1,12 @@
 # "Heavy-Mid-Light Mix" tab (Peter, 28-Dec-2026: "Andrew will show how the token usage mixes between them"). Tier rules: model_tiers.rb. Data: weekly_drivers.rb.
-# Runs in --build after load_weekly_tabs.rb: refreshes the table and redraws only this tab's own four charts. Every number is a formula to Data_OR_Weekly_Drivers.
+# Runs in --build after load_weekly_tabs.rb: refreshes the table and redraws only this tab's own six charts. Every number is a formula to Data_OR_Weekly_Drivers.
 require_relative 'build_workbook'
 require_relative 'chart_tools'
 osa(%(tell application "Microsoft Excel"\nset display alerts to false\ntry\nset wb to workbook "#{WB}"\non error\nopen (POSIX file "#{OUT_XLSX}")\nend try\nset calculation to calculation manual\nend tell), 'open_mm')
-MM = 'Heavy-Mid-Light Mix'; HM = 47; RM = HM + 1; DRV_T = 'Data_OR_Weekly_Drivers'
+MM = 'Heavy-Mid-Light Mix'; HM = 67; RM = HM + 1; DRV_T = 'Data_OR_Weekly_Drivers'
 weeks = CSV.read(File.join(TU::ROOT, 'clean', 'or_weekly_drivers.csv'), headers: true).map { |r| r['week_start'] }.select { |w| w >= '2026-01-05' }
 last = RM + weeks.size - 1
-osa(tell("try\nset s to worksheet #{q(MM)} of wb\non error\nset s to make new worksheet at end of wb\nset name of s to #{q(MM)}\nend try\nclear contents (range \"A#{HM - 1}:Q400\" of s)"), 'mm_tab')
+osa(tell("try\nset s to worksheet #{q(MM)} of wb\non error\nset s to make new worksheet at end of wb\nset name of s to #{q(MM)}\nend try\nclear range (range \"A46:AO400\" of s)"), 'mm_tab')
 write_block(MM, 1, 'A', [['How token usage splits between heavy, mid and light models'],
   ['Source: OpenRouter, Bernstein analysis. Weekly tokens, top 50 models a day. OpenAI and Anthropic groups are from Robin Zhu (29-Dec-2026). The open-weight groups are our proposal, for Robin to check.'],
   ['"Light" describes the model, not the task: light open-weight models now handle long requests too.']])
@@ -30,12 +30,26 @@ write_block(MM, HM - 1, 'R', [['Which models are in each group'], ['Group', 'Ope
   ['Mid', 'Terra, Sonnet', 'MiMo V2.5, Nemotron Super, gpt-oss-120b, Laguna M', 'Standard or mid-size model below a Pro or Ultra from the same lab'],
   ['Light', 'Luna, Haiku', 'DeepSeek V4/V4.1 Flash, GLM-5.3 Flash, Hy4 Flash, MiMo Flash, MiniMax M3.1 Flash, Step Flash, Gemma, Qwen 27B/35B', 'Flash, Lite, Mini, Nano, Air or Small, or about 40B parameters or less']])
 osa(tell("set s to worksheet #{q(MM)} of wb\nset column width of range \"Q:Q\" of s to 3\nset column width of range \"R:R\" of s to 9\nset column width of range \"S:S\" of s to 24\nset column width of range \"T:U\" of s to 60\nset name of font object of range \"R#{HM - 1}:U#{HM + 3}\" of s to \"Arial\"\nset font size of font object of range \"R#{HM - 1}:U#{HM + 3}\" of s to 9\nset bold of font object of range \"R#{HM - 1}:U#{HM}\" of s to true\nset color of interior object of range \"R#{HM}:U#{HM}\" of s to {231, 236, 245}"), 'mm_list')
-v = ->(c) { "$#{c}$#{RM}:$#{c}$#{last}" }; ser = ->(cs) { %w[Heavy Mid Light].zip(cs, [CPAL[1], CPAL[2], CPAL[0]]).map { |n, c, col| [n, v.(c), col] } }
-[['MM_ca_share', 'A5', 'G25', 'OpenAI + Anthropic: share of tokens by model tier', 'A', %w[E F G], '0%'], ['MM_ow_share', 'G5', 'N25', 'Open-weight: share of tokens by model tier', 'J', %w[N O P], '0%'],
- ['MM_ca_tok', 'A25', 'G45', 'OpenAI + Anthropic: weekly tokens by model tier (T)', 'A', %w[B C D], '#,##0'], ['MM_ow_tok', 'G25', 'N45', 'Open-weight: weekly tokens by model tier (T)', 'J', %w[K L M], '#,##0']].each do |n, tl, br, ti, cat, cs, fmt|
+# Anthropic and OpenAI on their own (Peter, 30-Dec-2026). Every token of the lab counts: older models with no tier are the grey part (most of OpenAI before GPT-5.6 in July).
+write_block(MM, HM - 1, 'W', [['Anthropic', nil, nil, nil, nil, nil, nil, nil, nil, nil, 'OpenAI (excl. gpt-oss)']])
+hd = ['Week starting', 'Heavy (T)', 'Mid (T)', 'Light (T)', 'Older, no tier (T)', 'Heavy share', 'Mid share', 'Light share', 'Older, no tier share']
+write_block(MM, HM, 'W', [hd + [nil] + hd])
+g = ["set s to worksheet #{q(MM)} of wb"]
+[[%w[W X Y Z AA AB AC AD AE], [['Claude Fable', 'Claude Opus'], ['Claude Sonnet'], ['Claude Haiku'], ['Other Claude']]], [%w[AG AH AI AJ AK AL AM AN AO], [['GPT Astra', 'GPT Sol'], ['GPT Terra'], ['GPT Luna'], ['Other OpenAI']]]].each do |c, hs|
+  g << "set formula of range \"#{c[0]}#{RM}:#{c[0]}#{last}\" of s to \"=$A#{RM}\"" << "set number format of range \"#{c[0]}#{RM}:#{c[0]}#{last}\" of s to \"d-mmm-yy\""
+  hs.each_with_index { |h, i| g << "set formula of range \"#{c[i + 1]}#{RM}:#{c[i + 1]}#{last}\" of s to #{q(sum.(h))}" << "set formula of range \"#{c[i + 5]}#{RM}:#{c[i + 5]}#{last}\" of s to \"=#{c[i + 1]}#{RM}/SUM($#{c[1]}#{RM}:$#{c[4]}#{RM})\"" }
+  g << "set number format of range \"#{c[1]}#{RM}:#{c[4]}#{last}\" of s to \"#,##0.0\"" << "set number format of range \"#{c[5]}#{RM}:#{c[8]}#{last}\" of s to \"0%\""
+end
+g << 'set column width of range "W:AO" of s to 12' << 'set column width of range "V:V" of s to 3' << 'set column width of range "AF:AF" of s to 3' << 'calculate'
+osa(tell(g.join("\n")), 'mm_labs')
+style_table(MM, 'W', 'AE', HM, last); style_table(MM, 'AG', 'AO', HM, last)
+v = ->(c) { "$#{c}$#{RM}:$#{c}$#{last}" }; ser = ->(cs) { ['Heavy', 'Mid', 'Light', 'Older models, no tier'].zip(cs, [CPAL[1], CPAL[2], CPAL[0], CPAL[4]]).select { |_, c, _| c }.map { |n, c, col| [n, v.(c), col] } }
+[['MM_an_share', 'A5', 'G25', 'Anthropic: share of tokens by model tier', 'W', %w[AB AC AD AE], '0%'], ['MM_oa_share', 'G5', 'N25', 'OpenAI: share of tokens by model tier', 'AG', %w[AL AM AN AO], '0%'],
+ ['MM_ca_share', 'A25', 'G45', 'OpenAI + Anthropic: share of tokens by model tier', 'A', %w[E F G], '0%'], ['MM_ow_share', 'G25', 'N45', 'Open-weight: share of tokens by model tier', 'J', %w[N O P], '0%'],
+ ['MM_ca_tok', 'A45', 'G65', 'OpenAI + Anthropic: weekly tokens by model tier (T)', 'A', %w[B C D], '#,##0'], ['MM_ow_tok', 'G45', 'N65', 'Open-weight: weekly tokens by model tier (T)', 'J', %w[K L M], '#,##0']].each do |n, tl, br, ti, cat, cs, fmt|
   mk_chart(MM, n, tl, br, ti, v.(cat), ser.(cs), fmt: fmt, catfmt: 'd-mmm', spacing: 4, gap: 20)
   osa(tell("set maximum scale of (get axis (chart of chart object #{q(n)} of worksheet #{q(MM)} of wb) axis type value axis which axis primary axis) to 1"), 'mm_max') if fmt == '0%'
 end
 osa(tell("set calculation to calculation automatic\ncalculate\nsave wb"), 'mm_save')
-LOG << [MM, "A#{HM}:P#{last}", 'Refreshed token split by heavy, mid and light models']
+LOG << [MM, "A#{HM}:AO#{last}", 'Refreshed token split by heavy, mid and light models']
 puts "Heavy-Mid-Light Mix: #{weeks.size} weeks to #{weeks.last}"

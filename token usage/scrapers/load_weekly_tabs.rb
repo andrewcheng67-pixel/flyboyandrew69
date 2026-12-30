@@ -69,7 +69,7 @@ COLS[SUM] = [
   *[['Meta (Muse)'], ['Xiaomi'], ['MiniMax'], ['Moonshot'], ['Qwen'], ['NVIDIA'], ['xAI'], ['StepFun'], %w[Typesafe TypeSafe]].map { |l, l2| ['Other labs, tokens (T)', l2 || l, ->(r) { "=#{nl.("(#{labf.(l, "$A#{r}", l2 || l)}/10^12)")}" }, d1] }
 ]
 comp = ->(den, cols) { cols.map { |g, h, f| [g, h, ->(r) { "=(#{f.(r)})/(#{wk.(den, r)})/1000" }, d1] } }
-tsm = ['fresh input', 'cached input', 'reasoning', 'visible output']
+tko = ->(k, p, r) { dr.("Taken out, #{k}: #{p}", "$A#{r}") } # unnamed test models and the three one-offs (weekly_drivers.rb), listed on the tab at AS84
 tst = ->(r) { "#{dr.('TypeSafe tokens', "$A#{r}")}/10^12" }; tsi = ->(r) { dr.('TypeSafe input share of tokens', "$A#{r}") }
 COLS[DRV] = [
   ['Tokens and requests', 'Week starting', nil, 'd-mmm-yy'],
@@ -78,13 +78,13 @@ COLS[DRV] = [
   ['Tokens and requests', 'Closed-weight requests (M)', ->(r) { "=#{wk.('G', r)}/10^6" }, '#,##0'],
   ['Tokens and requests', 'Open-weight requests (M)', ->(r) { "=#{wk.('O', r)}/10^6" }, '#,##0'],
   ['Tokens and requests', 'of which TypeSafe (closed, M)', ->(r) { "=#{dr.('TypeSafe requests', "$A#{r}")}/10^6" }, '#,##0'],
-  ['Open-weight share', 'Share of tokens', ->(r) { "=#{other.(SUM, 'Q', r)}" }, pc],
-  # Main columns H and K leave TypeSafe out (Peter, 30-Dec); I and Y show the version with it. K also leaves out unnamed test models, like Q:T, which add up to it.
-  ['Open-weight share', 'Share of requests excl. TypeSafe', ->(r) { "=E#{r}/(D#{r}+E#{r}-F#{r})" }, pc],
+  ['Open-weight share', 'Share of tokens excl. one-offs', ->(r) { o = dr.('One-offs, share of tokens: open', "$A#{r}"); "=(#{other.(SUM, 'P', r)}-#{o}/10^12)/(#{other.(SUM, 'O', r)}+#{other.(SUM, 'P', r)}-(#{o}+#{dr.('One-offs, share of tokens: closed', "$A#{r}")})/10^12)" }, pc],
+  # Main columns H and K leave TypeSafe out (Peter, 30-Dec); I and Y show the version with it. G, H, K, L, Q:X also leave out unnamed test models and three one-offs (Peter, 30-Dec): Hy4-Flash, Muse Ember 1.1, the September burst in GPT-5.6 Luna.
+  ['Open-weight share', 'Share of requests excl. TypeSafe and one-offs', ->(r) { "=(E#{r}-#{tko.('open', 'requests', r)}/10^6)/(D#{r}+E#{r}-F#{r}-(#{tko.('open', 'requests', r)}+#{tko.('closed', 'requests', r)})/10^6)" }, pc],
   ['Open-weight share', 'Share of requests incl. TypeSafe', ->(r) { "=E#{r}/(D#{r}+E#{r})" }, pc],
   ['Open-weight share', 'Share of text requests', ->(r) { "=IF(#{dr.('Open-weight text requests', "$A#{r}")}=0,\"n/a\",#{dr.('Open-weight text requests', "$A#{r}")}/(#{dr.('Open-weight text requests', "$A#{r}")}+#{dr.('Closed-weight text requests', "$A#{r}")}))" }, pc],
-  ['Tokens per request (K)', 'Closed-weight excl. TypeSafe and test models', ->(r) { "=(B#{r}-(#{dr.('TypeSafe tokens', "$A#{r}")}+#{tsm.map { |h| dr.("Test models: #{h}", "$A#{r}") }.join('+')})/10^12)*1000/(D#{r}-F#{r}-#{dr.('Test models: requests', "$A#{r}")}/10^6)" }, d1],
-  ['Tokens per request (K)', 'Open-weight', ->(r) { "=C#{r}*1000/E#{r}" }, d1],
+  ['Tokens per request (K)', 'Closed-weight excl. TypeSafe and one-offs', ->(r) { "=(B#{r}-(#{dr.('TypeSafe tokens', "$A#{r}")}+#{tko.('closed', 'tokens', r)})/10^12)*1000/(D#{r}-F#{r}-#{tko.('closed', 'requests', r)}/10^6)" }, d1],
+  ['Tokens per request (K)', 'Open-weight excl. one-offs', ->(r) { "=(C#{r}-#{tko.('open', 'tokens', r)}/10^12)*1000/(E#{r}-#{tko.('open', 'requests', r)}/10^6)" }, d1],
   ['Cached share of input', 'Closed-weight', ->(r) { "=#{wk.('E', r)}/#{wk.('B', r)}" }, pc],
   ['Cached share of input', 'Open-weight', ->(r) { "=#{wk.('M', r)}/#{wk.('J', r)}" }, pc],
   ['Tool calls per request', 'Closed-weight', ->(r) { "=#{wk.('H', r)}/#{wk.('G', r)}" }, '0.00'],
@@ -93,9 +93,9 @@ COLS[DRV] = [
   # visible output only) and the test models'. The four pieces add up to K. 5 to 26-Oct: load_october_split.rb
   *[['Fresh input', ->(r) { "#{wk.('B', r)}-#{wk.('E', r)}" }, ->(r) { "-#{tst.(r)}*#{tsi.(r)}" }], ['Cached input', ->(r) { wk.('E', r) }, ->(_) { '' }],
     ['Reasoning', ->(r) { wk.('D', r) }, ->(_) { '' }], ['Visible output', ->(r) { wk.('C', r) }, ->(r) { "-#{tst.(r)}*(1-#{tsi.(r)})" }]].map { |h, n, ts|
-    ['Inside one closed-weight request (K), excl. TypeSafe and unnamed test models', h, ->(r) { "=((#{n.(r)})/#{wk.('F', r)}*B#{r}#{ts.(r)}-#{dr.("Test models: #{h.downcase}", "$A#{r}")}/10^12)*1000/(D#{r}-F#{r}-#{dr.('Test models: requests', "$A#{r}")}/10^6)" }, d1] },
-  *comp.('O', [['Inside one open-weight request (K)', 'Fresh input', ->(r) { "#{wk.('J', r)}-#{wk.('M', r)}" }], ['Inside one open-weight request (K)', 'Cached input', ->(r) { wk.('M', r) }],
-               ['Inside one open-weight request (K)', 'Reasoning', ->(r) { wk.('L', r) }], ['Inside one open-weight request (K)', 'Visible output', ->(r) { wk.('K', r) }]]),
+    ['Inside one closed-weight request (K), excl. TypeSafe and one-offs', h, ->(r) { "=((#{n.(r)})/#{wk.('F', r)}*B#{r}#{ts.(r)}-#{tko.('closed', h.downcase, r)}/10^12)*1000/(D#{r}-F#{r}-#{tko.('closed', 'requests', r)}/10^6)" }, d1] },
+  *[['Fresh input', ->(r) { "#{wk.('J', r)}-#{wk.('M', r)}" }], ['Cached input', ->(r) { wk.('M', r) }], ['Reasoning', ->(r) { wk.('L', r) }], ['Visible output', ->(r) { wk.('K', r) }]].map { |h, n|
+    ['Inside one open-weight request (K), excl. one-offs', h, ->(r) { "=((#{n.(r)})-#{tko.('open', h.downcase, r)})/(#{wk.('O', r)}-#{tko.('open', 'requests', r)})/1000" }, d1] },
   ['Tokens per request (K), incl. TypeSafe', 'Closed-weight incl. TypeSafe', ->(r) { "=B#{r}*1000/D#{r}" }, d1]
 ]
 app = ->(a, r) { "IFERROR(#{ix.(CAP, "#{a} tokens (B)", "$A#{r}")},0)/1000" }
@@ -133,11 +133,11 @@ COLS[PRI] = [
   ['Price paid per 1M tokens ($)', 'Open-weight', ->(r) { "=#{so.('P', r)}" }, '0.00'],
   ['Tokens per request (K)', 'All models', ->(r) { "=#{so.('B', r)}/#{so.('C', r)}/1000" }, d1],
   ['Dollars per 1,000 requests (estimate)', 'All models', ->(r) { "=E#{r}*H#{r}" }, '0.00'],
-  ['Dollars per 1,000 requests (estimate)', 'Closed-weight excl. TypeSafe and test models', ->(r) { "=IFERROR(F#{r}*#{other.(DRV, 'K', r)},\"n/a\")" }, '0.00'],
-  ['Dollars per 1,000 requests (estimate)', 'Open-weight', ->(r) { "=IFERROR(G#{r}*#{other.(DRV, 'L', r)},\"n/a\")" }, '0.00'],
-  ['Dollars per 1,000 requests (estimate)', 'Cost per request, closed excl. TypeSafe and test models / open (x)', ->(r) { "=IFERROR(J#{r}/K#{r},\"n/a\")" }, '0.0'],
+  ['Dollars per 1,000 requests (estimate)', 'Closed-weight excl. TypeSafe and one-offs', ->(r) { "=IFERROR(F#{r}*#{other.(DRV, 'K', r)},\"n/a\")" }, '0.00'],
+  ['Dollars per 1,000 requests (estimate)', 'Open-weight excl. one-offs', ->(r) { "=IFERROR(G#{r}*#{other.(DRV, 'L', r)},\"n/a\")" }, '0.00'],
+  ['Dollars per 1,000 requests (estimate)', 'Cost per request, closed excl. TypeSafe and one-offs / open (x)', ->(r) { "=IFERROR(J#{r}/K#{r},\"n/a\")" }, '0.0'],
   ['Why closed costs more', 'Price per token, closed / open (x)', ->(r) { "=F#{r}/G#{r}" }, '0.0'],
-  ['Why closed costs more', 'Tokens per request, closed excl. TypeSafe and test models / open (x)', ->(r) { "=IFERROR(#{other.(DRV, 'K', r)}/#{other.(DRV, 'L', r)},\"n/a\")" }, '0.00'],
+  ['Why closed costs more', 'Tokens per request, closed excl. TypeSafe and one-offs / open (x)', ->(r) { "=IFERROR(#{other.(DRV, 'K', r)}/#{other.(DRV, 'L', r)},\"n/a\")" }, '0.00'],
   ['Incl. TypeSafe', 'Closed-weight incl. TypeSafe', ->(r) { "=IFERROR(F#{r}*#{other.(DRV, 'Y', r)},\"n/a\")" }, '0.00'],
   ['Incl. TypeSafe', 'Cost per request, closed incl. TypeSafe / open (x)', ->(r) { "=IFERROR(O#{r}/K#{r},\"n/a\")" }, '0.0']
 ]

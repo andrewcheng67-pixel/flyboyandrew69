@@ -8,6 +8,8 @@
 #             Blank for the weeks of 5-Oct to 26-Oct: the archive misses small models, which overstates tokens per request by about 2K.
 #   test models  tokens and requests of stealth (unnamed test) models by type, taken out of the closed-weight breakdown on Open vs Closed Drivers (Peter, 30-Dec);
 #             'October split' = that breakdown for 5 to 26-Oct, estimated (october_split.rb)
+#   one-offs  three bursts Peter asked to adjust for (30-Dec), taken out with the test models ('Taken out, closed / open'): Tencent Hy4-Flash (launch, 99% on customers' own Tencent keys),
+#             Meta Muse Ember 1.1 (free launch; the per-model feed misses its first week, so the share of tokens uses the official dataset) and GPT-5.6 Luna 6 to 12-Sep (only the excess over a normal day)
 #   tiers     open-weight tokens by heavy / mid / light model (rules in model_tiers.rb), same per-model dataset
 #   BYO keys  tokens sent with the customer's own provider key (per-model feed, from 3-Nov-2026), all labs and Tencent; complete weeks only
 #   MODEL ...  tokens of the main models of six labs (Model Replacement tab): models that reached 15%+ of their lab's tokens in some week of 2026, at most 12 a lab by peak share
@@ -51,6 +53,15 @@ tst = lambda do |d, m, open, r, vis| # closed only, the same rows as in Open Clo
   next if open != false || m !~ /\Astealth|\Aopenrouter\/|alpha\z/
   [r['input_tokens'].to_f - r['cached_input_tokens'].to_f, r['cached_input_tokens'].to_f, r['reasoning_tokens'].to_f, vis, r['requests'].to_f].each_with_index { |v, i| q[mon[d]][TST[i]] += v }
 end
+OFL = 'openai/gpt-5.6-luna'; OFD = ('2026-09-06'..'2026-09-12').freeze; OFB = (('2026-08-31'..'2026-09-05').to_a + ('2026-09-14'..'2026-09-20').to_a).freeze
+PARTS = ['fresh input', 'cached input', 'reasoning', 'visible output', 'requests'].freeze
+OFF1 = { 'Tencent Hy4-Flash' => 'open', 'Meta Muse Ember 1.1' => 'closed', 'GPT-5.6 Luna excess' => 'closed' }.freeze
+oo = Hash.new { |h, k| h[k] = Hash.new { |a, b| a[b] = [0.0] * 5 } }; luna = Hash.new { |h, k| h[k] = [0.0] * 5 } # one-off => week => parts
+one = lambda do |d, m, r, vis|
+  b = m.sub(/-20\d{6}\z/, '')
+  x = b == 'tencent/hy4-flash' ? oo['Tencent Hy4-Flash'][mon[d]] : b == 'meta/muse-ember-1.1' ? oo['Meta Muse Ember 1.1'][mon[d]] : (b == OFL && (OFD.cover?(d) || OFB.include?(d)) ? luna[d] : nil)
+  x && [r['input_tokens'].to_f - r['cached_input_tokens'].to_f, r['cached_input_tokens'].to_f, r['reasoning_tokens'].to_f, vis, r['requests'].to_f].each_with_index { |v, i| x[i] += v }
+end
 lfl = lambda do |d, m, text, open, tk, n|
   w = mon[d]
   if m =~ /\Astealth|\Aopenrouter\/|alpha\z/ then q[w][STE[0]] += tk; q[w][STE[1]] += n
@@ -71,17 +82,34 @@ if File.exist?(CODEX)
     m = r['model_clean']; op = { 'Open-weight' => true, 'Closed-weight' => false }[r['weight_availability']]
     op = CAT[m] if op.nil?; op = CAT[m.sub(/-20\d{6}\z/, '')] if op.nil?
     lfl.(r['date'], m, r['output_modalities'].to_s =~ /text/ && r['model_type'] != 'embedding', op, fix.total(r), r['requests'].to_f)
-    tst.(r['date'], m, op, r, fix.visible(r))
+    tst.(r['date'], m, op, r, fix.visible(r)); one.(r['date'], m, r, fix.visible(r))
     add.(r['date'], r['model_clean'] =~ /typesafe/i || r['provider'] =~ /typesafe/i, r['output_modalities'].to_s =~ /text/, { 'Open-weight' => true, 'Closed-weight' => false }[r['weight_availability']], r['requests'].to_f)
   end
 end
 tsr = Hash.new(0.0); TU.read_csv('or_weekly_requests_by_category').each { |r| tsr[r['week_start']] += r['requests'].to_f if r['series'].start_with?('typesafe/') } # actual weekly count, OpenRouter's Decisions rankings
 TU.read_csv('or_model_daily').each { |r| lfl.(r['date'], r['model_clean'], r['text_output'] == 'true', r['open_weight'] == 'true', r['total_tokens'].to_f, r['requests'].to_f) if r['date'] >= '2026-11-03' }
 TU.read_csv('or_model_daily').each { |r| add.(r['date'], r['author'] == 'typesafe', r['text_output'] == 'true', r['open_weight'] == 'true', r['requests'].to_f) if r['date'] >= '2026-11-03' }
+TU.read_csv('or_model_daily').each { |r| one.(r['date'], r['model_clean'], r, r['output_visible_tokens'].to_f) if r['date'] >= '2026-11-03' }
+base = luna.select { |d, _| OFB.include?(d) }.values
+luna.each { |d, a| 5.times { |i| oo['GPT-5.6 Luna excess'][mon[d]][i] += a[i] - base.sum { |x| x[i] } / base.size } if OFD.cover?(d) } unless base.empty?
 TU.read_csv('or_model_daily').each { |r| tst.(r['date'], r['model_clean'], r['open_weight'] == 'true', r, r['output_visible_tokens'].to_f) if r['date'] >= '2026-11-03' }
 TU.read_csv('or_model_daily_wayback').each { |r| tst.(r['date'], r['model_clean'], r['open_weight'] == 'true', r, r['output_visible_tokens'].to_f) if r['date'] == '2026-11-02' } # last archive day
 OCSF = File.join(TU::CLEAN, 'or_october_split.csv')
 OCS = File.exist?(OCSF) ? CSV.read(OCSF, headers: true).map { |r| [r['week_start'], r.to_h] }.to_h : {}
+OUTC = %w[closed open].flat_map { |k| (PARTS + ['tokens']).map { |p| "Taken out, #{k}: #{p}" } }.freeze
+ONEC = OFF1.keys.flat_map { |n| ["One-off, #{n}: tokens", "One-off, #{n}: requests"] }.freeze
+SHRC = ['One-offs, share of tokens: closed', 'One-offs, share of tokens: open'].freeze # official dataset, as in the lab chart; Luna's excess from the per-model feed
+or1 = Hash.new { |h, k| h[k] = Hash.new(0.0) }
+TU.read_csv('or_rankings_daily_all').each { |r| or1[mon[r['date']]][r['model_clean']] += r['total_tokens'].to_f if ['tencent/hy4-flash', 'meta/muse-ember-1.1'].include?(r['model_clean']) }
+outv = lambda do |w|
+  h = {}
+  %w[closed open].each do |k|
+    v = (0..4).map { |i| OFF1.select { |_, x| x == k }.keys.sum { |n| oo[n][w][i] } + (k == 'closed' && !OCTE[w] ? q[w][TST[i]] : 0) }
+    (PARTS + ['tokens']).zip(v + [v[0, 4].sum]).each { |p, x| h["Taken out, #{k}: #{p}"] = x }
+  end
+  OFF1.each_key { |n| x = oo[n][w]; t0 = { 'Tencent Hy4-Flash' => 'tencent/hy4-flash', 'Meta Muse Ember 1.1' => 'meta/muse-ember-1.1' }[n]; h["One-off, #{n}: tokens"] = t0 ? or1[w][t0] : x[0, 4].sum; h["One-off, #{n}: requests"] = x[4] }
+  h[SHRC[0]] = h['One-off, Meta Muse Ember 1.1: tokens'] + h['One-off, GPT-5.6 Luna excess: tokens']; h[SHRC[1]] = h['One-off, Tencent Hy4-Flash: tokens']; h
+end
 OCSC = ['October split: closed fresh input', 'October split: closed cached input', 'October split: closed reasoning', 'October split: closed visible output'].freeze
 byo = Hash.new { |h, k| h[k] = [0.0, 0.0] }; bdays = Hash.new { |h, k| h[k] = {} }
 TU.read_csv('or_model_daily').each do |r|
@@ -121,9 +149,12 @@ rows = t.keys.sort.select { |w| w <= last }.map do |w|
   oe = OCTE[w]
   if oe then qs[0] = oe['TypeSafe requests'].to_i; est = 'OpenRouter Decisions rankings'; lq = LFL.map { |c| oe[c].to_i } + lq[LFL.size..-1] end
   [w] + tcols.map { |c| t[w][c].round } + qs + [est || (old[w] && !full ? old[w]['TypeSafe basis'] : nil)] +
-    bcols.each_with_index.map { |c, i| bdays[w].size == 7 ? byo[w][i].round : (old[w] && old[w][c].to_s != '' ? old[w][c].to_i : nil) } + lq + TIER.values.map { |c| t[w][c].round } + OCTC.map { |c| oe ? oe[c].to_i : nil } + [tsi[w][1] > 0 ? (tsi[w][0] / tsi[w][1]).round(5) : (old[w] && old[w][TSIN])] + MODELS.map { |k| mt[k][w].round } +
-    TST.map { |c| near || !old[w] ? q[w][c].round : old[w][c].to_i } + OCSC.map { |c| OCS[w] ? OCS[w][c].to_i : nil }
+    bcols.each_with_index.map { |c, i| bdays[w].size == 7 ? byo[w][i].round : (old[w] && old[w][c].to_s != '' ? old[w][c].to_i : nil) } + lq + TIER.values.map { |c| t[w][c].round } + OCTC.map { |c| oe ? oe[c].to_i : nil } + [tsi[w][1] > 0 ? (tsi[w][0] / tsi[w][1]).round(5) : (old[w] && old[w][TSIN])]  +
+    [TST.last].map { |c| near || !old[w] ? q[w][c].round : old[w][c].to_i } + OCSC.map { |c| OCS[w] ? OCS[w][c].to_i : nil } +
+    (File.exist?(CODEX) || w >= '2026-11-09' || !old[w] ? outv.(w).values_at(*(OUTC + ONEC + SHRC)).map(&:round) : (OUTC + ONEC + SHRC).map { |c| old[w][c].to_i }) + MODELS.map { |k| mt[k][w].round }
 end
-CSV.open(OUT, 'w') { |c| c << ['week_start'] + tcols + qcols + ['TypeSafe basis'] + bcols + LFL + STE + TIER.values + OCTC + [TSIN] + MODELS.map(&mcol) + TST + OCSC; rows.each { |r| c << r } }
+CSV.open(OUT, 'w') { |c| c << ['week_start'] + tcols + qcols + ['TypeSafe basis'] + bcols + LFL + STE + TIER.values + OCTC + [TSIN, TST.last] + OCSC + OUTC + ONEC + SHRC + MODELS.map(&mcol); rows.each { |r| c << r } }
 TU.qa('weekly_drivers', 'last week is the last complete week', rows.last[0] == last, "#{rows.first[0]}..#{rows.last[0]}, #{rows.size} weeks")
 puts "or_weekly_drivers: #{rows.size} weeks to #{rows.last[0]}"
+wid = CSV.open(OUT, &:first).size # workbook formulas read columns B:DZ
+TU.qa('weekly_drivers', 'columns fit the range the workbook reads', wid <= 130, "#{wid} of 130")
