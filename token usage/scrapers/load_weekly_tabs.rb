@@ -88,10 +88,11 @@ COLS[DRV] = [
   ['Cached share of input', 'Open-weight', ->(r) { "=#{wk.('M', r)}/#{wk.('J', r)}" }, pc],
   ['Tool calls per request', 'Closed-weight', ->(r) { "=#{wk.('H', r)}/#{wk.('G', r)}" }, '0.00'],
   ['Tool calls per request', 'Open-weight', ->(r) { "=#{wk.('P', r)}/#{wk.('O', r)}" }, '0.00'],
-  # closed-weight breakdown without TypeSafe (Peter's charts, 30-Dec): the week's token mix x closed tokens, less TypeSafe's own tokens (input and visible output only)
+  # closed-weight breakdown without TypeSafe and unnamed test models (Peter's charts, 30-Dec): the week's token mix x closed tokens, less TypeSafe's own tokens (input and
+  # visible output only) and the test models'. The four pieces add up to K except in weeks with test models, which K includes. 5 to 26-Oct: load_october_split.rb
   *[['Fresh input', ->(r) { "#{wk.('B', r)}-#{wk.('E', r)}" }, ->(r) { "-#{tst.(r)}*#{tsi.(r)}" }], ['Cached input', ->(r) { wk.('E', r) }, ->(_) { '' }],
     ['Reasoning', ->(r) { wk.('D', r) }, ->(_) { '' }], ['Visible output', ->(r) { wk.('C', r) }, ->(r) { "-#{tst.(r)}*(1-#{tsi.(r)})" }]].map { |h, n, ts|
-    ['Inside one closed-weight request (K), excl. TypeSafe', h, ->(r) { "=((#{n.(r)})/#{wk.('F', r)}*B#{r}#{ts.(r)})*1000/(D#{r}-F#{r})" }, d1] },
+    ['Inside one closed-weight request (K), excl. TypeSafe and unnamed test models', h, ->(r) { "=((#{n.(r)})/#{wk.('F', r)}*B#{r}#{ts.(r)}-#{dr.("Test models: #{h.downcase}", "$A#{r}")}/10^12)*1000/(D#{r}-F#{r}-#{dr.('Test models: requests', "$A#{r}")}/10^6)" }, d1] },
   *comp.('O', [['Inside one open-weight request (K)', 'Fresh input', ->(r) { "#{wk.('J', r)}-#{wk.('M', r)}" }], ['Inside one open-weight request (K)', 'Cached input', ->(r) { wk.('M', r) }],
                ['Inside one open-weight request (K)', 'Reasoning', ->(r) { wk.('L', r) }], ['Inside one open-weight request (K)', 'Visible output', ->(r) { wk.('K', r) }]]),
   ['Tokens per request (K), incl. TypeSafe', 'Closed-weight incl. TypeSafe', ->(r) { "=B#{r}*1000/D#{r}" }, d1]
