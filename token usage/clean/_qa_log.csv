@@ -1854,3 +1854,4 @@ run_date,source,check,result,detail
 2026-12-30,link_workbook,no typed numbers left in linked ranges,PASS,57 ranges
 2026-12-30,link_workbook,note exhibit links match computed values,PASS,"318 cells, 0 differ"
 2026-12-30,dashboard,dashboard built,PASS,data through 2026-12-29
+2026-12-30,weekly_drivers,last week is the last complete week,PASS,"2025-12-01..2026-12-21, 56 weeks"
