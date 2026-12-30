@@ -49,6 +49,7 @@ scrapers/                     all code (Ruby stdlib + AppleScript for Excel)
   model_launches.rb, load_model_launches.rb   data and tab for Model Launches (scrape / --build)
   model_tiers.rb, load_model_mix.rb   heavy/mid/light rules and the Heavy-Mid-Light Mix tab (weekly_drivers.rb / --build)
   load_model_replacement.rb   Model Replacement tab: each top lab's tokens = 100%, split by model (--build)
+  load_model_prices.rb        list price per model over time, same tab (--build); prices typed in inputs/model_list_prices.csv
   output_fix.rb, load_output_fix.rb   visible output before 25-Jul corrected to official totals (load_* is a one-off, 30-Dec)
   fix_chart_display.rb        one-off, 30-Dec: event labels at their dates, missing titles and axes
   load_jevons.rb              Jevons multiplier on Price and Spend, AC onward (--build); December estimates in inputs/jevons/
@@ -238,6 +239,7 @@ There are no databases and no `.env` files. Configuration is only the environmen
 - **One-offs and lab tiers (30-Dec).** Peter asked what the weekly spikes were and for one-off adjustments, plus heavy/mid/light for Anthropic vs. OpenAI. Both done (REFRESH.md "One-offs taken out"; FINDINGS.md). The December rise in open tokens per request is DeepSeek and stays in. Peter also asked whether one open-weight vendor over-indexes to heavy: Moonshot, then Nvidia and Z.ai (FINDINGS.md, no chart yet).
 - **Coding share (30-Dec).** Peter saw 53% where we had said 39%; the March cuts came off total tokens only. Peter then deleted those two cuts in the v10 copy (39% peak, REFRESH.md). Untouched copy: `raw/backups/Token-Tracker_Dec-2026_PETER-v10-ORIGINAL_2026-12-30.xlsx` (Mac only).
 - **Peter's v11 copy (30-Dec, 5:54pm) is the live workbook.** Same cells as v10, labels changed on two Weekly Total Token charts. Open: Peter's "Tokenmaxxing" label on the open-weight share chart does not match the data (FINDINGS.md); wording is Peter's call. Untouched copy: `raw/backups/Token-Tracker_Dec-2026_PETER-v11-ORIGINAL_2026-12-30.xlsx` (Mac only).
+- **List price per model (30-Dec).** Peter's request: three charts on Model Replacement (S5). Old models are mostly not cut; people move to the newest at the same or a lower price (FINDINGS.md). Update `inputs/model_list_prices.csv` when its QA check fails (Gemini 3.8 Flash doubles on 1-Jan-2027).
 - **Jevons cliff test (30-Dec).** Peter wants single-model price cuts tested, or the Jevons piece left out. Ten cases were measured in chat; on hold at Andrew's request, nothing built.
 - **Jevons text to revisit (Peter, 30-Dec):** total tokens vs. total cost is not like for like because the mix shifts to cheaper tokens; Peter suggests testing about 10 single-model price cuts ("cliff test"). Not to be built until the Jevons point is edited.
 - **Heavy-Mid-Light Mix tab (30-Dec).** Peter asked for it on 28-Dec; Robin gave the OpenAI + Anthropic tiers on 29-Dec. The open-weight tiers are our proposal and wait for Robin's check.

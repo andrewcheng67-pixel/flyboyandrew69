@@ -409,6 +409,13 @@ OpenAI + Anthropic tiers are Robin's (Astra/Sol/Fable/Opus, Terra/Sonnet, Luna/H
 - **No 50% peak.** On actual totals the 2026 high is 39% (week of 23-Mar), with 37% the weeks before and after; the 53% came from cutting total tokens without cutting coding tokens. Xiaomi (MiMo-V2-Pro) and Qwen (Qwen3.6-Plus) launches lifted both. Taking both labs out, those weeks are 38-39% on published 4-week averages (Peter's approach) or about 23-30% if the averages are unwound to single weeks (our estimate).
 - **The March-April dip in open-weight share is mostly two launches, not tokenmaxxing.** [Weekly Summary, columns I and Q] Open share fell from 50% (week of 9-Mar) to 31% (30-Mar). Without MiMo-V2-Pro/Omni and Qwen3.6-Plus it holds at 47-49% through the week of 6-Apr. All 6.2T of Qwen3.6-Plus tokens in the week of 30-Mar were on the free version; Xiaomi offered MiMo free for the first week through five agent tools (how much later use was paid is unknown). OpenAI, Anthropic and Google together were flat at about 7T a week.
 
+## Do labs cut the price of old models? Mostly no (Peter, 30-Dec-2026) [Model Replacement, charts from S5; prices CP70]
+
+- **Anthropic: never on input or output.** Opus 4.5, 4.6, 4.7, 4.8 and 5 all launched at $5 / $25 and are still there; Sonnet 4.5 and 4.6 still $3 / $15. Users moved to each new Opus at the same price, then to Opus 5.5 at $4 / $20 (20% less).
+- **OpenAI: new models got dearer, then cheaper; the old ones stayed put.** GPT-5.2 $1.75, GPT-5.4 $2.50, GPT-5.5 $5 input, all unchanged; GPT-6.1 Sol came in at $2. Cuts were on the current generation: GPT-5.6 Luna -80% (30-Jul), GPT-5.6 Sol $5 to $4 (21-Aug, ended 1-Dec).
+- **The one clean test of a cut on a replaced model: Gemini 3.6 Flash.** Halved to $0.75 on 13-Aug, the day 3.7 Flash launched at the same price; its tokens fell from 2.3T to 0.07T a week in three weeks while 3.7 Flash went from 0.4T to 4.0T in two.
+- **Counter-example:** GPT-5.6 Luna's 80% cut did lift use, from 0.3T to 4.4T a week in two weeks, but it was three weeks old and had no successor until September.
+
 ## What the weekly spikes were (Peter, 30-Dec-2026) [Open vs Closed Drivers, list at AS83]
 - **Open tokens per request, week of 16-Nov: Tencent, a one-off.** Hy4-Flash launched with 903M requests at 121K tokens each, almost all on customers' own Tencent keys for the first days. Without it the week is 28.9K, not 43.8K.
 - **Open tokens per request, weeks of 14 and 21-Dec: DeepSeek, not a one-off.** V4.1 Flash went from 1.9B requests at 51K tokens to 2.6B at 66K; it was still at 54-58K on 28-29 Dec. Left in (38.8K and 37.0K).
