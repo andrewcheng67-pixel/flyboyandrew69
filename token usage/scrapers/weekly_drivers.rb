@@ -77,6 +77,12 @@ qcols = ['TypeSafe requests', 'Closed-weight text requests', 'Open-weight text r
 OCTF = File.join(TU::CLEAN, 'or_october_estimate.csv') # october_estimate.rb: weeks of 5 to 26-Oct, no per-model feed
 OCTE = File.exist?(OCTF) ? CSV.read(OCTF, headers: true).map { |r| [r['week_start'], r.to_h] }.to_h : {}
 OCTC = ['October estimate: closed-weight tokens', 'October estimate: open-weight tokens', 'October estimate: closed-weight requests', 'October estimate: open-weight requests'].freeze
+TSIN = 'TypeSafe input share of tokens' # TypeSafe reports no cached input or reasoning; the rest is visible output. Ratio from whatever days each week has
+tsi = Hash.new { |h, k| h[k] = [0.0, 0.0] }
+tsa = ->(d, i, tk) { x = tsi[mon[d]]; x[0] += i; x[1] += tk }
+rows_c.each { |r| tsa.(r['date'], r['input_tokens'].to_f, r['total_tokens_prompt_plus_completion'].to_f) if r['date'] < '2026-10-06' && (r['model_clean'] =~ /typesafe/i || r['provider'] =~ /typesafe/i) } if File.exist?(CODEX)
+TU.read_csv('or_model_daily_wayback').each { |r| tsa.(r['date'], r['input_tokens'].to_f, r['total_tokens'].to_f) if r['author'] == 'typesafe' && r['date'] >= '2026-10-06' && r['date'] < '2026-11-03' }
+TU.read_csv('or_model_daily').each { |r| tsa.(r['date'], r['input_tokens'].to_f, r['total_tokens'].to_f) if r['author'] == 'typesafe' && r['date'] >= '2026-11-03' }
 rows = t.keys.sort.select { |w| w <= last }.map do |w|
   full = days[w].size == 7
   qs = qcols.map { |c| full ? q[w][c].round : (old[w] && old[w][c].to_s != '' ? old[w][c].to_i : nil) }
@@ -88,8 +94,8 @@ rows = t.keys.sort.select { |w| w <= last }.map do |w|
   oe = OCTE[w]
   if oe then qs[0] = oe['TypeSafe requests'].to_i; est = 'OpenRouter Decisions rankings'; lq = LFL.map { |c| oe[c].to_i } + lq[LFL.size..-1] end
   [w] + tcols.map { |c| t[w][c].round } + qs + [est || (old[w] && !full ? old[w]['TypeSafe basis'] : nil)] +
-    bcols.each_with_index.map { |c, i| bdays[w].size == 7 ? byo[w][i].round : (old[w] && old[w][c].to_s != '' ? old[w][c].to_i : nil) } + lq + TIER.values.map { |c| t[w][c].round } + OCTC.map { |c| oe ? oe[c].to_i : nil }
+    bcols.each_with_index.map { |c, i| bdays[w].size == 7 ? byo[w][i].round : (old[w] && old[w][c].to_s != '' ? old[w][c].to_i : nil) } + lq + TIER.values.map { |c| t[w][c].round } + OCTC.map { |c| oe ? oe[c].to_i : nil } + [tsi[w][1] > 0 ? (tsi[w][0] / tsi[w][1]).round(5) : (old[w] && old[w][TSIN])]
 end
-CSV.open(OUT, 'w') { |c| c << ['week_start'] + tcols + qcols + ['TypeSafe basis'] + bcols + LFL + STE + TIER.values + OCTC; rows.each { |r| c << r } }
+CSV.open(OUT, 'w') { |c| c << ['week_start'] + tcols + qcols + ['TypeSafe basis'] + bcols + LFL + STE + TIER.values + OCTC + [TSIN]; rows.each { |r| c << r } }
 TU.qa('weekly_drivers', 'last week is the last complete week', rows.last[0] == last, "#{rows.first[0]}..#{rows.last[0]}, #{rows.size} weeks")
 puts "or_weekly_drivers: #{rows.size} weeks to #{rows.last[0]}"

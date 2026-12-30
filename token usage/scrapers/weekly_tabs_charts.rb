@@ -65,7 +65,7 @@ nfmt << [SUM, "#{cn(k)}#{e0}:#{cn(k)}#{e0 + 7}", 'd-mmm-yy'] << [SUM, "#{cn(k + 
 r = R0[DRV]; k = SIDE[DRV]
 sumd = ->(c, a, b) { "SUMIFS('#{OC}'!$#{c}$5:$#{c}$1500,'#{OC}'!$A$5:$A$1500,\">=\"&DATE(2026,#{a},1),'#{OC}'!$A$5:$A$1500,\"<=\"&DATE(2026,#{b + 1},0))" }
 ['Average request (K tokens)', 'Fresh input', 'Cached input', 'Reasoning', 'Visible output', 'Total', 'Cached share of input'].each_with_index { |h, i| put.(DRV, r - 1, k + i, h) }
-[['Closed, Jun-Aug', %w[B E D C G], 6, 8], ['Closed, Nov', %w[B E D C G], 11, 11], ['Open, Jun-Aug', %w[J M L K O], 6, 8], ['Open, Nov', %w[J M L K O], 11, 11]].each_with_index do |(l, (inp, cac, rea, out, req), a, b), i|
+[['Closed, Jun-Aug', %w[B E D C G], 6, 8], ['Closed incl. TypeSafe, Nov', %w[B E D C G], 11, 11], ['Open, Jun-Aug', %w[J M L K O], 6, 8], ['Open, Nov', %w[J M L K O], 11, 11]].each_with_index do |(l, (inp, cac, rea, out, req), a, b), i|
   y = r + i; den = "#{sumd.(req, a, b)}/1000"
   put.(DRV, y, k, l); put.(DRV, y, k + 1, "=(#{sumd.(inp, a, b)}-#{sumd.(cac, a, b)})/#{den}")
   [cac, rea, out].each_with_index { |c, j| put.(DRV, y, k + 2 + j, "=#{sumd.(c, a, b)}/#{den}") }

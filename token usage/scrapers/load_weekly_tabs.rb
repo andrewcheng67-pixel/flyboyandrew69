@@ -69,6 +69,7 @@ COLS[SUM] = [
   *[['Meta (Muse)'], ['Xiaomi'], ['MiniMax'], ['Moonshot'], ['Qwen'], ['NVIDIA'], ['xAI'], ['StepFun'], %w[Typesafe TypeSafe]].map { |l, l2| ['Other labs, tokens (T)', l2 || l, ->(r) { "=#{nl.("(#{labf.(l, "$A#{r}", l2 || l)}/10^12)")}" }, d1] }
 ]
 comp = ->(den, cols) { cols.map { |g, h, f| [g, h, ->(r) { "=(#{f.(r)})/(#{wk.(den, r)})/1000" }, d1] } }
+tst = ->(r) { "#{dr.('TypeSafe tokens', "$A#{r}")}/10^12" }; tsi = ->(r) { dr.('TypeSafe input share of tokens', "$A#{r}") }
 COLS[DRV] = [
   ['Tokens and requests', 'Week starting', nil, 'd-mmm-yy'],
   ['Tokens and requests', 'Closed-weight tokens (T)', ->(r) { "=#{wk.('F', r)}/10^12" }, d1],
@@ -87,8 +88,10 @@ COLS[DRV] = [
   ['Cached share of input', 'Open-weight', ->(r) { "=#{wk.('M', r)}/#{wk.('J', r)}" }, pc],
   ['Tool calls per request', 'Closed-weight', ->(r) { "=#{wk.('H', r)}/#{wk.('G', r)}" }, '0.00'],
   ['Tool calls per request', 'Open-weight', ->(r) { "=#{wk.('P', r)}/#{wk.('O', r)}" }, '0.00'],
-  *comp.('G', [['Inside one closed-weight request (K)', 'Fresh input', ->(r) { "#{wk.('B', r)}-#{wk.('E', r)}" }], ['Inside one closed-weight request (K)', 'Cached input', ->(r) { wk.('E', r) }],
-               ['Inside one closed-weight request (K)', 'Reasoning', ->(r) { wk.('D', r) }], ['Inside one closed-weight request (K)', 'Visible output', ->(r) { wk.('C', r) }]]),
+  # closed-weight breakdown without TypeSafe (Peter's charts, 30-Dec): the week's token mix x closed tokens, less TypeSafe's own tokens (input and visible output only)
+  *[['Fresh input', ->(r) { "#{wk.('B', r)}-#{wk.('E', r)}" }, ->(r) { "-#{tst.(r)}*#{tsi.(r)}" }], ['Cached input', ->(r) { wk.('E', r) }, ->(_) { '' }],
+    ['Reasoning', ->(r) { wk.('D', r) }, ->(_) { '' }], ['Visible output', ->(r) { wk.('C', r) }, ->(r) { "-#{tst.(r)}*(1-#{tsi.(r)})" }]].map { |h, n, ts|
+    ['Inside one closed-weight request (K), excl. TypeSafe', h, ->(r) { "=((#{n.(r)})/#{wk.('F', r)}*B#{r}#{ts.(r)})*1000/(D#{r}-F#{r})" }, d1] },
   *comp.('O', [['Inside one open-weight request (K)', 'Fresh input', ->(r) { "#{wk.('J', r)}-#{wk.('M', r)}" }], ['Inside one open-weight request (K)', 'Cached input', ->(r) { wk.('M', r) }],
                ['Inside one open-weight request (K)', 'Reasoning', ->(r) { wk.('L', r) }], ['Inside one open-weight request (K)', 'Visible output', ->(r) { wk.('K', r) }]]),
   ['Tokens per request (K), incl. TypeSafe', 'Closed-weight incl. TypeSafe', ->(r) { "=B#{r}*1000/D#{r}" }, d1]

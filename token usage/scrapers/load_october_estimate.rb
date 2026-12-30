@@ -10,8 +10,8 @@ dr = ->(h) { "INDEX(#{DT}!$B$4:$DZ$400,MATCH($A#{a},#{DT}!$A$4:$A$400,0),MATCH(\
 wk = ->(c) { "SUMIFS('Open Closed'!$#{c}$5:$#{c}$1500,'Open Closed'!$A$5:$A$1500,\">=\"&$A#{a},'Open Closed'!$A$5:$A$1500,\"<\"&$A#{a}+7)" }
 f = { 'B' => "=#{dr.('closed-weight tokens')}/10^12", 'C' => "=#{dr.('open-weight tokens')}/10^12", 'D' => "=#{dr.('closed-weight requests')}/10^6", 'E' => "=#{dr.('open-weight requests')}/10^6" }
 # inside one request: the archive's mix, scaled to the estimated tokens per request
-{ 'Q' => ["#{wk.('B')}-#{wk.('E')}", 'F', 'Y'], 'R' => [wk.('E'), 'F', 'Y'], 'S' => [wk.('D'), 'F', 'Y'], 'T' => [wk.('C'), 'F', 'Y'],
-  'U' => ["#{wk.('J')}-#{wk.('M')}", 'N', 'L'], 'V' => [wk.('M'), 'N', 'L'], 'W' => [wk.('L'), 'N', 'L'], 'X' => [wk.('K'), 'N', 'L'] }.each { |c, (n, t, k)| f[c] = "=(#{n})/#{wk.(t)}*#{k}#{a}" }
+# (closed-weight Q:T: load_weekly_tabs.rb's own formula already does this)
+{ 'U' => ["#{wk.('J')}-#{wk.('M')}", 'N', 'L'], 'V' => [wk.('M'), 'N', 'L'], 'W' => [wk.('L'), 'N', 'L'], 'X' => [wk.('K'), 'N', 'L'] }.each { |c, (n, t, k)| f[c] = "=(#{n})/#{wk.(t)}*#{k}#{a}" }
 lk = ->(h) { "INDEX(#{DT}!$B$4:$DZ$400,MATCH($A#{a},#{DT}!$A$4:$A$400,0),MATCH(\"#{h}, like-for-like\",#{DT}!$B$3:$DZ$3,0))" }
 ct, ot, cr, orq = ['Closed-weight tokens', 'Open-weight tokens', 'Closed-weight requests', 'Open-weight requests'].map { |h| lk.(h) }
 f.merge!('AN' => "=#{ct}/#{cr}/1000", 'AO' => "=#{ot}/#{orq}/1000", 'AP' => "=#{ot}/(#{ot}+#{ct})", 'AQ' => "=#{orq}/(#{orq}+#{cr})")
