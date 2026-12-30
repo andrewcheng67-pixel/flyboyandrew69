@@ -389,6 +389,13 @@ Average OpenRouter tokens per day, QoQ (official daily dataset; "rest" excludes 
 - **Who the closed-weight "others" are [Model Launches].** Week of 14-Dec: Meta 15.2T, TypeSafe 8.5T, Upstage 4.5T, MiniMax M4 1.1T, Perplexity 0.8T. The red cells (weeks of 23 and 30-Mar) are Xiaomi MiMo-V2-Pro and Qwen3.6-Plus.
 - **Use cases regrouped [Share by use case, row 57 on].** 30 days to 30-Dec, tokens / spend: coding 52% / 39%, data processing 23% / 25%, research and writing 11% / 16%, business agents 6% / 6%, single-prompt Q&A and chat 2% / 3%, vertical-specific 0.2% / 1.1%. Through December coding rose 2 points and research and writing fell 3. No finance category exists any more.
 
+## Heavy, mid and light models (30-Dec-2026) [Heavy-Mid-Light Mix]
+OpenAI + Anthropic tiers are Robin's (Astra/Sol/Fable/Opus, Terra/Sonnet, Luna/Haiku). Open-weight tiers are our proposal, by place in the lab's own lineup; Robin has not checked them yet.
+- **Open-weight is scaling at the light end.** Light models were 32% of open-weight tokens in Jun-Aug, 81% in November and 88% in December (weeks of 30-Nov to 21-Dec). DeepSeek is 80% of light tokens in December; without DeepSeek, light still rose from 14% to 61%.
+- **Light models are not doing simpler tasks.** Tokens per request on light open-weight models rose from 10.3K in Jun-Aug to 37.9K in December, close to heavy open-weight models (40.5K). DeepSeek's light models average 49K, other labs' 20K. The model got lighter; the work did not.
+- **OpenAI + Anthropic: heavy peaked at 71% in June, fell to 17% in the week of 7-Sep after GPT-5.6 Luna, and was 42-52% in December.** Heavy volume was 10-13T a week from October to November and 11-19T in December.
+- Older GPT models have no tier name and are left out: 20-38% of OpenAI + Anthropic tokens until mid-July, about 0% since September.
+
 ## Weekly tabs for Peter (22-Dec-2026)
 Numbers from the workbook tabs named in brackets. Summer = Jun-Aug 2026 weekly average; November = weeks of 2 to 23-Nov.
 
