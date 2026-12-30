@@ -320,12 +320,42 @@ byo_build = lambda do
   AS
 end
 
+# Agent share vs. model share (Peter, 30-Dec-2026): each tool's share of coding-tool tokens next to its lab's share of programming tokens (State of AI 2026, 4-week average, to 23-Nov).
+# Coding Split, AJ:AN, two charts right of the others.
+capa = ->(h, r) { "AVERAGEIFS(INDEX('#{CAP}'!$B$4:$DZ$400,0,MATCH(\"#{h}\",'#{CAP}'!$B$3:$DZ$3,0)),'#{CAP}'!$A$4:$A$400,\">\"&$A#{r}-28,'#{CAP}'!$A$4:$A$400,\"<=\"&$A#{r})" }
+AGM = [
+  ['Week starting', ->(r) { "=$A#{r}" }, 'd-mmm-yy'],
+  *[['Claude Code', 'Anthropic'], ['Codex', 'OpenAI']].flat_map { |a, l|
+    [["#{a} (tool): share of coding-tool tokens", ->(r) { "=#{capa.("#{a} tokens (B)", r)}/#{capa.('Total tokens, all ranked apps (B)', r)}" }, '0.0%'],
+     ["#{l} models: share of coding tokens", ->(r) { "=IF(#{prog.(l, r)}=0,\"n/a\",#{prog.(l, r)})" }, '0.0%']] }
+].freeze
+agm_fill = lambda do |a, z|
+  b = ["set s to worksheet #{q(COD)} of wb"]
+  AGM.each_with_index { |(_, f, nf), i| c = cn(36 + i); b << "set formula of range \"#{c}#{a}:#{c}#{z}\" of s to #{q(f.(a))}" << "set number format of range \"#{c}#{a}:#{c}#{z}\" of s to \"#{nf}\"" }
+  b << "set name of font object of range \"AJ#{a}:AN#{z}\" of s to \"Arial\"" << "set font size of font object of range \"AJ#{a}:AN#{z}\" of s to 9" << "set horizontal alignment of range \"AK#{a}:AN#{z}\" of s to horizontal align right"
+  osa(tell(b.join("\n")), 'wt_agm')
+end
+agm_build = lambda do
+  require_relative 'chart_tools'
+  h = R0[COD] - 1; z = LASTROW[COD]; e = R0[COD] + (Date.parse('2026-11-23') - Date.parse(FIRST[COD])).to_i / 7
+  write_block(COD, h - 1, 'AJ', [['Agent share vs. model share of coding tokens (4-week average). Tool = share of all coding-tool tokens; models = share of requests OpenRouter classifies as programming (State of AI 2026, to 23-Nov).']])
+  write_block(COD, h, 'AJ', [AGM.map(&:first)])
+  agm_fill.(R0[COD], z); style_table(COD, 'AJ', 'AN', h, z)
+  osa(tell("set s to worksheet #{q(COD)} of wb\nset wrap text of range \"AJ#{h - 1}\" of s to false\nset column width of range \"AJ:AN\" of s to 13\ncalculate s"), 'wt_agm2')
+  [['Claude Code', 'Anthropic', 'AK', 'AL', 'O4', 'W23'], ['Codex', 'OpenAI', 'AM', 'AN', 'O23', 'W42']].each do |a, l, x, y, tl, br|
+    mk_chart(COD, "agm_#{a.delete(' ')}", tl, br, "#{a} share of coding-tool tokens vs. #{l} models' share of coding tokens", "$AJ$#{R0[COD]}:$AJ$#{e}",
+             [["='#{COD}'!$#{x}$#{h}", "$#{x}$#{R0[COD]}:$#{x}$#{e}", CPAL[1]], ["='#{COD}'!$#{y}$#{h}", "$#{y}$#{R0[COD]}:$#{y}$#{e}", CPAL[0]]], type: 'line chart', fmt: '0%', catfmt: 'd-mmm', spacing: 4)
+  end
+end
+
 return_early = ENV['WEEKLY_TABS_DEFS_ONLY'] == '1'
 unless return_early
 names = osa(tell("set r to \"\"\nrepeat with s in (get worksheets of wb)\nset r to r & (name of s) & \"|\"\nend repeat\nreturn r"), 'wt_names').split('|')
 if !ARGV.include?('--rebuild') && ([SUM, DRV, COD, PRI] - names).empty?
   ext = []
   has_outl = osa(tell("return (value of range \"BD#{R0[SUM] - 1}\" of worksheet #{q(SUM)} of wb) as string"), 'wt_outl_has').strip == 'Week starting'
+  has_agm = osa(tell("return (value of range \"AJ#{R0[COD] - 1}\" of worksheet #{q(COD)} of wb) as string"), 'wt_agm_has').strip == 'Week starting'
+  agm_build.call unless has_agm
   has_byo = osa(tell("return (value of range \"BL#{R0[SUM] - 1}\" of worksheet #{q(SUM)} of wb) as string"), 'wt_byo_has').strip == 'Week starting'
   [SUM, DRV, COD].each do |s|
     l = sheet_info(s, 'A', R0[s], 400); next unless LASTROW[s] > l
@@ -333,7 +363,7 @@ if !ARGV.include?('--rebuild') && ([SUM, DRV, COD, PRI] - names).empty?
       osa(tell("insert into range (range \"#{l + 1}:#{LASTROW[s]}\" of worksheet #{q(s)} of wb) shift shift down"), 'wt_drv_ins')
       fill_down(s, %w[AH AI AJ AK], l, LASTROW[s])
     end
-    fill.(s, l + 1, LASTROW[s]); lfl_fill.(l + 1, LASTROW[s]) if s == DRV; outl_fill.(l + 1, LASTROW[s]) if s == SUM && has_outl; byo_fill.(l + 1, LASTROW[s]) if s == SUM && has_byo; ext << [s, l, LASTROW[s]]; puts "#{s}: +#{LASTROW[s] - l} weeks"
+    fill.(s, l + 1, LASTROW[s]); lfl_fill.(l + 1, LASTROW[s]) if s == DRV; agm_fill.(l + 1, LASTROW[s]) if s == COD && has_agm; outl_fill.(l + 1, LASTROW[s]) if s == SUM && has_outl; byo_fill.(l + 1, LASTROW[s]) if s == SUM && has_byo; ext << [s, l, LASTROW[s]]; puts "#{s}: +#{LASTROW[s] - l} weeks"
   end
   File.write(File.join(TU::RAW, 'build_log_weekly_tabs.json'), JSON.generate('charts' => ext)) if ext.any? # extend_charts.rb moves the charts
   outl_build.call if EXTRAS && !has_outl

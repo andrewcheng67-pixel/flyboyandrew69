@@ -11,7 +11,9 @@
 #      added to the archive capture (counted twice); now only the archive capture is used.
 # Days whose captured tokens are below 70% of OpenRouter's official daily total are dropped (partial scrape days).
 # Output: clean/or_daily_totals_sra.csv (or_daily_totals.csv columns + source, coverage_pct).
+# Visible output (and so total tokens) up to 24-Jul-2026 is corrected to OpenRouter's official totals: output_fix.rb.
 require_relative 'common'
+require_relative 'output_fix'
 
 SRC = 'history-import'
 CODEX = File.join(TU::ROOT, 'inputs', 'codex', 'openrouter_model_daily_activity_extended_clean.csv')
@@ -29,15 +31,17 @@ add = lambda do |d, segs, vals, source|
 end
 
 if File.exist?(CODEX)
+  fix = OutputFix.new(CODEX)
+  TU.qa(SRC, 'visible output before 25-Jul corrected', fix.covered > 0.5, "#{(fix.covered * 100).round}% of tokens matched to official totals; other models x#{fix.ratio['Open-weight'].round(2)} open, x#{fix.ratio['Closed-weight'].round(2)} closed")
   CSV.foreach(CODEX, headers: true) do |r|
     next unless r['source_kind'].to_s.start_with?('live')
     d = r['date']
     text = r['output_modalities'].to_s.split(/[|,;+ ]/).include?('text') && r['model_type'] != 'embedding'
     w = { 'Open-weight' => 'open_weight', 'Closed-weight' => 'closed_weight' }[r['weight_availability']] || CAT[r['model_clean']] || CAT[r['model_clean'].to_s.sub(/-20\d{6}\z/, '')]
     segs = [w, (text ? 'text_models' : nil)].compact
-    vis = r['output_tokens_visible'].to_f; rea = r['reasoning_tokens'].to_f
+    vis = fix.visible(r); rea = r['reasoning_tokens'].to_f
     add.(d, segs, { 'input_tokens' => r['input_tokens'], 'cached_input_tokens' => r['cached_input_tokens'], 'completion_tokens' => vis + rea,
-                    'reasoning_tokens' => rea, 'output_visible_tokens' => vis, 'total_tokens' => r['total_tokens_prompt_plus_completion'],
+                    'reasoning_tokens' => rea, 'output_visible_tokens' => vis, 'total_tokens' => fix.total(r),
                     'requests' => r['requests'], 'tool_calls' => r['tool_calls'] }, 'senior associate scrape')
   end
 else

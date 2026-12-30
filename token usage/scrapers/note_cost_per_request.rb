@@ -2,6 +2,7 @@
 # Prices: inputs/openrouter_list_prices_2026-12-10.json (snapshot of https://openrouter.ai/api/v1/models pricing).
 # Output: clean/note_cost_per_request.json, then run scrapers/note_exhibits.rb. Usage: ruby scrapers/note_cost_per_request.rb
 require 'csv'; require 'json'; require 'date'
+require_relative 'output_fix' # visible output before 25-Jul was overstated in the per-model file (30-Dec-2026)
 pr = JSON.parse(File.read(File.join(__dir__, '..', 'inputs', 'openrouter_list_prices_2026-12-10.json')))
 base = ->(s) { s.to_s.sub(/-20\d{6}$/, '').sub(/-20\d\d-\d\d-\d\d$/, '') }
 pb = {}; pr.each { |k, v| pb[base.(k)] = v if v['in'] > 0 || v['out'] > 0 }
@@ -29,10 +30,11 @@ add = lambda do |date, model, inp, cached, out, reas, req, extra = nil|
   end
 end
 seen = {}
+fix = OutputFix.new('inputs/codex/openrouter_model_daily_activity_extended_clean.csv')
 CSV.foreach('inputs/codex/openrouter_model_daily_activity_extended_clean.csv', headers: true) do |r|
   next if r['date'] < '2026-05-01' || r['date'] >= '2026-10-06' # 6-Oct is only partly in this file; the archive has the whole day
   k = [r['date'], r['model_clean']]; next if seen[k]; seen[k] = 1
-  add.(r['date'], r['model_clean'], r['input_tokens'].to_f, r['cached_input_tokens'].to_f, r['output_tokens_including_reasoning'].to_f, r['reasoning_tokens'].to_f, r['requests'].to_f)
+  add.(r['date'], r['model_clean'], r['input_tokens'].to_f, r['cached_input_tokens'].to_f, fix.visible(r) + r['reasoning_tokens'].to_f, r['reasoning_tokens'].to_f, r['requests'].to_f)
 end
 CSV.foreach('clean/or_model_daily.csv', headers: true) do |r|
   next if r['date'] < '2026-11-03'

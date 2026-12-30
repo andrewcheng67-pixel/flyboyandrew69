@@ -82,7 +82,7 @@ if File.exist?(fam_file)
   blocks << { n: 9, type: 'line', header: ['Month', 'Price per 1M tokens', 'Cost per request', 'Cost per 1K output tokens'],
               rows: al.map { |r| [Date.parse(r['month'] + '-01').strftime('%b-%y'), r1.(r['cost_per_mtok'] / b['cost_per_mtok'] * 100, 0), r1.(r['cost_per_req_cents'] / b['cost_per_req_cents'] * 100, 0), r1.(r['cost_per_1k_output_tokens'] / b['cost_per_1k_output_tokens'] * 100, 0)] },
               title: 'OpenRouter list-price cost, indexed (May-26 = 100)',
-              caption: 'Price per token fell 83% since May, but the cost per 1,000 output tokens is down only ~10% and frontier cost per request rose through September',
+              caption: 'Price per token fell 81% since May, but the cost per 1,000 output tokens fell only ~50% and frontier cost per request rose through September',
               source: 'OpenRouter, Bernstein analysis', note: 'October estimated' }
 end
 
