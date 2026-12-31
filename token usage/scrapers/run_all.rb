@@ -25,6 +25,7 @@ if ARGV.include?('--build')
   run.('format_workbook.rb')                                         # readable headers, number formats, frozen panes on supporting tabs
   run.('load_weekly_tabs.rb')                                        # Weekly Summary, Open vs Closed Drivers, Coding Split, Price and Spend: adds new weeks
   run.('load_model_launches.rb')                                     # Model Launches: launch pace, time to peak, other closed-weight labs
+  run.('load_closed_share_labs.rb')                                  # Weekly Total Token BH:BM: closed-weight share with Meta and TypeSafe separate
   run.('load_model_mix.rb')                                          # Heavy-Mid-Light Mix: token split by model tier
   run.('load_model_replacement.rb')                                  # Model Replacement: each lab's tokens by model
   run.('load_model_prices.rb')                                       # Model Replacement: list price per model over time (inputs/model_list_prices.csv)
