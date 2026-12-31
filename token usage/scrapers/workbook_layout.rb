@@ -14,6 +14,7 @@ FRONT = [
   ['Open vs Closed Drivers', 'Why open and closed diverge: requests vs. tokens per request, caching, tool calls, what is inside one request', 'OpenRouter', '', 'Daily refresh'],
   ['Coding Split', 'Claude Code and Codex separately; what else grew at OpenAI and Anthropic; other coding tools', 'OpenRouter, State of AI 2026', '', 'Daily refresh'],
   ['Price and Spend', 'Price, tokens and spend (Jevons test); dollars per 1,000 requests, open vs. closed; Jevons multiplier, Ramp and OpenRouter (columns N to BP)', 'OpenRouter State of AI 2026', '', 'To 23-Nov-2026 (annual report)'],
+  ['Tokens vs Revenue', 'Do usage signals track reported revenue: Anthropic by quarter and by run-rate month, OpenAI by quarter', 'OpenRouter, Ramp, Similarweb, Sensor Tower, Anthropic S-1/A, press', '', 'Daily refresh; revenue when reported'],
   ['Model Launches', 'Launches per month vs. token growth, how fast models hit peak usage, who the other closed-weight labs are', 'OpenRouter', '', 'Daily refresh'],
   ['Model Replacement', 'Each top lab\'s weekly tokens = 100%, split by its main models: how fast models age and are replaced; list price per model over time', 'OpenRouter', '', 'Daily refresh'],
   ['Heavy-Mid-Light Mix', 'How token usage splits between heavy, mid and light models: OpenAI + Anthropic (Robin\'s list) and open-weight models', 'OpenRouter', '', 'Daily refresh'],
