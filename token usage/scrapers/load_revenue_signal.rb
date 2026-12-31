@@ -190,44 +190,55 @@ write_block(T, pz + 2, 'R', [['Revenue the line through the reported quarters im
 osa(tell("set s to worksheet #{q(T)} of wb\n" + g.join("\n") + "\ncalculate"), 'rs_orprice')
 style_table(T, 'R', 'Z', p0 - 1, pz)
 osa(tell("set s to worksheet #{q(T)} of wb\nset name of font object of range \"R#{pz + 2}:Z#{pz + 2}\" of s to \"Arial\"\nset font size of font object of range \"R#{pz + 2}:Z#{pz + 2}\" of s to 9\nset bold of font object of range \"R#{p0 - 2}:Z#{p0 - 2}\" of s to true\nset name of font object of range \"R#{p0 - 2}:Z#{p0 - 2}\" of s to \"Arial\"\nset font size of font object of range \"R#{p0 - 2}:Z#{p0 - 2}\" of s to 9\nset column width of range \"W:Z\" of s to 13"), 'rs_orfmt')
-# ---- Peter's smoothed Ramp price (v15 copy, 31-Dec-2026): seven monthly prices typed by Peter, kept beside Ramp's own (column C stays as published)
-smooth = { '2025-04' => 1.4, '2025-05' => 1.5, '2026-01' => 1.03, '2026-02' => 1.1, '2026-03' => 1.1, '2026-04' => 1.05, '2026-05' => 1.02 }
+# ---- Peter's smoothed Ramp price, regression and Q4 estimate (v16 copy, 31-Dec-2026): 13 monthly prices typed by Peter, kept beside Ramp's own (column C stays as published)
+smooth = { '2025-02' => 1.25, '2025-04' => 1.5, '2025-05' => 1.68, '2025-06' => 1.85, '2025-08' => 1.5, '2025-09' => 1.35, '2025-12' => 1.05, '2026-01' => 1.05, '2026-02' => 1.1, '2026-03' => 1.1, '2026-04' => 1.09, '2026-05' => 1.06, '2026-06' => 1.02 }
+err = { "Q4'26" => 0.02 } # Peter's error for a quarter not reported yet; without one, no estimate is shown
 S0 = 67; sz = S0 + nq - 1; g = []; pf = ->(c, x) { g << "set formula of range #{q(c)} of s to #{q(x)}" }
 write_block(T, MR - 1, 'J', [["Ramp price smoothed by Peter ($; blue = Peter's figure)", 'Tokens x smoothed price ($M a week)']])
 pf.("J#{MR}:J#{mlast}", "=C#{MR}"); pf.("K#{MR}:K#{mlast}", "=IFERROR(B#{MR}*J#{MR},\"\")")
 smooth.each { |m, v| r = MR + (m[0, 4].to_i - 2025) * 12 + m[5, 2].to_i - 1; g << "set value of range \"J#{r}\" of s to #{v}" }
-write_block(T, S0 - 2, 'R', [["Peter's growth table: reported revenue vs. total tokens and tokens x the smoothed Ramp price (monthly prices in column J, row #{MR} on)"]])
-write_block(T, S0 - 1, 'R', [['Quarter', 'Reported revenue ($M)', 'Reported revenue, growth', 'Total tokens in the quarter (T)', 'Smoothed Ramp price per 1M ($)', 'Total tokens x smoothed price ($M)', 'Total tokens, growth', 'Total tokens x smoothed price, growth']])
+write_block(T, S0 - 2, 'R', [["Peter's regression: reported revenue growth vs. growth in total tokens x the smoothed Ramp price (monthly prices in column J, row #{MR} on). The quarter in blue italics is Peter's estimate, not reported"]])
+write_block(T, S0 - 1, 'R', [['Quarter', 'Reported revenue ($M)', 'Reported revenue, growth', 'Total tokens in the quarter (T)', 'Smoothed Ramp price per 1M ($)', 'Total tokens x smoothed price ($M)', 'Total tokens, growth', 'Total tokens x smoothed price, growth', 'Error']])
 pf.("R#{S0}:R#{sz}", "=A#{QR}"); pf.("S#{S0}:S#{sz}", "=C#{QR}")
 pf.("U#{S0}:U#{sz}", "=SUMIFS(#{dd.('B')},#{dd.('A')},\">=\"&EDATE($B#{QR}+1,-3),#{dd.('A')},\"<=\"&$B#{QR})")
 mq = "(#{mcol.('A')}>=EDATE($B#{QR}+1,-3))*(#{mcol.('A')}<=$B#{QR})"
 pf.("V#{S0}:V#{sz}", "=IFERROR(SUMPRODUCT(#{mq},#{mcol.('B')},#{mcol.('J')})/SUMPRODUCT(#{mq},#{mcol.('B')}),\"\")")
 pf.("W#{S0}:W#{sz}", "=IFERROR(U#{S0}*V#{S0},\"\")")
 { 'T' => 'S', 'X' => 'U', 'Y' => 'W' }.each { |c, m| pf.("#{c}#{S0 + 1}:#{c}#{sz}", "=IFERROR(#{m}#{S0 + 1}/#{m}#{S0}-1,\"\")") }
-{ "J#{MR}:K#{mlast}" => '0.00', "S#{S0}:S#{sz}" => '#,##0', "U#{S0}:U#{sz}" => '0.0', "V#{S0}:V#{sz}" => '0.00', "W#{S0}:W#{sz}" => '0.0', "T#{S0}:T#{sz}" => '0%', "X#{S0}:Y#{sz}" => '0%' }.each { |a, x| g << "set number format of range #{q(a)} of s to #{q(x)}" }
+# Peter's line (fitted on Q4'25 to Q3'26), the error by quarter (Peter's formula, with its 0.1) and the estimate for the first quarter not reported yet
+write_block(T, 79, 'R', [['Slope'], ['Intercept']]); pf.("S79", "=SLOPE($T$#{S0 + 3}:$T$#{S0 + 6},$Y$#{S0 + 3}:$Y$#{S0 + 6})"); pf.("S80", "=INTERCEPT($T$#{S0 + 3}:$T$#{S0 + 6},$Y$#{S0 + 3}:$Y$#{S0 + 6})")
+lp = rl - QR + S0; pf.("Z#{S0 + 1}:Z#{lp}", "=T#{S0 + 1}-($S$79*Y#{S0 + 1}+$S$80-0.1)")
+ny = 2025 + (rl + 1 - QR) / 4; e = err["Q#{(rl + 1 - QR) % 4 + 1}'#{ny - 2000}"]; le = e && lp < sz ? lp + 1 : lp
+if le > lp
+  g << "set value of range \"Z#{le}\" of s to #{e}"; pf.("T#{le}", "=$S$79*Y#{le}+$S$80+Z#{le}"); pf.("S#{le}", "=S#{lp}*(1+T#{le})")
+end
+{ "Z#{S0}:Z#{sz}" => '0%', 'S79:S80' => '0.00', "J#{MR}:K#{mlast}" => '0.00', "S#{S0}:S#{sz}" => '#,##0', "U#{S0}:U#{sz}" => '0.0', "V#{S0}:V#{sz}" => '0.00', "W#{S0}:W#{sz}" => '0.0', "T#{S0}:T#{sz}" => '0%', "X#{S0}:Y#{sz}" => '0%' }.each { |a, x| g << "set number format of range #{q(a)} of s to #{q(x)}" }
 osa(tell("set s to worksheet #{q(T)} of wb\n" + g.join("\n") + "\ncalculate"), 'rs_peter')
-style_table(T, 'J', 'K', MR - 1, mlast); style_table(T, 'R', 'Y', S0 - 1, sz)
+style_table(T, 'J', 'K', MR - 1, mlast); style_table(T, 'R', 'Z', S0 - 1, sz)
 osa(tell("set s to worksheet #{q(T)} of wb\n" + smooth.keys.map { |m| "set color of font object of range \"J#{MR + (m[0, 4].to_i - 2025) * 12 + m[5, 2].to_i - 1}\" of s to {0, 0, 255}" }.join("\n") +
+  "\nset name of font object of range \"R79:S80\" of s to \"Arial\"\nset font size of font object of range \"R79:S80\" of s to 9" +
+  (le > lp ? "\nset color of font object of range \"S#{le}:T#{le}\" of s to {0, 0, 255}\nset italic of font object of range \"S#{le}:T#{le}\" of s to true\nset color of font object of range \"Z#{le}\" of s to {0, 0, 255}" : '') +
   "\nset bold of font object of range \"R#{S0 - 2}\" of s to true\nset name of font object of range \"R#{S0 - 2}\" of s to \"Arial\"\nset font size of font object of range \"R#{S0 - 2}\" of s to 9"), 'rs_peterfmt')
 # Peter's working beside the daily data (E:F tokens x Ramp and x OpenRouter price from Q4'25, G:K quarter sums), as Peter typed it; the tab is cleared on every run
 dl = tok.size + 3; h = ["set s to worksheet \"Data_Anthropic_Daily\" of wb", "set formula of range \"E275:F#{dl}\" of s to \"=C275*$B275\""]
 [[723, 4, 93], [724, 94, 183], [725, 184, 274], [726, 275, 366], [727, 367, 456], [728, 457, 547], [729, 548, 639], [730, 640, 731]].each { |r, a, z| h << "set formula of range \"G#{r}:#{r < 726 ? 'G' : 'K'}#{r}\" of s to \"=SUM(B#{a}:B#{z})\"" }
 osa(tell(h.join("\n")), 'rs_peterdaily')
-# Peter's four charts on this tab: named and moved clear of the tables once, then only their ranges follow the table (hand edits stay)
-[['Chart 9', 'PW_growth_pxq', "R#{S0 + 14}", 'T', 'Y', S0 + 2, rl - QR + S0], ['Chart 8', 'PW_growth_tokens', "U#{S0 + 14}", 'T', 'X', S0 + 2, rl - QR + S0],
- ['Chart 11', 'PW_level_pxq', "Z#{S0 + 14}", 'S', 'W', S0 + 1, rl - QR + S0], ['Chart 12', 'PW_ramp_price', "M#{MR}", nil, 'J', MR, mlast]].each do |old, name, at, xc, c, a, z|
+# Peter's five charts (v16): named and moved clear of the tables once (two rows of two; prices beside the monthly table), then only their ranges follow the table (hand edits stay)
+[['Chart 9', 'PW_growth_pxq', 81, nil, 'Y', 'T', S0 + 1, lp], ['Chart 8', 'PW_growth_tokens', 81, 'PW_growth_pxq', 'X', 'T', S0 + 2, lp], ['Chart 11', 'PW_level_pxq', 99, nil, 'S', 'W', S0 + 1, le],
+ ['Chart 13', 'PW_error', 99, 'PW_level_pxq', 'R', 'Z', S0 + 1, le], ['Chart 12', 'PW_ramp_price', MR, :side, 'A', 'J', MR, mlast]].each do |old, name, row, beside, xc, c, a, z|
+  left = beside.is_a?(String) ? "(left position of chart object #{q(beside)} of s) + (width of chart object #{q(beside)} of s) + 12" : "left position of range \"#{beside ? 'M' : 'R'}#{row}\" of s"
   osa(tell(<<~AS), "peter_#{name}")
     set s to worksheet #{q(T)} of wb
     try
       set co to chart object #{q(old)} of s
       set name of co to #{q(name)}
-      set left position of co to (left position of range "#{at}" of s)
-      set top of co to (top of range "#{at}" of s)
+      set left position of co to #{left}
+      set top of co to (top of range "A#{row}" of s)
     end try
     try
       set ch to chart of chart object #{q(name)} of s
       set series values of series 1 of ch to "='#{T}'!$#{c}$#{a}:$#{c}$#{z}"
-      #{xc && "set xvalues of series 1 of ch to \"='#{T}'!$#{xc}$#{a}:$#{xc}$#{z}\""}
+      set xvalues of series 1 of ch to "='#{T}'!$#{xc}$#{a}:$#{xc}$#{z}"
     end try
   AS
 end
