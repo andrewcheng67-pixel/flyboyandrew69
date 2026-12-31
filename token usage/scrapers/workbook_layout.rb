@@ -51,6 +51,7 @@ DATA = [
   ['Data_Amplifying_AgentPRs', 'Weekly pull requests by AI agent', 'Amplifying', '4', 'Daily refresh'],
   ['Data_DDOG_Segments', 'Datadog AI-native segments: tokens per day and QoQ', 'OpenRouter', '11, 12', 'Daily refresh'],
   ['Data_Lab_Revenue', 'OpenAI and Anthropic revenue inputs', 'Company filings, press', '10', 'Manual'],
+  ['Data_Anthropic_Daily', 'Anthropic daily tokens (OpenRouter) and price paid (Ramp)', 'OpenRouter, Ramp', '', 'Daily refresh'],
   ['Data_Similarweb', 'Web visits by AI site (licensed)', 'Similarweb', '10, 11', 'Monthly, manual export'],
   ['Data_SensorTower_Apps', 'AI app users, downloads, in-app revenue (licensed)', 'Sensor Tower', '11', 'Monthly, manual export'],
   ['Data_SensorTower_DAU', 'AI app daily users (licensed)', 'Sensor Tower', '11', 'Monthly, manual export'],
