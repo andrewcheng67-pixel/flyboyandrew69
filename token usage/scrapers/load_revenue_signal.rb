@@ -26,12 +26,13 @@ wt = TU.read_csv('lab_weekly_spliced').select { |r| r['author'] == 'anthropic' }
 ratio = wt.map { |w, t| s = (0..6).map { |i| tok.fetch((Date.parse(w) + i).iso8601, nil) }; s.compact.size >= 6 ? [w, t / s.compact.sum] : nil }.compact.sort.to_h
 tok = tok.map { |d, t| x = Date.parse(d); w = (x - (x.cwday - 1)).iso8601; [d, t * (ratio[w] || (ratio.select { |k, _| k < w }.values.last || ratio.values.first))] }.to_h
 rpd = TU.read_csv('ramp_token_prices_daily').select { |r| r['token_type'] == 'all_tokens' && r['series_key'] == 'anthropic' }.map { |r| [r['usage_date'], r['price_per_million'].to_f] }.to_h
-add_data_tab('Data_Anthropic_Daily', ['Date', 'Anthropic tokens on OpenRouter (T)', 'Ramp price per 1M Anthropic tokens ($)'], tok.keys.sort.map { |d| [serial(d), tok[d].round(6), rpd[d]&.round(5)] },
-             'Anthropic daily tokens (OpenRouter rankings dataset) and the average price Ramp customers paid. Feeds Tokens vs Revenue. The daily dataset covers the top 50 models, so each week is scaled to the complete weekly total. No data for 15-Jun-25 and 15-Jul-25.')
+orp = TU.read_csv('or_anthropic_price_daily').map { |r| [r['date'], r['price_per_million'].to_f] }.to_h # anthropic_or_price.rb, from Q4'25
+add_data_tab('Data_Anthropic_Daily', ['Date', 'Anthropic tokens on OpenRouter (T)', 'Ramp price per 1M Anthropic tokens ($)', 'OpenRouter price per 1M Anthropic tokens ($, estimate)'], tok.keys.sort.map { |d| [serial(d), tok[d].round(6), rpd[d]&.round(5), orp[d]] },
+             'Anthropic daily tokens (OpenRouter rankings dataset) and the average price Ramp customers paid. Feeds Tokens vs Revenue. The daily dataset covers the top 50 models, so each week is scaled to the complete weekly total. No data for 15-Jun-25 and 15-Jul-25. OpenRouter price: tokens by model x list price, with cached share, tied to the two paid prices OpenRouter publishes (weeks of 5-Jan and 9-Nov-2026).')
 pts = TU.read_csv('../inputs/anthropic_run_rate_dated'); link = { '2026-05-15' => "=#{MT}!CW21", '2026-07-31' => "=#{MT}!CW23", '2026-09-30' => '=C10', '2026-10-31' => '=C11' }
 write_block('Data_Lab_Revenue', 31, 'A', [['Anthropic run-rate by date (S-1 definition: last 28 days of usage fees x 13 + monthly subscription fees x 12)'], ['Date', 'Run-rate ($B)', 'What the date is', 'Source']] + pts.map { |r| [serial(r['date']), r['run_rate_usd_bn'].to_f, r['date_basis'], r['source']] })
 osa(tell("set s to worksheet \"Data_Lab_Revenue\" of wb\n" + pts.each_with_index.map { |r, i| link[r['date']] && "set formula of range \"B#{33 + i}\" of s to #{q(link[r['date']])}" }.compact.join("\n") +
-  "\nset number format of range \"A33:A#{32 + pts.size}\" of s to \"d-mmm-yy\"\nset number format of range \"A4:A3000\" of worksheet \"Data_Anthropic_Daily\" of wb to \"d-mmm-yy\"\nset number format of range \"B4:C3000\" of worksheet \"Data_Anthropic_Daily\" of wb to \"0.000\"\nset column width of range \"A:C\" of worksheet \"Data_Anthropic_Daily\" of wb to 20"), 'rs_dates')
+  "\nset number format of range \"A33:A#{32 + pts.size}\" of s to \"d-mmm-yy\"\nset number format of range \"A4:A3000\" of worksheet \"Data_Anthropic_Daily\" of wb to \"d-mmm-yy\"\nset number format of range \"B4:D3000\" of worksheet \"Data_Anthropic_Daily\" of wb to \"0.000\"\nset column width of range \"A:D\" of worksheet \"Data_Anthropic_Daily\" of wb to 20"), 'rs_dates')
 # ---- months
 write_block(T, MR - 2, 'A', [['Monthly inputs (weekly tokens are averaged over the weeks that mostly fall in the month)']])
 write_block(T, MR - 1, 'A', [['Month', 'Anthropic tokens (T a week)', 'Ramp price per 1M Anthropic tokens ($)', 'claude.ai visits (M)', 'Claude in-app revenue ($M)', 'OpenAI tokens (T a week)', 'chatgpt.com visits (M)', 'ChatGPT in-app revenue ($M)']])
@@ -169,6 +170,23 @@ style_table(T, 'R', 'V', QR - 1, SR)
   end
 end
 osa(tell("set ch to chart of chart object \"TR_scatter_growth\" of worksheet #{q(T)} of wb\nset number format of tick labels of (get axis ch axis type category axis which axis primary axis) to \"0%\"\nset number format of tick labels of (get axis ch axis type value axis which axis primary axis) to \"0%\""), 'rs_pct')
+# ---- the same with OpenRouter's own price (Peter, 31-Dec), from Q4'25: no cached share is known before
+q0 = QR + 3; p0 = 52; pz = p0 + qlast - q0; dd = ->(c) { "#{DD}!$#{c}$4:$#{c}$3000" }
+write_block(T, p0 - 2, 'R', [["Anthropic priced with OpenRouter's own price (estimate, tied to OpenRouter's published $2.72 in January and $0.82 in November). Totals are summed by day; the latest quarter is scaled up to its full length", *[nil] * 4, 'Growth on the prior quarter']])
+write_block(T, p0 - 1, 'R', [['Quarter', 'Quarter ends', 'Total tokens in the quarter (T)', 'OpenRouter price per 1M ($)', 'Total tokens x OpenRouter price ($M)', 'Reported revenue', 'Total tokens', 'Total tokens x OpenRouter price', 'Tokens x Ramp price']])
+g = []; pf = ->(c, x) { g << "set formula of range #{q(c)} of s to #{q(x)}" }
+pf.("R#{p0}:R#{pz}", "=A#{q0}"); pf.("S#{p0}:S#{pz}", "=B#{q0}"); inq = "(#{dd.('A')}>=EDATE($S#{p0}+1,-3))*(#{dd.('A')}<=$S#{p0})"
+pf.("T#{p0}:T#{pz}", "=SUMIFS(#{dd.('B')},#{dd.('A')},\">=\"&EDATE($S#{p0}+1,-3),#{dd.('A')},\"<=\"&$S#{p0})*($S#{p0}+1-EDATE($S#{p0}+1,-3))/COUNTIFS(#{dd.('A')},\">=\"&EDATE($S#{p0}+1,-3),#{dd.('A')},\"<=\"&$S#{p0},#{dd.('B')},\">0\")")
+pf.("U#{p0}:U#{pz}", "=SUMPRODUCT(#{inq},#{dd.('B')},#{dd.('D')})/SUMPRODUCT(#{inq}*(#{dd.('D')}>0),#{dd.('B')})")
+pf.("V#{p0}:V#{pz}", "=T#{p0}*U#{p0}")
+pf.("W#{p0 + 1}:W#{pz}", "=K#{q0 + 1}"); pf.("X#{p0 + 1}:X#{pz}", "=T#{p0 + 1}/T#{p0}-1"); pf.("Y#{p0 + 1}:Y#{pz}", "=V#{p0 + 1}/V#{p0}-1"); pf.("Z#{p0 + 1}:Z#{pz}", "=M#{q0 + 1}")
+lr = p0 + (rl - q0) # last quarter with reported revenue; the line through the quarters from Q1'26 gives the next one
+write_block(T, pz + 2, 'R', [['Revenue the line through the reported quarters implies for the next quarter ($B; three points, not a forecast)']])
+%w[X Y Z].each { |c| pf.("#{c}#{pz + 2}", "=C#{rl}*(1+FORECAST(#{c}#{lr + 1},$W#{p0 + 1}:$W#{lr},#{c}#{p0 + 1}:#{c}#{lr}))/1000") } if pz > lr
+{ "S#{p0}:S#{pz}" => 'd-mmm-yy', "T#{p0}:T#{pz}" => '0.0', "U#{p0}:U#{pz}" => '0.00', "V#{p0}:V#{pz}" => '0.0', "W#{p0}:Z#{pz}" => '0%', "X#{pz + 2}:Z#{pz + 2}" => '0.0' }.each { |a, x| g << "set number format of range #{q(a)} of s to #{q(x)}" }
+osa(tell("set s to worksheet #{q(T)} of wb\n" + g.join("\n") + "\ncalculate"), 'rs_orprice')
+style_table(T, 'R', 'Z', p0 - 1, pz)
+osa(tell("set s to worksheet #{q(T)} of wb\nset name of font object of range \"R#{pz + 2}:Z#{pz + 2}\" of s to \"Arial\"\nset font size of font object of range \"R#{pz + 2}:Z#{pz + 2}\" of s to 9\nset bold of font object of range \"R#{p0 - 2}:Z#{p0 - 2}\" of s to true\nset name of font object of range \"R#{p0 - 2}:Z#{p0 - 2}\" of s to \"Arial\"\nset font size of font object of range \"R#{p0 - 2}:Z#{p0 - 2}\" of s to 9\nset column width of range \"W:Z\" of s to 13"), 'rs_orfmt')
 LOG << [T, 'whole tab', 'Lab revenue vs. tokens, tokens x price, web visits and app revenue']
 osa(tell("calculate\nactivate object worksheet \"Weekly Summary\" of wb\nsave wb"), 'rs_save')
 puts osa(tell("set s to worksheet #{q(T)} of wb\nset o to \"\"\nrepeat with r from #{QR - 1} to #{mlast}\nset l to \"\"\nrepeat with c from 1 to 16\nset l to l & (string value of cell r of column c of s) & \"|\"\nend repeat\nset o to o & r & \": \" & l & linefeed\nend repeat\nreturn o"), 'rs_show') if ENV['SHOW']
