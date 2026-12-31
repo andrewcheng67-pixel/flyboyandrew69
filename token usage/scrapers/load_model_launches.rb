@@ -1,4 +1,4 @@
-# "Model Launches" tab (Peter, 30-Dec-2026). Data: model_launches.rb. Runs in --build: refreshes the three tables and redraws only this tab's own four charts.
+# "Model Launches" tab (Peter, 30-Dec-2026). Data: model_launches.rb. Runs in --build: refreshes the three tables and redraws only our own charts there (Peter's launches chart is kept).
 #   Launch pace       A:G    launches a month by the 16 leading labs, with growth in average daily tokens
 #   Time to peak      I:O    models whose best week reached 1.5T tokens; Q:S counts them by the week they peaked in
 #   Closed "others"   U:AD   weekly tokens of closed-weight models outside OpenAI, Anthropic and Google
@@ -39,8 +39,14 @@ f << "set name of font object of range \"A1:A2\" of s to \"Arial\"" << "set font
 osa(tell(f.join("\n")), 'ml_fill')
 style_table(ML, 'A', 'G', H, lp); style_table(ML, 'I', 'O', H, lr); style_table(ML, 'Q', 'S', H, R1 + 5); style_table(ML, 'U', lc, H, lo)
 n = ->(c) { "='#{ML}'!$#{c}$#{H}" }; v = ->(c, z, a = R1) { "$#{c}$#{a}:$#{c}$#{z}" }
-mk_chart(ML, 'ML_pace', 'A4', 'G23', 'Model launches per month vs. MoM growth in daily tokens (right axis; Dec to date)', v.('A', lp),
-         [['Closed-weight labs', v.('B', lp), CPAL[1]], ['Other labs (mostly open-weight)', v.('C', lp), CPAL[0]], [n.('G'), v.('G', lp), CPAL[4], :line, :secondary]], fmt: '0', catfmt: 'mmm-yy')
+# Peter's own version of the launches chart (31-Dec-2026: title, arrows, notes, no growth line) is kept; only its ranges grow with new months.
+has = osa(tell("try\nreturn caption of chart title of (chart of chart object \"ML_pace\" of worksheet #{q(ML)} of wb)\nend try\nreturn \"none\""), 'ml_has').strip
+if has.start_with?('Top 16 Labs')
+  osa(tell("set ch to chart of chart object \"ML_pace\" of worksheet #{q(ML)} of wb\n" + %w[B C].each_with_index.map { |c, i| "set series values of series #{i + 1} of ch to \"='#{ML}'!#{v.(c, lp)}\"\nset xvalues of series #{i + 1} of ch to \"='#{ML}'!#{v.('A', lp)}\"" }.join("\n")), 'ml_pace_ranges')
+else
+  mk_chart(ML, 'ML_pace', 'A4', 'G23', 'Model launches per month vs. MoM growth in daily tokens (right axis; Dec to date)', v.('A', lp),
+           [['Closed-weight labs', v.('B', lp), CPAL[1]], ['Other labs (mostly open-weight)', v.('C', lp), CPAL[0]], [n.('G'), v.('G', lp), CPAL[4], :line, :secondary]], fmt: '0', catfmt: 'mmm-yy')
+end
 mk_chart(ML, 'ML_peak', 'G4', 'M23', 'How fast models hit peak usage: models by week of peak (13+ weeks old, best week 1.5T+)', "$Q$#{R1}:$Q$#{R1 + 4}",
          [[n.('R'), "$R$#{R1}:$R$#{R1 + 4}", CPAL[1]], [n.('S'), "$S$#{R1}:$S$#{R1 + 4}", CPAL[0]]], fmt: '0')
 mk_chart(ML, 'ML_others', 'A24', 'M43', 'Who the other closed-weight labs are: weekly tokens (T)', v.('U', lo),
