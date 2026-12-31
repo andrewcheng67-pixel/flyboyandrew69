@@ -13,7 +13,7 @@ qlast = QR + nq - 1; mlast = MR + nm - 1
 osa(tell("set was to name of active sheet\ntry\nset s to worksheet #{q(T)} of wb\non error\nset s to make new worksheet at end of wb\nset name of s to #{q(T)}\nend try\nset s to worksheet #{q(T)} of wb\nclear range (range \"A26:Z140\" of s)\nactivate object s\nselect range \"A1\" of s"), 'rs_tab')
 write_block(T, 1, 'A', [['Does token usage track the labs\' reported revenue?'],
   ['Source: OpenRouter, Ramp AI Index, Similarweb, Sensor Tower, Anthropic S-1/A (quarterly revenue, unaudited), press reports (run-rates), Bernstein analysis.'],
-  ['Tokens x price = Anthropic tokens on OpenRouter x the average price Ramp customers pay per 1M Anthropic tokens. The latest quarter is to date. Few data points: read direction, not precision.']])
+  ['Tokens x price = Anthropic tokens on OpenRouter x the price Ramp customers pay per 1M Anthropic tokens, each day weighted by tokens. The latest quarter is to date. Few data points: read direction, not precision.']])
 f = [] ; put = ->(c, x) { f << "set formula of range #{q(c)} of s to #{q(x)}" }
 mcol = ->(c) { "$#{c}$#{MR}:$#{c}$#{mlast}" }
 wk = ->(lab, m) { "AVERAGEIFS(INDEX(#{LW}!$D$4:$Z$400,0,MATCH(\"#{lab}\",#{LW}!$D$3:$Z$3,0)),#{LW}!$A$4:$A$400,\">=\"&(#{m}-3),#{LW}!$A$4:$A$400,\"<\"&(EDATE(#{m},1)-3))/10^12" }
@@ -33,19 +33,22 @@ pts = TU.read_csv('../inputs/anthropic_run_rate_dated'); link = { '2026-05-15' =
 write_block('Data_Lab_Revenue', 31, 'A', [['Anthropic run-rate by date (S-1 definition: last 28 days of usage fees x 13 + monthly subscription fees x 12)'], ['Date', 'Run-rate ($B)', 'What the date is', 'Source']] + pts.map { |r| [serial(r['date']), r['run_rate_usd_bn'].to_f, r['date_basis'], r['source']] })
 osa(tell("set s to worksheet \"Data_Lab_Revenue\" of wb\n" + pts.each_with_index.map { |r, i| link[r['date']] && "set formula of range \"B#{33 + i}\" of s to #{q(link[r['date']])}" }.compact.join("\n") +
   "\nset number format of range \"A33:A#{32 + pts.size}\" of s to \"d-mmm-yy\"\nset number format of range \"A4:A3000\" of worksheet \"Data_Anthropic_Daily\" of wb to \"d-mmm-yy\"\nset number format of range \"B4:D3000\" of worksheet \"Data_Anthropic_Daily\" of wb to \"0.000\"\nset column width of range \"A:D\" of worksheet \"Data_Anthropic_Daily\" of wb to 20"), 'rs_dates')
+# Ramp's price, each day weighted by Anthropic's tokens that day (Peter, 31-Dec); days without a price are left out
+wp = ->(w) { "SUMPRODUCT(#{w},#{DD}!$B$4:$B$3000,#{DD}!$C$4:$C$3000)/SUMPRODUCT(#{w}*ISNUMBER(#{DD}!$C$4:$C$3000),#{DD}!$B$4:$B$3000)" }
 # ---- months
 write_block(T, MR - 2, 'A', [['Monthly inputs (weekly tokens are averaged over the weeks that mostly fall in the month)']])
 write_block(T, MR - 1, 'A', [['Month', 'Anthropic tokens (T a week)', 'Ramp price per 1M Anthropic tokens ($)', 'claude.ai visits (M)', 'Claude in-app revenue ($M)', 'OpenAI tokens (T a week)', 'chatgpt.com visits (M)', 'ChatGPT in-app revenue ($M)']])
 put.("A#{MR}", '=DATE(2025,1,1)'); put.("A#{MR + 1}:A#{mlast}", "=EDATE(A#{MR},1)")
-{ 'B' => "=IFERROR(#{wk.('Anthropic', "$A#{MR}")},\"\")", 'C' => "=IFERROR(AVERAGEIFS(#{DD}!$C$4:$C$3000,#{DD}!$A$4:$A$3000,\">=\"&$A#{MR},#{DD}!$A$4:$A$3000,\"<\"&EDATE($A#{MR},1)),\"\")", 'D' => sw.('claude.ai'), 'E' => st.('Claude'), 'F' => "=IFERROR(#{wk.('OpenAI', "$A#{MR}")},\"\")", 'G' => sw.('chatgpt.com'), 'H' => st.('ChatGPT') }.each { |c, x| put.("#{c}#{MR}:#{c}#{mlast}", x) }
+{ 'B' => "=IFERROR(#{wk.('Anthropic', "$A#{MR}")},\"\")", 'C' => "=IFERROR(#{wp.("(#{DD}!$A$4:$A$3000>=$A#{MR})*(#{DD}!$A$4:$A$3000<EDATE($A#{MR},1))")},\"\")", 'D' => sw.('claude.ai'), 'E' => st.('Claude'), 'F' => "=IFERROR(#{wk.('OpenAI', "$A#{MR}")},\"\")", 'G' => sw.('chatgpt.com'), 'H' => st.('ChatGPT') }.each { |c, x| put.("#{c}#{MR}:#{c}#{mlast}", x) }
 # ---- quarters
 aq = ->(c, r) { "IFERROR(AVERAGEIFS(#{mcol.(c)},#{mcol.('A')},\">=\"&EDATE($B#{r}+1,-3),#{mcol.('A')},\"<\"&($B#{r}+1)),\"\")" }
+put.("E#{QR}:E#{qlast}", "=IFERROR(#{wp.("(#{DD}!$A$4:$A$3000>=EDATE($B#{QR}+1,-3))*(#{DD}!$A$4:$A$3000<=$B#{QR})")},\"\")")
 write_block(T, QR - 2, 'A', [['Anthropic by quarter', *[nil] * 8, 'Growth on the prior quarter']])
 write_block(T, QR - 1, 'A', [['Quarter', 'Quarter ends', 'Reported revenue ($M)', 'Tokens (T a week)', 'Ramp price per 1M ($)', 'Tokens x price ($M a week)', 'claude.ai visits (M a month)', 'Claude in-app revenue ($M a month)', nil, 'Quarter', 'Reported revenue', 'Tokens', 'Tokens x price', 'claude.ai visits', 'Claude in-app revenue', 'Blend: half tokens x price, half claude.ai visits']])
 put.("B#{QR}", '=DATE(2025,3,31)'); put.("B#{QR + 1}:B#{qlast}", "=EOMONTH(B#{QR},3)")
 put.("A#{QR}:A#{qlast}", "=\"Q\"&ROUNDUP(MONTH(B#{QR})/3,0)&\"'\"&TEXT(B#{QR},\"yy\")&IF(C#{QR}=\"\",\" to date\",\"\")")
 put.("C#{QR}:C#{qlast}", "=IFERROR(INDEX(#{RV}!$B$15:$B$23,MATCH(B#{QR},#{RV}!$A$15:$A$23,0)),\"\")")
-{ 'D' => 'B', 'E' => 'C', 'G' => 'D', 'H' => 'E' }.each { |c, m| put.("#{c}#{QR}:#{c}#{qlast}", "=#{aq.(m, QR)}") }
+{ 'D' => 'B', 'G' => 'D', 'H' => 'E' }.each { |c, m| put.("#{c}#{QR}:#{c}#{qlast}", "=#{aq.(m, QR)}") }
 put.("F#{QR}:F#{qlast}", "=IFERROR(D#{QR}*E#{QR},\"\")")
 put.("J#{QR + 1}:J#{qlast}", "=A#{QR + 1}")
 { 'K' => 'C', 'L' => 'D', 'M' => 'F', 'N' => 'G', 'O' => 'H' }.each { |c, m| put.("#{c}#{QR + 1}:#{c}#{qlast}", "=IFERROR(#{m}#{QR + 1}/#{m}#{QR}-1,\"\")") }
@@ -74,7 +77,7 @@ write_block(T, RR - 2, 'A', [['Anthropic run-rate vs. usage in the 28 days up to
 write_block(T, RR - 1, 'A', [['Run-rate date', 'Reported run-rate ($B)', 'Tokens, prior 28 days (T)', 'Ramp price, prior 28 days ($ per 1M)', 'Tokens x price, prior 28 days ($M)', 'Run-rate per 1T tokens ($B)', nil, nil, nil, 'Run-rate date', 'Reported run-rate', 'Tokens, prior 28 days', 'Tokens x price', 'Reported run-rate', 'Tokens, prior 28 days', 'Tokens x price']])
 put.("A#{RR}:A#{pl}", "=#{RV}!A33"); put.("B#{RR}:B#{pl}", "=#{RV}!B33")
 put.("C#{RR}:C#{pl}", "=SUMIFS(#{DD}!$B$4:$B$3000,#{DD}!$A$4:$A$3000,\">\"&($A#{RR}-28),#{DD}!$A$4:$A$3000,\"<=\"&$A#{RR})")
-put.("D#{RR}:D#{pl}", "=AVERAGEIFS(#{DD}!$C$4:$C$3000,#{DD}!$A$4:$A$3000,\">\"&($A#{RR}-28),#{DD}!$A$4:$A$3000,\"<=\"&$A#{RR})")
+put.("D#{RR}:D#{pl}", "=#{wp.("(#{DD}!$A$4:$A$3000>$A#{RR}-28)*(#{DD}!$A$4:$A$3000<=$A#{RR})")}")
 put.("E#{RR}:E#{pl}", "=C#{RR}*D#{RR}"); put.("F#{RR}:F#{pl}", "=B#{RR}/C#{RR}"); put.("J#{RR}:J#{pl}", "=A#{RR}")
 { 'K' => 'B', 'L' => 'C', 'M' => 'E' }.each { |c, m| put.("#{c}#{RR + 1}:#{c}#{pl}", "=(#{m}#{RR + 1}/#{m}#{RR})^(30.4/($A#{RR + 1}-$A#{RR}))-1") }
 { 'N' => 'B', 'O' => 'C', 'P' => 'E' }.each { |c, m| put.("#{c}#{RR}:#{c}#{pl}", "=#{m}#{RR}/#{m}$#{RR}") }
