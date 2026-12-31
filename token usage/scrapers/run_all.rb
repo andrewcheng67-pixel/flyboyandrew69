@@ -21,6 +21,7 @@ if ARGV.include?('--build')
   run.('load_amplifying_agents.rb')                                  # rebuilds the Amplifying tab, then closes the workbook
   run.('load_similarweb.rb')                                         # OpenAI/Anthropic web-traffic tabs + Data_Similarweb (from inputs/similarweb exports)
   run.('load_history_tabs.rb')                                       # Datadog segment tables + long lab/open-closed history (Data_DDOG_*, Data_OR_*_Long)
+  run.('keep_peter_soai.rb')                                         # Peter's own formulas and chart on Data_SoAI_Coding_Labs
   run.('format_workbook.rb')                                         # readable headers, number formats, frozen panes on supporting tabs
   run.('load_weekly_tabs.rb')                                        # Weekly Summary, Open vs Closed Drivers, Coding Split, Price and Spend: adds new weeks
   run.('load_model_launches.rb')                                     # Model Launches: launch pace, time to peak, other closed-weight labs

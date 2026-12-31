@@ -39,7 +39,7 @@ Dir.mktmpdir do |dir|
     end
     refs.compact!
     next if refs.empty?
-    next if ["Model Launches", "Heavy-Mid-Light Mix", "Share by use case"].include?(refs[0][1]) # their loaders set their own chart ranges; the row below is a total
+    next if ["Model Launches", "Heavy-Mid-Light Mix", "Share by use case", "Data_SoAI_Coding_Labs"].include?(refs[0][1]) # their loaders set their own chart ranges; the row below is a total
     room = refs.map { |_, sh, col, e| n = 0; n += 1 while cells[sh]["#{col}#{e + n + 1}"]; n }
     delta = force[cname] || room.min
     next if delta.zero?
