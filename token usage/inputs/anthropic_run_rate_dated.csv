@@ -1,0 +1,9 @@
+date,run_rate_usd_bn,date_basis,source
+2025-12-31,9,"end of 2025","Company statement of 6-Apr-2026, reported by Bloomberg (bloomberg.com/news/articles/2026-04-06/broadcom-confirms-deal-to-ship-google-tpu-chips-to-anthropic)"
+2026-02-12,14,"announcement date","Company Series G announcement (anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation)"
+2026-03-03,19,"report date (early March)","Bloomberg, people familiar (bloomberg.com/news/articles/2026-03-03/anthropic-nears-20-billion-revenue-run-rate-amid-pentagon-feud)"
+2026-04-06,30,"announcement date; reported as above $30B","Company statement, reported by Bloomberg (same article as 31-Dec-2025)"
+2026-05-15,47,"mid-month assumed: company said 'earlier this month' on 28-May","Company Series H announcement (anthropic.com/news/series-h)"
+2026-07-31,65,"end of July","Told to investors; Bloomberg, CNBC 17-Aug-2026"
+2026-09-30,71,"as of date","S-1/A-3"
+2026-10-31,81,"as of date","S-1/A-3"
