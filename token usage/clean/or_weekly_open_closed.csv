@@ -107,7 +107,7 @@ week_start,series,metric,value,complete_week
 2026-12-07,open,tokens,167273633427234,true
 2026-12-14,closed,tokens,80859543147103,true
 2026-12-14,open,tokens,231871138712092,true
-2026-12-21,closed,tokens,64489475274675,true
+2026-12-21,closed,tokens,64489475443716,true
 2026-12-21,open,tokens,221513634660384,true
-2026-12-28,closed,tokens,26483451555648,false
-2026-12-28,open,tokens,86748437935000,false
+2026-12-28,closed,tokens,37258690022833,false
+2026-12-28,open,tokens,121338910530066,false
