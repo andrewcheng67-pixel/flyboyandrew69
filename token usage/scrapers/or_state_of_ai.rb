@@ -59,3 +59,8 @@ TU.qa(SRC, 'weekly tokens vs official dataset (report excludes stealth; median g
       "#{gaps.size} weeks, median gap #{gaps.empty? ? 'n/a' : (gaps.sort[gaps.size / 2] * 100).round(2)}%, max #{gaps.empty? ? 'n/a' : (gaps.max * 100).round(1)}%")
 TU.qa(SRC, 'series present', weekly.size > 100 && monthly.size > 50 && coding.size > 500, "weekly #{weekly.size}, monthly #{monthly.size}, coding #{coding.size}")
 puts "or_state_of_ai: weekly #{weekly.size} rows (#{cols.size} fields), monthly #{monthly.size}, coding #{coding.size}"
+
+# III.9: share of classified tokens by task under the new categories (OpenRouter's classifier runs from 24-Sep-2026; the report gives no exact window)
+tasks = (cd['III.9'] || {})['pts'].to_a.map { |t| { 'task' => t[0].downcase.gsub(/[^a-z]+/, '_'), 'share_tokens' => t[2], 'price_per_m' => t[1] } }
+TU.qa(SRC, 'task shares sum to 100%', (tasks.sum { |t| t['share_tokens'].to_f } - 1).abs < 0.01, "#{tasks.size} tasks")
+CSV.open(File.join(TU::ROOT, 'clean', 'or_soai_task_share.csv'), 'w') { |c| c << %w[task share_tokens price_per_m]; tasks.each { |t| c << t.values } } if tasks.any?
