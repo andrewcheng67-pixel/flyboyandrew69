@@ -59,7 +59,7 @@ scrapers/                     all code (Ruby stdlib + AppleScript for Excel)
   october_split.rb, load_october_split.rb   one-off, 30-Dec: closed-weight breakdown (Drivers Q:T) for October, unnamed test models taken out
   load_one_offs.rb            one-off, 30-Dec: test models and three bursts taken out of Drivers G, H, K, L, Q:X; list at AS83
   load_coding_backout.rb      NOT IN USE since 30-Dec: coding share without Xiaomi and Qwen; Peter kept actual totals
-  load_use_case_groups.rb     regrouped use cases, Share by use case rows 57+ (run by hand to add snapshot dates)
+  load_use_case_groups.rb     same eight use-case groups July to December, and all coding vs. coding agents, Share by use case rows 57+ (run by hand to add dates)
   chart_tools.rb              Bernstein-format chart builder used by the two loaders above
   link_workbook.rb            typed numbers -> formulas to the data tabs; checks the note exhibits (runs in --build)
   organize_workbook.rb        Contents tab and tab order (runs in --build)
@@ -241,6 +241,7 @@ There are no databases and no `.env` files. Configuration is only the environmen
 - **Coding share (30-Dec).** Peter saw 53% where we had said 39%; the March cuts came off total tokens only. Peter then deleted those two cuts in the v10 copy (39% peak, REFRESH.md). Untouched copy: `raw/backups/Token-Tracker_Dec-2026_PETER-v10-ORIGINAL_2026-12-30.xlsx` (Mac only).
 - **Peter's v11 copy (30-Dec, 5:54pm) is the live workbook.** Same cells as v10, labels changed on two Weekly Total Token charts. Open: Peter's "Tokenmaxxing" label on the open-weight share chart does not match the data (FINDINGS.md); wording is Peter's call. Untouched copy: `raw/backups/Token-Tracker_Dec-2026_PETER-v11-ORIGINAL_2026-12-30.xlsx` (Mac only).
 - **List price per model (30-Dec).** Peter's request: three charts on Model Replacement (S5). Old models are mostly not cut; people move to the newest at the same or a lower price (FINDINGS.md). Update `inputs/model_list_prices.csv` when its QA check fails (Gemini 3.8 Flash doubles on 1-Jan-2027).
+- **Use cases made comparable (31-Dec).** Peter's request: old agent steps taken out, three fall points added, coding vs. coding agents chart (REFRESH.md, "Share by use case"). Open in the note's first page: "coding agents reaching >50%" should be nearly 40%, and ~25-30% is coding agents only; not edited, waiting for Andrew's OK.
 - **Jevons cliff test (30-Dec).** Peter wants single-model price cuts tested, or the Jevons piece left out. Ten cases were measured in chat; on hold at Andrew's request, nothing built.
 - **Jevons text to revisit (Peter, 30-Dec):** total tokens vs. total cost is not like for like because the mix shifts to cheaper tokens; Peter suggests testing about 10 single-model price cuts ("cliff test"). Not to be built until the Jevons point is edited.
 - **Heavy-Mid-Light Mix tab (30-Dec).** Peter asked for it on 28-Dec; Robin gave the OpenAI + Anthropic tiers on 29-Dec. The open-weight tiers are our proposal and wait for Robin's check.
