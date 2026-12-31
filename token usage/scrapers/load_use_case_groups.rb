@@ -1,6 +1,7 @@
 # "Share by use case" tab, rows 57 onward: OpenRouter tasks regrouped into the same eight groups before and after OpenRouter changed its categories.
 # Peter, 31-Dec-2026: old "agent steps" (workflow execution, planning, tool dispatch...) say HOW a request ran, not what it was for, and have no
-# match in the new categories. They are taken out and the other old tasks rescaled to 100%, so July to December compares.
+# match in the new categories. They are taken out and the other old tasks rescaled to 100%.
+# Peter, 31-Dec (midday): bars up to 5-Oct and from Oct-Nov on still use different OpenRouter categories, so the chart shows a gap between them. Only the coding total roughly compares.
 #   17-Jul, 17-Aug  old categories, every task (rows 5 and 7)
 #   4-Sep, 5-Oct    old categories, broad level only (rows 9 and 10); split into tasks with the 19-Aug mix (row 16), so partly estimated
 #   Oct-Nov         State of AI 2026 report, new categories (clean/or_soai_task_share.csv; classifier runs from 24-Sep, exact window not stated)
@@ -34,8 +35,8 @@ nc = pick.size; c1 = 7; last = cn(c1 + nc - 1); spO = cn(c1 + nc + 1); spN = cn(
 gz = G0 + GRP.size; tot = gz + 1; memo = gz + 2
 M0 = memo + 4; mz = M0 + map.size - 1; OC0 = mz + 4
 old = OLDM.flat_map { |g, ts| ts.map { |t| [t, BROAD[t], g == 8 ? AGT : GRP[g]] } }; oz = OC0 + old.size - 1
-write_block(UC, T, 'A', [['Use cases regrouped (Bernstein grouping of OpenRouter tasks), same groups July to December: share of tokens over the prior 30 days'],
-  ['Source: OpenRouter (0.25% sample, so an estimate), Bernstein analysis. Old "agent steps" (about a third of tokens) are taken out before Oct-Nov and the rest rescaled to 100%, because the new categories have no such group. 4-Sep and 5-Oct are part estimated: only broad categories were published. Oct-Nov is from the State of AI report (new categories from 24-Sep; exact dates not given).']])
+write_block(UC, T, 'A', [['Use cases regrouped (Bernstein grouping of OpenRouter tasks): share of tokens over the prior 30 days. OpenRouter changed its categories after 5-Oct'],
+  ['Source: OpenRouter (0.25% sample, so an estimate), Bernstein analysis. Old "agent steps" (about a third of tokens) are taken out before Oct-Nov and the rest rescaled to 100%, because the new categories have no such group. 4-Sep and 5-Oct are part estimated: only broad categories were published. Oct-Nov is from the State of AI report (new categories from 24-Sep; exact dates not given). Only the coding total (about half) roughly compares across the change; read the other groups within 17-Jul to 5-Oct, or from Oct-Nov on.']])
 write_block(UC, G0 - 1, 'A', [['Share of tokens, 30 days to', 'Old categories, agent steps taken out', nil, nil, nil, 'New categories'] + [nil] * (nc + 1) + ['Share of spend', nil]])
 write_block(UC, G0 + 1, 'A', GRP.map { |g| [g] } + [['Total'], [AGT + ', share of all tokens']])
 write_block(UC, G0, 'G', [pick[0..-2]]) if nc > 1
@@ -74,6 +75,7 @@ osa(tell(b.join("\n")), 'uc_fill')
 
 # chart data: the table turned on its side (Excel's scripting needs chart series in columns), then all coding vs. coding agents over the same weeks
 X0 = c1 + nc + 4; sc = ->(i) { cn(X0 + i) }; cols = (2..(c1 + nc - 1)).map { |i| cn(i) }; xz = G0 + cols.size
+ur = ->(k) { G0 + 1 + k + (k >= olds.size ? 1 : 0) }; uz = xz + 1 # one empty row after the old categories = the gap in the use-case chart
 K0 = X0 + GRP.size + 2; kc = ->(i) { cn(K0 + i) }
 write_block(UC, G0 - 1, sc.(0), [['Chart data: the table on the left, turned on its side']])
 write_block(UC, G0 - 1, kc.(0), [['All coding vs. coding agents (e.g. Claude Code, Codex, pi, Hermes), share of all tokens, same four weeks']])
@@ -82,22 +84,23 @@ g = ["set s to worksheet #{q(UC)} of wb"]; fg = ->(a, f) { g << "set formula of 
 fg.("#{sc.(0)}#{G0}", 'Snapshot'); GRP.each_index { |i| fg.("#{sc.(i + 1)}#{G0}", "=$A#{G0 + 1 + i}") }
 cols.each_with_index do |c, k|
   r = G0 + 1 + k
-  fg.("#{sc.(0)}#{r}", c == 'F' ? "=F$#{G0}" : "=TEXT(#{c}$#{G0},\"d-mmm\")")
-  GRP.each_index { |i| fg.("#{sc.(i + 1)}#{r}", "=#{c}#{G0 + 1 + i}") }
+  u = ur.(k)
+  fg.("#{sc.(0)}#{u}", c == 'F' ? "=F$#{G0}" : "=TEXT(#{c}$#{G0},\"d-mmm\")")
+  GRP.each_index { |i| fg.("#{sc.(i + 1)}#{u}", "=#{c}#{G0 + 1 + i}") }
   w = c == 'F' ? ['">="&DATE(2026,9,28)', '"<="&DATE(2026,11,23)'] : ["\">\"&#{c}$#{G0}-34", "\"<=\"&#{c}$#{G0}-6"]
   sum = ->(col) { "SUMIFS('#{CA}'!$#{col}$24:$#{col}$400,'#{CA}'!$A$24:$A$400,#{w[0]},'#{CA}'!$A$24:$A$400,#{w[1]})" }
-  fg.("#{kc.(0)}#{r}", "=#{sc.(0)}#{r}"); fg.("#{kc.(1)}#{r}", "=#{sc.(1)}#{r}"); fg.("#{kc.(2)}#{r}", "=#{sum.('B')}/#{sum.('BO')}")
+  fg.("#{kc.(0)}#{r}", "=#{sc.(0)}#{u}"); fg.("#{kc.(1)}#{r}", "=#{sc.(1)}#{u}"); fg.("#{kc.(2)}#{r}", "=#{sum.('B')}/#{sum.('BO')}")
   fg.("#{kc.(3)}#{r}", "=#{kc.(1)}#{r}-#{kc.(2)}#{r}"); fg.("#{kc.(4)}#{r}", "=#{kc.(3)}#{r}/#{kc.(1)}#{r}")
 end
-g << "set number format of range \"#{sc.(1)}#{G0 + 1}:#{sc.(GRP.size)}#{xz}\" of s to \"0.0%\"" << "set number format of range \"#{kc.(1)}#{G0 + 1}:#{kc.(4)}#{xz}\" of s to \"0.0%\"" << 'calculate s'
+g << "set number format of range \"#{sc.(1)}#{G0 + 1}:#{sc.(GRP.size)}#{uz}\" of s to \"0.0%\"" << "set number format of range \"#{kc.(1)}#{G0 + 1}:#{kc.(4)}#{xz}\" of s to \"0.0%\"" << 'calculate s'
 osa(tell(g.join("\n")), 'uc_side')
 write_block(UC, xz + 1, kc.(0), [['"At least" assumes every coding-agent token is coding work. Some is not, so the true share outside agents is higher. Agent tokens are actual counts; coding tasks are a 0.25% sample.']])
 
-[['A', spN, G0, memo], ['A', spN, M0 - 1, mz], ['A', 'H', OC0 - 1, oz], [sc.(0), sc.(GRP.size), G0, xz], [kc.(0), kc.(4), G0, xz + 1]].each { |a, z, h, e| style_table(UC, a, z, h, e) }
+[['A', spN, G0, memo], ['A', spN, M0 - 1, mz], ['A', 'H', OC0 - 1, oz], [sc.(0), sc.(GRP.size), G0, uz], [kc.(0), kc.(4), G0, xz + 1]].each { |a, z, h, e| style_table(UC, a, z, h, e) }
 osa(tell("set s to worksheet #{q(UC)} of wb\nset wrap text of range \"A#{T}:#{kc.(4)}#{oz}\" of s to false\nset wrap text of range \"#{kc.(0)}#{G0}:#{kc.(4)}#{G0}\" of s to true\nset name of font object of range \"A#{T}:A#{T + 1}\" of s to \"Arial\"\nset font size of font object of range \"A#{T}:A#{T + 1}\" of s to 9\nset bold of font object of range \"A#{T}\" of s to true"), 'uc_wrap')
-cats = "$#{sc.(0)}$#{G0 + 1}:$#{sc.(0)}$#{xz}"
-mk_chart(UC, 'UC_groups_time', 'B60', 'I80', 'Share of tokens by use case, same groups throughout (30 days to each date)', cats,
-         GRP.each_index.map { |i| c = sc.(i + 1); ["='#{UC}'!$#{c}$#{G0}", "$#{c}$#{G0 + 1}:$#{c}$#{xz}", CPAL[i]] }, fmt: '0%')
+ucats = "$#{sc.(0)}$#{G0 + 1}:$#{sc.(0)}$#{uz}"; cats = "$#{kc.(0)}$#{G0 + 1}:$#{kc.(0)}$#{xz}"
+mk_chart(UC, 'UC_groups_time', 'B60', 'I80', 'Share of tokens by use case (OpenRouter changed its categories after 5-Oct)', ucats,
+         GRP.each_index.map { |i| c = sc.(i + 1); ["='#{UC}'!$#{c}$#{G0}", "$#{c}$#{G0 + 1}:$#{c}$#{uz}", CPAL[i]] }, fmt: '0%')
 mk_chart(UC, 'UC_coding_gap', 'I60', 'N80', 'All coding vs. coding agents, share of tokens', cats,
          [1, 2].map { |i| c = kc.(i); ["='#{UC}'!$#{c}$#{G0}", "$#{c}$#{G0 + 1}:$#{c}$#{xz}", CPAL[i - 1]] }, type: 'column clustered', fmt: '0%')
 mk_chart(UC, 'UC_groups_spend', 'N60', 'T80', 'Share of tokens vs. spend by use case (latest 30 days)', "$A$#{G0 + 1}:$A$#{gz}",

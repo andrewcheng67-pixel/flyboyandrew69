@@ -23,7 +23,7 @@ FRONT = [
   ['Open Closed', 'Open- vs closed-weight models: tokens, requests, tokens per request, caching, tool calls (all models)', 'OpenRouter', '', 'Daily refresh'],
   ['Weekly Token_Coding Agents', 'Weekly tokens by coding agent; Claude Code and Codex shares', 'OpenRouter', '', 'Daily refresh'],
   ['Weekly Coding vs Agent PRs', 'Coding tokens vs pull requests by AI agents', 'OpenRouter, Amplifying', '', 'Linked; weeks added on request'],
-  ['Share by use case', 'What tokens are used for: old categories 17-Jul to 5-Oct; same groups July to December and coding vs. coding agents from row 57', 'OpenRouter (0.25% sample)', '', 'Rows 57+ follow the daily data; rows above are frozen'],
+  ['Share by use case', 'What tokens are used for: old categories 17-Jul to 5-Oct; regrouped use cases July to December (categories changed after 5-Oct) and coding vs. coding agents from row 57', 'OpenRouter (0.25% sample)', '', 'Rows 57+ follow the daily data; rows above are frozen'],
   ['Daily Input vs. Output', 'Token types and average request size (text models)', 'OpenRouter', '', 'Daily refresh'],
   ['Monthly Total Token_Lab', 'Monthly tokens by lab, and tokens vs lab revenue', 'OpenRouter, company reports', '', 'Monthly'],
   ['PR by Agent', 'GitHub pull requests by AI coding agent', 'Amplifying', '', 'Daily refresh']
